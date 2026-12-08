@@ -41,7 +41,7 @@ P2 = {
  "一人称の動作": r"(?:てみた|ていた。$|ながら歩いた|ながら食べた|ながら飲んだ|ながら眺め|何も考えず|ただ立っている|ただ、見ている|考えていたわけじゃない)",
 }
 P2C = {k: re.compile(v) for k, v in P2.items()}
-EXCL = re.compile(r"(?:(?:全然|ぜんぜん).{0,8}違|楽しい|すごい|すごく|すごかった)")   # 除外（要判断の一覧に回す）
+EXCL = re.compile(r"(?:(?:全然|ぜんぜん).{0,8}違|楽しい|すごい|すごく|すごかった|(?:ば|たら)(?:よかった|良かった))")   # 「〜ればよかった」型は助言にも読めるので外さない（止まる⑥への返事）   # 除外（要判断の一覧に回す）
 class _L2:
     pass
 def classify2(s):
@@ -129,6 +129,8 @@ files = sorted(f for f in os.listdir(A) if f.endswith(".json"))
 for f in files:
     pid = f[:-5]
     if pid in DONE20: continue
+    if pid not in DEST:
+        skipped.append({"id": pid, "理由": "旅先ページが無い記事（触らない・集計から分ける）"}); continue
     path = os.path.join(A, f); art = json.load(open(path, encoding="utf-8"))
     if not L.article_units(art):
         skipped.append({"id": pid, "理由": "本文の単位が無い（groups だけの統合ページなど）"}); continue
