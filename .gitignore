@@ -9,3 +9,4 @@ logs/shots/
 gsc-key*.json
 *-key.json
 .config/
+_assets/
