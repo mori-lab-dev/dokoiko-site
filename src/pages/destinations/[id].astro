@@ -2,6 +2,10 @@
 import AffiliateNotice from '../../components/AffiliateNotice.astro';
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
+import { hasCredit, creditedSpotImage } from '../../lib/imagePolicy.mjs';
+import { miniMapSvg } from '../../scripts/miniMap.js';
+import { project as projectJapan } from '../../../scripts/lib/quizFrames.mjs';
+import quizMap from '../../data/quizMap.json';
 import destinations from '../../data/destinations.json';
 import hubCities from '../../data/hubCities.json';
 import { pickJRService, jrServiceUrl, jrServiceLabel } from '../../../scripts/jrServiceMap.js';
@@ -30,17 +34,22 @@ const article = fs.existsSync(articlePath)
 const groups: any[] | null = (article && Array.isArray(article.groups) && article.groups.length) ? article.groups : null;
 
 // 画像判定: 1) public/images/{id}/main.jpg フォルダ形式 2) public/images/{id}.jpg 旧形式 3) destinations.json の images[0] が外部URL
-const hasMainImg = fs.existsSync(path.join(process.cwd(), 'public/images', dest.id, 'main.jpg'));
-const hasSingleImg = fs.existsSync(path.join(process.cwd(), 'public/images', `${dest.id}.jpg`));
-const firstImageField = ((dest as any).images && (dest as any).images[0]) || null;
+// 撮影者・ライセンス（imageCredit）が無い写真は出さない（2026-12-08・src/lib/imagePolicy.mjs）。外部URL の images[0] も同じ
+const heroCredited = hasCredit((dest as any).imageCredit);
+const hasMainImg = heroCredited && fs.existsSync(path.join(process.cwd(), 'public/images', dest.id, 'main.jpg'));
+const hasSingleImg = heroCredited && fs.existsSync(path.join(process.cwd(), 'public/images', `${dest.id}.jpg`));
+const firstImageField = (heroCredited && (dest as any).images && (dest as any).images[0]) || null;
 const hasImage = hasMainImg || hasSingleImg || (firstImageField && !firstImageField.startsWith('/images/'));
 const localImageUrl = hasMainImg
   ? `/images/${dest.id}/main.jpg`
   : hasSingleImg
     ? `/images/${dest.id}.jpg`
     : (firstImageField && !firstImageField.startsWith('/images/') ? firstImageField : null);
-const unsplashUrl    = !hasImage ? ((dest as any).unsplashUrl ?? null) : null;
+const unsplashUrl    = !hasImage && (dest as any).unsplashCredit ? ((dest as any).unsplashUrl ?? null) : null;
 const imageUrl       = localImageUrl ?? unsplashUrl;
+// 写真なしの表示に置く小さな日本地図（見本）
+const noimgPin = (!imageUrl && typeof (dest as any).lat === 'number' && typeof (dest as any).lng === 'number') ? projectJapan((dest as any).lat, (dest as any).lng) : null;
+const noimgMap = noimgPin ? miniMapSvg(quizMap, noimgPin, { cls: 'mini-map' }) : '';
 // CC帰属(imageCredit: { author, license, url }) — author か license があれば表示
 const ic = (dest as any).imageCredit;
 const heroCredit = (localImageUrl && ic && (ic.author || ic.license)) ? ic : null;
@@ -455,11 +464,11 @@ const spotNodes = ((dest as any).spots || [])
     "@type": "TouristAttraction",
     "name": s.name,
     ...(s.description ? { "description": s.description } : {}),
-    ...(s.imageUrl ? { "image": absUrl(s.imageUrl) } : {}),
+    ...(creditedSpotImage(s) ? { "image": absUrl(s.imageUrl) } : {}),
   }));
 const TOURIST_TYPES = ['ひとり旅向け', 'カップル向け', '友達と', '家族向け', 'シニア向け'];
 const touristTypes = (((dest as any).reasonChips || []) as string[]).filter((c) => TOURIST_TYPES.includes(c));
-const ldImages = [imageUrl, ...((dest as any).spots || []).map((s: any) => s?.imageUrl).filter(Boolean)]
+const ldImages = [imageUrl, ...((dest as any).spots || []).map((s: any) => creditedSpotImage(s)).filter(Boolean)]
   .filter(Boolean).map((u: string) => absUrl(u)).filter((u: string, i: number, arr: string[]) => arr.indexOf(u) === i).slice(0, 4);
 const attractionLd: any = {
   "@type": ["TouristAttraction", "TouristDestination"],
@@ -620,6 +629,9 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     overflow: hidden;
   }
   /* 山並みのシルエット（装飾） */
+  /* 写真なし: 右上に小さな日本地図（旅先のピン）（2026-12-08・見本。ガチャの写真なしカードと同じ部品 src/scripts/miniMap.js） */
+  .dest-noimg-map { position: absolute; top: 14px; right: 14px; width: clamp(88px, 24vw, 150px); z-index: 0; pointer-events: none; }
+  .dest-noimg-map svg { display: block; width: 100%; height: auto; }
   .dest-header-noimg::after {
     content: '';
     position: absolute;
@@ -1600,16 +1612,18 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
         <p class="dest-hero-credit">
           {heroCredit.url ? (
             <a href={heroCredit.url} target="_blank" rel="noopener noreferrer nofollow">
-              Photo by {heroCredit.author || 'Unknown'} / Wikimedia Commons{heroCredit.license ? ` (${heroCredit.license})` : ''}
+              Photo by {heroCredit.author || 'Unknown'} / Wikimedia Commons{heroCredit.license && !heroCredit.licenseUrl ? ` (${heroCredit.license})` : ''}
             </a>
           ) : (
-            <span>Photo by {heroCredit.author || 'Unknown'} / Wikimedia Commons{heroCredit.license ? ` (${heroCredit.license})` : ''}</span>
+            <span>Photo by {heroCredit.author || 'Unknown'} / Wikimedia Commons{heroCredit.license && !heroCredit.licenseUrl ? ` (${heroCredit.license})` : ''}</span>
           )}
+          {heroCredit.license && heroCredit.licenseUrl && (<> (<a href={heroCredit.licenseUrl} target="_blank" rel="noopener noreferrer nofollow license">{heroCredit.license}</a>)</>)}
         </p>
       )}
     </div>
   ) : (
     <div class="dest-header-noimg">
+      {noimgMap && <div class="dest-noimg-map" set:html={noimgMap} />}
       <span class="dest-noimg-pref">{dest.prefecture}</span>
       <h1 class="dest-noimg-title">{dest.name}</h1>
       {dest.tags && dest.tags.length > 0 && (
@@ -1728,7 +1742,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
               n += 1;
               const sectionTitle = section.title || '';
               const sc = section.imageCredit || null;
-              const sImg = section.imageUrl || null;
+              const sImg = (hasCredit(section.imageCredit) && section.imageUrl) || null;
               const sCredit = (sImg && sc && sc.attributionRequired !== false && (sc.author || sc.license)) ? sc : null;
               return (
                 <div class="spot-section">
@@ -1783,7 +1797,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
           const matchSpot = ((dest as any).spots || []).find((s: any) =>
             (typeof s === 'object' && s.name && (sectionTitle.includes(s.name) || s.name.includes(sectionTitle)))
           );
-          const spotImg = matchSpot?.imageUrl;
+          const spotImg = creditedSpotImage(matchSpot);
           // 画像を借りてきた以上、CC BY / CC BY-SA は著作者表示が要る（下の分岐と同じ扱い）。
           const msc = matchSpot?.imageCredit || null;
           const spotImgCredit = (spotImg && msc && msc.attributionRequired !== false
@@ -1826,7 +1840,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
         <p class="fact-notice" data-fact-notice>料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。</p>
         {((dest as any).spots).map((spot: any, i: number) => {
           const name = typeof spot === 'string' ? spot : spot.name;
-          const imageUrl = typeof spot === 'object' ? spot.imageUrl : null;
+          const imageUrl = typeof spot === 'object' ? creditedSpotImage(spot) : null;
           const spotDesc = typeof spot === 'object' ? spot.description : null;
           // spot画像はほとんどが Wikimedia Commons 由来で、CC BY / CC BY-SA は
           // 著作者表示が条件になっている。データには imageCredit が入っていたのに
@@ -2358,7 +2372,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             <a href={`/destinations/${d.id}/`} class="nearby-card">
               <div class="nearby-card-img-wrap">
                 <span class="nearby-card-placeholder">{d.name.slice(0, 1)}</span>
-                {dimAttrs(`/images/${d.id}/main.jpg`).width && (<img
+                {hasCredit(d.imageCredit) && dimAttrs(`/images/${d.id}/main.jpg`).width && (<img
                   class="nearby-card-img"
                   src={`/images/${d.id}/main.jpg`} {...dimAttrs(`/images/${d.id}/main.jpg`)}
                   alt={`${d.name}の風景`}
@@ -2393,7 +2407,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             <a href={`/destinations/${d.id}/`} class="nearby-card">
               <div class="nearby-card-img-wrap">
                 <span class="nearby-card-placeholder">{d.name.slice(0, 1)}</span>
-                {dimAttrs(`/images/${d.id}/main.jpg`).width && (<img class="nearby-card-img" src={`/images/${d.id}/main.jpg`} {...dimAttrs(`/images/${d.id}/main.jpg`)} alt={`${d.name}の風景`} loading="lazy" onerror="this.style.display='none'" />)}
+                {hasCredit(d.imageCredit) && dimAttrs(`/images/${d.id}/main.jpg`).width && (<img class="nearby-card-img" src={`/images/${d.id}/main.jpg`} {...dimAttrs(`/images/${d.id}/main.jpg`)} alt={`${d.name}の風景`} loading="lazy" onerror="this.style.display='none'" />)}
               </div>
               <div class="nearby-card-body">
                 <div class="nearby-card-name">{d.name}</div>
@@ -2422,7 +2436,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             <a href={`/destinations/${d.id}/`} class="nearby-card">
               <div class="nearby-card-img-wrap">
                 <span class="nearby-card-placeholder">{d.name.slice(0, 1)}</span>
-                {dimAttrs(`/images/${d.id}/main.jpg`).width && (<img class="nearby-card-img" src={`/images/${d.id}/main.jpg`} {...dimAttrs(`/images/${d.id}/main.jpg`)} alt={`${d.name}の風景`} loading="lazy" onerror="this.style.display='none'" />)}
+                {hasCredit(d.imageCredit) && dimAttrs(`/images/${d.id}/main.jpg`).width && (<img class="nearby-card-img" src={`/images/${d.id}/main.jpg`} {...dimAttrs(`/images/${d.id}/main.jpg`)} alt={`${d.name}の風景`} loading="lazy" onerror="this.style.display='none'" />)}
               </div>
               <div class="nearby-card-body">
                 <div class="nearby-card-name">{d.name}</div>

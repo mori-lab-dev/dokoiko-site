@@ -21,11 +21,10 @@ export function getStaticPaths() {
 const { a } = Astro.props;
 const s = SCHEMES.find((x) => x.slug === 'kagoshima-oen')!;
 
+import { creditedHero } from '../../lib/imagePolicy.mjs';
 const imgDir = path.join(process.cwd(), 'public/images');
 function destImageUrl(d: any): string | null {
-  if (fs.existsSync(path.join(imgDir, d.id, 'main.jpg'))) return `/images/${d.id}/main.jpg`;
-  if (fs.existsSync(path.join(imgDir, `${d.id}.jpg`))) return `/images/${d.id}.jpg`;
-  return null;
+  return creditedHero(d, { unsplash: false });   // 撮影者・ライセンスが無い写真は出さない（src/lib/imagePolicy.mjs）
 }
 
 const byId = new Map((destinations as any[]).map((d) => [d.id, d]));

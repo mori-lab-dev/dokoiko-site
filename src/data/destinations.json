@@ -184,7 +184,6 @@
     "hubName": "東京",
     "rentalCarRecommended": false,
     "images": [
-      "/images/kamakura/main.jpg",
       "/images/kamakura/spot-1.jpg",
       "/images/kamakura/spot-2.jpg",
       "/images/kamakura/spot-3.jpg"
@@ -1434,7 +1433,6 @@
     "hubName": "大阪",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nara/main.jpg",
       "/images/nara/spot-1.jpg",
       "/images/nara/spot-2.jpg",
       "/images/nara/spot-3.jpg",
@@ -1916,7 +1914,6 @@
     "hubName": "名古屋",
     "rentalCarRecommended": false,
     "images": [
-      "/images/ise/main.jpg",
       "/images/ise/spot-1.jpg",
       "/images/ise/spot-2.jpg",
       "/images/ise/spot-3.jpg"
@@ -2017,8 +2014,7 @@
       },
       {
         "name": "海地獄",
-        "description": "硫酸鉄で青く輝く98℃の湯面。近づけば硫黄の刺激臭が鼻をつく。足湯もあり、子どもも楽しめる。",
-        "imageUrl": "/images/spots/beppu/3.jpg"
+        "description": "硫酸鉄で青く輝く98℃の湯面。近づけば硫黄の刺激臭が鼻をつく。足湯もあり、子どもも楽しめる。"
       },
       {
         "name": "血の池地獄",
@@ -2229,6 +2225,15 @@
       "shimonoseki": true,
       "saga": true,
       "oita": true
+    },
+    "imageCredit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Beppu_20170218.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -3441,7 +3446,6 @@
     "hubName": "広島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/onomichi/main.jpg",
       "/images/onomichi/spot-3.jpg"
     ],
     "reasonChips": [
@@ -4985,7 +4989,6 @@
     "hubName": "那覇",
     "rentalCarRecommended": false,
     "images": [
-      "/images/miyakojima/main.jpg",
       "/images/miyakojima/spot-1.jpg",
       "/images/miyakojima/spot-2.jpg",
       "/images/miyakojima/spot-3.jpg",
@@ -6920,7 +6923,6 @@
     "hubName": "神戸",
     "rentalCarRecommended": true,
     "images": [
-      "/images/arima-onsen/main.jpg",
       "/images/arima-onsen/spot-1.jpg",
       "/images/arima-onsen/spot-2.jpg",
       "/images/arima-onsen/spot-3.jpg"
@@ -8196,6 +8198,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_of_Toba.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -8626,7 +8637,6 @@
     "hubName": "熊本",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kurokawa-k/main.jpg",
       "/images/kurokawa-k/spot-1.jpg",
       "/images/kurokawa-k/spot-2.jpg",
       "/images/kurokawa-k/spot-4.jpg"
@@ -9265,7 +9275,6 @@
     "hubName": "鹿児島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/yakushima/main.jpg",
       "/images/yakushima/spot-1.jpg",
       "/images/yakushima/spot-2.jpg",
       "/images/yakushima/spot-3.jpg"
@@ -10679,7 +10688,6 @@
     "hubName": "広島",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hagi/main.jpg",
       "/images/hagi/spot-1.jpg",
       "/images/hagi/spot-3.jpg",
       "/images/hagi/spot-4.jpg"
@@ -11408,7 +11416,6 @@
     "hubName": "高松",
     "rentalCarRecommended": false,
     "images": [
-      "/images/kotohira/main.jpg",
       "/images/kotohira/spot-2.jpg",
       "/images/kotohira/spot-3.jpg",
       "/images/kotohira/spot-4.jpg"
@@ -12098,7 +12105,6 @@
     "hubName": "札幌",
     "rentalCarRecommended": true,
     "images": [
-      "/images/noboribetsu/main.jpg",
       "/images/noboribetsu/spot-2.jpg",
       "/images/noboribetsu/spot-3.jpg"
     ],
@@ -15888,8 +15894,7 @@
       },
       {
         "name": "ファーム富田",
-        "description": "七月、丘陵を紫・黄・赤の花畑が波打つように染め、ラベンダーの清涼な香りと色彩が視界いっぱいに広がる。",
-        "imageUrl": "/images/spots/biei/3.jpg"
+        "description": "七月、丘陵を紫・黄・赤の花畑が波打つように染め、ラベンダーの清涼な香りと色彩が視界いっぱいに広がる。"
       },
       {
         "name": "北の国から",
@@ -19430,8 +19435,7 @@
     "spots": [
       {
         "name": "鶴の湯",
-        "description": "乳頭温泉で最も有名な宿。茅葺き屋根の建物が雪の中に並び、数ヶ月待ちになることもある人気の湯に浸かれる。",
-        "imageUrl": "/images/spots/nyuto-onsen/0.jpg"
+        "description": "乳頭温泉で最も有名な宿。茅葺き屋根の建物が雪の中に並び、数ヶ月待ちになることもある人気の湯に浸かれる。"
       },
       {
         "name": "黒湯",
@@ -21820,7 +21824,6 @@
     "hubName": "松本",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nozawa-onsen/main.jpg",
       "/images/nozawa-onsen/spot-2.jpg",
       "/images/nozawa-onsen/spot-3.jpg"
     ],
@@ -25136,7 +25139,6 @@
     "hubName": "大阪",
     "rentalCarRecommended": false,
     "images": [
-      "/images/izushi/main.jpg",
       "/images/izushi/spot-1.jpg",
       "/images/izushi/spot-2.jpg",
       "/images/izushi/spot-3.jpg"
@@ -27904,9 +27906,7 @@
     "tier2": "spot",
     "hubName": "金沢",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/suzu/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "自然と過ごす",
@@ -35203,7 +35203,6 @@
     "hubName": "東京",
     "rentalCarRecommended": true,
     "images": [
-      "/images/shiobara-onsen/main.jpg",
       "/images/shiobara-onsen/spot-1.jpg",
       "/images/shiobara-onsen/spot-2.jpg",
       "/images/shiobara-onsen/spot-3.jpg"
@@ -39992,7 +39991,6 @@
     "hubName": "広島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/suo-oshima/main.jpg",
       "/images/suo-oshima/spot-1.jpg",
       "/images/suo-oshima/spot-3.jpg"
     ],
@@ -40212,7 +40210,6 @@
     "hubName": "高知",
     "rentalCarRecommended": true,
     "images": [
-      "/images/shimanto/main.jpg",
       "/images/shimanto/spot-1.jpg",
       "/images/shimanto/spot-2.jpg",
       "/images/shimanto/spot-3.jpg"
@@ -40740,8 +40737,7 @@
       },
       {
         "name": "内海",
-        "description": "リアス式海岸の奥まった場所にある集落。細くなる道の先の港で、静けさにゆっくり浸れる。",
-        "imageUrl": "/images/spots/ainan/2.jpg"
+        "description": "リアス式海岸の奥まった場所にある集落。細くなる道の先の港で、静けさにゆっくり浸れる。"
       }
     ],
     "shinkansenAccess": false,
@@ -41543,7 +41539,6 @@
     "hubName": "福岡",
     "rentalCarRecommended": false,
     "images": [
-      "/images/hita/main.jpg",
       "/images/hita/spot-1.jpg",
       "/images/hita/spot-2.jpg",
       "/images/hita/spot-3.jpg"
@@ -41757,7 +41752,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-body-of-water-surrounded-by-a-lush-green-hillside-5BVz83KBCB4?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hasami/main.jpg",
       "/images/hasami/spot-1.jpg",
       "/images/hasami/spot-2.jpg"
     ],
@@ -41958,7 +41952,6 @@
     "hubName": "佐賀",
     "rentalCarRecommended": true,
     "images": [
-      "/images/takeo-onsen/main.jpg",
       "/images/takeo-onsen/spot-1.jpg",
       "/images/takeo-onsen/spot-2.jpg",
       "/images/takeo-onsen/spot-3.jpg"
@@ -42435,7 +42428,6 @@
     "hubName": "福岡",
     "rentalCarRecommended": false,
     "images": [
-      "/images/tsushima/main.jpg",
       "/images/tsushima/spot-1.jpg",
       "/images/tsushima/spot-2.jpg",
       "/images/tsushima/spot-3.jpg"
@@ -42697,7 +42689,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@pafuxu?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-body-of-water-with-a-mountain-in-the-background-3-2qzeYzpCk?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/iki-island/main.jpg",
       "/images/iki-island/spot-1.jpg",
       "/images/iki-island/spot-2.jpg",
       "/images/iki-island/spot-3.jpg"
@@ -42955,7 +42946,6 @@
     "hubName": "鹿児島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/tanegashima/main.jpg",
       "/images/tanegashima/spot-1.jpg",
       "/images/tanegashima/spot-2.jpg",
       "/images/tanegashima/spot-3.jpg"
@@ -43436,7 +43426,6 @@
     "hubName": "那覇",
     "rentalCarRecommended": false,
     "images": [
-      "/images/taketomi-island/main.jpg",
       "/images/taketomi-island/spot-1.jpg",
       "/images/taketomi-island/spot-2.jpg",
       "/images/taketomi-island/spot-3.jpg"
@@ -43691,7 +43680,6 @@
     "hubName": "那覇",
     "rentalCarRecommended": false,
     "images": [
-      "/images/yonaguni-island/main.jpg",
       "/images/yonaguni-island/spot-1.jpg",
       "/images/yonaguni-island/spot-3.jpg"
     ],
@@ -43928,9 +43916,7 @@
     "hubName": "那覇",
     "rentalCarRecommended": false,
     "isIsland": false,
-    "images": [
-      "/images/nakijin/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "世界遺産",
       "歴史を辿る",
@@ -44168,7 +44154,6 @@
     "rentalCarRecommended": false,
     "isIsland": false,
     "images": [
-      "/images/motobu/main.jpg",
       "/images/motobu/spot-1.jpg",
       "/images/motobu/spot-2.jpg",
       "/images/motobu/spot-3.jpg"
@@ -44410,9 +44395,7 @@
     "tier2": "spot",
     "hubName": "那覇",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/ie-island/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "離島",
       "歴史を辿る",
@@ -44920,6 +44903,15 @@
     "seo": {
       "description": "石畳の路地に真田の記憶がひっそりと息づき、地下に刻まれた戦争の傷跡が静かに胸を締め付ける。復元された橋を渡って入る松代城跡は入場無料。真田家の屋敷が残る真田邸（入場料400円）では江戸の空気に浸れる。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "くろふね",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%BB%A3%E9%A7%85_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -45987,7 +45979,6 @@
     "hubName": "宮崎",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nobeoka/main.jpg",
       "/images/nobeoka/spot-1.jpg",
       "/images/nobeoka/spot-2.jpg",
       "/images/nobeoka/spot-3.jpg"
@@ -47074,7 +47065,6 @@
     "hubName": "釧路",
     "rentalCarRecommended": true,
     "images": [
-      "/images/obihiro/main.jpg",
       "/images/obihiro/spot-1.jpg",
       "/images/obihiro/spot-2.jpg",
       "/images/obihiro/spot-3.jpg"
@@ -48705,7 +48695,6 @@
     "hubName": "仙台",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kesennuma/main.jpg",
       "/images/kesennuma/spot-1.jpg",
       "/images/kesennuma/spot-3.jpg"
     ],
@@ -53536,7 +53525,6 @@
     "hubName": "松江",
     "rentalCarRecommended": false,
     "images": [
-      "/images/sakaiminato/main.jpg",
       "/images/sakaiminato/spot-1.jpg",
       "/images/sakaiminato/spot-2.jpg",
       "/images/sakaiminato/spot-3.jpg"
@@ -54909,7 +54897,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-river-running-through-a-lush-green-countryside-5xq-Iwl3n7k?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/yanagawa/main.jpg",
       "/images/yanagawa/spot-1.jpg",
       "/images/yanagawa/spot-2.jpg",
       "/images/yanagawa/spot-3.jpg"
@@ -56557,7 +56544,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@sisconet?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-scenic-view-of-the-ocean-with-a-lighthouse-in-the-distance-yYXp3Z-N0TY?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/yomitanson/main.jpg",
       "/images/yomitanson/spot-1.jpg",
       "/images/yomitanson/spot-3.jpg"
     ],
@@ -57262,9 +57248,7 @@
     "unsplashCreditUrl": "https://unsplash.com/@ozgut?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/green-grass-field-near-green-trees-and-mountain-under-white-clouds-and-blue-sky-during-daytime-Gp754197b6Y?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/shiraoi/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "自然と過ごす",
@@ -60251,7 +60235,6 @@
     "hubName": "横浜",
     "rentalCarRecommended": true,
     "images": [
-      "/images/miura/main.jpg",
       "/images/miura/spot-1.jpg",
       "/images/miura/spot-2.jpg",
       "/images/miura/spot-3.jpg"
@@ -61892,8 +61875,7 @@
       },
       {
         "name": "飯盛山",
-        "description": "急な石段を登り切ると、巴川と燃える山肌を頂上から一望できる。紅葉に染まる谷を上から見渡せる展望地だ。",
-        "imageUrl": "/images/spots/korankei/1.jpg"
+        "description": "急な石段を登り切ると、巴川と燃える山肌を頂上から一望できる。紅葉に染まる谷を上から見渡せる展望地だ。"
       },
       {
         "name": "三州足助屋敷",
@@ -63748,7 +63730,6 @@
     "hubName": "広島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/yanai/main.jpg",
       "/images/yanai/spot-1.jpg",
       "/images/yanai/spot-2.jpg",
       "/images/yanai/spot-3.jpg"
@@ -64458,7 +64439,6 @@
     "hubName": "高知",
     "rentalCarRecommended": true,
     "images": [
-      "/images/niyodogawa/main.jpg",
       "/images/niyodogawa/spot-1.jpg"
     ],
     "reasonChips": [
@@ -66229,7 +66209,6 @@
     "hubName": "鹿児島",
     "rentalCarRecommended": false,
     "images": [
-      "/images/chiran/main.jpg",
       "/images/chiran/spot-1.jpg",
       "/images/chiran/spot-2.jpg",
       "/images/chiran/spot-3.jpg"
@@ -67212,7 +67191,6 @@
     "hubName": "那覇",
     "rentalCarRecommended": false,
     "images": [
-      "/images/itoman/main.jpg",
       "/images/itoman/spot-1.jpg",
       "/images/itoman/spot-2.jpg",
       "/images/itoman/spot-3.jpg"
@@ -67689,7 +67667,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-small-island-in-the-middle-of-a-body-of-water-EQcplcixkss?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/miyakejima/main.jpg",
       "/images/miyakejima/spot-2.jpg",
       "/images/miyakejima/spot-3.jpg"
     ],
@@ -67923,7 +67900,6 @@
     "hubName": "東京",
     "rentalCarRecommended": false,
     "images": [
-      "/images/hachijojima/main.jpg",
       "/images/hachijojima/spot-1.jpg",
       "/images/hachijojima/spot-2.jpg",
       "/images/hachijojima/spot-3.jpg"
@@ -68398,7 +68374,6 @@
     "hubName": "東京",
     "rentalCarRecommended": false,
     "images": [
-      "/images/shikinejima/main.jpg",
       "/images/shikinejima/spot-1.jpg",
       "/images/shikinejima/spot-2.jpg"
     ],
@@ -68607,7 +68582,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@zhangkaiyv?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/red-and-white-temple-near-green-trees-and-lake-under-blue-sky-and-white-clouds-during-zGDTqW6vlY8?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/shirakawa/main.jpg",
       "/images/shirakawa/spot-2.jpg",
       "/images/shirakawa/spot-3.jpg"
     ],
@@ -69945,8 +69919,7 @@
       },
       {
         "name": "志津温泉",
-        "description": "月山スキー場の麓に宿が数軒並ぶ静かな温泉地。コンビニも電波もない環境が、かえって心地いい。",
-        "imageUrl": "/images/spots/gassan/2.jpg"
+        "description": "月山スキー場の麓に宿が数軒並ぶ静かな温泉地。コンビニも電波もない環境が、かえって心地いい。"
       }
     ],
     "shinkansenAccess": false,
@@ -70466,7 +70439,6 @@
     "hubName": "新潟",
     "rentalCarRecommended": true,
     "images": [
-      "/images/akakura-onsen/main.jpg",
       "/images/akakura-onsen/spot-1.jpg",
       "/images/akakura-onsen/spot-2.jpg",
       "/images/akakura-onsen/spot-3.jpg"
@@ -70542,8 +70514,7 @@
       },
       {
         "name": "万葉公園",
-        "description": "温泉場バス停から徒歩5分。千歳川沿いに遊歩道が続く、公園というより渓谷に近い緑の空間だ。",
-        "imageUrl": "/images/spots/yugawara-onsen/1.jpg"
+        "description": "温泉場バス停から徒歩5分。千歳川沿いに遊歩道が続く、公園というより渓谷に近い緑の空間だ。"
       },
       {
         "name": "落合楼村游",
@@ -71297,7 +71268,6 @@
     "hubName": "静岡",
     "rentalCarRecommended": false,
     "images": [
-      "/images/numazu/main.jpg",
       "/images/numazu/spot-1.jpg",
       "/images/numazu/spot-2.jpg",
       "/images/numazu/spot-3.jpg"
@@ -71502,7 +71472,6 @@
     "hubName": "静岡",
     "rentalCarRecommended": false,
     "images": [
-      "/images/hamamatsu/main.jpg",
       "/images/hamamatsu/spot-1.jpg",
       "/images/hamamatsu/spot-2.jpg",
       "/images/hamamatsu/spot-3.jpg"
@@ -71693,7 +71662,6 @@
     "hubName": "静岡",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kakegawa/main.jpg",
       "/images/kakegawa/spot-1.jpg",
       "/images/kakegawa/spot-2.jpg"
     ],
@@ -71927,6 +71895,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "円周率３パーセント",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Okazaki_20201103-056.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -72094,7 +72071,6 @@
     "hubName": "名古屋",
     "rentalCarRecommended": false,
     "images": [
-      "/images/toyohashi/main.jpg",
       "/images/toyohashi/spot-1.jpg",
       "/images/toyohashi/spot-2.jpg"
     ],
@@ -72500,7 +72476,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-small-building-in-the-middle-of-a-snowy-forest-1iSurWVdTVI?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/togakushi/main.jpg",
       "/images/togakushi/spot-1.jpg",
       "/images/togakushi/spot-2.jpg",
       "/images/togakushi/spot-3.jpg"
@@ -73339,7 +73314,6 @@
     "hubName": "徳島",
     "rentalCarRecommended": true,
     "images": [
-      "/images/naruto/main.jpg",
       "/images/naruto/spot-1.jpg",
       "/images/naruto/spot-2.jpg",
       "/images/naruto/spot-3.jpg"
@@ -73616,8 +73590,7 @@
       },
       {
         "name": "聖湖",
-        "description": "",
-        "imageUrl": "/images/spots/mihara/1.jpg"
+        "description": ""
       },
       {
         "name": "さんはら観光農園",
@@ -74589,7 +74562,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-town-on-a-lake-with-mountains-in-the-background-7TQeEZDG_Dk?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/nakatsu/main.jpg",
       "/images/nakatsu/spot-1.jpg",
       "/images/nakatsu/spot-2.jpg",
       "/images/nakatsu/spot-3.jpg"
@@ -75228,9 +75200,7 @@
     "tier2": "area",
     "hubName": "札幌",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/tomakomai/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "自然と過ごす",
@@ -75428,7 +75398,6 @@
     "hubName": "仙台",
     "rentalCarRecommended": false,
     "images": [
-      "/images/ishinomaki/main.jpg",
       "/images/ishinomaki/spot-1.jpg",
       "/images/ishinomaki/spot-3.jpg"
     ],
@@ -76052,7 +76021,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-sign-on-the-side-of-a-building-that-says-station-masters-office-jsk26XyeBFc?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/shiraoishi/main.jpg",
       "/images/shiraoishi/spot-1.jpg",
       "/images/shiraoishi/spot-2.jpg",
       "/images/shiraoishi/spot-3.jpg"
@@ -76265,7 +76233,6 @@
     "hubName": "山形",
     "rentalCarRecommended": true,
     "images": [
-      "/images/tendou/main.jpg",
       "/images/tendou/spot-1.jpg",
       "/images/tendou/spot-2.jpg",
       "/images/tendou/spot-3.jpg"
@@ -76472,7 +76439,6 @@
     "hubName": "山形",
     "rentalCarRecommended": false,
     "images": [
-      "/images/shonai/main.jpg",
       "/images/shonai/spot-1.jpg",
       "/images/shonai/spot-2.jpg",
       "/images/shonai/spot-3.jpg"
@@ -78164,7 +78130,6 @@
     "hubName": "京都",
     "rentalCarRecommended": false,
     "images": [
-      "/images/fukuchiyama/main.jpg",
       "/images/fukuchiyama/spot-1.jpg",
       "/images/fukuchiyama/spot-2.jpg"
     ],
@@ -78558,9 +78523,7 @@
     "tier2": "area",
     "hubName": "大阪",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/tondabayashi/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "寺社めぐり",
@@ -79841,8 +79804,7 @@
       },
       {
         "name": "大歩危峡（近郊）",
-        "description": "吉野川が削り出した渓谷。白い岩肌の間をエメラルド色の水流が走り、目を奪われる絶景が続く。",
-        "imageUrl": "/images/spots/miyoshi-tokushima/1.jpg"
+        "description": "吉野川が削り出した渓谷。白い岩肌の間をエメラルド色の水流が走り、目を奪われる絶景が続く。"
       },
       {
         "name": "祖谷渓",
@@ -81686,7 +81648,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-small-town-with-a-river-running-through-it-pVvFMOw4My8?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/chatan/main.jpg",
       "/images/chatan/spot-1.jpg",
       "/images/chatan/spot-2.jpg",
       "/images/chatan/spot-3.jpg"
@@ -82782,7 +82743,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/man-standing-on-rock-near-beach-CzQqJBpOEMU?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/himeshima/main.jpg",
       "/images/himeshima/spot-2.jpg"
     ],
     "reasonChips": [
@@ -83877,7 +83837,6 @@
     "hubName": "札幌",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hokkaido-asahikawa/main.jpg",
       "/images/hokkaido-asahikawa/spot-1.jpg",
       "/images/hokkaido-asahikawa/spot-2.jpg",
       "/images/hokkaido-asahikawa/spot-3.jpg"
@@ -84548,7 +84507,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-view-of-a-snowy-mountain-with-a-lake-in-the-distance-Z42mF2uUj7Q?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/akkeshi/main.jpg",
       "/images/akkeshi/spot-1.jpg",
       "/images/akkeshi/spot-2.jpg",
       "/images/akkeshi/spot-3.jpg"
@@ -85812,7 +85770,6 @@
     "hubName": "宇都宮",
     "rentalCarRecommended": false,
     "images": [
-      "/images/utsunomiya/main.jpg",
       "/images/utsunomiya/spot-1.jpg",
       "/images/utsunomiya/spot-3.jpg"
     ],
@@ -86665,7 +86622,6 @@
     "hubName": "東京",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nokogiriyama/main.jpg",
       "/images/nokogiriyama/spot-1.jpg",
       "/images/nokogiriyama/spot-2.jpg"
     ],
@@ -87297,7 +87253,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-lake-surrounded-by-mountains-and-houses-VLPI4cTEdYo?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/nakatsugawa/main.jpg",
       "/images/nakatsugawa/spot-1.jpg",
       "/images/nakatsugawa/spot-2.jpg",
       "/images/nakatsugawa/spot-3.jpg"
@@ -87711,7 +87666,6 @@
     "hubName": "静岡",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hamanako/main.jpg",
       "/images/hamanako/spot-1.jpg",
       "/images/hamanako/spot-2.jpg",
       "/images/hamanako/spot-3.jpg"
@@ -88136,7 +88090,6 @@
     "hubName": "名古屋",
     "rentalCarRecommended": true,
     "images": [
-      "/images/toyota-city/main.jpg",
       "/images/toyota-city/spot-1.jpg",
       "/images/toyota-city/spot-2.jpg",
       "/images/toyota-city/spot-3.jpg"
@@ -88553,7 +88506,6 @@
     "hubName": "大阪",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kusatsu-shiga/main.jpg",
       "/images/kusatsu-shiga/spot-1.jpg",
       "/images/kusatsu-shiga/spot-2.jpg",
       "/images/kusatsu-shiga/spot-3.jpg"
@@ -90218,7 +90170,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-street-with-a-mountain-in-the-background-A73yQZ931J8?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nagato-yamaguchi/main.jpg",
       "/images/nagato-yamaguchi/spot-1.jpg",
       "/images/nagato-yamaguchi/spot-3.jpg"
     ],
@@ -91333,8 +91284,7 @@
       },
       {
         "name": "わいた温泉郷",
-        "description": "地面のあちこちから白煙が噴き上がり、硫黄の香りが漂う温泉郷。湧き出したままの大地の熱気を体感できる。",
-        "imageUrl": "/images/spots/oguni-kumamoto/1.jpg"
+        "description": "地面のあちこちから白煙が噴き上がり、硫黄の香りが漂う温泉郷。湧き出したままの大地の熱気を体感できる。"
       },
       {
         "name": "小国杉の木立",
@@ -91469,7 +91419,6 @@
     "hubName": "熊本",
     "rentalCarRecommended": true,
     "images": [
-      "/images/oguni-kumamoto/main.jpg",
       "/images/oguni-kumamoto/spot-1.jpg"
     ],
     "reasonChips": [
@@ -91973,8 +91922,7 @@
       },
       {
         "name": "梅北平野",
-        "description": "都城盆地を南へ走ると急に視界が開ける、標高約200mの農業地帯。360度を山に囲まれた風景を望める。",
-        "imageUrl": "/images/spots/miyakonojo/2.jpg"
+        "description": "都城盆地を南へ走ると急に視界が開ける、標高約200mの農業地帯。360度を山に囲まれた風景を望める。"
       }
     ],
     "shinkansenAccess": false,
@@ -95649,7 +95597,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-wooden-pier-with-a-mountain-in-the-background-aSEakQy7wx0?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hachimantai-onsen/main.jpg",
       "/images/hachimantai-onsen/spot-1.jpg",
       "/images/hachimantai-onsen/spot-2.jpg",
       "/images/hachimantai-onsen/spot-3.jpg"
@@ -97592,6 +97539,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "Yasu (talk)",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kamiwarizaki.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -98376,7 +98332,6 @@
     "hubName": "東京",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kujukuri-icho/main.jpg",
       "/images/kujukuri-icho/spot-1.jpg",
       "/images/kujukuri-icho/spot-2.jpg",
       "/images/kujukuri-icho/spot-3.jpg"
@@ -101476,7 +101431,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/time-lapse-photography-of-vehicles-on-paved-road-pyPSaF4e3Zk?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/hiji/main.jpg",
       "/images/hiji/spot-1.jpg",
       "/images/hiji/spot-3.jpg"
     ],
@@ -103040,8 +102994,7 @@
       {
         "name": "網走監獄博物館",
         "description": "明治時代の旧監獄施設を復元。煉瓦造りの重厚な建造物群を歩き、囚人舎房や刑務作業の歴史に触れられる。",
-        "googleMapsQuery": "網走監獄博物館",
-        "imageUrl": "/images/spots/gen_北海_網走湖畔温泉/3.jpg"
+        "googleMapsQuery": "網走監獄博物館"
       }
     ],
     "description": "網走湖畔に広がる温泉地で、北海道東部のオホーツク沿岸に位置する。湖は周囲約30kmの淡水湖で、冬になると結氷し、湖上を砕氷船で進む体験ができる。札幌駅を起点に移動するルートが一般的だ。見どころは4つある。ホテル網走湖荘の大浴場「火口原」は4つの浴槽を備え、湖を望む客室からも湖面を一望できる。北海道立北方民族博物館ではアイヌをはじめ北極圏の民族衣装や生活道具を展示し、網走監獄博物館では煉瓦造りの旧監獄施設を復元している。博物館網走監獄の見学は2時間以上を見ておきたい。冬の夜明け、湯気の中に湖面が静かに広がる。",
@@ -103717,8 +103670,7 @@
       {
         "name": "月形軽種馬育成牧場",
         "description": "石狩平野を臨む牧場。冬の雪景色に映える馬の群れなど、季節ごとの馬たちの牧歌的な光景を間近で観察できる。",
-        "googleMapsQuery": "月形軽種馬育成牧場",
-        "imageUrl": "/images/spots/gen_北海_北湯沢温泉/2.jpg"
+        "googleMapsQuery": "月形軽種馬育成牧場"
       }
     ],
     "description": "北海道の山間に湧く温泉地で、胆振地方に位置する。宿の緑の風リゾートきたゆざわは150坪の露天風呂と約40の湯船を備え、雪に囲まれた湯浴みが楽しめる。アクセスは伊達紋別駅から道南バスまたはタクシー。札幌駅発着の送迎バスは、電話または公式サイトで宿泊予約した人は無料。新千歳空港発着は同じ予約で片道1,000円で、完全予約制だ。北湯沢温泉森林公園では白樺林の散策路が冬は樹氷と温泉の蒸気が重なる景観をつくる。ベストシーズンは冬。1泊して温泉に2度入り、部屋でゆっくり過ごす滞在が合っている。白い吐息が湯気に溶ける夜。",
@@ -103798,7 +103750,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@maxharrisbrassil?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/grayscale-photo-of-snow-covered-road-Q2pqpYy4dUk?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/gen_北海_北湯沢温泉/main.jpg",
       "/images/gen_北海_北湯沢温泉/spot-1.jpg"
     ],
     "reasonChips": [
@@ -104360,8 +104311,7 @@
       {
         "name": "定山渓自然遊歩道",
         "description": "豊平川沿いの渓谷を歩く散策路。秋は紅葉が川面に映り、冬は樹氷が光に輝く中、野鳥の声を聞きながら歩ける。",
-        "googleMapsQuery": "定山渓自然遊歩道 北海道札幌市",
-        "imageUrl": "/images/spots/gen_北海_定山渓温泉/1.jpg"
+        "googleMapsQuery": "定山渓自然遊歩道 北海道札幌市"
       },
       {
         "name": "定山渓二見公園",
@@ -104822,14 +104772,12 @@
       {
         "name": "天人峡の滝（天ノ沢滝）",
         "description": "落差約90mの滝で、水が岩盤を流れ落ちる音が谷全体に響く。しぶきが頬に当たるほど近くまで迫ることができ、秋は紅葉が色づく。",
-        "googleMapsQuery": "天人峡の滝 旭川",
-        "imageUrl": "/images/spots/gen_北海_天人峡温泉/1.jpg"
+        "googleMapsQuery": "天人峡の滝 旭川"
       },
       {
         "name": "天人峡温泉散策路",
         "description": "忠別川沿いに整備された自然歩道。川が研ぎ澄ました岩肌に触れながら歩け、冬は川の氷が割れる音も聞こえる。",
-        "googleMapsQuery": "天人峡温泉 散策路 旭川",
-        "imageUrl": "/images/spots/gen_北海_天人峡温泉/2.jpg"
+        "googleMapsQuery": "天人峡温泉 散策路 旭川"
       },
       {
         "name": "鮎の滝展望台",
@@ -104951,6 +104899,15 @@
     "seo": {
       "description": "大雪山国立公園内の峡谷に湧く秘湯だ。忠別川が刻んだ断崖に、明治から続く無色透明の湯が流れる。宿「天人峡温泉 御やど しきしま荘」は全18室。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "Kenneth Lee Sutherla…",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tenninnkyo_Onsen_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -105137,9 +105094,7 @@
     "tier2": "area",
     "hubName": "札幌",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/gen_北海_洞爺湖温泉/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "自然と過ごす",
@@ -107184,14 +107139,12 @@
       {
         "name": "稲穂埼灯台",
         "description": "島の南西端、断崖絶壁の上に佇む白い灯台。日本海の荒波を見下ろす迫力の景観と、夕暮れに点灯する光景が格別。",
-        "googleMapsQuery": "稲穂埼灯台 奥尻島",
-        "imageUrl": "/images/spots/gen_北海_奥尻島/2.jpg"
+        "googleMapsQuery": "稲穂埼灯台 奥尻島"
       },
       {
         "name": "奥尻島郷土資料館",
         "description": "アイヌの狩猟道具や江戸期の交易品、漁業の変遷を物語る資料が並ぶ。島の歴史と生活文化にじっくり触れられる。",
-        "googleMapsQuery": "奥尻島郷土資料館",
-        "imageUrl": "/images/spots/gen_北海_奥尻島/3.jpg"
+        "googleMapsQuery": "奥尻島郷土資料館"
       }
     ],
     "description": "北海道の日本海に浮かぶ離島。1993年の北海道南西沖地震からの復興を伝える青苑の館では、津波被害の記録と島民の歩みを展示。島の南西端に立つ稲穂埼灯台は断崖の縁に建ち、日本海を見下ろす景観が力強い。奥尻島郷土資料館にはアイヌの狩猟道具や江戸期の交易品が並び、島の歴史を一通り追える。見どころが点在するため1泊が基本で、秋がベストシーズンとされる。断崖の白い灯台と、その先に続く蒼い海。",
@@ -107649,8 +107602,7 @@
       {
         "name": "焼尻島チャシ跡",
         "description": "アイヌが築いた高台の砦跡。島の北側の断崖に位置し、かつての交易拠点から海を見下ろす景観と歴史に浸れる。",
-        "googleMapsQuery": "焼尻島チャシ跡 北海道",
-        "imageUrl": "/images/spots/gen_北海_焼尻島/3.jpg"
+        "googleMapsQuery": "焼尻島チャシ跡 北海道"
       }
     ],
     "description": "羽幌港からフェリーで約1時間、たどり着くのは人口200人を下回る静かな島。コンビニも信号もない「何もなさ」の中で、オンコの原生林を渡る風と地平線まで続く海が迎えてくれる。草原を歩くサフォーク羊の群れに出会えるのは、この島ならではの光景だ。港そばで借りられるレンタサイクル（1日1000円）で一周約12kmの島を巡り、郷土資料館で北前船交易の歴史に触れ、トドマツ林道で野鳥の声を聞く。食料と飲み物はフェリー乗船前に羽幌で調達しておきたい。拠点は羽幌港。札幌から沿岸バスで羽幌へ向かい、フェリー約1時間（高速船なら約35分）で渡る。",
@@ -107883,8 +107835,7 @@
       {
         "name": "アザラシ保護観察所",
         "description": "野生アザラシの生態調査拠点。双眼鏡で沖合の岩礁に集まるアザラシを観察でき、野生動物との邂逅を味わえる。",
-        "googleMapsQuery": "アザラシ保護観察所 襟裳岬",
-        "imageUrl": "/images/spots/gen_北海_襟裳岬/2.jpg"
+        "googleMapsQuery": "アザラシ保護観察所 襟裳岬"
       }
     ],
     "description": "北海道の太平洋側、日高山脈が海へ突き出した最南端に位置する岬だ。駐車場から先端まで徒歩約10分。断崖の上に立つと360度の水平線が広がり、太平洋からの風が絶えず吹き付ける。風の強さは格別で、襟裳岬風の館では実際に強風を浴びる体験コーナーが設けられており、沿岸の壮大な眺望も合わせて楽しめる。アザラシ保護観察所では双眼鏡で沖合の岩礁に集まる野生アザラシを観察でき、岩場に上がる姿が見えることもある。札幌から現地へはバスを中心に移動する。1泊してゆっくり巡りたい。風と断崖と、果てへ向かう一本道。",
@@ -108760,7 +108711,6 @@
     "hubName": "札幌",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_北海_チキウ岬/main.jpg",
       "/images/gen_北海_チキウ岬/spot-1.jpg"
     ],
     "reasonChips": [
@@ -108871,8 +108821,7 @@
       {
         "name": "湯の沢温泉",
         "description": "七飯町に位置する秘湯。木造の質素な浴場から林の景色を眺め、薄い茶色の湯に優しく包まれる湯浴みを楽しめる。",
-        "googleMapsQuery": "湯の沢温泉 七飯町 北海道",
-        "imageUrl": "/images/spots/gen_北海_トラピスト修道院/1.jpg"
+        "googleMapsQuery": "湯の沢温泉 七飯町 北海道"
       },
       {
         "name": "大沼国定公園",
@@ -109304,8 +109253,7 @@
       {
         "name": "忠別川上流渓谷",
         "description": "大雪山系の清流が刻んだ渓谷。エメラルド色の淵と白く砕ける瀬の音、水面に映る新緑や紅葉を季節ごとに楽しめる。",
-        "googleMapsQuery": "忠別川渓谷 東川町",
-        "imageUrl": "/images/spots/gen_北海_東川町/3.jpg"
+        "googleMapsQuery": "忠別川渓谷 東川町"
       }
     ],
     "description": "1985年に「写真の町」を宣言した北海道の町。大雪山を背に田園が広がり、人口8,000人ほどの規模ながら独自の文化を育んできた。札幌駅を起点にバスで向かうのが基本的なルートだ。東川町立文化ギャラリーでは地元写真家の作品を季節ごとに鑑賞でき、写真の町としての蓄積を実感する。忠別川上流渓谷ではエメラルド色の淵と白く砕ける瀬が交互に続き、新緑や紅葉の季節が見ごろ。旭岳トロッコ王国では山麓の高山植生を間近に体験できる。町に水道はなく、生活用水はすべて大雪山の湧き水を使う。空のペットボトルを持参したい。角を曲がるたびにカメラを向けたくなる景色。",
@@ -109595,7 +109543,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/green-grass-field-near-green-trees-and-mountain-under-white-clouds-and-blue-sky-during-daytime-Gp754197b6Y?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_北海_麓郷の森/main.jpg",
       "/images/gen_北海_麓郷の森/spot-1.jpg"
     ],
     "reasonChips": [
@@ -111548,8 +111495,7 @@
       {
         "name": "相泊海岸",
         "description": "温泉の直下に広がる海岸線。岩礁と砂浜が交互に続き、潮音を聞きながら露天風呂気分で海を眺められる特異な地形。",
-        "googleMapsQuery": "相泊海岸 稚内",
-        "imageUrl": "/images/spots/gen_北海_相泊温泉/1.jpg"
+        "googleMapsQuery": "相泊海岸 稚内"
       },
       {
         "name": "稚内公園アルコ24",
@@ -111767,8 +111713,7 @@
       {
         "name": "枝幸町郷土資料館",
         "description": "ニシン景気を物語る漁具や民具を展示。焼き印された量目標や豪華な座敷飾りから、北洋漁業の栄光の時代を辿れる。",
-        "googleMapsQuery": "枝幸町郷土資料館 北海道",
-        "imageUrl": "/images/spots/gen_北海_枝幸温泉/1.jpg"
+        "googleMapsQuery": "枝幸町郷土資料館 北海道"
       },
       {
         "name": "北オホーツク遠軽地域森林公園",
@@ -111977,14 +111922,12 @@
       {
         "name": "長万部ダム",
         "description": "花崗岩質の山々に囲まれた人造湖。冬は湖面が凍結し、季節ごとに変わる表情と北海道南西部の地質景観を眺められる。",
-        "googleMapsQuery": "長万部ダム 北海道",
-        "imageUrl": "/images/spots/gen_北海_長万部温泉/1.jpg"
+        "googleMapsQuery": "長万部ダム 北海道"
       },
       {
         "name": "長万部町立郷土資料館",
         "description": "アイヌの生活道具や明治期の開拓資料、駅弁の歴史を展示。駅弁で知られた町の産業転換を時系列で追える。",
-        "googleMapsQuery": "長万部町立郷土資料館 北海道",
-        "imageUrl": "/images/spots/gen_北海_長万部温泉/2.jpg"
+        "googleMapsQuery": "長万部町立郷土資料館 北海道"
       }
     ],
     "description": "北海道南西部の小さな温泉町。湯温約42度の塩化物泉を源泉かけ流しで湛える浴場では、地元の人と並んで湯に浸かる素朴な時間が待っている。冬になると長万部ダムの湖面が凍結し、花崗岩質の山々に囲まれた静けさの中で独特の景色を見せる。町立郷土資料館には、アイヌの生活道具や開拓資料、駅弁の歴史が時系列で並ぶ。冬の路面は凍るため、防滑ブーツは必須だ。札幌駅を起点に列車でアクセスでき、東京からは約8時間37分。雪と湯けむり、それだけの町。",
@@ -112495,9 +112438,7 @@
     "unsplashCredit": "Arthur Tseng",
     "unsplashCreditUrl": "https://unsplash.com/@arthur3607?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-steamy-calm-pool-beneath-wooden-pillars-NIBr1QZbuwU?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/gen_北海_北見温泉/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "歴史を辿る",
@@ -112617,8 +112558,7 @@
       {
         "name": "虎杖浜海岸",
         "description": "白老温泉から数km、太平洋に面した海岸線。冬の海風とミネラル豊かな空気、荒波の音を楽しむ湯上がりの散策に最適。",
-        "googleMapsQuery": "虎杖浜海岸 白老",
-        "imageUrl": "/images/spots/gen_北海_白老温泉/3.jpg"
+        "googleMapsQuery": "虎杖浜海岸 白老"
       }
     ],
     "description": "アイヌ文化の里としても知られる。街の奥に茶褐色の湯が湧き、素朴な宿の引き戸を開けると熱い湯気が顔を迎える。アイヌ民族博物館野外展示区では伝統的な住居チセの実物が屋外に並び、冬は雪をまとった姿が迫力を増す。白老町立図書館の郷土資料室では、漁業開拓からアイヌ文化保存活動までの変遷を資料で追える。虎杖浜海岸は太平洋に面した海岸線で、湯上がりの散策にちょうどいい距離感だ。現地の移動はバスが中心で、滞在は1泊を目安に。冬の夜、茶褐色の湯に沈む時間。",
@@ -113033,8 +112973,7 @@
       {
         "name": "層雲峡温泉街の峡谷遊歩道",
         "description": "黒褐色の柱状節理が立ち並ぶ層雲峡の遊歩道。川音を聞きながら岩壁の迫力を間近に体感でき、冬は氷瀑も見られる。",
-        "googleMapsQuery": "層雲峡 遊歩道 北海道",
-        "imageUrl": "/images/spots/gen_北海_大雪高原温泉/2.jpg"
+        "googleMapsQuery": "層雲峡 遊歩道 北海道"
       }
     ],
     "description": "標高1,600メートル近い高原に白濁の源泉が湧く温泉地。硫黄を含む湯は原生林の中に佇む露天風呂で楽しめる。黒岳ロープウェイは麓から約7分で標高1,300メートルの山頂駅へ達し、大雪連峰の稜線を見渡せる。層雲峡の峡谷遊歩道では柱状節理の岩壁が続き、冬には氷瀑も現れる。高原沼方面を訪れる際はヒグマ情報の確認と熊鈴が必須。真夏でも防寒着は手放せない。最寄りは札幌駅で、バスも通じているが現地での移動にはレンタカーが便利だ。白く濁った湯と、視界を埋める原生林。",
@@ -113717,9 +113656,7 @@
     "tier2": "area",
     "hubName": "札幌",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/gen_北海_天塩川温泉/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "歴史を辿る",
@@ -115418,9 +115355,7 @@
     "tier2": "spot",
     "hubName": "札幌",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/gen_北海_十勝岳望岳台/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "自然と過ごす",
@@ -115758,8 +115693,7 @@
       {
         "name": "広野牧場",
         "description": "十勝の丘陵に広がる私営牧場。乗馬や引き馬トレッキングで、馬の体温を感じながら地形の変化を体感できる。",
-        "googleMapsQuery": "広野牧場 北海道中札内",
-        "imageUrl": "/images/spots/gen_北海_中札内美術村/2.jpg"
+        "googleMapsQuery": "広野牧場 北海道中札内"
       },
       {
         "name": "依田百樹のムック工房",
@@ -116164,8 +116098,7 @@
       {
         "name": "丸瀬布温泉 ちんたの湯",
         "description": "木の香りが漂う浴舎で、針葉樹林の深緑を眺めながら源泉かけ流しの湯をゆったりと楽しめる温泉施設。",
-        "googleMapsQuery": "丸瀬布温泉 ちんたの湯 紋別郡",
-        "imageUrl": "/images/spots/gen_北海_丸瀬布森林公園いこいの森/2.jpg"
+        "googleMapsQuery": "丸瀬布温泉 ちんたの湯 紋別郡"
       }
     ],
     "description": "北海道の森の中を現役のSLが走る公園だ。丸瀬布森林公園いこいの森は、湿地の木道を歩きながら汽笛を間近に聞ける場所で、初夏には湿地に花々が咲く。SLは強風時に運休となるため、当日の運行状況を事前に確認したい。隣接する丸瀬布動物園ではナキウサギやエゾシカなど北海道の野生動物を観察でき、丸瀬布温泉ちんたの湯では源泉かけ流しの湯に入れる。1泊してゆっくり巡るのがおすすめ。深い森に白煙が上がる。",
@@ -117200,8 +117133,7 @@
       {
         "name": "上の湯渓谷",
         "description": "温泉街背後の深い渓谷。露出した岩肌と立ちのぼる湯気が秘湯情緒を演出し、冬は凍結した滝、夏は清流の音を楽しめる。",
-        "googleMapsQuery": "上の湯渓谷 北海道",
-        "imageUrl": "/images/spots/gen_北海_上の湯温泉/1.jpg"
+        "googleMapsQuery": "上の湯渓谷 北海道"
       },
       {
         "name": "層雲峡温泉",
@@ -117293,7 +117225,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-steamy-calm-pool-beneath-wooden-pillars-NIBr1QZbuwU?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_北海_上の湯温泉/main.jpg",
       "/images/gen_北海_上の湯温泉/spot-1.jpg"
     ],
     "reasonChips": [
@@ -117405,8 +117336,7 @@
       {
         "name": "湧別町営牧場",
         "description": "オホーツク側の丘陵に牛が放牧される牧場。山並みと牛群のコントラストなど、季節で変わる牧歌的風景を眺められる。",
-        "googleMapsQuery": "湧別町営牧場 北海道",
-        "imageUrl": "/images/spots/gen_北海_かみゆうべつ温泉/1.jpg"
+        "googleMapsQuery": "湧別町営牧場 北海道"
       },
       {
         "name": "湧別町立湖畔公園",
@@ -118295,7 +118225,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/green-grass-field-near-green-trees-and-mountain-under-white-clouds-and-blue-sky-during-daytime-Gp754197b6Y?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_北海_沙流川温泉/main.jpg",
       "/images/gen_北海_沙流川温泉/spot-1.jpg"
     ],
     "reasonChips": [
@@ -118422,8 +118351,7 @@
       {
         "name": "恵庭岳",
         "description": "支笏湖の南にそびえる標高1319メートルの活火山。整備された登山道を登れば、頂上から支笏湖と樽前山を望める。",
-        "googleMapsQuery": "恵庭岳登山道 千歳市",
-        "imageUrl": "/images/spots/gen_北海_支笏湖いとう温泉/3.jpg"
+        "googleMapsQuery": "恵庭岳登山道 千歳市"
       }
     ],
     "description": "支笏湖温泉は、北海道千歳市にある湖畔の温泉地だ。日本有数の透明度を誇る支笏湖のほとりに立ち、冬がベストシーズン。支笏湖いとう温泉について、宿の営業状況は公式で確認できません。冬には湖上に穴釣りの風景が現れ、モラップキャンプ場展望台では樹齢300年超のトドマツ林に囲まれた湖全体を眼下に収められる。南にそびえる恵庭岳は標高1319メートルの活火山で、整備された登山道から支笏湖と樽前山を見渡せる。青と白だけが残る冬の湖岸。",
@@ -119771,7 +119699,6 @@
     "hubName": "水戸",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_茨城_偕楽園/main.jpg",
       "/images/gen_茨城_偕楽園/spot-1.jpg"
     ],
     "reasonChips": [
@@ -119882,8 +119809,7 @@
       {
         "name": "日立駅周辺の海岸線",
         "description": "防潮堤沿いの散策路から太平洋を望む。塩辛い潮風と波音、晴天時の鮮烈な水平線に心身をリセットできる。",
-        "googleMapsQuery": "日立駅 海岸 散策",
-        "imageUrl": "/images/spots/gen_茨城_国営ひたち海浜公園/1.jpg"
+        "googleMapsQuery": "日立駅 海岸 散策"
       },
       {
         "name": "日立シビックセンター",
@@ -120680,8 +120606,7 @@
       {
         "name": "大洗海岸（おおあらいかいがん）",
         "description": "白亜の鳥居越しに太平洋を望む海岸。干潮時は磯歩きで海の生き物を探し、海面を金色に染める夕焼けも見られる。",
-        "googleMapsQuery": "大洗海岸 大洗町",
-        "imageUrl": "/images/spots/gen_茨城_大洗磯前神社/1.jpg"
+        "googleMapsQuery": "大洗海岸 大洗町"
       },
       {
         "name": "大洗水族館（アクアワールド茨城県大洗水族館）",
@@ -121093,8 +121018,7 @@
       {
         "name": "笠間陶芸の里",
         "description": "採掘地の赤土を使った笠間焼の工房群で、ろくろが回る音を聞きながら素地の質感を間近で観察できる。",
-        "googleMapsQuery": "笠間陶芸の里 茨城",
-        "imageUrl": "/images/spots/gen_茨城_笠間稲荷神社/1.jpg"
+        "googleMapsQuery": "笠間陶芸の里 茨城"
       },
       {
         "name": "笠間城跡",
@@ -121297,8 +121221,7 @@
       {
         "name": "北浦遊歩道",
         "description": "北浦沿いの散策路。夕刻の湖面の輝きや羽を休める季節の野鳥を眺め、清々しい湖風に吹かれて歩ける。",
-        "googleMapsQuery": "北浦遊歩道 茨城県鹿嶋市",
-        "imageUrl": "/images/spots/gen_茨城_鹿島神宮/2.jpg"
+        "googleMapsQuery": "北浦遊歩道 茨城県鹿嶋市"
       }
     ],
     "description": "茨城県に鎮座する常陸国一宮。東京から特急で約1時間50分、水戸駅からバスで現地へ向かえる。境内の中心が鹿島神宮で、樹齢数百年の杉並木が参道から奥宮まで続く。石畳を踏みながら木立の中を進む参拝路は奥宮まで往復1時間以上かかるため、時間に余裕を持って訪れたい。参道商店街には老舗が軒を連ね、江戸期から続く参詣文化の風情を歩いて体感できる。北浦遊歩道は湖沿いの散策路で、季節の野鳥を間近に観察できる。見どころが多く、1泊推奨。杉木立の先、奥宮への長い道。",
@@ -121697,8 +121620,7 @@
       {
         "name": "水戸偕楽園の杉林散策路",
         "description": "杉の巨木が連なる散策路で、落ち葉を踏みながら杉の香気を感じつつ歩ける緑のトンネル。",
-        "googleMapsQuery": "水戸偕楽園 杉林 茨城県水戸市",
-        "imageUrl": "/images/spots/gen_茨城_常磐神社/1.jpg"
+        "googleMapsQuery": "水戸偕楽園 杉林 茨城県水戸市"
       },
       {
         "name": "水戸徳川ミュージアム",
@@ -122235,7 +122157,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/green-grass-field-near-house-during-daytime-DzFiKh2MHAg?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_茨城_水戸八幡宮/main.jpg",
       "/images/gen_茨城_水戸八幡宮/spot-1.jpg"
     ],
     "reasonChips": [
@@ -123036,14 +122957,12 @@
       {
         "name": "那須湖",
         "description": "噴火口跡に生まれた小さな湖で、遊歩道から季節や天候によって濃淡を変える水面を眺めることができる。",
-        "googleMapsQuery": "那須湖",
-        "imageUrl": "/images/spots/gen_栃木_那須温泉郷/2.jpg"
+        "googleMapsQuery": "那須湖"
       },
       {
         "name": "那須動物王国",
         "description": "広大な敷地に動物の生態を再現した施設。鳴き声や動き、生息環境ごとの香りの違いを五感で体験できる。",
-        "googleMapsQuery": "那須動物王国",
-        "imageUrl": "/images/spots/gen_栃木_那須温泉郷/3.jpg"
+        "googleMapsQuery": "那須動物王国"
       }
     ],
     "description": "栃木県北部に位置する那須温泉郷は、標高1,000〜1,600mの高原に十数の温泉街が点在する湯の地だ。那須塩原駅から送迎バスを利用すると便利で、東京からは約2時間37分でアクセスできる。見どころの筆頭は那須ロープウェイで、山麓から山頂付近まで約6分で上がり、晴天時には太平洋まで視界に収まる。那須連峰を望む露天風呂での湯浴みは冬が特に良く、雪景色の中で湯に浸かる時間は格別だ。宿「那須温泉 山楽」は大正12年創業。昭和天皇が訪れた御用邸と同じ湯を引く名宿で、那須塩原駅西口から送迎が出ている（完全予約制）。冷気の中、湯けむりがゆれる夜。",
@@ -124428,9 +124347,7 @@
     "tier2": "spot",
     "hubName": "宇都宮",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/gen_栃木_日光杉並木/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "歴史を辿る",
@@ -124959,8 +124876,7 @@
       {
         "name": "太平山自然公園",
         "description": "春の桜と秋の紅葉が鮮烈な公園。整備された遊歩道で四季の山歩きを楽しみ、展望台から関東平野を見晴らせる。",
-        "googleMapsQuery": "太平山自然公園 栃木県大平町",
-        "imageUrl": "/images/spots/gen_栃木_太平山神社/2.jpg"
+        "googleMapsQuery": "太平山自然公園 栃木県大平町"
       }
     ],
     "description": "栃木県にある太平山神社は、随神門から続く約1000段の石段が印象的な古社だ。石段は下りが足にくる。宇都宮駅からバスでアクセスでき、東京からは約1時間46分で宇都宮に着く。木立の間を登り切ると、静かな境内が広がり、山頂には太平山栃木縣護国神社が鎮座して栃木県南部の平野を見晴らす。隣接する太平山自然公園には整備された遊歩道と展望台があり、春の桜と秋の紅葉の季節に訪れると見ごたえがある。茶屋のランチは売り切れることがあるため、11時台の到着を目安にしたい。1000段を越えた先、視界いっぱいの関東平野。",
@@ -126887,8 +126803,7 @@
       {
         "name": "天狗岩",
         "description": "吾妻川沿いの奇岩。断層露出が生んだ黒ずんだ岩壁が光と影で造形美を放ち、季節風の音とともに眺められる。",
-        "googleMapsQuery": "天狗岩 吾妻川 長野原町",
-        "imageUrl": "/images/spots/gen_群馬_川原湯温泉/3.jpg"
+        "googleMapsQuery": "天狗岩 吾妻川 長野原町"
       }
     ],
     "description": "群馬県の吾妻渓谷沿いに湧く温泉地。八ッ場ダムの完成により旧湯が湖底へ沈み、斜面の新天地へ移転した川原湯温泉は、2020年3月以降も硫黄の湯を守り続けている。高崎駅から吾妻線で川原湯温泉駅へアクセスでき、東京からは約2時間22分。山木館では川原湯温泉駅からの無料送迎がある。高台に移設された共同浴場では大理石の浴槽に無色透明の湯が満ち、眼下に吾妻渓谷を望める。吾妻川沿いの天狗岩は断層が生んだ黒ずんだ岩壁で、渓谷美に力強いアクセントを添える。八ッ場ダムではダム湖と旧集落跡が重なる眺望が印象深い。冬が本番。",
@@ -127442,6 +127357,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kotohira_Ryokan_Shikishimakan_2021-08_ac_(1).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -127733,8 +127657,7 @@
       {
         "name": "日本ロマンチック街道（北ルート）",
         "description": "花敷温泉を通る渓谷沿いの観光ルート。雪の山々を眺めながら走り、工芸品販売所や小さな美術館巡りも楽しめる。",
-        "googleMapsQuery": "日本ロマンチック街道 花敷温泉 中ノ条町",
-        "imageUrl": "/images/spots/gen_群馬_花敷温泉/2.jpg"
+        "googleMapsQuery": "日本ロマンチック街道 花敷温泉 中ノ条町"
       }
     ],
     "description": "群馬県の山深い地に湧く秘湯。花敷温泉は六合地区に位置し、古い湯治宿が今も静かに営みを続ける。高崎駅からバスでアクセスでき、東京からは約2時間28分。中ノ条温泉街六合地区には石造りの宿が点在し、雪に覆われた冬の景観とともに街歩きが楽しめる。日本ロマンチック街道は渓谷沿いを走る観光ルートで、工芸品の販売所や小さな美術館にも立ち寄れる。冬が訪れると積雪で山は白く閉ざされ、その静まり返った環境の中で湯舟に身を沈める時間が、この地の旅の核になる。雪の中、湯気だけが上がる。",
@@ -129075,7 +128998,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-spa-with-a-large-blue-pool-surrounded-by-rocks-Oof_9jsexWo?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_北海_オホーツクオムイ温泉/main.jpg",
       "/images/gen_北海_オホーツクオムイ温泉/spot-1.jpg"
     ],
     "reasonChips": [
@@ -130547,6 +130469,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "shinohal",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E5%BD%A6%E3%81%AE%E6%BB%9D_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -132169,9 +132100,7 @@
       "友達と",
       "温泉がおすすめ"
     ],
-    "images": [
-      "/images/gen_青森_稲垣温泉/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "冬",
     "travelTimeEstimated": {
       "wakayama": true,
@@ -132380,7 +132309,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-stream-running-through-a-lush-green-forest-Ef-Fg-PvHLg?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/gen_青森_奥入瀬渓流温泉/main.jpg",
       "/images/gen_青森_奥入瀬渓流温泉/spot-1.jpg"
     ],
     "reasonChips": [
@@ -133605,8 +133533,7 @@
       {
         "name": "嶽温泉周辺の渓流散策路",
         "description": "温泉街の裏を流れる渓流沿いの散策路。岩肌から湯煙が立ち、硫黄の香り漂う温泉場の原風景を歩いて体感できる。",
-        "googleMapsQuery": "嶽温泉 渓流 散策",
-        "imageUrl": "/images/spots/gen_青森_嶽温泉/2.jpg"
+        "googleMapsQuery": "嶽温泉 渓流 散策"
       },
       {
         "name": "大鰐町りんご温泉観光りんご園",
@@ -134275,8 +134202,7 @@
       {
         "name": "新田矢部川渓谷",
         "description": "車で約15分、清流沿いの渓谷。春の新緑や秋の黄金色の樹々と滝音が共鳴し、人影の少ない静かな探勝が叶う。",
-        "googleMapsQuery": "新田矢部川 渓谷 青森",
-        "imageUrl": "/images/spots/gen_青森_馬門温泉/3.jpg"
+        "googleMapsQuery": "新田矢部川 渓谷 青森"
       }
     ],
     "description": "青森県にある源泉かけ流しの温泉地。新青森駅からバスで向かうことができ、車の場合はレンタカーが便利だ。東京からは約6時間53分。見どころの中心は馬門温泉で、湯船のふちには白い析出物がこびりつき、湯の濃さを直接確認できる。脱衣所に入った瞬間から硫黄のにおいが漂い、源泉の力をそのまま受け取れる湯だ。温泉の背後には標高719mの馬門岳がそびえ、山頂からは南部地方の山々や津軽平野を見渡せる。南部煎餅の工房では職人による手焼きの工程を見学でき、自分で焼く体験にも挑戦できます。冬の道路凍結には注意を。日帰り入浴は午前中が比較的空いている。湯船のふちに積もった析出物が、この湯の歴史を静かに刻む。",
@@ -134561,9 +134487,7 @@
     "unsplashCreditUrl": "https://unsplash.com/@gronemo?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-pool-of-water-next-to-a-tall-building-8X3IMf4W8Ew?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/gen_青森_谷地温泉/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "雪景色",
@@ -134795,7 +134719,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-city-street-at-night-with-people-walking-on-the-sidewalk-mXsL2M5fsL8?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/zaou-onsen/main.jpg",
       "/images/zaou-onsen/spot-2.jpg",
       "/images/zaou-onsen/spot-3.jpg"
     ],
@@ -135984,7 +135907,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-city-street-at-night-with-people-walking-on-the-sidewalk-mXsL2M5fsL8?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/hijori-onsen/main.jpg",
       "/images/hijori-onsen/spot-1.jpg",
       "/images/hijori-onsen/spot-2.jpg"
     ],
@@ -137629,7 +137551,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/green-terraced-fields-meet-the-calm-blue-ocean-kA4hSauQ4Vw?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/tobishima-island/main.jpg",
       "/images/tobishima-island/spot-2.jpg",
       "/images/tobishima-island/spot-3.jpg"
     ],
@@ -139253,7 +139174,6 @@
     "unsplashThumbUrl": "https://images.unsplash.com/photo-1746777064053-ac7b16d9bca2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDIyNTB8MHwxfHNlYXJjaHwxfHwlRTklOUIlQTglRTklQTMlQkUlRTglOEQlOTglMjAlRTUlQjAlOEYlRTglQjAlQjclRTYlQjglQTklRTYlQjMlODl8ZW58MHwwfHx8MTc3ODQ2NzA3NHww&ixlib=rb-4.1.0&q=80&w=400",
     "rentalCarRecommended": true,
     "images": [
-      "/images/otari-onsen/main.jpg",
       "/images/otari-onsen/spot-1.jpg",
       "/images/otari-onsen/spot-2.jpg",
       "/images/otari-onsen/spot-3.jpg"
@@ -140149,9 +140069,7 @@
     "tier2": "area",
     "hubName": "松山",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/yawatahama/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "1泊がおすすめ",
       "ひとり旅向け",
@@ -142102,7 +142020,6 @@
     "unsplashThumbUrl": "https://images.unsplash.com/photo-1631024723538-113eb9712681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDIyNTB8MHwxfHNlYXJjaHwxfHwlRTYlOUMlODklRTclOTQlQjAlMjAlRTQlQkQlOTAlRTglQjMlODAlRTclOUMlOEMlMjAlRTklQTIlQTglRTYlOTklQUZ8ZW58MHwwfHx8MTc3ODQxMTEyMnww&ixlib=rb-4.1.0&q=80&w=400",
     "rentalCarRecommended": false,
     "images": [
-      "/images/arita/main.jpg",
       "/images/arita/spot-1.jpg",
       "/images/arita/spot-2.jpg"
     ],
@@ -142316,7 +142233,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-snow-covered-field-with-trees-and-a-mountain-in-the-background-Fh-P0qKFMAo?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/onuma/main.jpg",
       "/images/onuma/spot-1.jpg"
     ],
     "reasonChips": [
@@ -142550,6 +142466,15 @@
       "saga": true,
       "oita": true,
       "beppu": true
+    },
+    "imageCredit": {
+      "author": "Hashi photo",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -142788,8 +142713,7 @@
     "spots": [
       {
         "name": "大浜海岸",
-        "description": "ウミガメの日本三大産卵地に数えられる浜。白い砂と青い海が広がり、人の少ない静かな海辺を歩ける。",
-        "imageUrl": "/images/spots/minami-tokushima/0.jpg"
+        "description": "ウミガメの日本三大産卵地に数えられる浜。白い砂と青い海が広がり、人の少ない静かな海辺を歩ける。"
       },
       {
         "name": "日和佐城",
@@ -143128,7 +143052,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/brown-and-green-trees-during-daytime-Evns-Faj9fc?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/muroo/main.jpg",
       "/images/muroo/spot-1.jpg",
       "/images/muroo/spot-2.jpg",
       "/images/muroo/spot-3.jpg"
@@ -143576,7 +143499,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-mountain-in-the-distance-with-a-bridge-in-the-foreground-Unn2hIqCSKQ?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/unazuki-onsen/main.jpg",
       "/images/unazuki-onsen/spot-1.jpg",
       "/images/unazuki-onsen/spot-2.jpg",
       "/images/unazuki-onsen/spot-3.jpg"
@@ -144703,7 +144625,6 @@
     "hubName": "高松",
     "rentalCarRecommended": false,
     "images": [
-      "/images/megijima/main.jpg",
       "/images/megijima/spot-1.jpg",
       "/images/megijima/spot-2.jpg",
       "/images/megijima/spot-3.jpg"
@@ -145216,6 +145137,15 @@
     "seo": {
       "description": "香川県の瀬戸内海に浮かぶ小島で、猫の島として知られる。商店はほぼなく、飲み物と食料は多度津で調達してから乗船したい。本数が少ないため、最終便の時刻は必ず事前に確認する。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Row_of_houses_in_Sanagishima.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -145417,7 +145347,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-body-of-water-with-a-building-and-trees-by-it-zUjh0bxLVPc?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": false,
     "images": [
-      "/images/okunoshima/main.jpg",
       "/images/okunoshima/spot-1.jpg",
       "/images/okunoshima/spot-2.jpg",
       "/images/okunoshima/spot-3.jpg"
@@ -147951,7 +147880,6 @@
     "hubName": "新潟",
     "rentalCarRecommended": false,
     "images": [
-      "/images/tsubamesanjo/main.jpg",
       "/images/tsubamesanjo/spot-1.jpg",
       "/images/tsubamesanjo/spot-2.jpg",
       "/images/tsubamesanjo/spot-3.jpg"
@@ -148392,7 +148320,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-coastal-view-with-a-sign-and-a-fence-OMC-B5Cv-Vw?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/yobetsu/main.jpg",
       "/images/yobetsu/spot-1.jpg",
       "/images/yobetsu/spot-2.jpg",
       "/images/yobetsu/spot-3.jpg"
@@ -148465,8 +148392,7 @@
       },
       {
         "name": "グリーンピア三陸みやこ",
-        "description": "窓を開ければ目の前に海。幾重にも重なるリアス海岸の岬を眺めながら、静かな夜を過ごせる宿だ。",
-        "imageUrl": "/images/spots/taro/1.jpg"
+        "description": "窓を開ければ目の前に海。幾重にも重なるリアス海岸の岬を眺めながら、静かな夜を過ごせる宿だ。"
       },
       {
         "name": "田老観光ホテル跡",
@@ -148909,8 +148835,7 @@
       },
       {
         "name": "万葉公園",
-        "description": "藤木川沿いに位置する万葉集にちなんだ公園で、川音を聞きながら緑の園内を散策できる。",
-        "imageUrl": "/images/spots/yugawara/1.jpg"
+        "description": "藤木川沿いに位置する万葉集にちなんだ公園で、川音を聞きながら緑の園内を散策できる。"
       },
       {
         "name": "城願寺",
@@ -150253,8 +150178,7 @@
       },
       {
         "name": "城山公園",
-        "description": "鴨川城跡に整備された小さな公園。観光客がほとんどおらず、地元の空気の中で静かな散歩を楽しめる。",
-        "imageUrl": "/images/spots/kamogawa/1.jpg"
+        "description": "鴨川城跡に整備された小さな公園。観光客がほとんどおらず、地元の空気の中で静かな散歩を楽しめる。"
       },
       {
         "name": "天津小湊の棚田",
@@ -151265,7 +151189,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@chasing_dusk?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/islet-surrounded-with-trees-nqpdvz1hCbs?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/aji-peninsula/main.jpg",
       "/images/aji-peninsula/spot-1.jpg",
       "/images/aji-peninsula/spot-3.jpg"
     ],
@@ -152132,7 +152055,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-body-of-water-with-a-mountain-in-the-background-3-2qzeYzpCk?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/shimonada/main.jpg",
       "/images/shimonada/spot-1.jpg",
       "/images/shimonada/spot-2.jpg",
       "/images/shimonada/spot-3.jpg"
@@ -153799,7 +153721,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/lush-green-forest-on-a-sunny-day-CQecBSJOb5s?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/nima/main.jpg",
       "/images/nima/spot-1.jpg",
       "/images/nima/spot-2.jpg",
       "/images/nima/spot-3.jpg"
@@ -155479,7 +155400,6 @@
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-long-wooden-dock-extending-into-the-water-Yu-tf_Qn9Fo?utm_source=dokoiko&utm_medium=referral",
     "rentalCarRecommended": true,
     "images": [
-      "/images/kussharo-ko/main.jpg",
       "/images/kussharo-ko/spot-1.jpg",
       "/images/kussharo-ko/spot-2.jpg",
       "/images/kussharo-ko/spot-3.jpg"
@@ -156863,7 +156783,6 @@
     "hubName": "名古屋",
     "rentalCarRecommended": true,
     "images": [
-      "/images/ontake/main.jpg",
       "/images/ontake/spot-1.jpg",
       "/images/ontake/spot-2.jpg",
       "/images/ontake/spot-3.jpg"
@@ -157386,8 +157305,7 @@
       },
       {
         "name": "千畳敷",
-        "description": "波に削られた平らな岩床が海岸に広がり、潮が引く時間帯には岩の上を歩くことができる。",
-        "imageUrl": "/images/spots/sozogi/2.jpg"
+        "description": "波に削られた平らな岩床が海岸に広がり、潮が引く時間帯には岩の上を歩くことができる。"
       }
     ],
     "shinkansenAccess": false,
@@ -157526,7 +157444,6 @@
     "unsplashThumbUrl": "https://images.unsplash.com/photo-1698877942278-49997fac9dbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDIyNTB8MHwxfHNlYXJjaHwxfHwlRTclQUElOTMlRTUlQjIlQTklMjAlRTYlOUIlQkQlRTMlODAlODUlRTYlOUMlQTglRTYlQjUlQjclRTUlQjIlQjh8ZW58MHwwfHx8MTc3ODU0Njk1MHww&ixlib=rb-4.1.0&q=80&w=400",
     "rentalCarRecommended": true,
     "images": [
-      "/images/sozogi/main.jpg",
       "/images/sozogi/spot-1.jpg",
       "/images/sozogi/spot-2.jpg"
     ],
@@ -158321,8 +158238,7 @@
       },
       {
         "name": "入らずの森",
-        "description": "本殿裏手にある、人の立ち入りを禁じた原始林。柵越しに禁足地の神域を目にすることができる。",
-        "imageUrl": "/images/spots/keta-taisha/1.jpg"
+        "description": "本殿裏手にある、人の立ち入りを禁じた原始林。柵越しに禁足地の神域を目にすることができる。"
       },
       {
         "name": "羽咋海岸",
@@ -158937,7 +158853,6 @@
     "hubName": "大阪",
     "rentalCarRecommended": false,
     "images": [
-      "/images/chikubushima/main.jpg",
       "/images/chikubushima/spot-1.jpg",
       "/images/chikubushima/spot-2.jpg",
       "/images/chikubushima/spot-3.jpg"
@@ -160110,7 +160025,6 @@
     "hubName": "熊本",
     "rentalCarRecommended": true,
     "images": [
-      "/images/ikoma-kogen/main.jpg",
       "/images/ikoma-kogen/spot-1.jpg",
       "/images/ikoma-kogen/spot-2.jpg",
       "/images/ikoma-kogen/spot-3.jpg"
@@ -160815,7 +160729,6 @@
     "isIsland": true,
     "rentalCarRecommended": false,
     "images": [
-      "/images/kudakajima/main.jpg",
       "/images/kudakajima/spot-1.jpg",
       "/images/kudakajima/spot-3.jpg"
     ],
@@ -161901,9 +161814,7 @@
     "tier2": "spot",
     "hubName": "鹿児島",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/yorojima/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "ビーチ",
       "離島",
@@ -162254,7 +162165,6 @@
     "hubName": "大阪",
     "rentalCarRecommended": false,
     "images": [
-      "/images/nishinoshima/main.jpg",
       "/images/nishinoshima/spot-1.jpg",
       "/images/nishinoshima/spot-2.jpg",
       "/images/nishinoshima/spot-3.jpg",
@@ -162486,8 +162396,7 @@
       },
       {
         "name": "燐鉱石貯蔵庫跡",
-        "description": "北大東港のそばに残る巨大な燐鉱石の貯蔵庫跡で、蔓草が這う廃墟が島の産業史を伝える。",
-        "imageUrl": "/images/spots/kitadaitojima/1.jpg"
+        "description": "北大東港のそばに残る巨大な燐鉱石の貯蔵庫跡で、蔓草が這う廃墟が島の産業史を伝える。"
       },
       {
         "name": "ジャネーガマ",
@@ -164338,7 +164247,6 @@
     },
     "rentalCarRecommended": false,
     "images": [
-      "/images/kinkasan/main.jpg",
       "/images/kinkasan/spot-2.jpg"
     ],
     "reasonChips": [
@@ -164889,7 +164797,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@da_shika_photo?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/white-lighthouse-surrounded-by-green-trees-under-blue-sky-2Uagebb7SKQ?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/kamishima/main.jpg",
       "/images/kamishima/spot-1.jpg",
       "/images/kamishima/spot-2.jpg",
       "/images/kamishima/spot-3.jpg"
@@ -165782,7 +165689,6 @@
     },
     "rentalCarRecommended": false,
     "images": [
-      "/images/iwaishima/main.jpg",
       "/images/iwaishima/spot-1.jpg",
       "/images/iwaishima/spot-2.jpg",
       "/images/iwaishima/spot-3.jpg"
@@ -166040,7 +165946,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@anatharax?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/coastal-walkway-with-picnic-tables-and-distant-industrial-buildings-CzVPFMO4NVA?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/shikanoshima/main.jpg",
       "/images/shikanoshima/spot-1.jpg",
       "/images/shikanoshima/spot-2.jpg",
       "/images/shikanoshima/spot-3.jpg"
@@ -166312,7 +166217,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@msjenn?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-grassy-hill-with-a-body-of-water-in-the-background-EMDVJ2q_CGM?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/ikitsukijima/main.jpg",
       "/images/ikitsukijima/spot-1.jpg",
       "/images/ikitsukijima/spot-2.jpg",
       "/images/ikitsukijima/spot-3.jpg"
@@ -167646,7 +167550,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@je_rin?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-small-island-in-the-middle-of-a-body-of-water-EQcplcixkss?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/ikema-island/main.jpg",
       "/images/ikema-island/spot-1.jpg",
       "/images/ikema-island/spot-2.jpg",
       "/images/ikema-island/spot-3.jpg"
@@ -168287,7 +168190,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@nandacoco?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-group-of-swans-floating-on-top-of-a-lake-3eTd9KmCMv8?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/yamanakako/main.jpg",
       "/images/yamanakako/spot-1.jpg",
       "/images/yamanakako/spot-2.jpg",
       "/images/yamanakako/spot-3.jpg"
@@ -169378,7 +169280,6 @@
     "unsplashCreditUrl": "https://unsplash.com/@ikko_nikko_sanko?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-tall-building-with-a-blue-sky-PVgnWVpgDJM?utm_source=dokoiko&utm_medium=referral",
     "images": [
-      "/images/minatomirai/main.jpg",
       "/images/minatomirai/spot-2.jpg"
     ],
     "reasonChips": [
@@ -170042,7 +169943,6 @@
     },
     "rentalCarRecommended": true,
     "images": [
-      "/images/iya-vine-bridge/main.jpg",
       "/images/iya-vine-bridge/spot-1.jpg",
       "/images/iya-vine-bridge/spot-2.jpg",
       "/images/iya-vine-bridge/spot-3.jpg"
@@ -170369,9 +170269,7 @@
     "unsplashCredit": "Arthur Tseng",
     "unsplashCreditUrl": "https://unsplash.com/@arthur3607?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-steamy-calm-pool-beneath-wooden-pillars-NIBr1QZbuwU?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/yubara-onsen/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "自然と過ごす",
@@ -171215,9 +171113,7 @@
     "unsplashCredit": "Alexander Huang",
     "unsplashCreditUrl": "https://unsplash.com/@alxrhg?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/white-and-black-building-near-body-of-water-during-daytime-909NXKtzTjw?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/osaka-bay/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "街歩き",
       "日帰り最適",
@@ -171363,8 +171259,7 @@
       },
       {
         "name": "長松海岸",
-        "description": "砂礫浜を歩けば貝殻が足裏を刺激する。対岸の和歌山が近く見え、漁師の網仕舞う音だけが響く、人影まばらな静かな浜辺だ。",
-        "imageUrl": "/images/spots/sennan/1.jpg"
+        "description": "砂礫浜を歩けば貝殻が足裏を刺激する。対岸の和歌山が近く見え、漁師の網仕舞う音だけが響く、人影まばらな静かな浜辺だ。"
       },
       {
         "name": "岬町漁業協同組合",
@@ -171404,9 +171299,7 @@
     "unsplashCredit": "Jack Dong",
     "unsplashCreditUrl": "https://unsplash.com/@lwdzl?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-view-of-a-body-of-water-from-the-top-of-a-hill-5s1j6rwxaKs?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/sennan/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "ビーチ",
       "日帰り最適",
@@ -172160,9 +172053,7 @@
     "unsplashCredit": "Tsuyoshi Kozu",
     "unsplashCreditUrl": "https://unsplash.com/@tsuyoshikozu?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-train-traveling-down-train-tracks-next-to-a-forest-efKC0l0Cvp4?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/isumi/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "街歩き",
       "グルメ",
@@ -172892,9 +172783,7 @@
       "温泉がおすすめ",
       "家族で楽しめる"
     ],
-    "images": [
-      "/images/iwaki-spa/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "冬",
     "mainSpot": "スパリゾートハワイアンズ",
     "featured_stay": {
@@ -172992,9 +172881,7 @@
     "unsplashCredit": "Seiya Maeda",
     "unsplashCreditUrl": "https://unsplash.com/@seiya_maeda?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-small-town-with-a-river-running-through-it-pVvFMOw4My8?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/miyama-kayabuki/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "街歩き",
@@ -173086,9 +172973,7 @@
     "unsplashCredit": "Balooon69",
     "unsplashCreditUrl": "https://unsplash.com/@balooon69?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/sunlight-peeks-through-a-bamboo-forest-and-trees-o0MqWQwS6ww?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/arashiyama-2/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "歴史を辿る",
@@ -173308,9 +173193,7 @@
       "絶景スポット",
       "秘境感あり"
     ],
-    "images": [
-      "/images/takeda-castle/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "秋",
     "mainSpot": "竹田城跡",
     "featured_stay": {
@@ -173412,9 +173295,7 @@
     "unsplashCredit": "H C",
     "unsplashCreditUrl": "https://unsplash.com/@xmerlino?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-couple-of-people-walking-across-a-bridge-over-a-river-md-XhggyWqs?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/takamatsu-ritsurin/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "歴史を辿る",
@@ -173763,9 +173644,7 @@
     "unsplashCredit": "Rogério Toledo",
     "unsplashCreditUrl": "https://unsplash.com/@rogeriotoledo?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-street-lined-with-wooden-buildings-with-a-mountain-in-the-background-vIQVJ2GQjkA?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/takayama-2/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "歴史を辿る",
@@ -173994,9 +173873,7 @@
     "unsplashCredit": "王 开心",
     "unsplashCreditUrl": "https://unsplash.com/@wbbz?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/cliffside-scenery-meets-the-beautiful-vast-ocean-Ck0nprqu3wo?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/nichinan-coast/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "ビーチ",
@@ -174452,9 +174329,7 @@
     "unsplashCredit": "Ryuno",
     "unsplashCreditUrl": "https://unsplash.com/@ryuno_2574?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-PvUKVnxbQFk?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/kanazawa-castle/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "日帰り最適"
@@ -174508,8 +174383,7 @@
       },
       {
         "name": "金箔ソフト",
-        "description": "金箔が舌の上でほろりと溶ける名物スイーツ。濃厚なソフトクリームの甘さに金の鮮やかさが映え、街歩きの疲れを冷たさが癒す。",
-        "imageUrl": "/images/spots/higashi-chaya/2.jpg"
+        "description": "金箔が舌の上でほろりと溶ける名物スイーツ。濃厚なソフトクリームの甘さに金の鮮やかさが映え、街歩きの疲れを冷たさが癒す。"
       }
     ],
     "shinkansenAccess": false,
@@ -174792,8 +174666,7 @@
     "spots": [
       {
         "name": "千畳敷海岸",
-        "description": "階段状に積み重なった玄武岩の石畳。波が引いた後の濡れた石の黒光りが深い質感を放ち、荒々しい岩肌を歩けば地球の内部に触れた気がする。",
-        "imageUrl": "/images/spots/senjojiki-aomori/0.jpg"
+        "description": "階段状に積み重なった玄武岩の石畳。波が引いた後の濡れた石の黒光りが深い質感を放ち、荒々しい岩肌を歩けば地球の内部に触れた気がする。"
       },
       {
         "name": "白神山地",
@@ -174957,9 +174830,7 @@
     "unsplashCredit": "Kouji Tsuru",
     "unsplashCreditUrl": "https://unsplash.com/@pafuxu?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-bowl-filled-with-noodles-meat-and-vegetables-cXSNrr5FGYo?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/morioka/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "春の絶景",
       "歴史を辿る",
@@ -175203,6 +175074,15 @@
     "seo": {
       "description": "山形県蔵王山系に広がる樹氷群は、冬だけ出現する氷と雪の造形だ。アオモリトドマツが強風と過冷却水滴によって覆われ、白い巨塊となって斜面に立ち並ぶ。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mt._Zao_snow_monsters_(51843330833).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -175285,9 +175165,7 @@
       "1泊がおすすめ",
       "川と渓谷"
     ],
-    "images": [
-      "/images/mogami-funakudari/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "最上峡"
   },
@@ -175383,9 +175261,7 @@
       "絶景スポット",
       "秋の紅葉名所"
     ],
-    "images": [
-      "/images/aizu-bandaisan/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "磐梯山",
     "featured_stay": {
@@ -175692,9 +175568,7 @@
       "花の名所",
       "絶景スポット"
     ],
-    "images": [
-      "/images/hitachi-seaside/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春・秋",
     "mainSpot": "みはらしの丘",
     "hubHotelOnly": true,
@@ -175900,9 +175774,7 @@
     "unsplashCredit": "Eric AK",
     "unsplashCreditUrl": "https://unsplash.com/@perhaps_maybe?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-building-sitting-on-top-of-a-lake-88JAjk2l8RQ?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/matsumoto-castle-2/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "街歩き",
@@ -176354,9 +176226,7 @@
     "unsplashCredit": "Naoki Suzuki",
     "unsplashCreditUrl": "https://unsplash.com/@naopp?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-group-of-people-walking-around-a-park-IJcpb3gesCM?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/iseshima/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "歴史を辿る",
@@ -176502,9 +176372,7 @@
       "信楽",
       "安藤忠雄"
     ],
-    "images": [
-      "/images/miho-museum/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "MIHO MUSEUM",
     "seo": {
@@ -176599,9 +176467,7 @@
       "1泊がおすすめ",
       "秘境感あり"
     ],
-    "images": [
-      "/images/kibune-kurama/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春・秋",
     "mainSpot": "鞍馬寺",
     "featured_stay": {
@@ -176699,9 +176565,7 @@
       "日帰り最適",
       "街歩き向け"
     ],
-    "images": [
-      "/images/koshien/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春・夏",
     "mainSpot": "阪神甲子園球場",
     "seo": {
@@ -176794,9 +176658,7 @@
       "街歩き向け",
       "夜景の名所"
     ],
-    "images": [
-      "/images/kobe-port/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "冬",
     "mainSpot": "umie",
     "seo": {
@@ -176897,9 +176759,7 @@
       "1泊がおすすめ",
       "世界遺産あり"
     ],
-    "images": [
-      "/images/horyuji/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "法隆寺",
     "featured_stay": {
@@ -177433,9 +177293,7 @@
       "日帰り最適",
       "街歩き向け"
     ],
-    "images": [
-      "/images/saga-castle/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春・秋",
     "mainSpot": "佐賀城本丸歴史館",
     "seo": {
@@ -177534,9 +177392,7 @@
       "世界遺産あり",
       "街歩き向け"
     ],
-    "images": [
-      "/images/nagasaki-city/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "グラバー園",
     "featured_stay": {
@@ -177653,9 +177509,7 @@
     "unsplashCredit": "Trac Vu",
     "unsplashCreditUrl": "https://unsplash.com/@tracminhvu?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-multi-story-building-beside-a-rocky-river-with-a-bridge-CBiaz2qB6uY?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/yufuin-2/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "温泉",
@@ -177883,9 +177737,7 @@
       "1泊がおすすめ",
       "温泉がおすすめ"
     ],
-    "images": [
-      "/images/ibusuki-onsen/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "冬",
     "mainSpot": "砂むし温泉",
     "featured_stay": {
@@ -178615,9 +178467,7 @@
     "unsplashCredit": "Minku Kang",
     "unsplashCreditUrl": "https://unsplash.com/@minkus?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-very-tall-snow-covered-mountain-with-trees-on-top-of-it-XJaoWZng4pY?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/mihashira/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "歴史を辿る",
@@ -178711,9 +178561,7 @@
       "日帰り最適",
       "花の名所"
     ],
-    "images": [
-      "/images/moroyama-saito/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "高麗神社",
     "seo": {
@@ -178825,6 +178673,15 @@
     "seo": {
       "description": "佐賀県の嘉瀬川河川敷を会場に毎秋開かれる熱気球の祭典。百基を超える気球が夜明けとともに一斉に空へ昇り、バーナーの轟音が川沿いに鳴り渡る。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "Pekachu",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Saga_balloon_museum_2016-10-15.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -178920,9 +178777,7 @@
       "1泊がおすすめ",
       "アートの島"
     ],
-    "images": [
-      "/images/mifuneyama/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春・秋",
     "mainSpot": "御船山楽園",
     "featured_stay": {
@@ -179340,9 +179195,7 @@
     "unsplashCredit": "Jiachen Lin",
     "unsplashCreditUrl": "https://unsplash.com/@jiachenlin?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-deer-that-is-laying-down-in-the-dirt-J3UcZWok1Co?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/nara-park/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "寺社めぐり",
@@ -179565,9 +179418,7 @@
     "unsplashCredit": "Kazuhiro Yoshimura",
     "unsplashCreditUrl": "https://unsplash.com/@_kazuhiro_?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-grassy-hill-with-lots-of-tall-grass-YfCBgg_7KFM?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/soni-kogen/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "紅葉",
@@ -179670,9 +179521,7 @@
       "日帰り最適",
       "秘境感あり"
     ],
-    "images": [
-      "/images/mt-yamato/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "秋",
     "mainSpot": "大神神社",
     "featured_stay": {
@@ -180456,8 +180305,7 @@
       },
       {
         "name": "義景館跡",
-        "description": "朝倉義景が治めた館跡で、建物は残らないが石垣と庭園遺構が山肌に刻まれている。苔むした石垣と庭園跡に、権力者の美意識と衰退の歴史が刻まれた場所だ。",
-        "imageUrl": "/images/spots/hyo-sho/2.jpg"
+        "description": "朝倉義景が治めた館跡で、建物は残らないが石垣と庭園遺構が山肌に刻まれている。苔むした石垣と庭園跡に、権力者の美意識と衰退の歴史が刻まれた場所だ。"
       }
     ],
     "shinkansenAccess": false,
@@ -181103,9 +180951,7 @@
     "unsplashCredit": "Nikolai Kolosov",
     "unsplashCreditUrl": "https://unsplash.com/@nikolaikolosov?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-winding-road-through-a-cemetery-with-stone-walls-H8YaGei5HlE?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/shinshiro-nagasinotown/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "歴史を辿る",
       "日帰り最適",
@@ -181203,9 +181049,7 @@
     },
     "rentalCarRecommended": true,
     "unsplashThumbUrl": "https://images.unsplash.com/photo-1777954283032-929c79ad6853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDIyNTB8MHwxfHNlYXJjaHwxfHwlRTUlQUYlOEMlRTUlQTMlQUIlRTMlODIlQjklRTMlODMlOTAlRTMlODMlQUIlRTMlODMlQTklRTMlODIlQTQlRTMlODMlQjMlRTQlQkElOTQlRTUlOTAlODglRTclOUIlQUUlMjAlRTUlQUYlOEMlRTUlQTMlQUIlRTUlQjElQjElRTQlQkElOTQlRTUlOTAlODglRTclOUIlQUV8ZW58MHwwfHx8MTc3ODU2MzIxM3ww&ixlib=rb-4.1.0&q=80&w=400",
-    "images": [
-      "/images/mt-fuji-fifth/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "自然と過ごす",
@@ -182076,9 +181920,7 @@
       "秘境感あり",
       "アートの島"
     ],
-    "images": [
-      "/images/yoro-falls/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "夏",
     "mainSpot": "養老の滝",
     "hubHotelOnly": true,
@@ -182401,6 +182243,15 @@
       "hasShuttle": false,
       "accessStation": "JR大歩危駅からタクシー15分",
       "jalanUrl": "https://www.jalan.net/yad328584/"
+    },
+    "imageCredit": {
+      "author": "Kimon Berlin",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Iya_vine_bridge-1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attributionRequired": true,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -182449,8 +182300,7 @@
       },
       {
         "name": "瑞巌寺",
-        "description": "本堂の格天井には色彩豊かな絵画が描かれ、光の加減で浮かび上がる。参道の苔むした石段が山寺の風情を伝える。",
-        "imageUrl": "/images/spots/mt-bizan/2.jpg"
+        "description": "本堂の格天井には色彩豊かな絵画が描かれ、光の加減で浮かび上がる。参道の苔むした石段が山寺の風情を伝える。"
       }
     ],
     "shinkansenAccess": false,
@@ -182488,9 +182338,7 @@
       "街歩き向け",
       "絶景スポット"
     ],
-    "images": [
-      "/images/mt-bizan/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "秋",
     "mainSpot": "眉山ロープウェイ",
     "seo": {
@@ -182523,8 +182371,7 @@
     "spots": [
       {
         "name": "大浜海岸",
-        "description": "紺碧の海に黒砂が映える浜で、水平線を定期船が行き交う。夏にはウミガメが上陸する産卵地としても知られる。",
-        "imageUrl": "/images/spots/hiwasa/0.jpg"
+        "description": "紺碧の海に黒砂が映える浜で、水平線を定期船が行き交う。夏にはウミガメが上陸する産卵地としても知られる。"
       },
       {
         "name": "日和佐城",
@@ -182573,9 +182420,7 @@
     "unsplashCredit": "Akinobu Okazaki",
     "unsplashCreditUrl": "https://unsplash.com/@johniojohnny?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-view-of-a-beach-with-a-mountain-in-the-background-kT2Ngt4R2UE?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/hiwasa/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "ビーチ",
       "歴史を辿る",
@@ -182777,9 +182622,7 @@
       "寺社めぐり",
       "日帰り最適"
     ],
-    "images": [
-      "/images/umi-jigoku/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "通年",
     "mainSpot": "宇美八幡宮",
     "seo": {
@@ -184272,9 +184115,7 @@
     "unsplashCredit": "Jane JIANG",
     "unsplashCreditUrl": "https://unsplash.com/@janeund?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-train-track-next-to-a-body-of-water-KnFtrRjdpb0?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/amaharashi/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "ビーチ",
@@ -184921,9 +184762,7 @@
       "温泉がおすすめ",
       "秘境感あり"
     ],
-    "images": [
-      "/images/kawayu/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "夏・秋",
     "mainSpot": "川湯温泉",
     "featured_stay": {
@@ -185623,8 +185462,7 @@
       },
       {
         "name": "久木の海",
-        "description": "逗子の奥の静かな海。磯の生臭さと森の湿り気が混じる独特の匂い。人影少なく、岩場でカニを探す子どもの声だけが響く秘められた浜。",
-        "imageUrl": "/images/spots/zushi/2.jpg"
+        "description": "逗子の奥の静かな海。磯の生臭さと森の湿り気が混じる独特の匂い。人影少なく、岩場でカニを探す子どもの声だけが響く秘められた浜。"
       }
     ],
     "shinkansenAccess": false,
@@ -186562,8 +186400,7 @@
       },
       {
         "name": "名張藤堂家邸跡",
-        "description": "参勤交代の宿城として名張を治めた藤堂家の屋敷跡で、礎石と石垣が往時の規模を伝える。松並木の面影とともに、江戸時代の城下町の景観を今に残す。",
-        "imageUrl": "/images/spots/nabari/2.jpg"
+        "description": "参勤交代の宿城として名張を治めた藤堂家の屋敷跡で、礎石と石垣が往時の規模を伝える。松並木の面影とともに、江戸時代の城下町の景観を今に残す。"
       }
     ],
     "shinkansenAccess": false,
@@ -186709,9 +186546,7 @@
       "春の桜名所",
       "花の名所"
     ],
-    "images": [
-      "/images/saitobaru/main.jpg"
-    ],
+    "images": [],
     "bestSeason": "春",
     "mainSpot": "西都原古墳群",
     "hubHotelOnly": true,
@@ -186875,8 +186710,7 @@
       },
       {
         "name": "こども動物園",
-        "description": "ヤギやひつじが小さく、親子で直接触れられる空間。温かい鼻息と粗い毛並みを感じながら子どもの目が輝く。小動物との距離が近く、命の温もりが心に届く。",
-        "imageUrl": "/images/spots/chiba-zoo/1.jpg"
+        "description": "ヤギやひつじが小さく、親子で直接触れられる空間。温かい鼻息と粗い毛並みを感じながら子どもの目が輝く。小動物との距離が近く、命の温もりが心に届く。"
       },
       {
         "name": "水生植物園",
@@ -187357,9 +187191,7 @@
     "unsplashCredit": "Hideki Nishikujyo",
     "unsplashCreditUrl": "https://unsplash.com/@hidekingoo?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-large-body-of-water-with-a-small-structure-in-the-middle-of-it-CVmSsVq5Fko?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/itsukushima/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "世界遺産",
       "歴史を辿る",
@@ -188246,9 +188078,7 @@
     "unsplashCredit": "Seiya Maeda",
     "unsplashCreditUrl": "https://unsplash.com/@seiya_maeda?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-a-ski-lift-in-the-foreground-uNA7vrEGx44?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/niigata-uono/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "雪景色",
@@ -188302,8 +188132,7 @@
       },
       {
         "name": "春の高田公園",
-        "description": "1460本の桜が3000メートル以上の堤を埋め尽くす。春風に舞う花びらが護国神社参道を白く覆い、老松に寄り添う古桜が樹齢の深さを感じさせる。日本三大桜名所。",
-        "imageUrl": "/images/spots/takada-jo/1.jpg"
+        "description": "1460本の桜が3000メートル以上の堤を埋め尽くす。春風に舞う花びらが護国神社参道を白く覆い、老松に寄り添う古桜が樹齢の深さを感じさせる。日本三大桜名所。"
       },
       {
         "name": "雁木通り",
@@ -188367,6 +188196,15 @@
     "seo": {
       "description": "新潟県上越市に位置する高田城址公園は、日本三大桜名所のひとつに数えられる史跡公園だ。公園の中心には江戸時代の築城遺構が残り、改修を経た三重櫓が整備された本丸跡に立つ。",
       "auto": true
+    },
+    "imageCredit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Takada_Castle_Gokuraku-bashi.JPG",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": false,
+      "source": "Wikimedia Commons",
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -189788,8 +189626,7 @@
       },
       {
         "name": "久高島遠望",
-        "description": "知念岬の突端から東へ約15キロ先に久高島が浮かび、沖縄創世神話の舞台として知られる島影を望める。",
-        "imageUrl": "/images/spots/okinawa-chinen/2.jpg"
+        "description": "知念岬の突端から東へ約15キロ先に久高島が浮かび、沖縄創世神話の舞台として知られる島影を望める。"
       }
     ],
     "shinkansenAccess": false,
@@ -190030,9 +189867,7 @@
     "unsplashCredit": "Sho Shimada",
     "unsplashCreditUrl": "https://unsplash.com/@shima512?utm_source=dokoiko&utm_medium=referral",
     "unsplashPhotoUrl": "https://unsplash.com/photos/a-bunch-of-red-lanterns-hanging-from-a-ceiling-W5B1Y90VDaM?utm_source=dokoiko&utm_medium=referral",
-    "images": [
-      "/images/chinatown/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "歴史を辿る",
@@ -191234,8 +191069,7 @@
       },
       {
         "name": "大川渓谷",
-        "description": "澄んだ流れが白く輝き、岩床を打つ水音が峡谷に響く。新緑の季節は水と緑の鮮烈なコントラストが目に焼き付く秘境への入口。",
-        "imageUrl": "/images/spots/fukushima-aizu-2/2.jpg"
+        "description": "澄んだ流れが白く輝き、岩床を打つ水音が峡谷に響く。新緑の季節は水と緑の鮮烈なコントラストが目に焼き付く秘境への入口。"
       }
     ],
     "shinkansenAccess": false,
@@ -193267,8 +193101,7 @@
       },
       {
         "name": "六甲山",
-        "description": "六甲ケーブルで山頂へ上がると、大阪湾を覆う光の海が眼下に広がる。潮風を含んだ夜気に打たれながら眺める夜景は、宝石を撒いたように輝き、言葉を失わせる。",
-        "imageUrl": "/images/spots/kobe/3.jpg"
+        "description": "六甲ケーブルで山頂へ上がると、大阪湾を覆う光の海が眼下に広がる。潮風を含んだ夜気に打たれながら眺める夜景は、宝石を撒いたように輝き、言葉を失わせる。"
       }
     ],
     "shinkansenAccess": true,
@@ -194976,8 +194809,7 @@
       {
         "name": "登米町の土蔵群",
         "description": "北上川沿い約400mに白壁土蔵が密集する一帯。いくつかは資料館やカフェとして開放され、朝日に浮かぶ景観は写真愛好家に人気。",
-        "googleMapsQuery": "登米町の土蔵群 宮城県",
-        "imageUrl": "/images/spots/niche_宮城_5/0.jpg"
+        "googleMapsQuery": "登米町の土蔵群 宮城県"
       },
       {
         "name": "警察資料館（旧登米警察署庁舎）",
@@ -195968,8 +195800,7 @@
       {
         "name": "只見川渓谷遊歩道",
         "description": "早朝には野鳥の声が響く。",
-        "googleMapsQuery": "只見川渓谷遊歩道 福島県",
-        "imageUrl": "/images/spots/niche_福島_1/0.jpg"
+        "googleMapsQuery": "只見川渓谷遊歩道 福島県"
       },
       {
         "name": "道の駅ただみ",
@@ -196138,8 +195969,7 @@
       {
         "name": "柳津温泉",
         "description": "只見川河畔の小さな温泉地。数軒の宿で川のせせらぎを聞きながら露天風呂に浸かれる。肌に優しいアルカリ泉が特徴で、疲労回復に最適。",
-        "googleMapsQuery": "柳津温泉 福島県",
-        "imageUrl": "/images/spots/niche_福島_2/1.jpg"
+        "googleMapsQuery": "柳津温泉 福島県"
       },
       {
         "name": "斎藤清美術館",
@@ -196636,8 +196466,7 @@
       {
         "name": "からむし織工房",
         "description": "からむし(苧麻)を手で紡ぎ、織る工程を体験できる。江戸時代から続く工芸技術に触れ、工業製品では出せない手織りの布地の質感を味わう。",
-        "googleMapsQuery": "からむし織工房 福島県",
-        "imageUrl": "/images/spots/niche_福島_6/1.jpg"
+        "googleMapsQuery": "からむし織工房 福島県"
       },
       {
         "name": "道の駅からむし織の里しょうわ",
@@ -197321,8 +197150,7 @@
       {
         "name": "岡田製本工房",
         "description": "100年を超える和本製本の工房。手漉き和紙を使った綴じ製本を見学でき、古い道具が並ぶ空気は江戸期の職人文化そのものだ。",
-        "googleMapsQuery": "岡田製本工房 栃木県",
-        "imageUrl": "/images/spots/niche_栃木_4/0.jpg"
+        "googleMapsQuery": "岡田製本工房 栃木県"
       },
       {
         "name": "馬頭の古い商家街",
@@ -199216,9 +199044,7 @@
     "tier2": "niche",
     "hubName": "東京",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_東京_3/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "街歩き",
       "1泊がおすすめ",
@@ -199388,9 +199214,7 @@
     "tier2": "niche",
     "hubName": "東京",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_東京_4/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "歴史を辿る",
@@ -199569,9 +199393,7 @@
     "tier2": "niche",
     "hubName": "東京",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_東京_6/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "紅葉",
@@ -202990,8 +202812,7 @@
       {
         "name": "湯船温泉",
         "description": "歴史ある小さな温泉地。木造の共同浴場や露天風呂で源泉を満喫し、南アルプスの景観と硫黄の香りを味わえる。秋冬は空いた穴場。",
-        "googleMapsQuery": "湯船温泉 山梨県",
-        "imageUrl": "/images/spots/niche_山梨_2/0.jpg"
+        "googleMapsQuery": "湯船温泉 山梨県"
       },
       {
         "name": "南部町栗園地帯",
@@ -205185,8 +205006,7 @@
       {
         "name": "湿地帯の群生植物園",
         "description": "養老川周辺の湿地に自生する珍しい野草やシダ類。季節ごとに異なる草花が咲き、整備された自然観察路で植物観察を楽しめる。",
-        "googleMapsQuery": "湿地帯の群生植物園 岐阜県",
-        "imageUrl": "/images/spots/niche_岐阜_8/1.jpg"
+        "googleMapsQuery": "湿地帯の群生植物園 岐阜県"
       },
       {
         "name": "養老天命反転地",
@@ -206269,8 +206089,7 @@
       {
         "name": "湯~らん館",
         "description": "村営の日帰り温泉施設。白濁した硫黄泉が肌触りなめらかで、眺望の良い露天風呂から山々を見渡せる。地元民も利用する低価格が魅力。",
-        "googleMapsQuery": "湯~らん館 愛知県",
-        "imageUrl": "/images/spots/niche_愛知_2/0.jpg"
+        "googleMapsQuery": "湯~らん館 愛知県"
       },
       {
         "name": "豊根村の山菜・わさび販売所",
@@ -207425,9 +207244,7 @@
     "tier2": "niche",
     "hubName": "名古屋",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_三重_3/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "絶景",
       "グルメ",
@@ -207821,8 +207638,7 @@
       {
         "name": "五個荘藍染工房群",
         "description": "藍染の伝統が息づく工房が数軒。深い藍の布が干される光景が画になり、職人の手仕事を見学して自ら染める体験もできる。",
-        "googleMapsQuery": "五個荘藍染工房群 滋賀県",
-        "imageUrl": "/images/spots/niche_滋賀_4/1.jpg"
+        "googleMapsQuery": "五個荘藍染工房群 滋賀県"
       },
       {
         "name": "近江商人博物館",
@@ -209021,8 +208837,7 @@
       {
         "name": "叡福寺",
         "description": "聖徳太子の廟所として知られ、樹齢700年超の楠が参道に立ち並ぶ。本堂の刳り抜き彫刻と漆塗りが見どころ。",
-        "googleMapsQuery": "叡福寺 大阪府",
-        "imageUrl": "/images/spots/niche_大阪_2/0.jpg"
+        "googleMapsQuery": "叡福寺 大阪府"
       },
       {
         "name": "太子町の竹林散策路",
@@ -209211,8 +209026,7 @@
       {
         "name": "山崎の造り酒屋群",
         "description": "江戸時代創業の酒蔵が数軒現存。白壁と太い梁の外観が圧巻で、軒先の杉玉を見上げながら酒造りの物語に耳を傾けられる。",
-        "googleMapsQuery": "山崎の造り酒屋群 京都府大山崎町",
-        "imageUrl": "/images/spots/niche_大阪_3/0.jpg"
+        "googleMapsQuery": "山崎の造り酒屋群 京都府大山崎町"
       },
       {
         "name": "淀川河川敷の散歩道",
@@ -209394,8 +209208,7 @@
       {
         "name": "武庫川渓谷",
         "description": "上流部の未整備区間。赤褐色の岩壁と清流、吊り橋からの景観が素晴らしく、秋の紅葉と朝霧の組み合わせが狙い目だ。",
-        "googleMapsQuery": "武庫川渓谷 兵庫県",
-        "imageUrl": "/images/spots/niche_兵庫_1/0.jpg"
+        "googleMapsQuery": "武庫川渓谷 兵庫県"
       },
       {
         "name": "大池親水公園",
@@ -209523,9 +209336,7 @@
     "tier2": "niche",
     "hubName": "神戸",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/niche_兵庫_1/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "紅葉",
       "自然と過ごす",
@@ -210066,9 +209877,7 @@
     "tier2": "niche",
     "hubName": "大阪",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/niche_奈良_1/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "自然と過ごす",
@@ -210671,8 +210480,7 @@
       {
         "name": "川上村檜の遊歩道",
         "description": "樹齢200年超の檜が数千本そびえ、林床のコケも美しい。起伏の少ない道で、香気成分が心身をリラックスさせてくれる。",
-        "googleMapsQuery": "川上村檜の遊歩道 奈良県",
-        "imageUrl": "/images/spots/niche_奈良_6/0.jpg"
+        "googleMapsQuery": "川上村檜の遊歩道 奈良県"
       },
       {
         "name": "檜の湯",
@@ -211157,9 +210965,7 @@
     "tier2": "niche",
     "hubName": "大阪",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_和歌山_1/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "歴史を辿る",
@@ -211322,9 +211128,7 @@
     "tier2": "niche",
     "hubName": "大阪",
     "rentalCarRecommended": false,
-    "images": [
-      "/images/niche_和歌山_2/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "グルメ",
       "1泊がおすすめ",
@@ -211362,8 +211166,7 @@
       {
         "name": "熊野川いかだ下り",
         "description": "約10km・約90分、ひのき製のいかだで渓谷を下る。急流と穏やかな流れが交互に現れ、スリルと雄大さを同時に体験できる。",
-        "googleMapsQuery": "熊野川いかだ下り 和歌山県",
-        "imageUrl": "/images/spots/niche_和歌山_3/0.jpg"
+        "googleMapsQuery": "熊野川いかだ下り 和歌山県"
       },
       {
         "name": "北山温泉",
@@ -211518,8 +211321,7 @@
       {
         "name": "高野龍神スカイライン",
         "description": "標高1000mの稜線を貫く約45kmの道で、秋の夜明けには朝靄が木立の隙間からわき上がり、眼下に雲海が現れる。",
-        "googleMapsQuery": "高野龍神スカイライン 和歌山県",
-        "imageUrl": "/images/spots/niche_和歌山_6/0.jpg"
+        "googleMapsQuery": "高野龍神スカイライン 和歌山県"
       },
       {
         "name": "南端展望地",
@@ -212015,8 +211817,7 @@
       {
         "name": "若桜町民俗資料館",
         "description": "明治・大正・昭和の農具や生活道具が並ぶ資料館。木の床を踏むたびに、若桜の山間の暮らしの層が浮かび上がってくる。",
-        "googleMapsQuery": "若桜町民俗資料館 鳥取県",
-        "imageUrl": "/images/spots/niche_鳥取_2/1.jpg"
+        "googleMapsQuery": "若桜町民俗資料館 鳥取県"
       },
       {
         "name": "不動院岩屋堂",
@@ -212348,8 +212149,7 @@
       {
         "name": "赤碕漁港・朝市",
         "description": "夜明け前から漁師の声が飛び交う赤碕漁港の朝市。氷台に並ぶ水揚げの魚介から磯の匂いが立ちのぼる、港の朝そのもの。",
-        "googleMapsQuery": "赤碕漁港・朝市 鳥取県",
-        "imageUrl": "/images/spots/niche_鳥取_8/1.jpg"
+        "googleMapsQuery": "赤碕漁港・朝市 鳥取県"
       },
       {
         "name": "鳴り石の浜",
@@ -212809,8 +212609,7 @@
       {
         "name": "黒淵の滝",
         "description": "落差30mの滝が花崗岩を削った藍色の滝壺へ落ちる。霧が立ち込める朝方はとりわけ神秘的な、山陰屈指の秘境滝。",
-        "googleMapsQuery": "黒淵の滝 島根県",
-        "imageUrl": "/images/spots/niche_島根_6/0.jpg"
+        "googleMapsQuery": "黒淵の滝 島根県"
       },
       {
         "name": "匹見峡遊歩道",
@@ -213833,8 +213632,7 @@
       {
         "name": "勝浦川峡谷遊歩道",
         "description": "川沿いに整備された約3kmの散策路。岩盤や滝、深い淵が連続し渓谷美が凝縮された、初心者にも歩きやすい道。",
-        "googleMapsQuery": "勝浦川峡谷遊歩道 徳島県",
-        "imageUrl": "/images/spots/niche_徳島_2/0.jpg"
+        "googleMapsQuery": "勝浦川峡谷遊歩道 徳島県"
       },
       {
         "name": "勝浦温泉",
@@ -216052,8 +215850,7 @@
       {
         "name": "福智山登山道",
         "description": "樹齢千年を超えるスギ林や落差30m以上の不動滝など自然の壮大さを体感できる。修行僧も歩いた古道の歴史が染み込む。",
-        "googleMapsQuery": "福智山登山道 福岡県",
-        "imageUrl": "/images/spots/niche_福岡_7/1.jpg"
+        "googleMapsQuery": "福智山登山道 福岡県"
       },
       {
         "name": "上野峡・白糸の滝",
@@ -217326,8 +217123,7 @@
       {
         "name": "ふじの湯",
         "description": "地元産の山菜定食や猪肉料理が看板の村営温泉。ぬるぬるした肌に優しい泉質で、窓からは山々を望みながら湯に浸かれる。",
-        "googleMapsQuery": "ふじの湯 熊本県",
-        "imageUrl": "/images/spots/niche_熊本_1/1.jpg"
+        "googleMapsQuery": "ふじの湯 熊本県"
       },
       {
         "name": "道の駅子守唄の里五木",
@@ -217497,14 +217293,12 @@
       {
         "name": "星の宮古墳",
         "description": "7世紀築造の円墳が高原の広い草地に静かに佇む。四季の花畑に囲まれ、史跡の価値と景観美が融合した稀有な空間を歩ける。",
-        "googleMapsQuery": "星の宮古墳 熊本県",
-        "imageUrl": "/images/spots/niche_熊本_2/0.jpg"
+        "googleMapsQuery": "星の宮古墳 熊本県"
       },
       {
         "name": "山鳥の湯",
         "description": "露天風呂から雲海を望む村営温泉。朝は特に感動的で、単純温泉の柔らかな湯に浸かれる。地元野菜を使った食事処も併設。",
-        "googleMapsQuery": "山鳥の湯 熊本県",
-        "imageUrl": "/images/spots/niche_熊本_2/1.jpg"
+        "googleMapsQuery": "山鳥の湯 熊本県"
       },
       {
         "name": "池山水源",
@@ -217795,9 +217589,7 @@
     "tier2": "niche",
     "hubName": "熊本",
     "rentalCarRecommended": true,
-    "images": [
-      "/images/niche_熊本_5/main.jpg"
-    ],
+    "images": [],
     "reasonChips": [
       "温泉",
       "自然と過ごす",
@@ -217841,8 +217633,7 @@
       {
         "name": "白糸台地の眺望地点",
         "description": "白く露出した岩肌の台地から球磨川の流れを見下ろす展望地で、地質学的にも貴重な地形として知られる。",
-        "googleMapsQuery": "白糸台地の眺望地点 熊本県",
-        "imageUrl": "/images/spots/niche_熊本_6/0.jpg"
+        "googleMapsQuery": "白糸台地の眺望地点 熊本県"
       },
       {
         "name": "村内の棚田と蕎麦屋",
@@ -218989,8 +218780,7 @@
       {
         "name": "仙人の湯",
         "description": "木製の湯船と素朴な脱衣所を備えた村営露天風呂で、月数十人程度が訪れる。ヒノキの香りと野鳥の声の中、身体の芯まで温まれる。",
-        "googleMapsQuery": "仙人の湯 宮崎県",
-        "imageUrl": "/images/spots/niche_宮崎_2/0.jpg"
+        "googleMapsQuery": "仙人の湯 宮崎県"
       },
       {
         "name": "西米良村の茶畑",
@@ -220237,8 +220027,7 @@
       {
         "name": "湧水めぐりの道",
         "description": "町内の湧き水スポットを巡る散策路。7つの名水があり、地元の人が汲み水をする光景が見られ、飲み比べも楽しめる。",
-        "googleMapsQuery": "湧水めぐりの道 鹿児島県",
-        "imageUrl": "/images/spots/niche_鹿児島_3/1.jpg"
+        "googleMapsQuery": "湧水めぐりの道 鹿児島県"
       },
       {
         "name": "丸池湧水",
@@ -221551,8 +221340,7 @@
       },
       {
         "name": "さくらんぼ",
-        "description": "山形の初夏を告げる味覚。天童・東根の果樹園では6月の朝の光の中、枝もたわわに実った佐藤錦が輝き、甘みと微かな酸味が弾ける。",
-        "imageUrl": "/images/spots/yamagata/3.jpg"
+        "description": "山形の初夏を告げる味覚。天童・東根の果樹園では6月の朝の光の中、枝もたわわに実った佐藤錦が輝き、甘みと微かな酸味が弾ける。"
       }
     ],
     "shinkansenAccess": true,
@@ -223435,8 +223223,7 @@
       },
       {
         "name": "宮崎神宮",
-        "description": "杉木立の参道に木漏れ日が縞を描く古社。神武天皇を祀り、秋の大祭では馬のいななきと太鼓の音が森に荘厳に響く。",
-        "imageUrl": "/images/spots/miyazaki/3.jpg"
+        "description": "杉木立の参道に木漏れ日が縞を描く古社。神武天皇を祀り、秋の大祭では馬のいななきと太鼓の音が森に荘厳に響く。"
       }
     ],
     "shinkansenAccess": false,

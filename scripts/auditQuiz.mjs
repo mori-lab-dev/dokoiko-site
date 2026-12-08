@@ -120,13 +120,15 @@ if (!/author_x_click/.test(js)) add('作った人のXのリンクが無い', 'au
 const all = JSON.parse(read('src/data/destinations.json'));
 const names = new Map(); for (const d of all) names.set(d.name, (names.get(d.name) || 0) + 1);
 const hero = (d) => fs.existsSync(`public/images/${d.id}/main.jpg`) || fs.existsSync(`public/images/${d.id}.jpg`) || ((d.images || [])[0] && !String(d.images[0]).startsWith('/images/'));
+// 2026-12-08 の画像の整理で写真を退避した旅先は、診断の候補に残す（buildQuizData.mjs と同じ。結果URLを壊さない）
+const parked = (d) => fs.existsSync(`backup/images_unverified_20261208/public/images/${d.id}/main.jpg`) || fs.existsSync(`backup/images_unverified_20261208/public/images/${d.id}.jpg`);
 const heroLog = fs.existsSync('logs/missing_images.json') ? new Set(JSON.parse(read('logs/missing_images.json')).heroBroken.map((x) => x.id)) : null;
 const byId = new Map(all.map((d) => [d.id, d]));
 init('結果のJSONに入ってはいけない旅先', '結果のJSONの旅先ページが配信されていない・転送ページ', '結果のJSONの値が destinations.json と違う');
 for (const d of data) {
   const src = byId.get(d.id);
   if (!src) { add('結果のJSONに入ってはいけない旅先', `${d.id}（destinations.json に無い）`); continue; }
-  if (!hero(src) || (heroLog && heroLog.has(d.id))) add('結果のJSONに入ってはいけない旅先', `${d.id}（ヒーロー画像なし）`);
+  if (!parked(src) && (!hero(src) || (heroLog && heroLog.has(d.id)))) add('結果のJSONに入ってはいけない旅先', `${d.id}（ヒーロー画像なし）`);
   if (names.get(src.name) > 1) add('結果のJSONに入ってはいけない旅先', `${d.id}（同名の重複）`);
   if (String(src.prefecture).includes('・')) add('結果のJSONに入ってはいけない旅先', `${d.id}（県名が2つ）`);
   if (src.name !== d.name || src.prefecture !== d.prefecture || src.weight !== d.weight || JSON.stringify(src.tags) !== JSON.stringify(d.tags) || JSON.stringify(src.stayAllowed) !== JSON.stringify(d.stayAllowed)) add('結果のJSONの値が destinations.json と違う', d.id);

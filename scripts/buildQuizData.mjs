@@ -22,7 +22,11 @@ const all = JSON.parse(fs.readFileSync('src/data/destinations.json', 'utf8'));
 const names = new Map(); for (const d of all) names.set(d.name, (names.get(d.name) || 0) + 1);
 const heroResolves = (d) => fs.existsSync(path.join('public', `images/${d.id}/main.jpg`))
   || fs.existsSync(path.join('public', `images/${d.id}.jpg`))
-  || ((d.images || [])[0] && !String(d.images[0]).startsWith('/images/'));
+  || ((d.images || [])[0] && !String(d.images[0]).startsWith('/images/'))
+  // 2026-12-08 の画像の整理（出どころ不明の画像を backup/images_unverified_20261208/ へ退避）で写真が外れた旅先も、診断の候補には残す。
+  // 候補が変わると結果のURL（/quiz/r/<code>/）と確率（win）が変わるため。診断の結果画面は旅先の写真を使わない
+  || fs.existsSync(path.join('backup/images_unverified_20261208/public', `images/${d.id}/main.jpg`))
+  || fs.existsSync(path.join('backup/images_unverified_20261208/public', `images/${d.id}.jpg`));
 const reasons = { 'ヒーロー画像なし': 0, '同名の重複': 0, '県名が2つ': 0 };
 const out = [];
 for (const d of all) {

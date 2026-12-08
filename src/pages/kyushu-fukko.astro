@@ -11,11 +11,10 @@ const KYUSHU_PREFS = ['福岡県', '佐賀県', '長崎県', '熊本県', '大�
 const NEW_IDS = ['kannojigoku', 'yunohira-onsen', 'hagenoyu-onsen', 'yunotsuru-onsen',
   'tsuetate-onsen', 'funagoya-onsen', 'kumanokawa-onsen', 'furuyu-onsen', 'hinokage-onsen'];
 
+import { creditedHero } from '../lib/imagePolicy.mjs';
 const imgDir = path.join(process.cwd(), 'public/images');
 function destImageUrl(d: any): string | null {
-  if (fs.existsSync(path.join(imgDir, d.id, 'main.jpg'))) return `/images/${d.id}/main.jpg`;
-  if (fs.existsSync(path.join(imgDir, `${d.id}.jpg`))) return `/images/${d.id}.jpg`;
-  return null;
+  return creditedHero(d, { unsplash: false });   // 撮影者・ライセンスが無い写真は出さない（src/lib/imagePolicy.mjs）
 }
 
 const kyushu = (destinations as any[]).filter(d => KYUSHU_PREFS.includes(d.prefecture));

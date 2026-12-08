@@ -190,6 +190,9 @@ const AUDITS = [
   { id: 'spot-credits', tier: 'dist', title: 'spot 画像のクレジットが実ファイルと一致するか',
     cmd: ['node', 'scripts/verifySpotCredits.mjs'],
     parse: (o) => ({ 'クレジット不一致': Z(num(/リンク先が画像と不一致\s+(\d+)/, o)) }) },
+  { id: 'image-credits', tier: 'dist', title: '撮影者・ライセンス（imageCredit）の無い旅先の画像を表示していないか（2026-12-08 の画像の決まり）',
+    cmd: ['node', 'scripts/auditImageCredits.mjs', '--dist'],
+    parse: (o) => ({ 'クレジットの無い画像の表示': Z(num(/クレジットの無い画像の表示:\s*(\d+)/, o)), '表示してよい画像': I(num(/表示してよい画像\s*(\d+)/, o)) }) },
 
   { id: 'rakuten-app-links', tier: 'live', title: '楽天リンクが楽天アプリを起動しないか（リダイレクト全段を AASA と照合）',
     cmd: ['node', 'scripts/auditRakutenAppLinks.mjs'], timeout: 600,

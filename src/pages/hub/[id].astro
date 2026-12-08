@@ -50,12 +50,10 @@ const hubDests = (destinations as any[])
   .filter(d => d._tt !== undefined || d._isHub)
   .sort((a, b) => (a._tt || 999) - (b._tt || 999));
 
+import { creditedHero } from '../../lib/imagePolicy.mjs';
 const imgDir = path.join(process.cwd(), 'public/images');
 function destImageUrl(d: any): string | null {
-  if (fs.existsSync(path.join(imgDir, d.id, 'main.jpg'))) return `/images/${d.id}/main.jpg`;
-  if (fs.existsSync(path.join(imgDir, `${d.id}.jpg`))) return `/images/${d.id}.jpg`;
-  if (d.unsplashUrl) return d.unsplashUrl;
-  return null;
+  return creditedHero(d);   // 撮影者・ライセンスが無い写真は出さない（src/lib/imagePolicy.mjs）
 }
 
 // === 1. stayAllowed タブ用カウント ===
@@ -104,9 +102,10 @@ for (const [season, tags] of Object.entries(SEASON_TAGS)) {
 }
 
 // ハブ自身の画像
-const hubImage = fs.existsSync(path.join(imgDir, `${hub.id}.jpg`))
-  ? `https://tabidokoiko.com/images/${hub.id}.jpg`
-  : null;
+// 2026-12-08: 撮影者・ライセンスがある写真だけ（同じ id の旅先の写真。旧形式の images/<id>.jpg は出どころの記録が無いので使わない）
+const hubDestObj = (destinations as any[]).find((d: any) => d.id === hub.id);
+const hubPhoto = hubDestObj ? creditedHero(hubDestObj, { unsplash: false }) : null;
+const hubImage = hubPhoto ? `https://tabidokoiko.com${hubPhoto}` : null;
 
 const title = hub.id === 'tokyo'
   ? `東京から行ける旅先${hubDests.length}か所｜日帰り・宿泊で探す`
