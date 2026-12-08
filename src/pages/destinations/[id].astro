@@ -101,7 +101,7 @@ const CITY_TO_PREF: Record<string, string> = {
   '甲府':'山梨県','長野':'長野県','松本':'長野県','岐阜':'岐阜県','名古屋':'愛知県','浜松':'静岡県','静岡':'静岡県',
   '京都':'京都府','大阪':'大阪府','神戸':'兵庫県','姫路':'兵庫県','尼崎':'兵庫県','高槻':'大阪府','泉佐野':'大阪府',
   '津':'三重県','大津':'滋賀県','奈良':'奈良県','和歌山':'和歌山県','新宮':'和歌山県','田辺':'和歌山県','白浜':'和歌山県','串本':'和歌山県',
-  '鳥取':'鳥取県','松江':'島根県','岡山':'岡山県','倉敷':'岡山県','広島':'広島県','福山':'広島県','下関':'山口県','山口':'山口県','北九州':'福岡県',
+  '鳥取':'鳥取県','米子':'鳥取県','松江':'島根県','岡山':'岡山県','倉敷':'岡山県','広島':'広島県','福山':'広島県','下関':'山口県','山口':'山口県','北九州':'福岡県',
   '高松':'香川県','松山':'愛媛県','高知':'高知県','徳島':'徳島県',
   '福岡':'福岡県','佐賀':'佐賀県','長崎':'長崎県','熊本':'熊本県','大分':'大分県','別府':'大分県','宮崎':'宮崎県','鹿児島':'鹿児島県',
   '那覇':'沖縄県','宮古':'沖縄県','石垣':'沖縄県',
@@ -112,9 +112,9 @@ const CITY_TO_PREF: Record<string, string> = {
 const ALL_DEPARTURE_CITIES_JP = [
   '札幌','函館','旭川','釧路','帯広','北見',
   '青森','八戸','盛岡','秋田','山形','仙台','福島','水戸',
-  '前橋','高崎','東京','横浜','新潟','金沢','富山','甲府','長野','岐阜',
+  '宇都宮','前橋','高崎','大宮','千葉','東京','横浜','新潟','金沢','富山','福井','甲府','長野','岐阜','静岡',
   '名古屋','浜松','京都','大阪','神戸','姫路','和歌山','新宮','田辺','白浜','串本',
-  '鳥取','岡山','倉敷','広島','福山','下関','山口','北九州',
+  '奈良','鳥取','米子','松江','岡山','倉敷','広島','福山','下関','山口','北九州',
   '高松','松山','高知','徳島',
   '福岡','佐賀','長崎','熊本','大分','別府','宮崎','鹿児島','那覇','宮古','石垣',
 ];
@@ -2151,7 +2151,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
           <label for={`${dest.id}-tab-local`} class="hotel-tab-label hotel-tab-label-local">{dest.name}の宿</label>
           <label for={`${dest.id}-tab-hub`} class="hotel-tab-label hotel-tab-label-hub">{hubCityName}の宿（拠点）</label>
         </div>
-        <div class="hotel-tab-content hotel-tab-content-local">
+        <div class="hotel-tab-content hotel-tab-content-local" data-hotel-scope="local">
           {stayNote && <p class="hotel-description">{stayNote}</p>}
           <div class="hotel-cards">
             <a href={rakutenHotelUrl} target="_blank" rel="sponsored noopener" class="hotel-card hotel-card-rakuten">
@@ -2171,7 +2171,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             <p class="hotel-price-note">宿泊料金は時期やプランによって変わります。料金は予約サイトの画面で確認してください。</p>
           </div>
         </div>
-        <div class="hotel-tab-content hotel-tab-content-hub">
+        <div class="hotel-tab-content hotel-tab-content-hub" data-hotel-scope="hub">
           <p class="hotel-description" style="font-size:13px;color:#888;">{hubCityName}を拠点に{dest.name}へ日帰り・宿泊の旅も便利です</p>
           <div class="hotel-cards">
             <a href={hubRakutenUrl} target="_blank" rel="sponsored noopener" class="hotel-card hotel-card-rakuten">
@@ -2196,7 +2196,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       <>
         {showLocalHotel && (
 <AffiliateNotice />
-          <div class="hotel-section">
+          <div class="hotel-section" data-hotel-scope="local">
             <h2 class="section-title">{dest.name}の宿を探す</h2>
             {stayNote && <p class="hotel-description">{stayNote}</p>}
             <div class="hotel-cards">
@@ -2220,7 +2220,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
         )}
         {showHubHotel && (
 <AffiliateNotice />
-          <div class="hotel-section" style={showLocalHotel ? 'margin-top:24px;' : ''}>
+          <div class="hotel-section" data-hotel-scope="hub" style={showLocalHotel ? 'margin-top:24px;' : ''}>
             <h2 class="section-title">{hubCityName}で宿を探す（{dest.name}の拠点）</h2>
             <p class="hotel-description" style="font-size:13px;color:#888;">{hubCityName}を拠点に{dest.name}へ日帰り・宿泊の旅も便利です</p>
             <div class="hotel-cards">
@@ -2245,7 +2245,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       </>
     )}
     {showPrefHotel && prefCapital && (
-      <div class="hotel-section">
+      <div class="hotel-section" data-hotel-scope="pref">
         <h2 class="section-title">{prefCapital}で宿を探す（{dest.name}の拠点）</h2>
         <p class="hotel-description" style="font-size:13px;color:#888;">{prefCapital}を拠点に{dest.name}へ日帰り・宿泊の旅も便利です</p>
         <div class="hotel-cards">
@@ -2301,7 +2301,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
 
     <!-- レンタカー（自然・絶景・秘境系のみ） -->
     {(dest as any).rentalCarRecommended && (
-      <div class="hotel-section" style="margin-top:24px;">
+      <div class="hotel-section rentacar-recommended" id="rentacar" style="margin-top:24px;">
         <h2 class="section-title">{dest.name}はレンタカーがおすすめ</h2>
         <p class="hotel-description" style="font-size:13px;color:#888;">現地で自由に動きたいならレンタカーが便利です</p>
         <div class="hotel-cards">
@@ -2322,7 +2322,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
         <AffiliateNotice />
         {/* 上の「レンタカーがおすすめ」を出した旅先では、同じじゃらんレンタカーが続くので出さない */}
         {!(dest as any).rentalCarRecommended && (
-        <div class="rentacar-section">
+        <div class="rentacar-section" id="rentacar">
           <a
             href={rentacarJalanUrl}
             target="_blank"
@@ -2525,8 +2525,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
   const emptyMsg = document.getElementById('access-empty-msg');
   const noDataMsg = document.getElementById('access-no-data-msg');
   if (departureSelect) {
-    departureSelect.addEventListener('change', () => {
-      const city = departureSelect.value;
+    const showCity = (city: string, scroll: boolean) => {
       const blocks = document.querySelectorAll<HTMLElement>('.travel-time-block');
       blocks.forEach(b => b.classList.remove('selected'));
       if (noDataMsg) { noDataMsg.style.display = 'none'; noDataMsg.textContent = ''; }
@@ -2538,12 +2537,41 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       if (target) {
         target.classList.add('selected');
         if (emptyMsg) emptyMsg.classList.add('hidden');
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (scroll) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } else {
         if (emptyMsg) emptyMsg.classList.add('hidden');
         // 「未登録」テキストは表示しない (ユーザー要求)
       }
-    });
+    };
+    departureSelect.addEventListener('change', () => showCity(departureSelect.value, true));
+    // 出発地の引き継ぎ（2026-12-08）: ガチャの結果カードから ?from=出発地 で来たら、その出発地を選んだ状態にする。
+    // ?from が無ければ、トップのガチャで最後に選んだ出発地（localStorage の departure）を使う。候補に無い出発地は選ばない
+    let from = '';
+    try { from = new URLSearchParams(location.search).get('from') || localStorage.getItem('departure') || ''; } catch (_) { /* 読めなければ選ばない */ }
+    if (from && [...departureSelect.options].some((o) => o.value === from)) {
+      departureSelect.value = from;
+      showCity(from, false);
+      if (location.hash === '#access') requestAnimationFrame(() => document.getElementById('access')?.scrollIntoView());
+    }
+  }
+
+  // 交通のリンク（予約・乗換検索・地図）のクリックを GA4 に送る（2026-12-08）。広告ではないので affiliate_click とは分ける。
+  // 送る値: 旅先ID・選んでいる出発地・サービスの種類。URL・個人データは送らない。gtag は dataLayer に直接積む
+  {
+    const svc = (h: string) => /eki-net\.com/.test(h) ? 'ekinet' : /e5489|jr-odekake/.test(h) ? 'e5489' : /smart-ex\.jp/.test(h) ? 'smartex'
+      : /jrkyushu/.test(h) ? 'jrkyushu' : /skyscanner/.test(h) ? 'skyscanner' : /transit\.yahoo/.test(h) ? 'yahoo' : /google\.[^/]+\/maps/.test(h) ? 'gmap' : '';
+    const sendT = (e: Event) => {
+      const a = (e.target as Element | null)?.closest?.('#access a[href]') as HTMLAnchorElement | null;
+      if (!a || /sponsored/.test(a.rel)) return;
+      const service = svc(a.getAttribute('href') || '');
+      if (!service) return;
+      const w = window as any; w.dataLayer = w.dataLayer || [];
+      (function (..._a: any[]) { w.dataLayer.push(arguments); })('event', 'transport_click', {
+        destination_id: document.body.dataset.pageId || '', departure: departureSelect?.value || '', service, transport_type: 'beacon',
+      });
+    };
+    document.addEventListener('click', sendT, true);
+    document.addEventListener('auxclick', sendT, true);
   }
 
   const nativeBtn = document.getElementById('share-native-btn') as HTMLButtonElement | null;

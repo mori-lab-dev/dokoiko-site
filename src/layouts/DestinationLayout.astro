@@ -234,7 +234,9 @@ const ogH = size?.h ?? 675;
     <script is:inline>
       /* アフィリエイト（rel に sponsored を含むリンク）のクリックを GA4 に送る。2026-11-04。
          既存の GA4 の設定（上の config）には触れず、dataLayer へ event だけを足す。
-         送る値: 提携先・ページ種別・旅先ID・リンクの種類。URL・個人データは送らない。 */
+         送る値: 提携先・ページ種別・旅先ID・リンクの種類。URL・個人データは送らない。
+         2026-12-08: 「レンタカーがおすすめ」の枠（.rentacar-recommended）を rentacar に数える（宿に数えていた）。
+         entry = ガチャの結果カードから来たか（sessionStorage の dk_entry。URL は変えない）、hotel_scope = 宿の枠（local / hub / pref）。 */
       (function () {
         window.dataLayer = window.dataLayer || [];
         function g() { window.dataLayer.push(arguments); }
@@ -245,15 +247,20 @@ const ogH = size?.h ?? 675;
           var h = a.getAttribute('href') || '';
           var partner = h.indexOf('valuecommerce.com') > -1 ? 'valuecommerce'
                       : h.indexOf('hb.afl.rakuten.co.jp') > -1 ? 'rakuten' : 'other';
-          var kind = a.closest('.rentacar-section, .car-rentacar') ? 'rentacar'
+          var kind = a.closest('.rentacar-section, .car-rentacar, .rentacar-recommended') ? 'rentacar'
                    : a.closest('.activity-section') ? 'activity'
                    : a.closest('.fs-links') ? 'featured_stay' : 'hotel';
           var b = document.body.dataset;
+          var scopeEl = kind === 'hotel' ? a.closest('[data-hotel-scope]') : null;
+          var entry = 'direct';
+          try { if (sessionStorage.getItem('dk_entry') === 'gacha') entry = 'gacha'; } catch (_) {}
           g('event', 'affiliate_click', {
             partner: partner,
             page_type: b.pageType || '',
             destination_id: b.pageId || '',
             link_kind: kind,
+            entry: entry,
+            hotel_scope: scopeEl ? scopeEl.getAttribute('data-hotel-scope') : '',
             transport_type: 'beacon'
           });
         }

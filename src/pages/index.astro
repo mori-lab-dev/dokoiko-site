@@ -1173,6 +1173,10 @@ try {
   .g-name { overflow-wrap: anywhere; }
   .g-name.spin { white-space: nowrap; overflow: hidden; }
   .g-actions { display: grid; gap: 10px; margin-top: 16px; }
+  /* 予約へ: 行き方と切符・宿・レンタカー・体験（旅先ページの該当の場所へ。広告リンクは張らない） */
+  .g-book { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .g-book .g-book-btn { justify-content: center; text-align: center; padding: 12px 6px; font-size: 14px; line-height: 1.35; }
+  @media (max-width: 360px) { .g-book .g-book-btn { font-size: 13px; padding: 12px 4px; } }
   .g-btn {
     box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; width: 100%; border: 1px solid #dcd8cb; background: #fff; color: #1d2a24;
     border-radius: 12px; padding: 14px 16px; font-size: 15px; cursor: pointer; text-decoration: none; letter-spacing: 0.04em; font-family: inherit;
@@ -1441,6 +1445,9 @@ function showResults(animate = false) {
   const hubLink = hubId ? `<a href="/hub/${hubId}/">${esc(state.departure)}のハブ</a> ／ ` : '';
   const xHref = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city)) + '&url=' + encodeURIComponent(shareUrl(city.id, state.departure));
 
+  // 旅先ページへは出発地を渡す（?from）。旅先ページはその出発地を選んだ状態で開く（2026-12-08）。共有URL（shareUrl）は変えない
+  const destHref = `/destinations/${esc(city.id)}/?from=${encodeURIComponent(state.departure)}`;
+  const hasBook = !!(state.hotelIds && state.hotelIds.has(city.id));   // 宿・レンタカーの枠は同じ条件で出る（旅先ページの #hotel・#rentacar）
   const inner = document.getElementById('result-inner')!;
   inner.innerHTML = `
     <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${esc(theme)}</p>
@@ -1456,8 +1463,12 @@ function showResults(animate = false) {
     </div>
     ${tr.rounded && label ? '<p class="g-note">所要時間は目安です（サイトの既存データの概算）。</p>' : ''}
     <div class="g-actions">
-      <a class="g-btn pri" href="/destinations/${esc(city.id)}/"><span>旅先ページを見る</span><span>→</span></a>
-      ${state.hotelIds && state.hotelIds.has(city.id) ? `<a class="g-btn" id="g-hotel" href="/destinations/${esc(city.id)}/#hotel"><span>この旅先の宿を探す</span><span>→</span></a>` : ''}
+      <a class="g-btn pri" data-cta="page" href="${destHref}"><span>旅先ページを見る</span><span>→</span></a>
+      <div class="g-book" aria-label="予約へ">
+        <a class="g-btn g-book-btn" id="g-access" data-cta="access" href="${destHref}#access"><span>行き方と切符</span></a>
+        ${hasBook ? `<a class="g-btn g-book-btn" id="g-hotel" data-cta="hotel" href="${destHref}#hotel"><span>宿</span></a>` : ''}
+        ${hasBook ? `<a class="g-btn g-book-btn" id="g-car" data-cta="car" href="${destHref}#rentacar"><span>レンタカー・体験</span></a>` : ''}
+      </div>
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
       <div class="g-share">
         <a class="g-btn" id="share-x" href="${esc(xHref)}" target="_blank" rel="noopener">Xで共有</a>
@@ -1469,6 +1480,16 @@ function showResults(animate = false) {
 
 
   if (animate) spinName(document.getElementById('g-name'), name);
+
+  // 結果カードのボタン（旅先ページ・行き方と切符・宿・レンタカー・体験）のクリックを GA4 に送る。ガチャから来た印を sessionStorage に置く（URL は変えない）
+  inner.querySelectorAll<HTMLAnchorElement>('a[data-cta]').forEach((a) => {
+    const fire = () => {
+      try { sessionStorage.setItem('dk_entry', 'gacha'); } catch (_) { /* 置けなくても進む */ }
+      pushGa('event', 'gacha_cta_click', { destination_id: city.id, cta: a.dataset.cta || '', departure: state.departure, transport_type: 'beacon' });
+    };
+    a.addEventListener('click', fire);
+    a.addEventListener('auxclick', fire);
+  });
 
   document.getElementById('result')!.hidden = false;
 
