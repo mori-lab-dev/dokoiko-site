@@ -55,9 +55,30 @@ def rebuild(text, res):
         cl.append(x)
     return "\n".join(cl)
 
+# 案2 の判断（止まる⑤への返事 1）: 外した文の直後の文が指示語で始まり、事実語も助言語も含まないときは同じ規則で外す（安定するまで繰り返す）。
+# 「それでも・それから・それに・そのため・その上」などの接続語は指示語に数えない。
+DEMO = re.compile(r"^(?!それでも|それから|それに|それで|そのため|その上|そのうえ)(?:これ|それ|ここ|そこ|この|その|あの|あれ|そんな|こんな|あんな|こうした|そうした|こういう|そういう|ああいう)")
+
+def dangling_pass(loc, res, vocab, freeze_lead, rm_here, kept_dem, frozen_dem):
+    seen = set(); changed = True
+    while changed:
+        changed = False; prev = False
+        for idx, (li, s) in enumerate(res):
+            if s == "": continue
+            if s is None: prev = True; continue
+            if prev and DEMO.match(s):
+                has_fact = bool(L.tokens(s, vocab)) or bool(L.FACTUAL.search(s))
+                if has_fact or ADVICE.search(s):
+                    if (loc, s) not in seen: seen.add((loc, s)); kept_dem.append({"場所": loc, "文": s, "理由": "事実語を含む" if has_fact else "助言語を含む"})
+                elif loc == "lead" and freeze_lead:
+                    if (loc, s) not in seen: seen.add((loc, s)); frozen_dem.append({"場所": loc, "文": s, "種類": ["指示語で追加"]})
+                else:
+                    res[idx] = (li, None); rm_here.append({"場所": loc, "文": s, "種類": ["指示語で追加"]}); changed = True; prev = True; continue
+            prev = False
+
 def process(art, pid):
     vocab = L.page_vocab(art, DEST.get(pid)); freeze_lead = desc_from_lead(pid)
-    new = copy.deepcopy(art); removed = []; facts = []; frozen = []; protected = []; advice = []
+    new = copy.deepcopy(art); removed = []; facts = []; frozen = []; protected = []; advice = []; kept_dem = []; frozen_dem = []
     for loc, text in L.article_units(art):
         res = []; rm_here = []; fact_here = []
         for li, s in L.split_sentences(text):
@@ -75,12 +96,13 @@ def process(art, pid):
             rm_here.append({"場所": loc, "文": s, "種類": types}); res.append((li, None))
         facts += fact_here
         if rm_here:
+            dangling_pass(loc, res, vocab, freeze_lead, rm_here, kept_dem, frozen_dem)
             nt = rebuild(text, res)
             if not nt.strip():
                 protected += rm_here                                   # 単位が全部外れる → 外さない
                 continue
             L.set_field(new, loc, nt); removed += rm_here
-    return new, removed, facts, frozen, protected, advice
+    return new, removed, facts, frozen, protected, advice, kept_dem, frozen_dem
 
 summary = []; skipped = []
 os.makedirs(os.path.join(OUT, "report"), exist_ok=True)
@@ -91,7 +113,7 @@ for f in files:
     path = os.path.join(A, f); art = json.load(open(path, encoding="utf-8"))
     if not L.article_units(art):
         skipped.append({"id": pid, "理由": "本文の単位が無い（groups だけの統合ページなど）"}); continue
-    new, removed, facts, frozen, protected, advice = process(art, pid)
+    new, removed, facts, frozen, protected, advice, kept_dem, frozen_dem = process(art, pid)
     vocab = L.page_vocab(art, DEST.get(pid))
     bt, at = L.all_text(art), L.all_text(new)
     tb, ta = L.tokens(bt, vocab), L.tokens(at, vocab)
@@ -107,13 +129,13 @@ for f in files:
     if removed and ratio < 0.30: status = "薄くなりすぎるので直さない"
     elif removed and problems: status = "止めた（問題あり）"
     rep = {"id": pid, "名前": (DEST.get(pid) or {}).get("name"), "登録済み": pid in REG, "状態": status, "文字数": {"前": len(bt), "後": len(at), "割合": round(ratio, 3)},
-           "外した文の数": len(removed), "事実を含む該当の文の数": len(facts), "lead凍結で外せなかった文の数": len(frozen), "全部外れるので外さなかった文の数": len(protected), "助言のため残した文の数": len(advice),
+           "外した文の数": len(removed), "事実を含む該当の文の数": len(facts), "lead凍結で外せなかった文の数": len(frozen), "全部外れるので外さなかった文の数": len(protected), "助言のため残した文の数": len(advice), "指示語で追加して外した文の数": sum(1 for x in removed if x["種類"] == ["指示語で追加"]), "指示語で始まるが事実語・助言語があり残した文": kept_dem, "指示語で始まるがlead凍結で外せなかった文": frozen_dem,
            "外した文": removed, "事実を含む該当の文": facts, "lead凍結": frozen, "全部外れるので外さなかった文": protected, "助言のため残した文": advice, "問題": problems}
     if not DRY:
         json.dump(rep, open(os.path.join(OUT, "report", pid + ".json"), "w"), ensure_ascii=False, indent=1)
         if status == "直した":
             open(path, "w", encoding="utf-8").write(json.dumps(new, ensure_ascii=False, indent=2) + "\n")
-    rep_s = {k: rep[k] for k in ("id", "名前", "登録済み", "状態", "文字数", "外した文の数", "事実を含む該当の文の数", "lead凍結で外せなかった文の数", "全部外れるので外さなかった文の数", "助言のため残した文の数", "問題")}
+    rep_s = {k: rep[k] for k in ("id", "名前", "登録済み", "状態", "文字数", "外した文の数", "事実を含む該当の文の数", "lead凍結で外せなかった文の数", "全部外れるので外さなかった文の数", "助言のため残した文の数", "指示語で追加して外した文の数", "問題")}
     rep_s["種類"] = {}
     for x in removed:
         for t in x["種類"]: rep_s["種類"][t] = rep_s["種類"].get(t, 0) + 1
