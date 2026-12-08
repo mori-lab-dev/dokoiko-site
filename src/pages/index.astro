@@ -1160,15 +1160,17 @@ try {
   .g-pref { font-size: 13px; opacity: 0.92; letter-spacing: 0.08em; }
   .g-rule { display: none; width: 56px; height: 1px; background: #C9A84C; margin: 12px 0 0; }
   /* 写真なし: 高さを写真ありの約6割に詰める。県名の透かしはやめ、右上の小さな地図で場所を示す（2026-12-08・長い県名が見切れたため） */
-  .g-card.nophoto { aspect-ratio: 5 / 4; background: linear-gradient(160deg, #26372f, #141d19); }
-  .g-card.nophoto .g-ov { background: none; padding: 0 20px 20px; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1; }
+  /* 地図（右上）と文字が重ならないよう、写真なしのカードは縦に並べる（地図の段 → 所要時間・旅先名の段）。高さは中身で決まる */
+  .g-card.nophoto { aspect-ratio: auto; min-height: 240px; display: flex; flex-direction: column; background: linear-gradient(160deg, #26372f, #141d19); }
+  .g-card.nophoto .g-ov { position: relative; inset: auto; background: none; padding: 6px 20px 20px; display: flex; flex-direction: column; justify-content: flex-end; flex: 1; z-index: 1; }
   .g-card.nophoto .g-time b { text-shadow: none; }
   .g-card.nophoto .g-name { text-shadow: none; margin-top: 10px; }
   .g-card.nophoto .g-rule { display: block; }
   /* 写真なし: 右上に小さな日本地図（旅先のピン）。所要時間が主役のまま、飾りの大きさにとどめる（2026-12-08・見本） */
   .g-map { display: none; }
-  .g-card.nophoto .g-map { display: block; position: absolute; top: 12px; right: 12px; width: 34%; max-width: 168px; z-index: 1; pointer-events: none; }
+  .g-card.nophoto .g-map { display: block; align-self: flex-end; margin: 12px 12px 0 0; width: 34%; max-width: 168px; pointer-events: none; }
   .g-card.nophoto .g-map-svg { display: block; width: 100%; height: auto; }
+  .g-name { overflow-wrap: anywhere; }
   .g-name.spin { white-space: nowrap; overflow: hidden; }
   .g-actions { display: grid; gap: 10px; margin-top: 16px; }
   .g-btn {
