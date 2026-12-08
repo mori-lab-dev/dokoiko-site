@@ -157,30 +157,36 @@ const DEPARTURE_REF_KEY = {
   '浜松':   'hamamatsu','岐阜': 'gifu',   '福井':  'fukui',
 };
 
-export function calculateTravelTimeMinutes(departure, destination) {
+// 所要時間（分）と、その値が「保存された実測に近い値」か「丸めた既定値」かを返す（2026-12-08・旅先ガチャが「目安」と添えるため）。
+// minutes は従来の calculateTravelTimeMinutes と同じ値。rounded = true は、保存値が無く、60/180/360 の既定値に落ちたとき。
+export function calculateTravelTimeDetail(departure, destination) {
   if (destination.travelTime) {
     const refKey = DEPARTURE_REF_KEY[departure];
     if (refKey !== undefined) {
       const stored = destination.travelTime[refKey];
-      if (stored !== null && stored !== undefined) return stored;
+      if (stored !== null && stored !== undefined) return { minutes: stored, rounded: false };
     }
   }
 
   const hubCity = destination.hubCity ?? destination.name;
   const isIsland = destination.isIsland || destination.destType === 'island';
 
-  if (hubCity === departure) return 60;
-  if (isSameMetro(departure, hubCity)) return 60;
-  if (NEAR_CROSS_REGION[departure]?.has(hubCity)) return 180;
-  if (isIsland) return 360;
+  if (hubCity === departure) return { minutes: 60, rounded: true };
+  if (isSameMetro(departure, hubCity)) return { minutes: 60, rounded: true };
+  if (NEAR_CROSS_REGION[departure]?.has(hubCity)) return { minutes: 180, rounded: true };
+  if (isIsland) return { minutes: 360, rounded: true };
 
   const depReg = DEPARTURE_REGION[departure];
-  if (!depReg) return 180;
+  if (!depReg) return { minutes: 180, rounded: true };
 
   const rawHubReg = getHubRegion(hubCity, destination.region);
   const hubReg = rawHubReg ?? depReg;
   const dist = regionDist(depReg, hubReg);
-  return dist === 0 ? 180 : 360;
+  return { minutes: dist === 0 ? 180 : 360, rounded: true };
+}
+
+export function calculateTravelTimeMinutes(departure, destination) {
+  return calculateTravelTimeDetail(departure, destination).minutes;
 }
 
 export function calculateDistanceStars(departure, destination) {
