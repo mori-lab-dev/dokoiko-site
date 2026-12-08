@@ -1447,9 +1447,7 @@ function showResults(animate = false) {
 
   document.getElementById('result')!.hidden = false;
 
-  if (typeof gtag === 'function') {
-    gtag('event', 'view_destination', { departure: state.departure, destination: city.id });
-  }
+  pushGa('event', 'view_destination', { departure: state.departure, destination: city.id });   // 送る値は今までと同じ。送る経路だけ dataLayer への直接の積みに直した（2026-12-08・gtag が window に無く送られていなかった）
 }
 
 function showResult(_city: any) {
