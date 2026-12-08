@@ -1134,8 +1134,8 @@ try {
   /* 所要時間は主役（大きく）。「東京から」「・1泊」は小さく添える。丸め値は「目安」を小さく前に付ける */
   .g-time { line-height: 1.15; }
   .g-time small { font-size: 13px; letter-spacing: 0.06em; opacity: 0.92; }
-  .g-time .g-from { display: block; margin-bottom: 2px; }
-  .g-time .g-big { display: flex; align-items: baseline; gap: 8px; }
+  .g-time .g-from { display: block; margin-bottom: 2px; white-space: nowrap; }      /* 「東京から・1泊」は所要時間の上に1行（折り返さない） */
+  .g-time .g-big { display: flex; align-items: baseline; flex-wrap: nowrap; gap: 8px; white-space: nowrap; }
   .g-time b { font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: clamp(38px, 11.5vw, 52px); letter-spacing: 0.02em; text-shadow: 0 2px 12px rgba(0,0,0,0.65); }
   .g-name { font-family: 'Noto Serif JP', serif; font-size: clamp(28px, 8.5vw, 38px); font-weight: 500; line-height: 1.2; letter-spacing: 0.04em; margin: 8px 0 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
   .g-pref { font-size: 13px; opacity: 0.92; letter-spacing: 0.08em; }
