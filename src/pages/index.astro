@@ -4,6 +4,8 @@ import { dimAttrs } from '../data/imgAttrs';
 import destinations from '../data/destinations.json';
 import hubCities from '../data/hubCities.json';
 import { SCHEMES } from '../data/ouenWari';
+// 旅先ガチャの「出発地のハブへ」リンク用（名前 → ハブページの ID）。長い説明文は持ち込まない
+const hubIdByName = Object.fromEntries((hubCities as any[]).map((h: any) => [h.name, h.id]));
 import fs from 'fs';
 import path from 'path';
 import { feature } from 'topojson-client';
@@ -982,51 +984,54 @@ try {
     </div>
   </section>
 
-  <!-- ③ 旅先提案UI -->
-  <section class="app-section" id="app">
-    <h2 class="section-heading">旅先を1分で決める</h2>
-    <p class="section-lead">出発地・日数・テーマを選ぶだけ</p>
+  <!-- ③ 旅先ガチャ（2026-12-08: 「旅先を1分で決める」の看板替え。選び方・URL（?from=&nights=&theme=&dest=）・各 ID は今のまま） -->
+  <section class="app-section gacha" id="app" data-hubs={JSON.stringify(hubIdByName)}>
+    <span class="section-eyebrow">TRAVEL GACHA　旅先ガチャ</span>
+    <h2 class="section-heading">今日、どこ行こ？</h2>
+    <p class="section-lead" id="gacha-lead">出発地から行ける旅先を、ひとつだけ引く。引くたびに変わります</p>
 
-    <div class="form-card">
-      <div class="form-block">
-        <label class="form-label" for="departure-select">出発地</label>
-        <div class="departure-row">
-          <select id="departure-select" class="departure-select">
-            <!-- populated by JS -->
-          </select>
-          <button id="location-btn" type="button" class="location-btn">現在地</button>
-        </div>
-      </div>
-
-      <div class="form-block">
-        <span class="form-label">旅の長さ</span>
-        <div class="toggle-row">
-          <button type="button" data-stay="daytrip" class="toggle-btn">日帰り</button>
-          <button type="button" data-stay="1night" class="toggle-btn active">1泊</button>
-          <button type="button" data-stay="2night" class="toggle-btn">2泊以上</button>
-        </div>
-      </div>
-
-      <div class="form-block">
-        <span class="form-label">テーマ（任意）</span>
-        <div class="toggle-row">
-          <button type="button" data-theme="" class="toggle-btn active">こだわらない</button>
-          <button type="button" data-theme="温泉" class="toggle-btn">温泉</button>
-          <button type="button" data-theme="絶景" class="toggle-btn">絶景</button>
-          <button type="button" data-theme="海" class="toggle-btn">海</button>
-          <button type="button" data-theme="街歩き" class="toggle-btn">街歩き</button>
-          <button type="button" data-theme="グルメ" class="toggle-btn">グルメ</button>
-        </div>
-      </div>
-    </div>
-
-    <button id="go-btn" type="button" class="go-btn">どこ行こ？</button>
+    <button id="go-btn" type="button" class="go-btn gacha-btn">ガチャを引く</button>
     <p id="form-error" class="form-error" hidden></p>
+
+    <details class="gacha-cond" id="gacha-cond">
+      <summary id="gacha-cond-summary">条件を変える</summary>
+      <div class="form-card">
+        <div class="form-block">
+          <label class="form-label" for="departure-select">出発地</label>
+          <div class="departure-row">
+            <select id="departure-select" class="departure-select">
+              <!-- populated by JS -->
+            </select>
+            <button id="location-btn" type="button" class="location-btn">現在地</button>
+          </div>
+        </div>
+
+        <div class="form-block">
+          <span class="form-label">旅の長さ</span>
+          <div class="toggle-row">
+            <button type="button" data-stay="daytrip" class="toggle-btn">日帰り</button>
+            <button type="button" data-stay="1night" class="toggle-btn active">1泊</button>
+            <button type="button" data-stay="2night" class="toggle-btn">2泊以上</button>
+          </div>
+        </div>
+
+        <div class="form-block">
+          <span class="form-label">テーマ（任意）</span>
+          <div class="toggle-row">
+            <button type="button" data-theme="" class="toggle-btn active">こだわらない</button>
+            <button type="button" data-theme="温泉" class="toggle-btn">温泉</button>
+            <button type="button" data-theme="絶景" class="toggle-btn">絶景</button>
+            <button type="button" data-theme="海" class="toggle-btn">海</button>
+            <button type="button" data-theme="街歩き" class="toggle-btn">街歩き</button>
+            <button type="button" data-theme="グルメ" class="toggle-btn">グルメ</button>
+          </div>
+        </div>
+      </div>
+    </details>
 
     <div id="result" hidden>
       <div class="result-wrap">
         <div id="result-inner"></div>
-        <button id="retry-btn" type="button" class="retry-btn">別の旅先を見る</button>
       </div>
     </div>
   </section>
@@ -1106,10 +1111,67 @@ try {
     <a href="/destinations/" class="map-link">全{destCount}か所の旅先一覧を見る →</a>
   </section>
 
+<style is:global>
+  /* ── 旅先ガチャ（2026-12-08）。result-inner は JS の innerHTML なので is:global で当てる ── */
+  .gacha .gacha-btn {
+    width: 100%; max-width: 360px; padding: 26px 20px; border-radius: 999px; font-size: 20px; letter-spacing: 0.12em;
+    box-shadow: 0 6px 0 #1e4d38, 0 10px 24px rgba(42,96,73,0.25); margin-top: 8px;
+  }
+  .gacha .gacha-btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #1e4d38; }
+  .gacha-cond { max-width: 520px; margin: 22px auto 0; }
+  .gacha-cond > summary {
+    cursor: pointer; text-align: center; font-size: 12px; color: #6d7a73; letter-spacing: 0.06em; padding: 8px; list-style: none;
+  }
+  .gacha-cond > summary::-webkit-details-marker { display: none; }
+  .gacha-cond > summary::after { content: '　▾'; }
+  .gacha-cond[open] > summary::after { content: '　▴'; }
+  .gacha-cond .form-card { margin-top: 10px; }
+  #result .result-wrap { max-width: 440px; margin: 28px auto 0; }
+  .g-card { position: relative; border-radius: 20px; overflow: hidden; background: #1d2a24; aspect-ratio: 3 / 4; box-shadow: 0 10px 30px rgba(20,40,30,0.22); }
+  .g-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .g-card .g-ov { position: absolute; inset: auto 0 0 0; padding: 110px 20px 20px; background: linear-gradient(transparent, rgba(0,0,0,0.84) 62%); color: #fff; }
+  .g-stamp { position: absolute; top: 14px; left: 14px; z-index: 2; background: #C9A84C; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; border-radius: 6px; padding: 3px 10px; }
+  /* 所要時間は主役（大きく）。「東京から」「・1泊」は小さく添える。丸め値は「目安」を小さく前に付ける */
+  .g-time { line-height: 1.15; }
+  .g-time small { font-size: 13px; letter-spacing: 0.06em; opacity: 0.92; }
+  .g-time .g-from { display: block; margin-bottom: 2px; white-space: nowrap; }      /* 「東京から・1泊」は所要時間の上に1行（折り返さない） */
+  .g-time .g-big { display: flex; align-items: baseline; flex-wrap: nowrap; gap: 8px; white-space: nowrap; }
+  .g-time b { font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: clamp(38px, 11.5vw, 52px); letter-spacing: 0.02em; text-shadow: 0 2px 12px rgba(0,0,0,0.65); }
+  .g-name { font-family: 'Noto Serif JP', serif; font-size: clamp(28px, 8.5vw, 38px); font-weight: 500; line-height: 1.2; letter-spacing: 0.04em; margin: 8px 0 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .g-pref { font-size: 13px; opacity: 0.92; letter-spacing: 0.08em; }
+  .g-rule { display: none; width: 56px; height: 1px; background: #C9A84C; margin: 12px 0 0; }
+  .g-wm { display: none; }
+  /* 写真なし: 高さを写真ありの約6割に詰め、県名を巨大な透かしに敷く */
+  .g-card.nophoto { aspect-ratio: 5 / 4; background: linear-gradient(160deg, #26372f, #141d19); }
+  .g-card.nophoto .g-ov { background: none; padding: 0 20px 20px; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1; }
+  .g-card.nophoto .g-time b { text-shadow: none; }
+  .g-card.nophoto .g-name { text-shadow: none; margin-top: 10px; }
+  .g-card.nophoto .g-rule { display: block; }
+  .g-card.nophoto .g-wm {
+    display: block; position: absolute; right: -4%; top: 2%; z-index: 0; font-family: 'Noto Serif JP', serif; font-weight: 700; color: #fff; opacity: 0.09;
+    font-size: clamp(150px, 52vw, 260px); line-height: 1; white-space: nowrap; pointer-events: none; user-select: none;
+  }
+  .g-card.nophoto .g-wm.l4 { font-size: clamp(110px, 38vw, 190px); }
+  .g-name.spin { white-space: nowrap; overflow: hidden; }
+  .g-actions { display: grid; gap: 10px; margin-top: 16px; }
+  .g-btn {
+    box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; width: 100%; border: 1px solid #dcd8cb; background: #fff; color: #1d2a24;
+    border-radius: 12px; padding: 14px 16px; font-size: 15px; cursor: pointer; text-decoration: none; letter-spacing: 0.04em; font-family: inherit;
+  }
+  .g-btn.pri { background: #2A6049; border-color: #2A6049; color: #fff; }
+  .g-btn:hover { opacity: 0.88; }
+  .g-share { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .g-share .g-btn { justify-content: center; }
+  .g-note { font-size: 12px; color: #7d887f; line-height: 1.7; margin: 2px 2px 0; }
+  .g-links { font-size: 13px; color: #6d7a73; text-align: center; margin-top: 4px; }
+  .g-links a { color: #2A6049; text-decoration: underline; }
+</style>
+
 <script>
 import { buildShuffledPool } from '../scripts/selectionEngine.js';
 import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } from '../scripts/dokoikoConstants.js';
-import { calculateTravelTimeMinutes } from '../scripts/distanceCalculator.js';
+import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
+import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL } from '../scripts/gachaCore.js';
 
 declare function gtag(...args: any[]): void;
 
@@ -1168,6 +1230,8 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
     });
   }
 
+  updateCondText();
+
   try {
     const res = await fetch('/data/destinations.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -1225,7 +1289,8 @@ function go() {
     }
     errEl.hidden = true;
     showResult(state.pool[0]);
-    goBtn.textContent = 'もう一度探す';
+    trackGacha(state.pool[0].id);
+    goBtn.textContent = 'ガチャをもう一回引く';
     goBtn.disabled = false;
     encodeUrl();
     document.getElementById('result')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1233,9 +1298,10 @@ function go() {
 }
 
 function retry() {
-  state.poolIndex += 3;
+  state.poolIndex += 1;                                   // 旅先ガチャは1件ずつ（以前は3件ずつ進めていた）
   if (state.poolIndex >= state.pool.length) buildPool();
-  showResults();
+  showResults(true);
+  if (state.pool[state.poolIndex]) trackGacha(state.pool[state.poolIndex].id);
   encodeUrl();
   document.getElementById('result')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -1250,67 +1316,244 @@ function encodeUrl() {
   history.replaceState(null, '', '?' + p.toString());
 }
 
-function formatTime(minutes: number): string | null {
-  if (!minutes || minutes >= 700) return null;
-  if (minutes < 60) return `約${minutes}分`;
-  const h = Math.floor(minutes / 60);
-  const m = minutes % 60;
-  return m > 0 ? `約${h}時間${m}分` : `約${h}時間`;
+const esc = (t: string) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } as any)[c]);
+
+// GA4 に送るのは、診断の quiz_complete と同じ形（旅先 ID）と出どころだけ。IP・端末の情報は送らない。
+// 同じ端末の連打は、1分に1回だけ数える（送る前にこの端末で判定。2026-12-08）。
+function trackGacha(destId: string) {
+  try {
+    const now = Date.now();
+    const last = Number(localStorage.getItem('gacha_last_sent') || 0);
+    if (now - last < 60_000) return;
+    localStorage.setItem('gacha_last_sent', String(now));
+    if (typeof gtag === 'function') gtag('event', 'gacha_result', { destination_id: destId, result_source: 'gacha' });
+  } catch (_) { /* 計測は結果に影響させない */ }
 }
 
-function showResults() {
-  const cities = state.pool.slice(state.poolIndex, state.poolIndex + 3);
-  if (!cities.length) return;
+function travelOf(city: any): { minutes: number; rounded: boolean } {
+  if (city.travelTimeMinutes != null) return { minutes: city.travelTimeMinutes, rounded: !!city.travelTimeRounded };
+  return calculateTravelTimeDetail(state.departure, city);          // 候補の外の旅先（?dest= で開いたとき）
+}
 
-  const stayLabel: Record<string, string> = { daytrip: '日帰り', '1night': '1泊', '2night': '2泊以上' };
-  const condParts = [state.departure, stayLabel[state.stayType] ?? state.stayType, ...(state.theme ? [state.theme] : [])];
-  const condSummary = condParts.join(' / ');
+function condLabels() {
+  const stay = (STAY_LABEL as Record<string, string>)[state.stayType] ?? state.stayType;
+  return { stay, theme: state.theme || 'こだわらない' };
+}
 
-  const cards = cities.map((city: any) => {
-    const name = city.displayName || city.name;
-    const allTags: string[] = city.primary?.length
-      ? [...(city.primary ?? []), ...(city.secondary ?? [])]
-      : (city.tags ?? []);
-    const imgSrc = (city.images && city.images[0]) || city.unsplashUrl || '/images/' + city.id + '/main.jpg';
-    const imgFallback = city.unsplashUrl || '/images/' + city.id + '.jpg';
-    const tagHtml = allTags.slice(0, 2).map((t: string) => `<span class="rc-card-tag">${t}</span>`).join('');
-    return `
-      <a href="/destinations/${city.id}/" class="rc-card">
-        <div class="rc-card-img-wrap">
-          <img class="rc-card-img"
-            src="${imgSrc}"
-            alt="${name}の風景"
-            onerror="this.onerror=null;this.src='${imgFallback}'"
-            loading="lazy" />
-          <div class="rc-card-overlay">
-            ${tagHtml ? `<div class="rc-card-tags-wrap">${tagHtml}</div>` : ''}
-            <h2 class="rc-card-name">${name}</h2>
-            <p class="rc-card-pref">${city.prefecture || ''}</p>
-          </div>
-        </div>
-      </a>`;
-  }).join('');
+function updateCondText() {
+  const { stay, theme } = condLabels();
+  const lead = document.getElementById('gacha-lead');
+  if (lead) lead.textContent = `${state.departure}から${stay}で行ける旅先を、ひとつだけ引く`;
+  const sum = document.getElementById('gacha-cond-summary');
+  if (sum) sum.textContent = `条件を変える：出発地 ${state.departure} ／ ${stay} ／ ${theme}`;
+}
+
+function shareText(city: any): string {
+  const { stay } = condLabels();
+  return `${state.departure}から${stay}、旅先ガチャを引いたら「${city.displayName || city.name}」が出た！ #どこ行こ`;
+}
+
+// 引いた瞬間の演出: 旅先名がスロットのように数回切り替わってから確定する（約 0.6 秒）。
+// prefers-reduced-motion の端末では演出なしで即表示。表示する中身（本文・GA4・共有）は演出に関係なく最初から確定している。
+function spinName(el: HTMLElement | null, finalName: string) {
+  if (!el) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const names = state.destinations.map((d: any) => d.displayName || d.name).filter((n: string) => n && n !== finalName);
+  if (names.length < 3) return;
+  const TICKS = 8, STEP = 75;                              // 8 回 × 75ms = 0.6 秒
+  let i = 0;
+  el.classList.add('spin');
+  const timer = window.setInterval(() => {
+    i += 1;
+    if (i >= TICKS || !el.isConnected) {
+      window.clearInterval(timer);
+      el.classList.remove('spin');
+      el.textContent = finalName;
+      return;
+    }
+    el.textContent = names[Math.floor(Math.random() * names.length)];
+  }, STEP);
+  el.textContent = names[Math.floor(Math.random() * names.length)];
+}
+
+function showResults(animate = false) {
+  const city = state.pool[state.poolIndex];
+  if (!city) return;
+  updateCondText();
+
+  const { stay, theme } = condLabels();
+  const name = city.displayName || city.name;
+  // 写真の候補。1枚目が無い旅先（実測で約 90 件）は、次の写真 → 従来の置き場の順に試し、無ければ写真なしの暗い地のカードにする
+  const imgSrcs: string[] = [...(city.images || []), city.unsplashUrl, '/images/' + city.id + '/main.jpg', '/images/' + city.id + '.jpg']
+    .filter((u: any, i: number, a: any[]) => u && a.indexOf(u) === i);
+  const tr = travelOf(city);
+  const label = travelLabel(tr.minutes, tr.rounded);
+  const parts = travelParts(tr.minutes, tr.rounded);
+  const timeHtml = `<small class="g-from">${esc(state.departure)}から・${esc(stay)}</small>`
+    + (parts ? `<span class="g-big">${parts.approx ? '<small>目安</small>' : ''}<b>${esc(parts.main)}</b></span>` : '');
+  const wm = prefShort(city.prefecture || '');
+
+  const hubs = JSON.parse(document.getElementById('app')!.dataset.hubs || '{}');
+  const hubId = hubIdFor(state.departure, Object.entries(hubs).map(([n, id]) => ({ name: n, id })));
+  const hubLink = hubId ? `<a href="/hub/${hubId}/">${esc(state.departure)}のハブ</a> ／ ` : '';
+  const xHref = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city)) + '&url=' + encodeURIComponent(shareUrl(city.id, state.departure));
 
   const inner = document.getElementById('result-inner')!;
   inner.innerHTML = `
-    <p class="rc-condition">${condSummary}</p>
-    <div class="rc-cards">${cards}</div>
+    <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${esc(theme)}</p>
+    <div class="g-card">
+      <span class="g-stamp">今日の行き先</span>
+      <img id="g-img" src="${esc(imgSrcs[0] || '')}" alt="${esc(name)}の風景" />
+      <span class="g-wm${wm.length > 3 ? ' l4' : ''}" aria-hidden="true">${esc(wm)}</span>
+      <div class="g-ov">
+        <div class="g-time">${timeHtml}</div>
+        <div class="g-rule"></div>
+        <div class="g-name" id="g-name">${esc(name)}</div>
+        <div class="g-pref">${esc(city.prefecture || '')}</div>
+      </div>
+    </div>
+    ${tr.rounded && label ? '<p class="g-note">所要時間は目安です（サイトの既存データの概算）。</p>' : ''}
+    <div class="g-actions">
+      <a class="g-btn pri" href="/destinations/${esc(city.id)}/"><span>旅先ページを見る</span><span>→</span></a>
+      <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
+      <div class="g-share">
+        <a class="g-btn" id="share-x" href="${esc(xHref)}" target="_blank" rel="noopener">Xで共有</a>
+        <button type="button" class="g-btn" id="share-img">画像を保存</button>
+      </div>
+      <p class="g-links">${hubLink}<a href="/ouen-wari/">応援割のまとめ</a></p>
+    </div>
   `;
+
+  const gImg = document.getElementById('g-img') as HTMLImageElement | null;
+  if (gImg) {
+    let k = 0;
+    gImg.onerror = () => {
+      k += 1;
+      if (k < imgSrcs.length) gImg.src = imgSrcs[k];
+      else { gImg.onerror = null; gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
+    };
+    if (!imgSrcs.length) { gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
+  }
+
+  if (animate) spinName(document.getElementById('g-name'), name);
 
   document.getElementById('result')!.hidden = false;
 
-  const remaining = Math.max(0, state.pool.length - state.poolIndex - cities.length);
-  document.getElementById('retry-btn')!.textContent = remaining > 0
-    ? `別の旅先を見る（あと${remaining}件）`
-    : 'もう一度探す';
-
   if (typeof gtag === 'function') {
-    cities.forEach((city: any) => gtag('event', 'view_destination', { departure: state.departure, destination: city.id }));
+    gtag('event', 'view_destination', { departure: state.departure, destination: city.id });
   }
 }
 
-function showResult(city: any) {
-  showResults();
+function showResult(_city: any) {
+  showResults(true);                                       // 引いた瞬間（ガチャを引く・もう一回引く・条件を変えて引き直す）だけ演出つき
+}
+
+// シェア画像（1200×630）。写真は使わず、写真なしの結果カードと同じデザイン（暗い地・県名の透かし・金の細線）で作る（2026-12-08）。
+// 入るのは 行き先・出発地・所要時間・日付・サイト名 だけ（写真が無いので、撮影者のクレジットは要らない）。Google のデータは使わない。
+async function saveShareImage() {
+  const city = state.pool[state.poolIndex];
+  if (!city) return;
+  const W = 1200, H = 630;
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const g = cv.getContext('2d')!;
+  const serif = "'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif";
+  const sans = "'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif";
+  try { await document.fonts.ready; } catch (_) { /* 無くても描ける */ }
+  const bg = g.createLinearGradient(0, 0, W * 0.6, H);
+  bg.addColorStop(0, '#26372f'); bg.addColorStop(1, '#141d19');
+  g.fillStyle = bg;
+  g.fillRect(0, 0, W, H);
+
+  const name = city.displayName || city.name;
+  const tr = travelOf(city);
+  const parts = travelParts(tr.minutes, tr.rounded);
+  const { stay } = condLabels();
+  const d = new Date();
+  const dateStr = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+
+  // 県名の透かし（不透明度 9%）
+  const wm = prefShort(city.prefecture || '');
+  if (wm) {
+    g.save();
+    g.globalAlpha = 0.09;
+    g.fillStyle = '#fff';
+    g.textAlign = 'right';
+    g.textBaseline = 'alphabetic';
+    let ws = wm.length > 3 ? 400 : 560;
+    g.font = `700 ${ws}px ${serif}`;
+    while (g.measureText(wm).width > W * 0.92 && ws > 120) { ws -= 20; g.font = `700 ${ws}px ${serif}`; }
+    g.fillText(wm, W + 30, ws * 0.92);
+    g.restore();
+  }
+
+  // バッジと日付
+  g.textAlign = 'left';
+  g.fillStyle = '#C9A84C';
+  const bx = 70, by = 60, bw = 214, bh = 48, br = 10;
+  g.beginPath();
+  g.moveTo(bx + br, by); g.lineTo(bx + bw - br, by); g.quadraticCurveTo(bx + bw, by, bx + bw, by + br);
+  g.lineTo(bx + bw, by + bh - br); g.quadraticCurveTo(bx + bw, by + bh, bx + bw - br, by + bh);
+  g.lineTo(bx + br, by + bh); g.quadraticCurveTo(bx, by + bh, bx, by + bh - br);
+  g.lineTo(bx, by + br); g.quadraticCurveTo(bx, by, bx + br, by);
+  g.closePath(); g.fill();
+  g.fillStyle = '#fff';
+  g.font = `700 25px ${sans}`;
+  g.textBaseline = 'middle';
+  g.fillText('今日の行き先', bx + 20, by + bh / 2 + 1);
+  g.textBaseline = 'alphabetic';
+  g.textAlign = 'right';
+  g.fillStyle = 'rgba(255,255,255,0.82)';
+  g.font = `500 28px ${sans}`;
+  g.fillText(`TRAVEL GACHA　${dateStr}`, W - 70, 98);
+  g.textAlign = 'left';
+
+  // 所要時間（主役）。出発地・泊数は上に小さく添える（結果カードと同じ並び）
+  g.fillStyle = '#fff';
+  const base = 330;
+  g.font = `400 36px ${sans}`;
+  g.fillText(`${state.departure}から・${stay}`, 70, 172);
+  let x = 70;
+  if (parts) {
+    if (parts.approx) {
+      g.font = `400 30px ${sans}`;
+      g.fillText('目安', x, base);
+      x += g.measureText('目安').width + 14;
+    }
+    let ts = 150;
+    g.font = `600 ${ts}px ${serif}`;
+    const room = W - 70 - x - 40;
+    while (g.measureText(parts.main).width > room && ts > 70) { ts -= 6; g.font = `600 ${ts}px ${serif}`; }
+    g.fillText(parts.main, x, base);
+  }
+
+  // 金の細線 → 旅先名 → 県名
+  g.fillStyle = '#C9A84C';
+  g.fillRect(70, 372, 110, 2);
+  g.fillStyle = '#fff';
+  let size = 124;
+  g.font = `500 ${size}px ${serif}`;
+  while (g.measureText(name).width > W - 140 && size > 56) { size -= 6; g.font = `500 ${size}px ${serif}`; }
+  g.fillText(name, 70, 372 + size + 22);
+  g.font = `400 34px ${sans}`;
+  g.fillStyle = 'rgba(255,255,255,0.9)';
+  g.fillText(city.prefecture || '', 70, H - 40);
+  g.textAlign = 'right';
+  g.font = `500 28px ${sans}`;
+  g.fillText('どこ行こ？　tabidokoiko.com', W - 70, H - 40);
+  g.textAlign = 'left';
+
+  cv.toBlob((blob) => {
+    if (!blob) return;
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `dokoiko-gacha-${city.id}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  }, 'image/png');
 }
 
 document.addEventListener('click', (e) => {
@@ -1321,6 +1564,7 @@ document.addEventListener('click', (e) => {
     state.stayType = stayBtn.dataset.stay!;
     document.querySelectorAll('[data-stay]').forEach(b => b.classList.remove('active'));
     stayBtn.classList.add('active');
+    updateCondText();
     if (!document.getElementById('result')?.hidden) go();
     return;
   }
@@ -1330,17 +1574,20 @@ document.addEventListener('click', (e) => {
     state.theme = themeBtn.dataset.theme || null;
     document.querySelectorAll('[data-theme]').forEach(b => b.classList.remove('active'));
     themeBtn.classList.add('active');
+    updateCondText();
     if (!document.getElementById('result')?.hidden) go();
     return;
   }
 
   if (t.closest('#go-btn')) { go(); return; }
   if (t.closest('#retry-btn')) { retry(); return; }
+  if (t.closest('#share-img')) { saveShareImage(); return; }
 });
 
 sel?.addEventListener('change', (e) => {
   state.departure = (e.target as HTMLSelectElement).value;
   localStorage.setItem('departure', state.departure);
+  updateCondText();
   if (!document.getElementById('result')?.hidden) go();
 });
 
@@ -1364,6 +1611,7 @@ document.getElementById('location-btn')?.addEventListener('click', () => {
       state.departure = city;
       sel.value = city;
       localStorage.setItem('departure', city);
+      updateCondText();
       btn.textContent = '現在地';
       btn.disabled = false;
     },

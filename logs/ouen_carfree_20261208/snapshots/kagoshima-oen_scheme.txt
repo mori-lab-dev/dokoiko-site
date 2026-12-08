@@ -1,0 +1,8 @@
+https://shukuhakuwari.pref.kagoshima.jp/
+確認日: 2026-12-08
+ 本キャンペーンは終了しました
+ご利用いただきありがとうございました。
+なお、「鹿児島ふっこう応援割」(https://fukko-ouenwari.pref.kagoshima.jp/) は引き続きご利用いただけます。
+対象期間や申込方法などの詳細は、公式サイトにてご確認ください。
+（取得経路: Parallel web_fetch。直接の取得は DNS 解決に失敗。取得結果の acquired_at は 2026-11-22）
+

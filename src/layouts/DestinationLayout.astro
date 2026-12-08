@@ -189,6 +189,25 @@ const ogH = size?.h ?? 675;
       <a href="/quiz/">旅先診断</a>
     </nav>
   </header>
+  {pageType === 'destination' && (
+    <div id="gacha-banner" hidden style="background:#eef5f0;border-bottom:1px solid #d5e4da;padding:10px 16px;text-align:center;font-size:13px;line-height:1.7;color:#2A6049;">
+      旅先ガチャで引かれた旅先です。<a id="gacha-banner-link" href="/#app" style="font-weight:500;text-decoration:underline;">あなたも引いてみる →</a>
+    </div>
+    <script is:inline>
+      // 共有 URL（?via=gacha）で開いたときだけ「あなたも引いてみる」の帯を出す。canonical・本文は変えない（2026-12-08）。
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('via') !== 'gacha') return;
+          document.getElementById('gacha-banner').hidden = false;
+          var from = q.get('from');
+          document.getElementById('gacha-banner-link').addEventListener('click', function () {
+            if (from) { try { localStorage.setItem('departure', from); } catch (e) {} }   // トップが出発地を引き継ぐ（無効な値はトップ側で捨てる）
+          });
+        } catch (e) {}
+      })();
+    </script>
+  )}
   {affiliateNotice && (
     <div class="affiliate-pr-top">
       <AffiliateNotice />

@@ -1,4 +1,4 @@
-import { calculateTravelTimeMinutes, calculateDistanceStars, haversineKm } from './distanceCalculator.js';
+import { calculateTravelTimeDetail, calculateDistanceStars, haversineKm } from './distanceCalculator.js';
 
 function isValidOnsen(dest) {
   return (dest.onsenLevel ?? 0) >= 2;
@@ -124,7 +124,7 @@ function getWeight(city, theme) {
   return base * capW * dtW * ttW * nearCityW * themeW;
 }
 
-function weightedShuffle(arr, theme, departure = '') {
+function weightedShuffle(arr, theme, departure = '', rng = Math.random) {
   const result = [];
   const pool = arr.map(item => ({ item, w: getWeight(item, theme) }));
   let lastType = null;
@@ -147,7 +147,7 @@ function weightedShuffle(arr, theme, departure = '') {
 
   while (pool.length > 0) {
     const total = pool.reduce((s, e) => s + adjustedW(e), 0);
-    let r = Math.random() * total;
+    let r = rng() * total;
     let idx = pool.length - 1;
     let cumW = 0;
     for (let i = 0; i < pool.length; i++) {
@@ -168,7 +168,9 @@ function weightedShuffle(arr, theme, departure = '') {
 
 const SAPPORO = [43.0642, 141.3469];
 
-export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null) {
+// rng: 0 以上 1 未満の乱数を返す関数。渡さなければ今まで通り Math.random（ブラウザの動きは変わらない）。
+// 月曜の X 投稿が日付の種で同じ旅先を再現できるように、外から渡せるようにした（2026-12-08）。
+export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random) {
   function matchesDeparture(d) {
     if (!d.departures || d.departures.length === 0) return true;
     if (d.departures.includes(departure)) return true;
@@ -187,14 +189,18 @@ export function buildShuffledPool(destinations, stayType, theme, departure = '',
     // 出発地と同じ都市・同名destinationを除外
     .filter(d => d.name !== departure && d.hubCity !== departure && d.city !== departure)
     .map(d => {
-      let travelTimeMinutes = calculateTravelTimeMinutes(departure, d);
+      const detail = calculateTravelTimeDetail(departure, d);
+      let travelTimeMinutes = detail.minutes;
+      let travelTimeRounded = detail.rounded;
       if (departure === '札幌' && travelTimeMinutes <= 60 && d.lat && d.lng) {
         const distKm = haversineKm(SAPPORO[0], SAPPORO[1], d.lat, d.lng);
         travelTimeMinutes = Math.max(30, Math.min(Math.round(distKm), 360));
+        travelTimeRounded = true;                       // 直線距離（km）を分とみなした推定値
       }
       return {
         ...d,
         travelTimeMinutes,
+        travelTimeRounded,
         distanceStars: calculateDistanceStars(departure, d),
       };
     });
@@ -230,7 +236,7 @@ export function buildShuffledPool(destinations, stayType, theme, departure = '',
 
   if (finalPool.length > 0) {
     const themed = theme ? finalPool.filter(d => matchTheme(d, theme)) : finalPool;
-    return weightedShuffle(themed.length > 0 ? themed : finalPool, theme, departure);
+    return weightedShuffle(themed.length > 0 ? themed : finalPool, theme, departure, rng);
   }
 
   const BAD_TYPES_GLOBAL = new Set(['airport', 'station', 'terminal', 'transport_hub', 'access_point']);
@@ -253,5 +259,5 @@ export function buildShuffledPool(destinations, stayType, theme, departure = '',
   const finalGlobalPool = globalWithStayAllowed.length > 0 ? globalWithStayAllowed : globalPool;
 
   const themedGlobal = theme ? finalGlobalPool.filter(d => matchTheme(d, theme)) : finalGlobalPool;
-  return weightedShuffle(themedGlobal.length > 0 ? themedGlobal : finalGlobalPool, theme, departure);
+  return weightedShuffle(themedGlobal.length > 0 ? themedGlobal : finalGlobalPool, theme, departure, rng);
 }
