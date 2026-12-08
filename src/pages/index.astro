@@ -1129,11 +1129,30 @@ try {
   #result .result-wrap { max-width: 440px; margin: 28px auto 0; }
   .g-card { position: relative; border-radius: 20px; overflow: hidden; background: #1d2a24; aspect-ratio: 3 / 4; box-shadow: 0 10px 30px rgba(20,40,30,0.22); }
   .g-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .g-card .g-ov { position: absolute; inset: auto 0 0 0; padding: 90px 20px 20px; background: linear-gradient(transparent, rgba(0,0,0,0.78)); color: #fff; }
-  .g-stamp { position: absolute; top: 14px; left: 14px; background: #C9A84C; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; border-radius: 6px; padding: 3px 10px; }
-  .g-time { font-size: 13px; opacity: 0.92; letter-spacing: 0.04em; }
-  .g-name { font-family: 'Noto Serif JP', serif; font-size: clamp(32px, 10vw, 44px); font-weight: 500; line-height: 1.2; letter-spacing: 0.04em; margin: 2px 0; }
-  .g-pref { font-size: 13px; opacity: 0.9; letter-spacing: 0.08em; }
+  .g-card .g-ov { position: absolute; inset: auto 0 0 0; padding: 110px 20px 20px; background: linear-gradient(transparent, rgba(0,0,0,0.84) 62%); color: #fff; }
+  .g-stamp { position: absolute; top: 14px; left: 14px; z-index: 2; background: #C9A84C; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; border-radius: 6px; padding: 3px 10px; }
+  /* 所要時間は主役（大きく）。「東京から」「・1泊」は小さく添える。丸め値は「目安」を小さく前に付ける */
+  .g-time { line-height: 1.15; }
+  .g-time small { font-size: 13px; letter-spacing: 0.06em; opacity: 0.92; }
+  .g-time .g-from { display: block; margin-bottom: 2px; }
+  .g-time .g-big { display: flex; align-items: baseline; gap: 8px; }
+  .g-time b { font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: clamp(38px, 11.5vw, 52px); letter-spacing: 0.02em; text-shadow: 0 2px 12px rgba(0,0,0,0.65); }
+  .g-name { font-family: 'Noto Serif JP', serif; font-size: clamp(28px, 8.5vw, 38px); font-weight: 500; line-height: 1.2; letter-spacing: 0.04em; margin: 8px 0 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .g-pref { font-size: 13px; opacity: 0.92; letter-spacing: 0.08em; }
+  .g-rule { display: none; width: 56px; height: 1px; background: #C9A84C; margin: 12px 0 0; }
+  .g-wm { display: none; }
+  /* 写真なし: 高さを写真ありの約6割に詰め、県名を巨大な透かしに敷く */
+  .g-card.nophoto { aspect-ratio: 5 / 4; background: linear-gradient(160deg, #26372f, #141d19); }
+  .g-card.nophoto .g-ov { background: none; padding: 0 20px 20px; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1; }
+  .g-card.nophoto .g-time b { text-shadow: none; }
+  .g-card.nophoto .g-name { text-shadow: none; margin-top: 10px; }
+  .g-card.nophoto .g-rule { display: block; }
+  .g-card.nophoto .g-wm {
+    display: block; position: absolute; right: -4%; top: 2%; z-index: 0; font-family: 'Noto Serif JP', serif; font-weight: 700; color: #fff; opacity: 0.09;
+    font-size: clamp(150px, 52vw, 260px); line-height: 1; white-space: nowrap; pointer-events: none; user-select: none;
+  }
+  .g-card.nophoto .g-wm.l4 { font-size: clamp(110px, 38vw, 190px); }
+  .g-name.spin { white-space: nowrap; overflow: hidden; }
   .g-actions { display: grid; gap: 10px; margin-top: 16px; }
   .g-btn {
     box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; width: 100%; border: 1px solid #dcd8cb; background: #fff; color: #1d2a24;
@@ -1152,7 +1171,7 @@ try {
 import { buildShuffledPool } from '../scripts/selectionEngine.js';
 import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } from '../scripts/dokoikoConstants.js';
 import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
-import { travelLabel, shareUrl, hubIdFor, STAY_LABEL } from '../scripts/gachaCore.js';
+import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL } from '../scripts/gachaCore.js';
 
 declare function gtag(...args: any[]): void;
 
@@ -1281,7 +1300,7 @@ function go() {
 function retry() {
   state.poolIndex += 1;                                   // 旅先ガチャは1件ずつ（以前は3件ずつ進めていた）
   if (state.poolIndex >= state.pool.length) buildPool();
-  showResults();
+  showResults(true);
   if (state.pool[state.poolIndex]) trackGacha(state.pool[state.poolIndex].id);
   encodeUrl();
   document.getElementById('result')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1334,7 +1353,30 @@ function shareText(city: any): string {
   return `${state.departure}から${stay}、旅先ガチャを引いたら「${city.displayName || city.name}」が出た！ #どこ行こ`;
 }
 
-function showResults() {
+// 引いた瞬間の演出: 旅先名がスロットのように数回切り替わってから確定する（約 0.6 秒）。
+// prefers-reduced-motion の端末では演出なしで即表示。表示する中身（本文・GA4・共有）は演出に関係なく最初から確定している。
+function spinName(el: HTMLElement | null, finalName: string) {
+  if (!el) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const names = state.destinations.map((d: any) => d.displayName || d.name).filter((n: string) => n && n !== finalName);
+  if (names.length < 3) return;
+  const TICKS = 8, STEP = 75;                              // 8 回 × 75ms = 0.6 秒
+  let i = 0;
+  el.classList.add('spin');
+  const timer = window.setInterval(() => {
+    i += 1;
+    if (i >= TICKS || !el.isConnected) {
+      window.clearInterval(timer);
+      el.classList.remove('spin');
+      el.textContent = finalName;
+      return;
+    }
+    el.textContent = names[Math.floor(Math.random() * names.length)];
+  }, STEP);
+  el.textContent = names[Math.floor(Math.random() * names.length)];
+}
+
+function showResults(animate = false) {
   const city = state.pool[state.poolIndex];
   if (!city) return;
   updateCondText();
@@ -1346,7 +1388,10 @@ function showResults() {
     .filter((u: any, i: number, a: any[]) => u && a.indexOf(u) === i);
   const tr = travelOf(city);
   const label = travelLabel(tr.minutes, tr.rounded);
-  const timeLine = `${state.departure}から${label ? label + '・' : ''}${stay}`;
+  const parts = travelParts(tr.minutes, tr.rounded);
+  const timeHtml = `<small class="g-from">${esc(state.departure)}から・${esc(stay)}</small>`
+    + (parts ? `<span class="g-big">${parts.approx ? '<small>目安</small>' : ''}<b>${esc(parts.main)}</b></span>` : '');
+  const wm = prefShort(city.prefecture || '');
 
   const hubs = JSON.parse(document.getElementById('app')!.dataset.hubs || '{}');
   const hubId = hubIdFor(state.departure, Object.entries(hubs).map(([n, id]) => ({ name: n, id })));
@@ -1359,9 +1404,11 @@ function showResults() {
     <div class="g-card">
       <span class="g-stamp">今日の行き先</span>
       <img id="g-img" src="${esc(imgSrcs[0] || '')}" alt="${esc(name)}の風景" />
+      <span class="g-wm${wm.length > 3 ? ' l4' : ''}" aria-hidden="true">${esc(wm)}</span>
       <div class="g-ov">
-        <div class="g-time">${esc(timeLine)}</div>
-        <div class="g-name">${esc(name)}</div>
+        <div class="g-time">${timeHtml}</div>
+        <div class="g-rule"></div>
+        <div class="g-name" id="g-name">${esc(name)}</div>
         <div class="g-pref">${esc(city.prefecture || '')}</div>
       </div>
     </div>
@@ -1383,10 +1430,12 @@ function showResults() {
     gImg.onerror = () => {
       k += 1;
       if (k < imgSrcs.length) gImg.src = imgSrcs[k];
-      else { gImg.onerror = null; gImg.style.display = 'none'; }
+      else { gImg.onerror = null; gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
     };
-    if (!imgSrcs.length) gImg.style.display = 'none';
+    if (!imgSrcs.length) { gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
   }
+
+  if (animate) spinName(document.getElementById('g-name'), name);
 
   document.getElementById('result')!.hidden = false;
 
@@ -1396,10 +1445,11 @@ function showResults() {
 }
 
 function showResult(_city: any) {
-  showResults();
+  showResults(true);                                       // 引いた瞬間（ガチャを引く・もう一回引く・条件を変えて引き直す）だけ演出つき
 }
 
-// シェア画像（1200×630）。入るのは 行き先・出発地・日付・サイト名 だけ。写真は旅先ページの既存の写真（同じサイトの画像）。Google のデータは使わない。
+// シェア画像（1200×630）。写真は使わず、写真なしの結果カードと同じデザイン（暗い地・県名の透かし・金の細線）で作る（2026-12-08）。
+// 入るのは 行き先・出発地・所要時間・日付・サイト名 だけ（写真が無いので、撮影者のクレジットは要らない）。Google のデータは使わない。
 async function saveShareImage() {
   const city = state.pool[state.poolIndex];
   if (!city) return;
@@ -1407,41 +1457,92 @@ async function saveShareImage() {
   const cv = document.createElement('canvas');
   cv.width = W; cv.height = H;
   const g = cv.getContext('2d')!;
-  g.fillStyle = '#1d2a24';
-  g.fillRect(0, 0, W, H);
-  const imgEl = document.getElementById('g-img') as HTMLImageElement | null;
-  try {
-    if (imgEl && !imgEl.complete) await new Promise((r) => { imgEl.addEventListener('load', r, { once: true }); imgEl.addEventListener('error', r, { once: true }); setTimeout(r, 3000); });
-    if (imgEl && imgEl.complete && imgEl.naturalWidth > 0) {
-      const r = Math.max(W / imgEl.naturalWidth, H / imgEl.naturalHeight);
-      const w = imgEl.naturalWidth * r, h = imgEl.naturalHeight * r;
-      g.drawImage(imgEl, (W - w) / 2, (H - h) / 2, w, h);
-    }
-  } catch (_) { /* 写真が描けなくても文字だけで作る */ }
-  g.fillStyle = 'rgba(0,0,0,0.5)';
-  g.fillRect(0, 0, W, H);
-  const font = "'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif";
+  const serif = "'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif";
   const sans = "'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif";
+  try { await document.fonts.ready; } catch (_) { /* 無くても描ける */ }
+  const bg = g.createLinearGradient(0, 0, W * 0.6, H);
+  bg.addColorStop(0, '#26372f'); bg.addColorStop(1, '#141d19');
+  g.fillStyle = bg;
+  g.fillRect(0, 0, W, H);
+
+  const name = city.displayName || city.name;
+  const tr = travelOf(city);
+  const parts = travelParts(tr.minutes, tr.rounded);
+  const { stay } = condLabels();
   const d = new Date();
   const dateStr = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
-  const { stay } = condLabels();
-  const name = city.displayName || city.name;
-  g.fillStyle = '#fff';
-  g.textBaseline = 'alphabetic';
-  g.font = `500 30px ${sans}`;
-  g.fillText(`TRAVEL GACHA　${dateStr}`, 70, 100);
-  g.font = `400 38px ${sans}`;
-  g.fillText(`${state.departure}から${stay}、引いたら`, 70, 300);
-  let size = 150;
-  g.font = `500 ${size}px ${font}`;
-  while (g.measureText(name).width > W - 140 && size > 60) { size -= 6; g.font = `500 ${size}px ${font}`; }
-  g.fillText(name, 70, 300 + size + 10);
-  g.font = `400 34px ${sans}`;
-  g.fillText(city.prefecture || '', 70, 300 + size + 70);
-  g.font = `500 30px ${sans}`;
-  g.textAlign = 'right';
-  g.fillText('どこ行こ？　tabidokoiko.com', W - 70, H - 50);
+
+  // 県名の透かし（不透明度 9%）
+  const wm = prefShort(city.prefecture || '');
+  if (wm) {
+    g.save();
+    g.globalAlpha = 0.09;
+    g.fillStyle = '#fff';
+    g.textAlign = 'right';
+    g.textBaseline = 'alphabetic';
+    let ws = wm.length > 3 ? 400 : 560;
+    g.font = `700 ${ws}px ${serif}`;
+    while (g.measureText(wm).width > W * 0.92 && ws > 120) { ws -= 20; g.font = `700 ${ws}px ${serif}`; }
+    g.fillText(wm, W + 30, ws * 0.92);
+    g.restore();
+  }
+
+  // バッジと日付
   g.textAlign = 'left';
+  g.fillStyle = '#C9A84C';
+  const bx = 70, by = 60, bw = 214, bh = 48, br = 10;
+  g.beginPath();
+  g.moveTo(bx + br, by); g.lineTo(bx + bw - br, by); g.quadraticCurveTo(bx + bw, by, bx + bw, by + br);
+  g.lineTo(bx + bw, by + bh - br); g.quadraticCurveTo(bx + bw, by + bh, bx + bw - br, by + bh);
+  g.lineTo(bx + br, by + bh); g.quadraticCurveTo(bx, by + bh, bx, by + bh - br);
+  g.lineTo(bx, by + br); g.quadraticCurveTo(bx, by, bx + br, by);
+  g.closePath(); g.fill();
+  g.fillStyle = '#fff';
+  g.font = `700 25px ${sans}`;
+  g.textBaseline = 'middle';
+  g.fillText('今日の行き先', bx + 20, by + bh / 2 + 1);
+  g.textBaseline = 'alphabetic';
+  g.textAlign = 'right';
+  g.fillStyle = 'rgba(255,255,255,0.82)';
+  g.font = `500 28px ${sans}`;
+  g.fillText(`TRAVEL GACHA　${dateStr}`, W - 70, 98);
+  g.textAlign = 'left';
+
+  // 所要時間（主役）。出発地・泊数は上に小さく添える（結果カードと同じ並び）
+  g.fillStyle = '#fff';
+  const base = 330;
+  g.font = `400 36px ${sans}`;
+  g.fillText(`${state.departure}から・${stay}`, 70, 172);
+  let x = 70;
+  if (parts) {
+    if (parts.approx) {
+      g.font = `400 30px ${sans}`;
+      g.fillText('目安', x, base);
+      x += g.measureText('目安').width + 14;
+    }
+    let ts = 150;
+    g.font = `600 ${ts}px ${serif}`;
+    const room = W - 70 - x - 40;
+    while (g.measureText(parts.main).width > room && ts > 70) { ts -= 6; g.font = `600 ${ts}px ${serif}`; }
+    g.fillText(parts.main, x, base);
+  }
+
+  // 金の細線 → 旅先名 → 県名
+  g.fillStyle = '#C9A84C';
+  g.fillRect(70, 372, 110, 2);
+  g.fillStyle = '#fff';
+  let size = 124;
+  g.font = `500 ${size}px ${serif}`;
+  while (g.measureText(name).width > W - 140 && size > 56) { size -= 6; g.font = `500 ${size}px ${serif}`; }
+  g.fillText(name, 70, 372 + size + 22);
+  g.font = `400 34px ${sans}`;
+  g.fillStyle = 'rgba(255,255,255,0.9)';
+  g.fillText(city.prefecture || '', 70, H - 40);
+  g.textAlign = 'right';
+  g.font = `500 28px ${sans}`;
+  g.fillText('どこ行こ？　tabidokoiko.com', W - 70, H - 40);
+  g.textAlign = 'left';
+
   cv.toBlob((blob) => {
     if (!blob) return;
     const url = URL.createObjectURL(blob);

@@ -44,6 +44,18 @@ export function travelLabel(minutes, rounded) {
   return rounded ? `目安 ${t}` : t;
 }
 
+/** 所要時間を、大きく見せる本体（「2時間10分」）と、丸め値かどうかに分ける。表示できない値は null。 */
+export function travelParts(minutes, rounded) {
+  const t = formatTime(minutes);
+  if (!t) return null;
+  return { main: t.replace(/^約/, ''), approx: !!rounded };
+}
+
+/** 県名の透かし用の短い形（山梨県 → 山梨・東京都 → 東京・京都府 → 京都。北海道はそのまま）。 */
+export function prefShort(pref) {
+  return String(pref || '').replace(/[都府県]$/, '');
+}
+
 /** 出発地に対応するハブのページ ID。出発地そのものがハブならその ID、違えば最寄りハブの ID。無ければ null。 */
 export function hubIdFor(departure, hubCities) {
   const byName = new Map(hubCities.map(h => [h.name, h.id]));
