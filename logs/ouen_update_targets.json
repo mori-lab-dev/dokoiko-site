@@ -1,31 +1,4 @@
 {
- "note": "更新スクリプトが、本文を変えるつもりの項目の鍵を書く。確定（--accept）で空に戻る（2026-12-08: 公式に合わせて直した20項目＋確認できない文を外した7項目）",
- "targets": [
-  "kagoshima-fukko|ch:宿泊施設への直接予約",
-  "kagoshima-fukko|ch:OTA（宿泊予約サイト）",
-  "fukuoka-oen|ch:宿泊施設への直接予約（施設一覧の注記）",
-  "fukuoka-oen|ch:OTA（宿泊予約サイト）",
-  "fukuoka-oen|ch:じゃらんnet（じゃらんの案内ページ）",
-  "miyazaki-oen|ch:じゃらん（OTA）",
-  "miyazaki-oen|ch:楽天トラベル（OTA）",
-  "miyazaki-oen|ch:宿泊施設への直接予約",
-  "miyazaki-oen|fact:じゃらん 第2期の予約・宿泊期間",
-  "miyazaki-oen|fact:問い合わせ窓口",
-  "kumamoto-oen|ch:OTA（宿泊予約サイト）",
-  "kumamoto-oen|ch:旅行会社",
-  "kumamoto-oen|ch:宿泊施設への直接予約",
-  "kumamoto-oen|ch:全体の完売・停止・追加受付",
-  "kumamoto-oen|ch:じゃらんnet（じゃらんの案内ページ）",
-  "saga-oen|ch:宿泊施設への直接予約",
-  "nagasaki-oen|ch:じゃらんnet（じゃらんの案内ページ）",
-  "nagasaki-oen|fact:対象外の条件",
-  "oita-oen|ch:宿泊施設への直接予約",
-  "oita-oen|ch:じゃらんnet（じゃらんの案内ページ）",
-  "kagoshima-fukko|ch:じゃらんnet（じゃらんの案内ページ）",
-  "kagoshima-fukko|fact:割引率",
-  "miyazaki-oen|fact:対象外の条件",
-  "kumamoto-oen|fact:対象外の条件",
-  "kumamoto-oen|fact:問い合わせ窓口",
-  "oita-oen|fact:問い合わせ窓口"
- ]
+ "note": "更新スクリプトが、本文を変えるつもりの項目の鍵を書く。確定（--accept）で空に戻る",
+ "targets": []
 }
