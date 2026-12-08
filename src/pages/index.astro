@@ -1159,18 +1159,12 @@ try {
   .g-name { font-family: 'Noto Serif JP', serif; font-size: clamp(28px, 8.5vw, 38px); font-weight: 500; line-height: 1.2; letter-spacing: 0.04em; margin: 8px 0 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
   .g-pref { font-size: 13px; opacity: 0.92; letter-spacing: 0.08em; }
   .g-rule { display: none; width: 56px; height: 1px; background: #C9A84C; margin: 12px 0 0; }
-  .g-wm { display: none; }
-  /* 写真なし: 高さを写真ありの約6割に詰め、県名を巨大な透かしに敷く */
+  /* 写真なし: 高さを写真ありの約6割に詰める。県名の透かしはやめ、右上の小さな地図で場所を示す（2026-12-08・長い県名が見切れたため） */
   .g-card.nophoto { aspect-ratio: 5 / 4; background: linear-gradient(160deg, #26372f, #141d19); }
   .g-card.nophoto .g-ov { background: none; padding: 0 20px 20px; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1; }
   .g-card.nophoto .g-time b { text-shadow: none; }
   .g-card.nophoto .g-name { text-shadow: none; margin-top: 10px; }
   .g-card.nophoto .g-rule { display: block; }
-  .g-card.nophoto .g-wm {
-    display: block; position: absolute; right: -4%; top: 2%; z-index: 0; font-family: 'Noto Serif JP', serif; font-weight: 700; color: #fff; opacity: 0.09;
-    font-size: clamp(150px, 52vw, 260px); line-height: 1; white-space: nowrap; pointer-events: none; user-select: none;
-  }
-  .g-card.nophoto .g-wm.l4 { font-size: clamp(110px, 38vw, 190px); }
   /* 写真なし: 右上に小さな日本地図（旅先のピン）。所要時間が主役のまま、飾りの大きさにとどめる（2026-12-08・見本） */
   .g-map { display: none; }
   .g-card.nophoto .g-map { display: block; position: absolute; top: 12px; right: 12px; width: 34%; max-width: 168px; z-index: 1; pointer-events: none; }
@@ -1441,7 +1435,6 @@ function showResults(animate = false) {
   const parts = travelParts(tr.minutes, tr.rounded);
   const timeHtml = `<small class="g-from">${esc(state.departure)}から・${esc(stay)}</small>`
     + (parts ? `<span class="g-big">${parts.approx ? '<small>目安</small>' : ''}<b>${esc(parts.main)}</b></span>` : '');
-  const wm = prefShort(city.prefecture || '');
 
   const hubs = JSON.parse(document.getElementById('app')!.dataset.hubs || '{}');
   const hubId = hubIdFor(state.departure, Object.entries(hubs).map(([n, id]) => ({ name: n, id })));
@@ -1454,7 +1447,6 @@ function showResults(animate = false) {
     <div class="g-card">
       <span class="g-stamp">今日の行き先</span>
       <img id="g-img" src="${esc(imgSrcs[0] || '')}" alt="${esc(name)}の風景" />
-      <span class="g-wm${wm.length > 3 ? ' l4' : ''}" aria-hidden="true">${esc(wm)}</span>
       ${city.map ? `<div class="g-map">${miniMapSvg(quizMap, city.map, { cls: 'g-map-svg' })}</div>` : ''}
       <div class="g-ov">
         <div class="g-time">${timeHtml}</div>
@@ -1522,18 +1514,18 @@ async function saveShareImage() {
   const d = new Date();
   const dateStr = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 
-  // 県名の透かし（不透明度 9%）
-  const wm = prefShort(city.prefecture || '');
-  if (wm) {
-    g.save();
-    g.globalAlpha = 0.09;
-    g.fillStyle = '#fff';
-    g.textAlign = 'right';
-    g.textBaseline = 'alphabetic';
-    let ws = wm.length > 3 ? 400 : 560;
-    g.font = `700 ${ws}px ${serif}`;
-    while (g.measureText(wm).width > W * 0.92 && ws > 120) { ws -= 20; g.font = `700 ${ws}px ${serif}`; }
-    g.fillText(wm, W + 30, ws * 0.92);
+  // 右上に小さな日本地図（旅先のピン）。県名の透かしはやめた（長い県名が見切れるため・2026-12-08）
+  const MAP_W = 300, MAP_X = W - 70 - MAP_W, MAP_Y = 110;
+  if (city.map) {
+    const k = MAP_W / quizMap.width;
+    g.save(); g.translate(MAP_X, MAP_Y); g.scale(k, k);
+    for (const f of quizMap.frames as any[]) {
+      if (f.key !== 'main') { g.setLineDash([12, 10]); g.strokeStyle = 'rgba(255,255,255,0.28)'; g.lineWidth = 3; g.strokeRect(f.box[0], f.box[1], f.box[2] - f.box[0], f.box[3] - f.box[1]); g.setLineDash([]); }
+      const pth = new Path2D(f.path); g.fillStyle = 'rgba(255,255,255,0.16)'; g.fill(pth); g.strokeStyle = 'rgba(255,255,255,0.38)'; g.lineWidth = 2.2; g.lineJoin = 'round'; g.stroke(pth);
+      if (f.pref) { g.strokeStyle = 'rgba(255,255,255,0.10)'; g.lineWidth = 1.6; g.stroke(new Path2D(f.pref)); }
+    }
+    g.beginPath(); g.arc(city.map.x, city.map.y, 46, 0, Math.PI * 2); g.strokeStyle = 'rgba(201,168,76,0.55)'; g.lineWidth = 6; g.stroke();
+    g.beginPath(); g.arc(city.map.x, city.map.y, 22, 0, Math.PI * 2); g.fillStyle = '#C9A84C'; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 7; g.stroke();
     g.restore();
   }
 
@@ -1572,7 +1564,7 @@ async function saveShareImage() {
     }
     let ts = 150;
     g.font = `600 ${ts}px ${serif}`;
-    const room = W - 70 - x - 40;
+    const room = (city.map ? MAP_X : W - 70) - x - 40;   // 地図に重ならない幅に収める
     while (g.measureText(parts.main).width > room && ts > 70) { ts -= 6; g.font = `600 ${ts}px ${serif}`; }
     g.fillText(parts.main, x, base);
   }
