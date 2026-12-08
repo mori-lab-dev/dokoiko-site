@@ -1,0 +1,240 @@
+{
+ "母集団": {
+  "登録済みの旅先ページ": 142,
+  "うち記事あり": 50
+ },
+ "選んだ20": [
+  {
+   "id": "suo-oshima",
+   "url": "https://tabidokoiko.com/destinations/suo-oshima/",
+   "登録": "送信して登録されました",
+   "表示": 698,
+   "クリック": 6,
+   "順位": 15.0,
+   "種類": "island",
+   "地域": "中国",
+   "名前": "周防大島"
+  },
+  {
+   "id": "isawa-onsen",
+   "url": "https://tabidokoiko.com/destinations/isawa-onsen/",
+   "登録": "送信して登録されました",
+   "表示": 460,
+   "クリック": 4,
+   "順位": 33.9,
+   "種類": "onsen",
+   "地域": "中部",
+   "名前": "石和温泉"
+  },
+  {
+   "id": "yobetsu",
+   "url": "https://tabidokoiko.com/destinations/yobetsu/",
+   "登録": "送信して登録されました",
+   "表示": 429,
+   "クリック": 1,
+   "順位": 12.8,
+   "種類": "remote",
+   "地域": "北海道",
+   "名前": "余別"
+  },
+  {
+   "id": "ikoma-kogen",
+   "url": "https://tabidokoiko.com/destinations/ikoma-kogen/",
+   "登録": "送信して登録されました",
+   "表示": 228,
+   "クリック": 9,
+   "順位": 11.3,
+   "種類": "remote",
+   "地域": "九州",
+   "名前": "生駒高原"
+  },
+  {
+   "id": "awashima-island",
+   "url": "https://tabidokoiko.com/destinations/awashima-island/",
+   "登録": "送信して登録されました",
+   "表示": 191,
+   "クリック": 6,
+   "順位": 18.9,
+   "種類": "island",
+   "地域": "中部",
+   "名前": "粟島"
+  },
+  {
+   "id": "kamakura",
+   "url": "https://tabidokoiko.com/destinations/kamakura/",
+   "登録": "送信して登録されました",
+   "表示": 122,
+   "クリック": 0,
+   "順位": 9.4,
+   "種類": "city",
+   "地域": "関東",
+   "名前": "鎌倉"
+  },
+  {
+   "id": "himeshima",
+   "url": "https://tabidokoiko.com/destinations/himeshima/",
+   "登録": "送信して登録されました",
+   "表示": 26,
+   "クリック": 0,
+   "順位": 4.2,
+   "種類": "island",
+   "地域": "九州",
+   "名前": "姫島"
+  },
+  {
+   "id": "muroto-cape",
+   "url": "https://tabidokoiko.com/destinations/muroto-cape/",
+   "登録": "送信して登録されました",
+   "表示": 21,
+   "クリック": 0,
+   "順位": 8.1,
+   "種類": "sight",
+   "地域": "四国",
+   "名前": "室戸岬"
+  },
+  {
+   "id": "honjima",
+   "url": "https://tabidokoiko.com/destinations/honjima/",
+   "登録": "送信して登録されました",
+   "表示": 19,
+   "クリック": 0,
+   "順位": 34.8,
+   "種類": "island",
+   "地域": "四国",
+   "名前": "本島"
+  },
+  {
+   "id": "notsuke-hanto",
+   "url": "https://tabidokoiko.com/destinations/notsuke-hanto/",
+   "登録": "送信して登録されました",
+   "表示": 19,
+   "クリック": 0,
+   "順位": 11.7,
+   "種類": "remote",
+   "地域": "北海道",
+   "名前": "野付半島"
+  },
+  {
+   "id": "gen_北海_黒松内温泉",
+   "url": "https://tabidokoiko.com/destinations/gen_%E5%8C%97%E6%B5%B7_%E9%BB%92%E6%9D%BE%E5%86%85%E6%B8%A9%E6%B3%89/",
+   "登録": "送信して登録されました",
+   "表示": 13,
+   "クリック": 0,
+   "順位": 9.8,
+   "種類": "onsen",
+   "地域": "北海道",
+   "名前": "黒松内温泉"
+  },
+  {
+   "id": "hachimantai",
+   "url": "https://tabidokoiko.com/destinations/hachimantai/",
+   "登録": "送信して登録されました",
+   "表示": 11,
+   "クリック": 1,
+   "順位": 41.6,
+   "種類": "mountain",
+   "地域": "東北",
+   "名前": "八幡平"
+  },
+  {
+   "id": "shingu-wakayama",
+   "url": "https://tabidokoiko.com/destinations/shingu-wakayama/",
+   "登録": "送信して登録されました",
+   "表示": 10,
+   "クリック": 0,
+   "順位": 8.0,
+   "種類": "city",
+   "地域": "近畿",
+   "名前": "新宮"
+  },
+  {
+   "id": "takehara",
+   "url": "https://tabidokoiko.com/destinations/takehara/",
+   "登録": "送信して登録されました",
+   "表示": 8,
+   "クリック": 0,
+   "順位": 10.0,
+   "種類": "city",
+   "地域": "中国",
+   "名前": "竹原"
+  },
+  {
+   "id": "utsukushigahara",
+   "url": "https://tabidokoiko.com/destinations/utsukushigahara/",
+   "登録": "送信して登録されました",
+   "表示": 9,
+   "クリック": 0,
+   "順位": 10.3,
+   "種類": "mountain",
+   "地域": "中部",
+   "名前": "美ヶ原"
+  },
+  {
+   "id": "ginzan-onsen",
+   "url": "https://tabidokoiko.com/destinations/ginzan-onsen/",
+   "登録": "送信して登録されました",
+   "表示": 7,
+   "クリック": 0,
+   "順位": 8.3,
+   "種類": "onsen",
+   "地域": "東北",
+   "名前": "銀山温泉"
+  },
+  {
+   "id": "takachihogo-shishiku",
+   "url": "https://tabidokoiko.com/destinations/takachihogo-shishiku/",
+   "登録": "送信して登録されました",
+   "表示": 9,
+   "クリック": 0,
+   "順位": 10.7,
+   "種類": "mountain",
+   "地域": "九州",
+   "名前": "椎葉村"
+  },
+  {
+   "id": "mikurajima",
+   "url": "https://tabidokoiko.com/destinations/mikurajima/",
+   "登録": "送信して登録されました",
+   "表示": 4,
+   "クリック": 0,
+   "順位": 10.2,
+   "種類": "island",
+   "地域": "伊豆諸島",
+   "名前": "御蔵島"
+  },
+  {
+   "id": "usuki",
+   "url": "https://tabidokoiko.com/destinations/usuki/",
+   "登録": "送信して登録されました",
+   "表示": 6,
+   "クリック": 0,
+   "順位": 9.2,
+   "種類": "city",
+   "地域": "九州",
+   "名前": "臼杵"
+  },
+  {
+   "id": "hijori-onsen",
+   "url": "https://tabidokoiko.com/destinations/hijori-onsen/",
+   "登録": "送信して登録されました",
+   "表示": 5,
+   "クリック": 0,
+   "順位": 13.6,
+   "種類": "onsen",
+   "地域": "東北",
+   "名前": "肘折温泉"
+  }
+ ],
+ "選ばなかった上位": [
+  "gen_北海_白ひげの滝",
+  "shimekappu",
+  "gen_北海_北湯沢温泉",
+  "ushibuka",
+  "kashiwajima",
+  "gen_北海_層雲峡温泉",
+  "saroma-ko",
+  "eshima-miyagi",
+  "minamiosumi",
+  "niyodogawa"
+ ]
+}
