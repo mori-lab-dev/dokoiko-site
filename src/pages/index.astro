@@ -1429,9 +1429,7 @@ function showResults(animate = false) {
 
   const { stay, theme } = condLabels();
   const name = city.displayName || city.name;
-  // 写真の候補。1枚目が無い旅先（実測で約 90 件）は、次の写真 → 従来の置き場の順に試し、無ければ写真なしの暗い地のカードにする
-  // 撮影者・ライセンスがある写真だけ（/data/destinations.json の photo。scripts/copyData.js・src/lib/imagePolicy.mjs）。無ければ写真なしのカード
-  const imgSrcs: string[] = [city.photo].filter(Boolean);
+  // 結果カードは写真を使わず、すべて地図の表示にする（2026-12-08・本人の判断）。写真の読み込みもしない
   const tr = travelOf(city);
   const label = travelLabel(tr.minutes, tr.rounded);
   const parts = travelParts(tr.minutes, tr.rounded);
@@ -1446,9 +1444,8 @@ function showResults(animate = false) {
   const inner = document.getElementById('result-inner')!;
   inner.innerHTML = `
     <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${esc(theme)}</p>
-    <div class="g-card">
+    <div class="g-card nophoto">
       <span class="g-stamp">今日の行き先</span>
-      <img id="g-img" src="${esc(imgSrcs[0] || '')}" alt="${esc(name)}の風景" />
       ${city.map ? `<div class="g-map">${miniMapSvg(quizMap, city.map, { cls: 'g-map-svg' })}</div>` : ''}
       <div class="g-ov">
         <div class="g-time">${timeHtml}</div>
@@ -1470,16 +1467,6 @@ function showResults(animate = false) {
     </div>
   `;
 
-  const gImg = document.getElementById('g-img') as HTMLImageElement | null;
-  if (gImg) {
-    let k = 0;
-    gImg.onerror = () => {
-      k += 1;
-      if (k < imgSrcs.length) gImg.src = imgSrcs[k];
-      else { gImg.onerror = null; gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
-    };
-    if (!imgSrcs.length) { gImg.style.display = 'none'; gImg.closest('.g-card')?.classList.add('nophoto'); }
-  }
 
   if (animate) spinName(document.getElementById('g-name'), name);
 
