@@ -1036,6 +1036,29 @@ try {
     </div>
   </section>
 
+  <!-- ③-2 ほかの探し方（2026-12-08・旅先ガチャの下。リンク先は既存のページだけ。説明に料金・時刻・件数などの数字は書かない） -->
+  <section class="other-ways" id="other-ways">
+    <span class="section-eyebrow">OTHER WAYS</span>
+    <h2 class="section-heading">ほかの探し方</h2>
+    <div class="ow-grid">
+      <a class="ow-card" href="/quiz/">
+        <span class="ow-rule"></span>
+        <span class="ow-title">好みで絞りたい</span>
+        <span class="ow-desc">質問に答えて、似合う旅先を見つける診断</span>
+      </a>
+      <a class="ow-card" href="/ouen-wari/">
+        <span class="ow-rule"></span>
+        <span class="ow-title">安く行きたい</span>
+        <span class="ow-desc">宿泊の応援割を、県ごとにまとめて確認</span>
+      </a>
+      <a class="ow-card" href="/destinations/kurokawa-k/#carfree">
+        <span class="ow-rule"></span>
+        <span class="ow-title">車なしで行きたい</span>
+        <span class="ow-desc">公式の案内で確かめた、バスや電車での行き方（まずは黒川温泉）</span>
+      </a>
+    </div>
+  </section>
+
   <!-- ④ ハブ都市から探す -->
   <section class="hub-section" id="hubs">
     <span class="section-eyebrow">Hub Cities</span>
@@ -1163,6 +1186,18 @@ try {
   .g-share { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .g-share .g-btn { justify-content: center; }
   .g-note { font-size: 12px; color: #7d887f; line-height: 1.7; margin: 2px 2px 0; }
+  /* ── ほかの探し方（ガチャと同じ暗い地・金の細線）── */
+  .other-ways { background: #fff; padding: 8px 24px 48px; }
+  .ow-grid { max-width: 920px; margin: 8px auto 0; display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .ow-grid { grid-template-columns: repeat(3, 1fr); } }
+  .ow-card {
+    display: flex; flex-direction: column; gap: 6px; padding: 22px 22px 24px; border-radius: 18px; text-decoration: none; color: #fff;
+    background: linear-gradient(160deg, #26372f, #141d19); box-shadow: 0 8px 24px rgba(20,40,30,0.18); transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .ow-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(20,40,30,0.24); }
+  .ow-rule { display: block; width: 40px; height: 1px; background: #C9A84C; margin-bottom: 6px; }
+  .ow-title { font-family: 'Noto Serif JP', serif; font-size: 20px; font-weight: 500; letter-spacing: 0.06em; line-height: 1.4; }
+  .ow-desc { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.78); letter-spacing: 0.03em; }
   .g-links { font-size: 13px; color: #6d7a73; text-align: center; margin-top: 4px; }
   .g-links a { color: #2A6049; text-decoration: underline; }
 </style>
@@ -1182,6 +1217,7 @@ const state = {
   theme: null as string | null,
   pool: [] as any[],
   poolIndex: 0,
+  hotelIds: null as Set<string> | null,     // 旅先ページに宿のセクションがある旅先（ビルドが dist/data/hotelSections.json に出す。読めなければ「宿を探す」ボタンは出さない）
 };
 
 const sel = document.getElementById('departure-select') as HTMLSelectElement;
@@ -1233,6 +1269,10 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
   updateCondText();
 
   try {
+    try {
+      const hr = await fetch('/data/hotelSections.json');
+      if (hr.ok) state.hotelIds = new Set((await hr.json()).withHotelSection || []);
+    } catch (_) { /* 読めなければボタンを出さない */ }
     const res = await fetch('/data/destinations.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.destinations = await res.json();
@@ -1423,6 +1463,7 @@ function showResults(animate = false) {
     ${tr.rounded && label ? '<p class="g-note">所要時間は目安です（サイトの既存データの概算）。</p>' : ''}
     <div class="g-actions">
       <a class="g-btn pri" href="/destinations/${esc(city.id)}/"><span>旅先ページを見る</span><span>→</span></a>
+      ${state.hotelIds && state.hotelIds.has(city.id) ? `<a class="g-btn" id="g-hotel" href="/destinations/${esc(city.id)}/#hotel"><span>この旅先の宿を探す</span><span>→</span></a>` : ''}
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
       <div class="g-share">
         <a class="g-btn" id="share-x" href="${esc(xHref)}" target="_blank" rel="noopener">Xで共有</a>
