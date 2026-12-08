@@ -1318,6 +1318,14 @@ function encodeUrl() {
 
 const esc = (t: string) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } as any)[c]);
 
+// このページの gtag は <script> のモジュールの中に閉じていて window.gtag が無い（本番で typeof gtag が undefined だった）。
+// gtag.js は dataLayer に積まれた Arguments オブジェクトを読むので、同じ形（arguments を push）で直接積む（2026-12-08・公開後の実引きで発見）。
+function pushGa(..._args: any[]) {
+  const w = window as any;
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push(arguments);
+}
+
 // GA4 に送るのは、診断の quiz_complete と同じ形（旅先 ID）と出どころだけ。IP・端末の情報は送らない。
 // 同じ端末の連打は、1分に1回だけ数える（送る前にこの端末で判定。2026-12-08）。
 function trackGacha(destId: string) {
@@ -1326,7 +1334,7 @@ function trackGacha(destId: string) {
     const last = Number(localStorage.getItem('gacha_last_sent') || 0);
     if (now - last < 60_000) return;
     localStorage.setItem('gacha_last_sent', String(now));
-    if (typeof gtag === 'function') gtag('event', 'gacha_result', { destination_id: destId, result_source: 'gacha' });
+    pushGa('event', 'gacha_result', { destination_id: destId, result_source: 'gacha' });
   } catch (_) { /* 計測は結果に影響させない */ }
 }
 
