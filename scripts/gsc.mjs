@@ -266,11 +266,19 @@ function stepSummary(prop) {
 
   // title・description を変えたページの効果（logs/seo_changes_<日付>.json。変更日の前後で同じ日数を、同じ元データ perf_<日付>.csv から比べる）
   for (const cf of fs.readdirSync(path.join(root, 'logs')).filter((f) => /^seo_changes_\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()) {
-    const ch = JSON.parse(fs.readFileSync(path.join(root, 'logs', cf), 'utf8'));
+    const raw = JSON.parse(fs.readFileSync(path.join(root, 'logs', cf), 'utf8'));
+    // 記録の形は2通りある（2026-12-09）: {date, items:[{id,name}]} と、11/19 の {変更日, 変更:[{id, ...}]}。
+    // 11/19 の形で ch.date が undefined になり、日付の計算で RangeError（Invalid time value）になって集計全体が止まっていた（11/24・12/1・12/8）。
+    const ch = { date: raw.date ?? raw['変更日'], items: (raw.items ?? raw['変更'] ?? []).map((it) => ({ ...it, name: it.name ?? it.id })) };
     const three = readCsv(path.join(OUT, `perf_${TODAY}.csv`));
     if (!three.length) continue;
     const lastDate = three.reduce((m, r) => (r.date > m ? r.date : m), '');
     const dayMs = 86400000, t = (d) => Date.parse(d + 'T00:00:00Z'), ds = (ms) => new Date(ms).toISOString().slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ch.date)) || !ch.items.every((it) => it.id)) {
+      L.push(`## title・description を変えたページの前後比較（${cf}）`, '', '記録の形が読めない（変更日または各ページの id が無い）。この記録は比べずに飛ばした。', '');
+      console.log(`（${cf} は形が読めないので前後比較を飛ばした）`);
+      continue;
+    }
     const afterFrom = ds(t(ch.date) + dayMs); // 変更日の翌日から
     const n = Math.round((t(lastDate) - t(afterFrom)) / dayMs) + 1;
     L.push(`## title・description を変えたページの前後比較（${cf}・変更日 ${ch.date}）`, '');
