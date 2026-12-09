@@ -261,6 +261,8 @@ for (const a of selected) {
   const rows = [];
   let status = 'PASS';
   const why = [];
+  // dist が無いのに dist の監査が「合格」になるものがあった（2026-12-09。11/24〜12/8 の週次点検で priority-applied・travel-time・structured-data・indexability・affiliate が dist 無しで合格）
+  if (a.tier === 'dist' && !distAge) { status = 'FAIL'; why.push('dist が無い（npm run build の後に流す）'); }
   const scriptFailed = r.code !== 0 && (a.exitMeansFail || ['qa', 'jalan-app-links', 'spot-credits'].includes(a.id) || r.code === -1);
   if (scriptFailed) { status = 'FAIL'; why.push(r.code === -1 ? 'スクリプトが打ち切られた／異常終了' : `スクリプトが終了コード ${r.code} で終了`); }
   if (!Object.keys(metrics).length || Object.values(metrics).some((m) => m.value == null)) {
