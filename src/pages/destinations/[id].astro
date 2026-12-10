@@ -3,6 +3,13 @@ import AffiliateNotice from '../../components/AffiliateNotice.astro';
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
 import { hasCredit, creditedSpotImage } from '../../lib/imagePolicy.mjs';
+// スポット写真のクレジット行のライセンス表記（2026-12-10）。表示義務の無い写真（attributionRequired=false・CC0／パブリックドメイン）にもクレジット行を出すようにした。
+// そのとき、パブリックドメインの書き方（Public domain・パブリック・ドメイン）は「パブリックドメイン」にそろえる。表示義務のある写真（今まで出ていた行）は、データのまま（変えない）。
+const spotLicenseLabel = (sc: any): string => {
+  const lic = (sc && sc.license) || '';
+  if (sc && sc.attributionRequired === false && /public\s*domain|パブリック・?ドメイン/i.test(lic)) return 'パブリックドメイン';
+  return lic;
+};
 import { miniMapSvg } from '../../scripts/miniMap.js';
 import { project as projectJapan } from '../../../scripts/lib/quizFrames.mjs';
 import quizMap from '../../data/quizMap.json';
@@ -1743,7 +1750,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
               const sectionTitle = section.title || '';
               const sc = section.imageCredit || null;
               const sImg = (hasCredit(section.imageCredit) && section.imageUrl) || null;
-              const sCredit = (sImg && sc && sc.attributionRequired !== false && (sc.author || sc.license)) ? sc : null;
+              const sCredit = (sImg && sc && (sc.author || sc.license)) ? sc : null;   // 2026-12-10: 表示義務の無い写真（CC0・パブリックドメイン）にも出す
               return (
                 <div class="spot-section">
                   <span class="spot-num">{String(n).padStart(2, '0')}</span>
@@ -1756,7 +1763,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                             {sCredit.url
                               ? <a href={sCredit.url} target="_blank" rel="noopener noreferrer">{sCredit.author || '作者不明'}</a>
                               : (sCredit.author || '作者不明')}
-                            {sCredit.license ? ` / ${sCredit.license}` : ''}
+                            {sCredit.license ? ` / ${spotLicenseLabel(sCredit)}` : ''}
                           </figcaption>
                         )}
                       </figure>
@@ -1800,8 +1807,8 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
           const spotImg = creditedSpotImage(matchSpot);
           // 画像を借りてきた以上、CC BY / CC BY-SA は著作者表示が要る（下の分岐と同じ扱い）。
           const msc = matchSpot?.imageCredit || null;
-          const spotImgCredit = (spotImg && msc && msc.attributionRequired !== false
-            && (msc.author || msc.license)) ? msc : null;
+          const spotImgCredit = (spotImg && msc
+            && (msc.author || msc.license)) ? msc : null;   // 2026-12-10: 表示義務の無い写真（CC0・パブリックドメイン）にも出す
           return (
             <div class="spot-section">
               <span class="spot-num">{String(i + 1).padStart(2, '0')}</span>
@@ -1814,7 +1821,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                         {spotImgCredit.url
                           ? <a href={spotImgCredit.url} target="_blank" rel="noopener noreferrer">{spotImgCredit.author || '作者不明'}</a>
                           : (spotImgCredit.author || '作者不明')}
-                        {spotImgCredit.license ? ` / ${spotImgCredit.license}` : ''}
+                        {spotImgCredit.license ? ` / ${spotLicenseLabel(spotImgCredit)}` : ''}
                       </figcaption>
                     )}
                   </figure>
@@ -1845,9 +1852,9 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
           // spot画像はほとんどが Wikimedia Commons 由来で、CC BY / CC BY-SA は
           // 著作者表示が条件になっている。データには imageCredit が入っていたのに
           // 描画されておらず、表示義務を満たしていなかったのでここで出す。
-          // CC0・パブリックドメインは義務が無いので出さない。
+          // CC0・パブリックドメインは義務が無いが、2026-12-10 から撮影者を出す（本人の決定・全部の写真で撮影者の表示をそろえる）。
           const sc = (typeof spot === 'object' && spot.imageCredit) || null;
-          const spotCredit = (imageUrl && sc && sc.attributionRequired !== false
+          const spotCredit = (imageUrl && sc
             && (sc.author || sc.license)) ? sc : null;
           return (
             <div class="spot-section">
@@ -1861,7 +1868,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                         {spotCredit.url
                           ? <a href={spotCredit.url} target="_blank" rel="noopener noreferrer">{spotCredit.author || '作者不明'}</a>
                           : (spotCredit.author || '作者不明')}
-                        {spotCredit.license ? ` / ${spotCredit.license}` : ''}
+                        {spotCredit.license ? ` / ${spotLicenseLabel(spotCredit)}` : ''}
                       </figcaption>
                     )}
                   </figure>
