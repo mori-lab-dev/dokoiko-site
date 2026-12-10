@@ -3,6 +3,7 @@ import DestinationLayout from '../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../data/imgAttrs';
 import destinations from '../data/destinations.json';
 import { creditedHero } from '../lib/imagePolicy.mjs';
+import { DEPARTURES as DEPARTURES_ALL } from '../scripts/dokoikoConstants.js';   // 出発地の候補の数（「全国○都市から選べます」）
 import hubCities from '../data/hubCities.json';
 import { SCHEMES } from '../data/ouenWari';
 // 旅先ガチャの「出発地のハブへ」リンク用（名前 → ハブページの ID）。長い説明文は持ち込まない
@@ -989,46 +990,44 @@ try {
   <section class="app-section gacha" id="app" data-hubs={JSON.stringify(hubIdByName)}>
     <span class="section-eyebrow">TRAVEL GACHA　旅先ガチャ</span>
     <h2 class="section-heading">今日、どこ行こ？</h2>
-    <p class="section-lead" id="gacha-lead">出発地から行ける旅先を、ひとつだけ引く。引くたびに変わります</p>
+    <p class="section-lead" id="gacha-lead">出発地と泊数を選んで、旅先をひとつだけ引く</p>
+
+    <!-- 2026-12-10: 条件の折りたたみ（details）をやめ、出発地・泊数・テーマの3つを「ガチャを引く」の上に最初から出す（本人の決定）。選び方・URL・計測は変えない -->
+    <div class="gacha-cond" id="gacha-cond">
+      <div class="gc-row">
+        <div class="gc-field gc-dep">
+          <label class="gc-label" for="departure-select">出発地</label>
+          <select id="departure-select" class="gc-select">
+            <!-- populated by JS -->
+          </select>
+        </div>
+        <div class="gc-field gc-stay">
+          <label class="gc-label" for="stay-select">泊数</label>
+          <select id="stay-select" class="gc-select">
+            <option value="daytrip">日帰り</option>
+            <option value="1night" selected>1泊</option>
+            <option value="2night">2泊以上</option>
+          </select>
+        </div>
+      </div>
+      <p class="gc-note"><span>全国<span id="dep-count">{DEPARTURES_ALL.length}</span>都市から選べます</span><button id="location-btn" type="button" class="gc-loc">現在地から選ぶ</button></p>
+      <div class="gc-row">
+        <div class="gc-field gc-theme">
+          <label class="gc-label" for="theme-select">テーマ（任意）</label>
+          <select id="theme-select" class="gc-select">
+            <option value="" selected>こだわらない</option>
+            <option value="温泉">温泉</option>
+            <option value="絶景">絶景</option>
+            <option value="海">海</option>
+            <option value="街歩き">街歩き</option>
+            <option value="グルメ">グルメ</option>
+          </select>
+        </div>
+      </div>
+    </div>
 
     <button id="go-btn" type="button" class="go-btn gacha-btn">ガチャを引く</button>
     <p id="form-error" class="form-error" hidden></p>
-
-    <details class="gacha-cond" id="gacha-cond">
-      <summary id="gacha-cond-summary">条件を変える</summary>
-      <div class="form-card">
-        <div class="form-block">
-          <label class="form-label" for="departure-select">出発地</label>
-          <div class="departure-row">
-            <select id="departure-select" class="departure-select">
-              <!-- populated by JS -->
-            </select>
-            <button id="location-btn" type="button" class="location-btn">現在地</button>
-          </div>
-        </div>
-
-        <div class="form-block">
-          <span class="form-label">旅の長さ</span>
-          <div class="toggle-row">
-            <button type="button" data-stay="daytrip" class="toggle-btn">日帰り</button>
-            <button type="button" data-stay="1night" class="toggle-btn active">1泊</button>
-            <button type="button" data-stay="2night" class="toggle-btn">2泊以上</button>
-          </div>
-        </div>
-
-        <div class="form-block">
-          <span class="form-label">テーマ（任意）</span>
-          <div class="toggle-row">
-            <button type="button" data-theme="" class="toggle-btn active">こだわらない</button>
-            <button type="button" data-theme="温泉" class="toggle-btn">温泉</button>
-            <button type="button" data-theme="絶景" class="toggle-btn">絶景</button>
-            <button type="button" data-theme="海" class="toggle-btn">海</button>
-            <button type="button" data-theme="街歩き" class="toggle-btn">街歩き</button>
-            <button type="button" data-theme="グルメ" class="toggle-btn">グルメ</button>
-          </div>
-        </div>
-      </div>
-    </details>
 
     <div id="result" hidden>
       <div class="result-wrap">
@@ -1137,14 +1136,22 @@ try {
     box-shadow: 0 6px 0 #1e4d38, 0 10px 24px rgba(42,96,73,0.25); margin-top: 8px;
   }
   .gacha .gacha-btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #1e4d38; }
-  .gacha-cond { max-width: 520px; margin: 22px auto 0; }
-  .gacha-cond > summary {
-    cursor: pointer; text-align: center; font-size: 12px; color: #6d7a73; letter-spacing: 0.06em; padding: 8px; list-style: none;
+  /* 2026-12-10: 条件の3つの欄（枠つきの選択欄・押せると分かる見た目）。スマホは「出発地・泊数」で1段、「テーマ」で1段 */
+  .gacha-cond { max-width: 520px; margin: 18px auto 14px; text-align: left; }
+  .gc-row { display: flex; gap: 10px; }
+  .gc-field { flex: 1 1 0; min-width: 0; }
+  .gc-dep { flex: 1.4 1 0; }
+  .gc-label { display: block; font-size: 12px; color: #4f5d56; margin: 0 0 4px 2px; letter-spacing: 0.04em; }
+  .gc-select {
+    width: 100%; box-sizing: border-box; padding: 12px 34px 12px 14px; font-size: 16px; color: #1a1a1a;
+    border: 1.5px solid #2A6049; border-radius: 10px; background-color: #fff; cursor: pointer; appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%232A6049' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 12px center; text-overflow: ellipsis; white-space: nowrap;
   }
-  .gacha-cond > summary::-webkit-details-marker { display: none; }
-  .gacha-cond > summary::after { content: '　▾'; }
-  .gacha-cond[open] > summary::after { content: '　▴'; }
-  .gacha-cond .form-card { margin-top: 10px; }
+  .gc-select:focus { outline: 2px solid rgba(42,96,73,0.35); outline-offset: 1px; }
+  .gc-note { font-size: 12px; color: #6d7a73; margin: 6px 2px 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .gc-loc { font-size: 12px; color: #2A6049; background: none; border: 1px solid #c9d8cf; border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+  .gacha .gacha-btn { margin-top: 6px; }
   #result .result-wrap { max-width: 440px; margin: 28px auto 0; }
   .g-card { position: relative; border-radius: 20px; overflow: hidden; background: #1d2a24; aspect-ratio: 3 / 4; box-shadow: 0 10px 30px rgba(20,40,30,0.22); }
   .g-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1235,6 +1242,10 @@ DEPARTURE_GROUPS.forEach(group => {
   sel.appendChild(og);
 });
 
+// 2026-12-10: 泊数・テーマも選択欄に（前はボタンの並び）。値（daytrip/1night/2night・テーマの文字）と state は今までと同じ
+const staySel = document.getElementById('stay-select') as HTMLSelectElement | null;
+const themeSel = document.getElementById('theme-select') as HTMLSelectElement | null;
+
 const savedDep = localStorage.getItem('departure');
 if (savedDep && DEPARTURES.includes(savedDep)) {
   state.departure = savedDep;
@@ -1257,15 +1268,11 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
   }
   if (nightsParam) {
     state.stayType = nightsParam;
-    document.querySelectorAll<HTMLButtonElement>('[data-stay]').forEach(b => {
-      b.classList.toggle('active', b.dataset.stay === nightsParam);
-    });
+    if (staySel && [...staySel.options].some(o => o.value === nightsParam)) staySel.value = nightsParam;
   }
   if (themeParam !== null) {
     state.theme = themeParam || null;
-    document.querySelectorAll<HTMLButtonElement>('[data-theme]').forEach(b => {
-      b.classList.toggle('active', (b.dataset.theme || null) === state.theme);
-    });
+    if (themeSel && [...themeSel.options].some(o => o.value === (state.theme || ''))) themeSel.value = state.theme || '';
   }
 
   updateCondText();
@@ -1393,9 +1400,8 @@ function condLabels() {
 function updateCondText() {
   const { stay, theme } = condLabels();
   const lead = document.getElementById('gacha-lead');
-  if (lead) lead.textContent = `${state.departure}から${stay}で行ける旅先を、ひとつだけ引く`;
-  const sum = document.getElementById('gacha-cond-summary');
-  if (sum) sum.textContent = `条件を変える：出発地 ${state.departure} ／ ${stay} ／ ${theme}`;
+  // 2026-12-10: 見出しの下の文は地名を入れない固定の文（「出発地と泊数を選んで、旅先をひとつだけ引く」）。条件は3つの欄に出ている
+  void lead; void stay; void theme;
 }
 
 function shareText(city: any): string {
@@ -1611,29 +1617,20 @@ async function saveShareImage() {
 document.addEventListener('click', (e) => {
   const t = e.target as Element;
 
-  const stayBtn = t.closest<HTMLButtonElement>('[data-stay]');
-  if (stayBtn) {
-    state.stayType = stayBtn.dataset.stay!;
-    document.querySelectorAll('[data-stay]').forEach(b => b.classList.remove('active'));
-    stayBtn.classList.add('active');
-    updateCondText();
-    if (!document.getElementById('result')?.hidden) go();
-    return;
-  }
-
-  const themeBtn = t.closest<HTMLButtonElement>('[data-theme]');
-  if (themeBtn) {
-    state.theme = themeBtn.dataset.theme || null;
-    document.querySelectorAll('[data-theme]').forEach(b => b.classList.remove('active'));
-    themeBtn.classList.add('active');
-    updateCondText();
-    if (!document.getElementById('result')?.hidden) go();
-    return;
-  }
-
   if (t.closest('#go-btn')) { go(); return; }
   if (t.closest('#retry-btn')) { retry(); return; }
   if (t.closest('#share-img')) { saveShareImage(); return; }
+});
+
+staySel?.addEventListener('change', () => {
+  state.stayType = staySel.value;
+  updateCondText();
+  if (!document.getElementById('result')?.hidden) go();
+});
+themeSel?.addEventListener('change', () => {
+  state.theme = themeSel.value || null;
+  updateCondText();
+  if (!document.getElementById('result')?.hidden) go();
 });
 
 sel?.addEventListener('change', (e) => {
@@ -1664,10 +1661,10 @@ document.getElementById('location-btn')?.addEventListener('click', () => {
       sel.value = city;
       localStorage.setItem('departure', city);
       updateCondText();
-      btn.textContent = '現在地';
+      btn.textContent = '現在地から選ぶ';
       btn.disabled = false;
     },
-    () => { btn.textContent = '現在地'; btn.disabled = false; },
+    () => { btn.textContent = '現在地から選ぶ'; btn.disabled = false; },
     { timeout: 8000, maximumAge: 60000 }
   );
 });

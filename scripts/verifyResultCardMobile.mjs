@@ -21,7 +21,7 @@ const depOpts = await page.$$eval('#departure-select option', os => os.map(o => 
 const dep = depOpts.find(o => o.t.includes('高松'));
 if (dep) await page.selectOption('#departure-select', dep.v);
 // 泊数=1泊
-await page.click('[data-stay="1night"]').catch(()=>{});
+await page.selectOption('#stay-select', '1night').catch(()=>{});   // 2026-12-10: 泊数はボタンから選択欄に
 // テーマ=グルメ
 await page.click('[data-theme="グルメ"]').catch(()=>{});
 // 検索実行
