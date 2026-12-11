@@ -3,6 +3,7 @@ import AffiliateNotice from '../../components/AffiliateNotice.astro';
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
 import { hasCredit, creditedSpotImage } from '../../lib/imagePolicy.mjs';
+import { visibleChips } from '../../lib/chipPolicy.mjs';
 import departureStations from '../../data/departureStations.json';
 import routeDestByCoord from '../../data/routeDestByCoord.json';
 // スポット写真のクレジット行のライセンス表記（2026-12-10）。表示義務の無い写真（attributionRequired=false・CC0／パブリックドメイン）にもクレジット行を出すようにした。
@@ -482,7 +483,8 @@ const spotNodes = ((dest as any).spots || [])
     ...(creditedSpotImage(s) ? { "image": absUrl(s.imageUrl) } : {}),
   }));
 const TOURIST_TYPES = ['ひとり旅向け', 'カップル向け', '友達と', '家族向け', 'シニア向け'];
-const touristTypes = (((dest as any).reasonChips || []) as string[]).filter((c) => TOURIST_TYPES.includes(c));
+// 2026-12-11: 根拠の無い3つ（ひとり旅向け・カップル向け・友達と）は出さない（chipPolicy.mjs）。残るのは家族向け・シニア向けだけ。無ければ touristType を出さない
+const touristTypes = (visibleChips((dest as any).reasonChips) as string[]).filter((c) => TOURIST_TYPES.includes(c));
 const ldImages = [imageUrl, ...((dest as any).spots || []).map((s: any) => creditedSpotImage(s)).filter(Boolean)]
   .filter(Boolean).map((u: string) => absUrl(u)).filter((u: string, i: number, arr: string[]) => arr.indexOf(u) === i).slice(0, 4);
 const attractionLd: any = {
@@ -1668,9 +1670,10 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     </nav>
 
     <!-- reasonChips -->
-    {(dest as any).reasonChips?.length > 0 && (
+    {/* 2026-12-11: 根拠の無い3つは出さない（chipPolicy.mjs）。残りが0件なら欄ごと出さない */}
+    {visibleChips((dest as any).reasonChips).length > 0 && (
       <div class="reason-chips">
-        {(dest as any).reasonChips.map((chip: string) => (
+        {visibleChips((dest as any).reasonChips).map((chip: string) => (
           <span class="reason-chip">{chip}</span>
         ))}
       </div>

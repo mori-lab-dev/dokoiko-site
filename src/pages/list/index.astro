@@ -35,11 +35,14 @@ const groups = PREF_ORDER
 
 // reasonChips（なければ tags）から先頭1〜2個をタグに
 function pickTags(d: any): string[] {
-  const src = Array.isArray(d.reasonChips) && d.reasonChips.length ? d.reasonChips : (d.tags || []);
+  // 2026-12-11: 根拠の無い3つ（ひとり旅向け・カップル向け・友達と）は出さない（chipPolicy.mjs）
+  const vc = visibleChips(d.reasonChips);
+  const src = vc.length ? vc : (d.tags || []);
   return src.slice(0, 2);
 }
 
 const prefId = (p: string) => 'pref-' + encodeURIComponent(p);
+import { visibleChips } from '../../lib/chipPolicy.mjs';
 ---
 
 <DestinationLayout
