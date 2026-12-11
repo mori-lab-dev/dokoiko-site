@@ -1,0 +1,506 @@
+[
+ {
+  "place": "アーケード",
+  "kind": "全長",
+  "values": {
+   "350": [
+    "akashi:dest.description"
+   ],
+   "250": [
+    "dogo-onsen:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "コース",
+  "kind": "全長",
+  "values": {
+   "12": [
+    "gen_北海_トロッコ王国美深:article.sections[0].body"
+   ],
+   "14": [
+    "gen_青森_奥入瀬渓流温泉:article.sections[0].body"
+   ]
+  }
+ },
+ {
+  "place": "ティラノサウルス",
+  "kind": "全長",
+  "values": {
+   "14": [
+    "katsuyama:article.sections[0].body"
+   ],
+   "15": [
+    "ono-fukui:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "古宇利大橋",
+  "kind": "全長",
+  "values": {
+   "1960": [
+    "nakijin:article.sections[1].body",
+    "nakijin:dest.description",
+    "nakijin:dest.spots[1].description"
+   ],
+   "2020": [
+    "kouri-island:dest.description",
+    "kouri-island:dest.seo.description"
+   ]
+  }
+ },
+ {
+  "place": "橋で",
+  "kind": "全長",
+  "values": {
+   "1020": [
+    "suo-oshima:dest.spots[1].description"
+   ],
+   "2020": [
+    "kouri-island:dest.spots[0].description"
+   ]
+  }
+ },
+ {
+  "place": "橋を渡ると",
+  "kind": "全長",
+  "values": {
+   "387": [
+    "gamagori:dest.description",
+    "gamagori:dest.seo.description"
+   ],
+   "1.6": [
+    "notojima:dest.spots[2].description"
+   ]
+  }
+ },
+ {
+  "place": "砂浜",
+  "kind": "全長",
+  "values": {
+   "600": [
+    "minami-izu:dest.spots[2].description"
+   ],
+   "4": [
+    "kanonji:dest.description",
+    "kanonji:dest.spots[2].description"
+   ]
+  }
+ },
+ {
+  "place": "通り",
+  "kind": "全長",
+  "values": {
+   "700": [
+    "kakunodate:article.sections[0].body",
+    "kakunodate:dest.spots[0].description"
+   ],
+   "176": [
+    "mizuki-shigeru-road:dest.description",
+    "mizuki-shigeru-road:dest.seo.description"
+   ],
+   "450": [
+    "aizu:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "遊歩道",
+  "kind": "全長",
+  "values": {
+   "450": [
+    "naruto:dest.spots[0].description"
+   ],
+   "4": [
+    "ofunato:article.sections[0].body"
+   ],
+   "1": [
+    "sakunami-onsen:article.sections[1].body"
+   ],
+   "800": [
+    "tosa-shimizu:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "鍾乳洞",
+  "kind": "全長",
+  "values": {
+   "450": [
+    "niimi:dest.spots[0].description"
+   ],
+   "1200": [
+    "niimi:dest.spots[1].description"
+   ]
+  }
+ },
+ {
+  "place": "世界",
+  "kind": "標高",
+  "values": {
+   "2160": [
+    "gen_群馬_草津白根山:article.lead"
+   ],
+   "2000": [
+    "utsukushigahara:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "展望台",
+  "kind": "標高",
+  "values": {
+   "194": [
+    "niche_長崎_4:dest.spots[0].description"
+   ],
+   "930": [
+    "gen_北海_十勝岳温泉:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "山だ",
+  "kind": "標高",
+  "values": {
+   "900": [
+    "niche_福岡_7:dest.description",
+    "niche_福岡_7:dest.seo.description"
+   ],
+   "1345": [
+    "gen_北海_奥徳富岳:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "山で",
+  "kind": "標高",
+  "values": {
+   "433": [
+    "miyajima:dest.spots[2].description"
+   ],
+   "1984": [
+    "gassan:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "山上",
+  "kind": "標高",
+  "values": {
+   "900": [
+    "koyasan:dest.description"
+   ],
+   "1102": [
+    "mitsuminejinja:dest.description",
+    "mitsuminejinja:dest.seo.description"
+   ],
+   "371": [
+    "himeji-castle-2:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "山頂へ",
+  "kind": "標高",
+  "values": {
+   "144": [
+    "onomichi:dest.spots[0].description"
+   ],
+   "612": [
+    "shodoshima:dest.spots[0].description"
+   ],
+   "599": [
+    "takao:dest.spots[1].description"
+   ],
+   "1067": [
+    "echigo-yuzawa:dest.spots[0].description"
+   ],
+   "400": [
+    "mikatagoko:dest.spots[0].description"
+   ],
+   "1324": [
+    "gen_青森_酸ヶ湯:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "山頂へ上",
+  "kind": "標高",
+  "values": {
+   "532": [
+    "otaru:dest.description"
+   ],
+   "612": [
+    "shodoshima:article.sections[0].body"
+   ]
+  }
+ },
+ {
+  "place": "山頂ま",
+  "kind": "標高",
+  "values": {
+   "1067": [
+    "echigo-yuzawa:dest.description"
+   ],
+   "400": [
+    "mikatagoko:dest.description"
+   ],
+   "1955": [
+    "nyukasa:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "山頂駅",
+  "kind": "標高",
+  "values": {
+   "1684": [
+    "gen_栃木_那須温泉郷:article.sections[2].body"
+   ],
+   "1058": [
+    "shosenkyo:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "山頂駅ま",
+  "kind": "標高",
+  "values": {
+   "1600": [
+    "gen_北海_旭岳温泉:dest.description",
+    "gen_北海_旭岳温泉:dest.spots[1].description"
+   ],
+   "1326": [
+    "urabandai:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "斜面",
+  "kind": "標高",
+  "values": {
+   "800": [
+    "akakura-onsen:dest.description"
+   ],
+   "1400": [
+    "gen_群馬_片品温泉:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "樹氷帯",
+  "kind": "標高",
+  "values": {
+   "800": [
+    "gen_北海_標津岳:article.sections[1].info"
+   ],
+   "1000": [
+    "gen_北海_鬱岳:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "活火山",
+  "kind": "標高",
+  "values": {
+   "775": [
+    "miyakejima:dest.description",
+    "miyakejima:dest.seo.description"
+   ],
+   "618": [
+    "gen_北海_水無海浜温泉:dest.description",
+    "gen_北海_水無海浜温泉:dest.spots[2].description"
+   ],
+   "1131": [
+    "onuma:dest.description",
+    "onuma:dest.spots[1].description"
+   ],
+   "626": [
+    "kuchinoerabu:dest.spots[1].description"
+   ]
+  }
+ },
+ {
+  "place": "湖は",
+  "kind": "標高",
+  "values": {
+   "1269": [
+    "nikko:article.sections[1].title"
+   ],
+   "249": [
+    "tazawako:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "火山",
+  "kind": "標高",
+  "values": {
+   "1370": [
+    "gen_北海_雌阿寒温泉:dest.description",
+    "gen_北海_雌阿寒温泉:dest.spots[1].description"
+   ],
+   "315": [
+    "fukue-island:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "盆地",
+  "kind": "標高",
+  "values": {
+   "1500": [
+    "kamikochi:dest.description"
+   ],
+   "759": [
+    "suwa:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "稜線",
+  "kind": "標高",
+  "values": {
+   "1000": [
+    "niche_和歌山_6:dest.spots[0].description"
+   ],
+   "1631": [
+    "gen_北海_ピラトコミ山:article.sections[1].body"
+   ],
+   "2156": [
+    "takayama-kogen:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "羅臼岳",
+  "kind": "標高",
+  "values": {
+   "1661": [
+    "rausu:dest.description",
+    "shiretoko:dest.description"
+   ],
+   "1660": [
+    "gen_北海_岩尾別温泉:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "背後に",
+  "kind": "標高",
+  "values": {
+   "1370": [
+    "gen_北海_雌阿寒温泉:dest.description"
+   ],
+   "3026": [
+    "shirahone-onsen:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "霊山",
+  "kind": "標高",
+  "values": {
+   "1982": [
+    "minobu:dest.spots[1].description"
+   ],
+   "1100": [
+    "niche_東京_2:dest.catch"
+   ]
+  }
+ },
+ {
+  "place": "高台",
+  "kind": "標高",
+  "values": {
+   "150": [
+    "muroto:dest.description"
+   ],
+   "194": [
+    "niche_長崎_4:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "ケヤキ",
+  "kind": "樹齢",
+  "values": {
+   "1200": [
+    "bessho-onsen:article.sections[0].body"
+   ],
+   "600": [
+    "gen_栃木_宇都宮二荒山神社:article.sections[2].imageAlt"
+   ]
+  }
+ },
+ {
+  "place": "参道に",
+  "kind": "樹齢",
+  "values": {
+   "700": [
+    "eiheiji:dest.description"
+   ],
+   "100": [
+    "gen_北海_北海道神宮:dest.description",
+    "gen_北海_北海道神宮:dest.seo.description"
+   ],
+   "800": [
+    "moroyama-saito:dest.description",
+    "moroyama-saito:dest.seo.description"
+   ]
+  }
+ },
+ {
+  "place": "境内",
+  "kind": "樹齢",
+  "values": {
+   "600": [
+    "gen_栃木_宇都宮二荒山神社:article.sections[2].imageAlt"
+   ],
+   "800": [
+    "takachiho:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "境内に",
+  "kind": "樹齢",
+  "values": {
+   "800": [
+    "niche_福島_2:dest.description",
+    "niche_福島_2:dest.seo.description"
+   ],
+   "400": [
+    "minobu:article.sections[0].body"
+   ]
+  }
+ },
+ {
+  "place": "杉が",
+  "kind": "樹齢",
+  "values": {
+   "1000": [
+    "gen_栃木_木幡神社:article.sections[0].title"
+   ],
+   "400": [
+    "togakushi:article.sections[0].title"
+   ],
+   "100": [
+    "tsuruoka-kinzan:article.sections[1].title"
+   ]
+  }
+ },
+ {
+  "place": "灯台",
+  "kind": "高さ",
+  "values": {
+   "30.5": [
+    "onna:dest.spots[2].description"
+   ],
+   "15": [
+    "gen_北海_チキウ岬:dest.description"
+   ]
+  }
+ }
+]

@@ -1,0 +1,7085 @@
+{
+ "words": [
+  {
+   "word": "TEL",
+   "n": 255,
+   "hits": [
+    {
+     "id": "ainan",
+     "field": "article.sections[0].info",
+     "around": "南町一本松1282-1\nTEL：0895-72-080"
+    },
+    {
+     "id": "anan",
+     "field": "article.sections[1].info",
+     "around": "郡美波町日和佐浦370\nTEL：0884-77-111"
+    },
+    {
+     "id": "anan",
+     "field": "article.sections[2].info",
+     "around": "奥河内字寺前285-1\nTEL：0884-77-002"
+    },
+    {
+     "id": "aso",
+     "field": "article.sections[1].info",
+     "around": "前に公式サイト確認必須\nTEL：0967-34-075"
+    },
+    {
+     "id": "daisen",
+     "field": "article.sections[2].info",
+     "around": "県西伯郡大山町大山43\nTEL：0859-52-222"
+    },
+    {
+     "id": "esashi-hokkaido",
+     "field": "article.sections[1].info",
+     "around": "檜山郡江差町中歌町22\nTEL：0139-52-105"
+    },
+    {
+     "id": "esashi-hokkaido",
+     "field": "article.sections[2].info",
+     "around": "郡江差町姥神町1-10\nTEL：0139-52-552"
+    },
+    {
+     "id": "fukaura",
+     "field": "article.sections[1].info",
+     "around": "町大字舮作字下清滝15\nTEL：0173-74-350"
+    },
+    {
+     "id": "fukushima-city",
+     "field": "article.sections[1].info",
+     "around": "わせ：花見山観光案内所 TEL 024-522-064"
+    },
+    {
+     "id": "futamata-onsen",
+     "field": "article.sections[0].info",
+     "around": "県岩瀬郡天栄村二岐温泉\nTEL：0248-84-231"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[0].info",
+     "around": "（冬季は一部制限あり）\nTEL：0146-28-282"
+    },
+    {
+     "id": "gen_北海_さるふつ温泉",
+     "field": "article.sections[0].info",
+     "around": "猿払村浜猿払141-1\nTEL：01635-2-231"
+    },
+    {
+     "id": "gen_北海_さるふつ温泉",
+     "field": "article.sections[2].info",
+     "around": "猿払村浜猿払437-1\nTEL：01635-2-231"
+    },
+    {
+     "id": "gen_北海_ぬかびら温泉",
+     "field": "article.sections[2].info",
+     "around": "主催\n予約：事前予約制／TEL 01564-4-226"
+    },
+    {
+     "id": "gen_北海_びふか温泉",
+     "field": "article.sections[0].info",
+     "around": "郡美深町字紋穂内142\nTEL：01656-2-210"
+    },
+    {
+     "id": "gen_北海_びふか温泉",
+     "field": "article.sections[1].info",
+     "around": "美深町字西町40番地3\nTEL：01656-2-485"
+    },
+    {
+     "id": "gen_北海_アポイ岳",
+     "field": "article.sections[2].info",
+     "around": "様似町鵜苫149-25\nTEL：0146-36-253"
+    },
+    {
+     "id": "gen_北海_イユダニヌプリ山",
+     "field": "article.sections[1].info",
+     "around": "まで）\n定休日：火曜日\nTEL：0152-26-210"
+    },
+    {
+     "id": "gen_北海_イルムケップ山",
+     "field": "article.sections[2].info",
+     "around": "日：火曜日（変動あり）\nTEL：01658-6-228"
+    },
+    {
+     "id": "gen_北海_イワオヌプリ",
+     "field": "article.sections[2].info",
+     "around": "ニセコ町字ニセコ510\nTEL：0136-58-270"
+    }
+   ]
+  },
+  {
+   "word": "images",
+   "n": 139,
+   "hits": [
+    {
+     "id": "gen_北海_旭岳温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_朝里川温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_岩尾別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_北湯沢温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_然別湖畔温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_十勝岳温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_豊富温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_登別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_雌阿寒温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    },
+    {
+     "id": "gen_北海_焼尻島",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北"
+    }
+   ]
+  },
+  {
+   "word": "spots",
+   "n": 139,
+   "hits": [
+    {
+     "id": "gen_北海_旭岳温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_旭岳温泉"
+    },
+    {
+     "id": "gen_北海_朝里川温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_朝里川温"
+    },
+    {
+     "id": "gen_北海_岩尾別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_岩尾別温"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_ウトロ温"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_ウトロ温"
+    },
+    {
+     "id": "gen_北海_北湯沢温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北海_北湯沢温"
+    },
+    {
+     "id": "gen_北海_然別湖畔温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_然別湖畔"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_支笏湖温"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_支笏湖温"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_定山渓温"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_定山渓温"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北海_層雲峡温"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_層雲峡温"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_洞爺湖温"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_洞爺湖温"
+    },
+    {
+     "id": "gen_北海_十勝岳温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北海_十勝岳温"
+    },
+    {
+     "id": "gen_北海_豊富温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "/images/spots/gen_北海_豊富温泉"
+    },
+    {
+     "id": "gen_北海_登別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "/images/spots/gen_北海_登別温泉"
+    },
+    {
+     "id": "gen_北海_雌阿寒温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_雌阿寒温"
+    },
+    {
+     "id": "gen_北海_焼尻島",
+     "field": "dest.spots[2].imageUrl",
+     "around": "/images/spots/gen_北海_焼尻島/"
+    }
+   ]
+  },
+  {
+   "word": "jpg",
+   "n": 139,
+   "hits": [
+    {
+     "id": "gen_北海_旭岳温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "n_北海_旭岳温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_朝里川温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_朝里川温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_岩尾別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_岩尾別温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_ウトロ温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_ウトロ温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_北湯沢温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "_北海_北湯沢温泉/1.jpg"
+    },
+    {
+     "id": "gen_北海_然別湖畔温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "北海_然別湖畔温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_支笏湖温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_支笏湖温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_定山渓温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_定山渓温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "_北海_層雲峡温泉/1.jpg"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_層雲峡温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_洞爺湖温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "_北海_洞爺湖温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_十勝岳温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "_北海_十勝岳温泉/1.jpg"
+    },
+    {
+     "id": "gen_北海_豊富温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "n_北海_豊富温泉/1.jpg"
+    },
+    {
+     "id": "gen_北海_登別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "n_北海_登別温泉/3.jpg"
+    },
+    {
+     "id": "gen_北海_雌阿寒温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "_北海_雌阿寒温泉/2.jpg"
+    },
+    {
+     "id": "gen_北海_焼尻島",
+     "field": "dest.spots[2].imageUrl",
+     "around": "en_北海_焼尻島/2.jpg"
+    }
+   ]
+  },
+  {
+   "word": "gen",
+   "n": 131,
+   "hits": [
+    {
+     "id": "mashiko",
+     "field": "dest.keywords[0]",
+     "around": "gen_栃木_益子温泉"
+    },
+    {
+     "id": "mashiko",
+     "field": "dest.keywords[2]",
+     "around": "gen_栃木_益子町"
+    },
+    {
+     "id": "rebun-island",
+     "field": "dest.keywords[1]",
+     "around": "gen_北海_礼文島温泉"
+    },
+    {
+     "id": "rishiri-island",
+     "field": "dest.keywords[0]",
+     "around": "gen_北海_利尻ふれあい温泉"
+    },
+    {
+     "id": "rishiri-island",
+     "field": "dest.keywords[2]",
+     "around": "gen_北海_利尻富士温泉"
+    },
+    {
+     "id": "akan",
+     "field": "dest.keywords[0]",
+     "around": "gen_北海_阿寒湖温泉"
+    },
+    {
+     "id": "gen_北海_旭岳温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_旭岳温泉/2.j"
+    },
+    {
+     "id": "gen_北海_朝里川温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_朝里川温泉/2."
+    },
+    {
+     "id": "gen_北海_岩尾別温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "mages/spots/gen_北海_岩尾別温泉/3."
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_ウトロ温泉/2."
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "mages/spots/gen_北海_ウトロ温泉/3."
+    },
+    {
+     "id": "gen_北海_北湯沢温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/gen_北海_北湯沢温泉/1."
+    },
+    {
+     "id": "gen_北海_然別湖畔温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_然別湖畔温泉/2"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_支笏湖温泉/2."
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "mages/spots/gen_北海_支笏湖温泉/3."
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_定山渓温泉/2."
+    },
+    {
+     "id": "gen_北海_定山渓温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "mages/spots/gen_北海_定山渓温泉/3."
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/gen_北海_層雲峡温泉/1."
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.spots[3].imageUrl",
+     "around": "mages/spots/gen_北海_層雲峡温泉/3."
+    },
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.spots[2].imageUrl",
+     "around": "mages/spots/gen_北海_洞爺湖温泉/2."
+    }
+   ]
+  },
+  {
+   "word": "WD",
+   "n": 96,
+   "hits": [
+    {
+     "id": "abashiri",
+     "field": "dest.description",
+     "around": "移動は車が必要で、冬は4WD車が正解だ。網走監獄博物"
+    },
+    {
+     "id": "gen_北海_岩尾別温泉",
+     "field": "dest.description",
+     "around": "時間25分。冬の現地は4WD車とスタッドレスタイヤが"
+    },
+    {
+     "id": "gen_北海_雌阿寒温泉",
+     "field": "dest.description",
+     "around": "はスタッドレス装着車か4WDが必要で、現金も用意して"
+    },
+    {
+     "id": "gen_北海_ピンネシリ温泉",
+     "field": "dest.description",
+     "around": "スも通じているが、冬は4WDのレンタカーが安心で、ス"
+    },
+    {
+     "id": "gen_北海_神居岩温泉",
+     "field": "dest.description",
+     "around": "してスタッドレス装着の4WDかレンタカーで向かうのが"
+    },
+    {
+     "id": "abashiri",
+     "field": "article.tips",
+     "around": "が正解。\n冬に来るなら4WD一択。\nスタッドレスは当"
+    },
+    {
+     "id": "gen_北海_かみゆうべつ温泉",
+     "field": "article.tips",
+     "around": "スタッドレスは必須で、4WDが安心。\nガソリンは湧別"
+    },
+    {
+     "id": "gen_北海_イドンナップ岳",
+     "field": "article.sections[0].info",
+     "around": "金：無料\n注意：冬季は4WD車・スタッドレス必須。林"
+    },
+    {
+     "id": "gen_北海_イルムケップ山",
+     "field": "article.sections[0].info",
+     "around": "近に数台分あり\n冬季は4WD・スタッドレス必須\n入山"
+    },
+    {
+     "id": "gen_北海_ウエンシリ岳",
+     "field": "article.sections[0].info",
+     "around": "ス：スタッドレス必須、4WD推奨"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "article.tips",
+     "around": "スタッドレス必須で、\n4WDにしておくと安心だ。\n女"
+    },
+    {
+     "id": "gen_北海_ウペペサンケ山",
+     "field": "article.sections[0].info",
+     "around": "金：無料\n備考：冬季は4WD・スタッドレス必須。駐車"
+    },
+    {
+     "id": "gen_北海_ウペペサンケ山",
+     "field": "article.tips",
+     "around": "40分。\n冬季の林道は4WD必須。\n入山前日に上士幌"
+    },
+    {
+     "id": "gen_北海_オキシマップ山",
+     "field": "article.sections[0].info",
+     "around": "度\n※冬期は除雪なし。4WDスタッドレス必須\n※登山"
+    },
+    {
+     "id": "gen_北海_オションナイ山",
+     "field": "article.sections[0].info",
+     "around": "ら車で約40分\n冬季は4WD・スタッドレス必須\n最寄"
+    },
+    {
+     "id": "gen_北海_オションナイ山",
+     "field": "article.tips",
+     "around": "が完全に雪道になる。\n4WDとスタッドレスは絶対条件"
+    },
+    {
+     "id": "gen_北海_オダッシュ山",
+     "field": "article.sections[0].info",
+     "around": "車で約30分\n※冬期は4WD推奨。スタッドレス必須"
+    },
+    {
+     "id": "gen_北海_オロフレ山",
+     "field": "article.sections[0].info",
+     "around": "は路面凍結・積雪あり。4WD・スタッドレス必須"
+    },
+    {
+     "id": "gen_北海_カンジウシ山",
+     "field": "article.sections[0].info",
+     "around": "舗装・無料）\n※冬季は4WD・スタッドレス必須"
+    },
+    {
+     "id": "gen_北海_カンジウシ山",
+     "field": "article.tips",
+     "around": "冬季はスタッドレス4WD必須。\nアイゼンかスノー"
+    }
+   ]
+  },
+  {
+   "word": "GPS",
+   "n": 79,
+   "hits": [
+    {
+     "id": "gen_北海_1839峰",
+     "field": "article.sections[0].body",
+     "around": "吸音しか聞こえない。\n\nGPSも頼りになりきらない。\n"
+    },
+    {
+     "id": "gen_北海_1967峰",
+     "field": "article.tips",
+     "around": "は電波がほぼ入らない。\nGPSデバイスは必携。\n熊の生"
+    },
+    {
+     "id": "gen_北海_イルムケップ山",
+     "field": "article.sections[0].body",
+     "around": "トは整備されていない。\nGPSと先人のトレースだけが頼"
+    },
+    {
+     "id": "gen_北海_ウエンザル岳",
+     "field": "article.tips",
+     "around": "最低限の装備。\nスマホのGPSは電池が切れると終わり。"
+    },
+    {
+     "id": "gen_北海_ウコタキヌプリ",
+     "field": "article.tips",
+     "around": "レースがないのが前提。\nGPSは必携。\n紙地図も持つ。"
+    },
+    {
+     "id": "gen_北海_エサオマントッタベツ岳",
+     "field": "article.sections[0].body",
+     "around": "いる。\n踏み跡はない。\nGPSと地図を手放せない。\n\n"
+    },
+    {
+     "id": "gen_北海_オキシマップ山",
+     "field": "article.tips",
+     "around": "は旭川で済ませておく。\nGPSアプリ「ヤマップ」にルー"
+    },
+    {
+     "id": "gen_北海_オコツナイ岳",
+     "field": "article.sections[0].body",
+     "around": "スが消えることもある。\nGPSアプリは必須だ。"
+    },
+    {
+     "id": "gen_北海_オサッペヌプリ",
+     "field": "article.sections[1].info",
+     "around": "強く推奨\n※冬期は地図・GPSアプリ必携"
+    },
+    {
+     "id": "gen_北海_オサッペヌプリ",
+     "field": "article.tips",
+     "around": "は道迷いリスクが高い。\nGPSアプリは必ず入れておく。"
+    },
+    {
+     "id": "gen_北海_オダッシュ山",
+     "field": "article.sections[0].body",
+     "around": "少し違う。\n事前に地図とGPSは必須。\nこれは絶対に省"
+    },
+    {
+     "id": "gen_北海_オダッシュ山",
+     "field": "article.sections[1].info",
+     "around": "ン必須。防寒着・非常食・GPS必携"
+    },
+    {
+     "id": "gen_北海_オダッシュ山",
+     "field": "article.tips",
+     "around": "スが消えることがある。\nGPSアプリ（YAMAPなど）"
+    },
+    {
+     "id": "gen_北海_オッカバケ岳",
+     "field": "article.tips",
+     "around": "ンかスノーシュー持参。\nGPSアプリのオフライン地図も"
+    },
+    {
+     "id": "gen_北海_クテクンベツ岳",
+     "field": "article.tips",
+     "around": "が不明瞭になりやすい。\nGPSデバイスは必ず持つこと。"
+    },
+    {
+     "id": "gen_北海_コイカクシュサツナイ岳",
+     "field": "article.sections[0].body",
+     "around": "どこが道かわからない。\nGPSと勘と、踏み固まった雪の"
+    },
+    {
+     "id": "gen_北海_サマッカリヌプリ",
+     "field": "article.tips",
+     "around": "ューかアイゼンは必須。\nGPSアプリは事前にオフライン"
+    },
+    {
+     "id": "gen_北海_シアッシリ山",
+     "field": "article.tips",
+     "around": "冬の登山は必ずGPSアプリを入れておく。\nY"
+    },
+    {
+     "id": "gen_北海_シートートムシメヌ山",
+     "field": "article.sections[1].info",
+     "around": "ルートロストの危険あり\nGPS端末・地図の持参を強く推"
+    },
+    {
+     "id": "gen_北海_ソエマツ岳",
+     "field": "article.tips",
+     "around": "、経験者同行が前提だ。\nGPSと地形図は両方持つ。\n雪"
+    }
+   ]
+  },
+  {
+   "word": "pH",
+   "n": 54,
+   "hits": [
+    {
+     "id": "zaosan",
+     "field": "dest.description",
+     "around": "ることが多い。蔵王温泉はpH1.2〜1.8という強酸"
+    },
+    {
+     "id": "zaosan",
+     "field": "dest.spots[1].description",
+     "around": "pH1.2〜1.8、トップク"
+    },
+    {
+     "id": "hachimantai-onsen",
+     "field": "dest.description",
+     "around": "玉川温泉は車で約20分、pH1.2と国内で最も酸性が"
+    },
+    {
+     "id": "hachimantai-onsen",
+     "field": "dest.spots[2].description",
+     "around": "後生掛から車で約20分。pH1.2、国内で最も酸性が"
+    },
+    {
+     "id": "gen_北海_沙流川温泉",
+     "field": "dest.spots[0].description",
+     "around": "pH8.4のアルカリ性単純硫"
+    },
+    {
+     "id": "gen_北海_沙流川温泉",
+     "field": "dest.description",
+     "around": "軒立つ静かな温泉地。湯はpH8.4のアルカリ性単純硫"
+    },
+    {
+     "id": "gen_北海_沙流川温泉",
+     "field": "dest.seo.description",
+     "around": "軒立つ静かな温泉地。湯はpH8.4のアルカリ性単純硫"
+    },
+    {
+     "id": "gen_青森_嶽温泉",
+     "field": "dest.spots[0].description",
+     "around": "つく。源泉温度約60℃・pH約2の強酸性の湯で、肌が"
+    },
+    {
+     "id": "gen_青森_嶽温泉",
+     "field": "dest.description",
+     "around": "1分。源泉温度約60℃、pH約2の強酸性の湯が最大の"
+    },
+    {
+     "id": "gen_青森_嶽温泉",
+     "field": "dest.seo.description",
+     "around": "泉街。源泉温度約60℃、pH約2の強酸性の湯が最大の"
+    },
+    {
+     "id": "niche_長野_1",
+     "field": "dest.featured_stay.catchcopy",
+     "around": "昼神温泉の宿。pH9.73の源泉をひく洞窟"
+    },
+    {
+     "id": "umegashima",
+     "field": "dest.description",
+     "around": "スで一時間四十五分。湯はpH九・六のアルカリ性単純硫"
+    },
+    {
+     "id": "umegashima",
+     "field": "dest.featured_stay.catchcopy",
+     "around": "治元年創業。安倍川源流のpH九・六のアルカリ性硫黄泉"
+    },
+    {
+     "id": "umegashima",
+     "field": "dest.seo.description",
+     "around": "直線に並ぶ温泉地だ。湯はpH九・六のアルカリ性単純硫"
+    },
+    {
+     "id": "inunakiyama",
+     "field": "dest.description",
+     "around": "泉温は十六度から二十度、pHは八・六から八・八。純重"
+    },
+    {
+     "id": "ryokami",
+     "field": "dest.description",
+     "around": "埼玉県唯一の国民宿舎で、pH9.1の強アルカリ性単純"
+    },
+    {
+     "id": "ryokami",
+     "field": "dest.featured_stay.catchcopy",
+     "around": "埼玉唯一の国民宿舎。pH9.1の美肌の湯と武州和"
+    },
+    {
+     "id": "nakanosawa-onsen",
+     "field": "dest.description",
+     "around": "舎と旅館が開業した。湯はpH1.85の強い酸性で、金"
+    },
+    {
+     "id": "nakanosawa-onsen",
+     "field": "dest.catch",
+     "around": "7km引いてきた湯は、pH1.85の強い酸性だ。"
+    },
+    {
+     "id": "nakanosawa-onsen",
+     "field": "dest.seo.description",
+     "around": "3,400リットルが湧くpH1.85の源泉掛け流しの"
+    }
+   ]
+  },
+  {
+   "word": "or",
+   "n": 36,
+   "hits": [
+    {
+     "id": "ako",
+     "field": "article.modelCourse.daytrip",
+     "around": "間 → 昼食（塩ラーメンor海鮮）→ バスで赤穂御崎"
+    },
+    {
+     "id": "aoshima",
+     "field": "article.modelCourse.onenight",
+     "around": "の洗濯板を撮影 → 青島or宮崎市内に宿泊。2日目："
+    },
+    {
+     "id": "eiheiji",
+     "field": "article.modelCourse.daytrip",
+     "around": "金沢or福井発 → 永平寺着・早"
+    },
+    {
+     "id": "gen_北海_イルムケップ山",
+     "field": "article.modelCourse.onenight",
+     "around": "浴 → 旭川で夕食・夜行or翌朝帰宅。体力を温存する"
+    },
+    {
+     "id": "gen_北海_ノーザンホースパーク",
+     "field": "article.modelCourse.onenight",
+     "around": "＆ランチ → 苫小牧市内or支笏湖畔の宿へ。2日目："
+    },
+    {
+     "id": "gen_北海_喜茂別岳",
+     "field": "article.modelCourse.onenight",
+     "around": "【前日】ニセコ or 留寿都に前泊して体を休"
+    },
+    {
+     "id": "gen_北海_太田山神社",
+     "field": "article.modelCourse.daytrip",
+     "around": "午前8時に函館or札幌方面を出発→国道22"
+    },
+    {
+     "id": "gen_北海_奥尻島",
+     "field": "article.modelCourse.onenight",
+     "around": "1日目：奥尻空港or港着→津波館→海岸線ドラ"
+    },
+    {
+     "id": "gen_北海_奥尻島",
+     "field": "article.modelCourse.onenight",
+     "around": "→島内でウニ丼→フェリーor飛行機で離島。移動に余裕"
+    },
+    {
+     "id": "gen_北海_小樽運河",
+     "field": "article.sections[2].info",
+     "around": "タイム：早朝6〜7時台 or 日没後\nアクセス：JR"
+    },
+    {
+     "id": "gen_北海_徳山大神宮",
+     "field": "article.modelCourse.onenight",
+     "around": "→ 市内で夕食（ザンギ or 海鮮） → 苫小牧泊。"
+    },
+    {
+     "id": "gen_北海_忠別岳",
+     "field": "article.modelCourse.onenight",
+     "around": "6時下山→天人峡温泉連泊or旭川で〆。入山前夜に体を"
+    },
+    {
+     "id": "gen_北海_手稲山",
+     "field": "article.modelCourse.onenight",
+     "around": "ー→ナイター→温泉→手稲or小樽泊。2日目：朝一の新"
+    },
+    {
+     "id": "gen_北海_水無海浜温泉",
+     "field": "article.modelCourse.onenight",
+     "around": "南茅部へ移動・宿泊（民宿or旅館）。2日目：早朝の海"
+    },
+    {
+     "id": "gen_北海_白旗山",
+     "field": "article.modelCourse.onenight",
+     "around": "にチェックイン（札幌市内or清田区宿泊） → 18:"
+    },
+    {
+     "id": "gen_北海_立牛岳",
+     "field": "article.modelCourse.onenight",
+     "around": "1日目：札幌or旭川を朝出発→現地泊（ゲ"
+    },
+    {
+     "id": "gen_北海_立牛岳",
+     "field": "article.modelCourse.onenight",
+     "around": "発→現地泊（ゲストハウスor民宿）→夜は星空鑑賞。2"
+    },
+    {
+     "id": "gen_北海_美幌岳",
+     "field": "article.modelCourse.daytrip",
+     "around": "駅で豚汁 → 午後 網走or弟子屈へ移動"
+    },
+    {
+     "id": "gen_北海_長節湖",
+     "field": "article.modelCourse.daytrip",
+     "around": "根室or厚岸で食料調達 → 長節"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "article.modelCourse.onenight",
+     "around": "ックアウト → 風和の湯or近隣散策 → 帰路"
+    }
+   ]
+  },
+  {
+   "word": "https",
+   "n": 33,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "Kinden K さん https://www.flick"
+    },
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Ted Chi さん https://www.flick"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "emy Hall さん https://www.flick"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "emy Hall さん https://www.flick"
+    },
+    {
+     "id": "akan",
+     "field": "article.sections[0].info",
+     "around": "：約85分コース\n公式：https://www.akank"
+    },
+    {
+     "id": "akan",
+     "field": "article.sections[1].info",
+     "around": "8時〜（要確認）\n公式：https://www.akana"
+    },
+    {
+     "id": "awashima-kagawa",
+     "field": "article.sections[2].info",
+     "around": "事前確認）\n公式サイト：https://awashimaa"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "（毎年変動あり）\n公式：https://www.city."
+    },
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "：あり（無料）\nURL：https://www.hohei"
+    },
+    {
+     "id": "gen_北海_白雲岳",
+     "field": "article.sections[1].info",
+     "around": "-9111\n公式サイト：https://asahidake"
+    },
+    {
+     "id": "gen_北海_社台滝",
+     "field": "article.sections[2].info",
+     "around": "繁忙期は無休）\nURL：https://upopoy.jp"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[1].info",
+     "around": "により変動あり）\n公式：https://www.kango"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[2].info",
+     "around": "により変動あり）\n公式：https://www.ryuhy"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[2].info",
+     "around": "（要確認）\n公式サイト：https://www.ashik"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "article.sections[2].info",
+     "around": "72-3055\nURL：https://tatumikan"
+    },
+    {
+     "id": "gen_青森_秋元温泉",
+     "field": "article.sections[2].info",
+     "around": "由で車約30分\nURL：https://www.michi"
+    },
+    {
+     "id": "ikata",
+     "field": "article.sections[1].info",
+     "around": "程度（要確認）\nURL：https://www.koku9"
+    },
+    {
+     "id": "jigokudani",
+     "field": "article.sections[0].info",
+     "around": "歩約30分\n公式サイト：https://jigokudan"
+    },
+    {
+     "id": "kakegawa",
+     "field": "article.sections[1].info",
+     "around": "たは車で約15分\n公式：https://www.tsuma"
+    },
+    {
+     "id": "kakunodate",
+     "field": "article.sections[2].info",
+     "around": "ら徒歩約15分\nURL：https://www.samur"
+    }
+   ]
+  },
+  {
+   "word": "www",
+   "n": 25,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": " さん https://www.flickr.com/"
+    },
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": " さん https://www.flickr.com/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": " さん https://www.flickr.com/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": " さん https://www.flickr.com/"
+    },
+    {
+     "id": "akan",
+     "field": "article.sections[0].info",
+     "around": "\n公式：https://www.akankisen.c"
+    },
+    {
+     "id": "akan",
+     "field": "article.sections[1].info",
+     "around": "\n公式：https://www.akanainu.jp"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "\n公式：https://www.city.chitos"
+    },
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "URL：https://www.hoheikyo.co"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[1].info",
+     "around": "\n公式：https://www.kangoku.jp/"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[2].info",
+     "around": "\n公式：https://www.ryuhyokan.c"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[2].info",
+     "around": "サイト：https://www.ashikaga.co"
+    },
+    {
+     "id": "gen_青森_秋元温泉",
+     "field": "article.sections[2].info",
+     "around": "URL：https://www.michinoeki-"
+    },
+    {
+     "id": "ikata",
+     "field": "article.sections[1].info",
+     "around": "URL：https://www.koku94.jp/"
+    },
+    {
+     "id": "kakegawa",
+     "field": "article.sections[1].info",
+     "around": "\n公式：https://www.tsumagoi.ya"
+    },
+    {
+     "id": "kakunodate",
+     "field": "article.sections[2].info",
+     "around": "URL：https://www.samuraiworl"
+    },
+    {
+     "id": "matsushima",
+     "field": "article.sections[1].info",
+     "around": "\n公式：https://www.zuiganji.or"
+    },
+    {
+     "id": "nanjo-okinawa",
+     "field": "article.sections[1].info",
+     "around": "URL：https://www.gyokusendo."
+    },
+    {
+     "id": "okuhida-onsen",
+     "field": "article.sections[1].info",
+     "around": "URL：https://www.ropeway.co."
+    },
+    {
+     "id": "otaki",
+     "field": "article.sections[2].info",
+     "around": "\n公式：https://www.kominato.co"
+    },
+    {
+     "id": "ryoishi",
+     "field": "article.sections[2].info",
+     "around": "\n公式：https://www.sanrikutets"
+    }
+   ]
+  },
+  {
+   "word": "jp",
+   "n": 23,
+   "hits": [
+    {
+     "id": "akan",
+     "field": "article.sections[1].info",
+     "around": "ww.akanainu.jp/"
+    },
+    {
+     "id": "gen_北海_カムイエクウチカウシ山",
+     "field": "article.sections[2].info",
+     "around": "\n天気予報：tenki.jp登山天気・SCW推奨\n冬"
+    },
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": ".chitose.lg.jp/hyoto/"
+    },
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "hoheikyo.co.jp"
+    },
+    {
+     "id": "gen_北海_白雲岳",
+     "field": "article.sections[1].info",
+     "around": "ke.hokkaido.jp\n※冬季は運休日あり。事"
+    },
+    {
+     "id": "gen_北海_社台滝",
+     "field": "article.sections[2].info",
+     "around": "ps://upopoy.jp"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[1].info",
+     "around": "www.kangoku.jp/"
+    },
+    {
+     "id": "gen_北海_美瑛岳",
+     "field": "article.sections[1].info",
+     "around": "\n気象情報：tenki.jp山の天気を必ず前日確認\n"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[2].info",
+     "around": "ashikaga.co.jp/"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "article.sections[2].info",
+     "around": "//tatumikan.jp"
+    },
+    {
+     "id": "gen_青森_秋元温泉",
+     "field": "article.sections[2].info",
+     "around": "eki-namioka.jp/"
+    },
+    {
+     "id": "ikata",
+     "field": "article.sections[1].info",
+     "around": "/www.koku94.jp/"
+    },
+    {
+     "id": "jigokudani",
+     "field": "article.sections[0].info",
+     "around": "yaenkoen.co.jp"
+    },
+    {
+     "id": "matsushima",
+     "field": "article.sections[1].info",
+     "around": "zuiganji.or.jp"
+    },
+    {
+     "id": "nanjo-okinawa",
+     "field": "article.sections[1].info",
+     "around": "okusendo.co.jp/"
+    },
+    {
+     "id": "okuhida-onsen",
+     "field": "article.sections[1].info",
+     "around": ".ropeway.co.jp/"
+    },
+    {
+     "id": "otaki",
+     "field": "article.sections[2].info",
+     "around": "kominato.co.jp/"
+    },
+    {
+     "id": "ryoishi",
+     "field": "article.sections[2].info",
+     "around": "utetsudo.co.jp/"
+    },
+    {
+     "id": "sannai-maruyama",
+     "field": "article.sections[2].info",
+     "around": "pref.aomori.jp"
+    },
+    {
+     "id": "shibu-onsen",
+     "field": "article.sections[1].info",
+     "around": "yaenkoen.co.jp"
+    }
+   ]
+  },
+  {
+   "word": "TANAKA",
+   "n": 18,
+   "hits": [
+    {
+     "id": "mashiko",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "shiobara-onsen",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "myoko-kogen",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "ichinoseki",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "numata",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_茨城_袋田の滝",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_茨城_水戸八幡宮",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_栃木_那須温泉郷",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_栃木_那須高原",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_青森_嶽温泉",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "gen_青森_十和田湖畔温泉",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "hotokegaura",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "ryujin-suspension",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "chiba-zoo",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "nagano-zenkoji",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "fukushima-aizu-2",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    },
+    {
+     "id": "niche_鹿児島_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十"
+    }
+   ]
+  },
+  {
+   "word": "Juuyoh",
+   "n": 18,
+   "hits": [
+    {
+     "id": "mashiko",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "shiobara-onsen",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "myoko-kogen",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "ichinoseki",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋) from"
+    },
+    {
+     "id": "numata",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_茨城_袋田の滝",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_茨城_水戸八幡宮",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_栃木_那須温泉郷",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_栃木_那須高原",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_青森_嶽温泉",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "gen_青森_十和田湖畔温泉",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "hotokegaura",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "ryujin-suspension",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "chiba-zoo",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "nagano-zenkoji",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "fukushima-aizu-2",
+     "field": "dest.imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    },
+    {
+     "id": "niche_鹿児島_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "TANAKA Juuyoh (田中十洋)"
+    }
+   ]
+  },
+  {
+   "word": "MUSEUM",
+   "n": 16,
+   "hits": [
+    {
+     "id": "shigaraki",
+     "field": "dest.description",
+     "around": "ら鑑賞できる。MIHO MUSEUMはトンネルを抜けた先に現"
+    },
+    {
+     "id": "koka",
+     "field": "dest.spots[1].name",
+     "around": "MIHO MUSEUM（近郊）"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].title",
+     "around": "MIHO MUSEUM｜山の奥に、こんな場所が"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].imageAlt",
+     "around": "MIHO MUSEUM外観と山並み"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].info",
+     "around": "■ MIHO MUSEUM\n住所：滋賀県甲賀市信楽"
+    },
+    {
+     "id": "koka",
+     "field": "article.modelCourse.daytrip",
+     "around": "でランチ → MIHO MUSEUM → 解散。移動は車が前"
+    },
+    {
+     "id": "koka",
+     "field": "article.modelCourse.onenight",
+     "around": "楽泊。2日目：MIHO MUSEUM → 信楽陶芸の森 → "
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].title",
+     "around": "ANDO MUSEUM｜安藤忠雄の世界が、築1"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].imageAlt",
+     "around": "ANDO MUSEUMの外観"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].info",
+     "around": "■ ANDO MUSEUM\n住所：香川県香川郡直島"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.modelCourse.daytrip",
+     "around": "プロジェクト＋ANDO MUSEUM（3時間）→ 宮浦港発1"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.modelCourse.onenight",
+     "around": "ジェクト → ANDO MUSEUM → 昼過ぎのフェリーで"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].title",
+     "around": "MIHO MUSEUM｜山の中に、こんな場所が"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].imageAlt",
+     "around": "MIHO MUSEUMのトンネルと外観"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].info",
+     "around": "■ MIHO MUSEUM\n住所：滋賀県甲賀市信楽"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.modelCourse.onenight",
+     "around": "ゆっくり → MIHO MUSEUM（午前中が空いていておす"
+    }
+   ]
+  },
+  {
+   "word": "Soramimi",
+   "n": 15,
+   "hits": [
+    {
+     "id": "murakami",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "akiyoshidai",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "akiyoshidai",
+     "field": "dest.imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "naruto",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "hofu",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "mine-yamaguchi",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "sefa-utaki",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "kamishima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "izena-island",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "akiyoshido",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "niji-no-matsubara",
+     "field": "dest.imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "naruto-uzu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "naruto-uzu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "niche_福岡_4",
+     "field": "dest.imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    },
+    {
+     "id": "yamaguchi",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "そらみみ (Soramimi)"
+    }
+   ]
+  },
+  {
+   "word": "niche",
+   "n": 15,
+   "hits": [
+    {
+     "id": "niche_秋田_5",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_秋田_5/0.jpg"
+    },
+    {
+     "id": "niche_福島_2",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_福島_2/0.jpg"
+    },
+    {
+     "id": "niche_千葉_4",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_千葉_4/1.jpg"
+    },
+    {
+     "id": "niche_山梨_1",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_山梨_1/1.jpg"
+    },
+    {
+     "id": "niche_長野_1",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_長野_1/1.jpg"
+    },
+    {
+     "id": "niche_滋賀_1",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_滋賀_1/0.jpg"
+    },
+    {
+     "id": "niche_奈良_1",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_奈良_1/0.jpg"
+    },
+    {
+     "id": "niche_奈良_3",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_奈良_3/1.jpg"
+    },
+    {
+     "id": "niche_奈良_6",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_奈良_6/1.jpg"
+    },
+    {
+     "id": "niche_和歌山_6",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_和歌山_6/1.jpg"
+    },
+    {
+     "id": "niche_鳥取_8",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_鳥取_8/0.jpg"
+    },
+    {
+     "id": "niche_岡山_3",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_岡山_3/0.jpg"
+    },
+    {
+     "id": "niche_長崎_7",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_長崎_7/1.jpg"
+    },
+    {
+     "id": "niche_大分_3",
+     "field": "dest.spots[1].imageUrl",
+     "around": "mages/spots/niche_大分_3/1.jpg"
+    },
+    {
+     "id": "niche_鹿児島_3",
+     "field": "dest.spots[0].imageUrl",
+     "around": "mages/spots/niche_鹿児島_3/0.jpg"
+    }
+   ]
+  },
+  {
+   "word": "at",
+   "n": 13,
+   "hits": [
+    {
+     "id": "kurokawa-k",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Si-take. at Japanese Wi"
+    },
+    {
+     "id": "tosa-shimizu",
+     "field": "dest.imageCredit.author",
+     "around": "京浜にけ at Japanese Wi"
+    },
+    {
+     "id": "itoshima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "新幹線 at Japanese Wi"
+    },
+    {
+     "id": "akan",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "コムケ at Japanese Wi"
+    },
+    {
+     "id": "wakasa-obama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "おはぐろ蜻蛉 at Japanese Wi"
+    },
+    {
+     "id": "urabandai",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "のりまき at Japanese Wi"
+    },
+    {
+     "id": "kuchinoerabu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Si-take. at Japanese Wi"
+    },
+    {
+     "id": "minamidaitojima",
+     "field": "dest.imageCredit.author",
+     "around": "衛兵隊衛士 at Japanese Wi"
+    },
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "der was 常陸介 at Japanese Wi"
+    },
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": " User:金翅大鹏鸟 at zh.wikipedi"
+    },
+    {
+     "id": "uozu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "蜃氣楼 at Japanese Wi"
+    },
+    {
+     "id": "fukushima",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "のりまき at Japanese Wi"
+    },
+    {
+     "id": "fukaya",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "京浜にけ at Japanese Wi"
+    }
+   ]
+  },
+  {
+   "word": "com",
+   "n": 13,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "/www.flickr.com/photos/kind"
+    },
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "/www.flickr.com/photos/ted_"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "/www.flickr.com/photos/wall"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "/www.flickr.com/photos/wall"
+    },
+    {
+     "id": "akan",
+     "field": "article.sections[0].info",
+     "around": "w.akankisen.com/"
+    },
+    {
+     "id": "awashima-kagawa",
+     "field": "article.sections[2].info",
+     "around": "tistvillage.com\nアクセス：粟島港から徒"
+    },
+    {
+     "id": "gen_北海_トムラウシ山",
+     "field": "article.sections[2].info",
+     "around": "taishetsuso.com"
+    },
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[2].info",
+     "around": "w.ryuhyokan.com/"
+    },
+    {
+     "id": "kakegawa",
+     "field": "article.sections[1].info",
+     "around": "maha-resort.com/"
+    },
+    {
+     "id": "kakunodate",
+     "field": "article.sections[2].info",
+     "around": "amuraiworld.com/"
+    },
+    {
+     "id": "ofunato",
+     "field": "article.sections[2].info",
+     "around": "nrikuhanabi.com\n※シャトルバス運行あり"
+    },
+    {
+     "id": "tateyama-toyama",
+     "field": "article.sections[0].info",
+     "around": "alpen-route.com"
+    },
+    {
+     "id": "tateyama-toyama",
+     "field": "article.sections[1].info",
+     "around": "alpen-route.com"
+    }
+   ]
+  },
+  {
+   "word": "HP",
+   "n": 13,
+   "hits": [
+    {
+     "id": "gen_北海_ウペペサンケ山",
+     "field": "article.tips",
+     "around": "入山前日に上士幌町役場のHPで積雪・林道状況を確認す"
+    },
+    {
+     "id": "gen_北海_南部陣屋",
+     "field": "article.sections[1].info",
+     "around": "熊出没情報は事前に町役場HP等で確認を。"
+    },
+    {
+     "id": "gen_北海_戸切地陣屋",
+     "field": "article.sections[1].info",
+     "around": "開花状況：北斗市観光協会HPで確認可\n駐車場：花見シ"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[0].body",
+     "around": "は圧巻だ。\n\n開花情報はHPで毎日更新されているので"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.tips",
+     "around": "の目の前。\n入場整理券はHPから事前取得できる日もあ"
+    },
+    {
+     "id": "gen_栃木_太平山神社",
+     "field": "article.sections[2].info",
+     "around": "6月開催（栃木市観光協会HP参照）\nライトアップ：日"
+    },
+    {
+     "id": "gen_群馬_草津白根山",
+     "field": "article.sections[1].info",
+     "around": "土交通省道路情報や群馬県HPで確認\n※冬季は4WD・"
+    },
+    {
+     "id": "mihara",
+     "field": "article.sections[2].info",
+     "around": "前予約推奨\n※詳細は公式HPまたは電話で確認"
+    },
+    {
+     "id": "minami-tokushima",
+     "field": "article.sections[0].body",
+     "around": "はある。\n事前に美波町のHPを確認してから行くほうが"
+    },
+    {
+     "id": "mitoyo",
+     "field": "article.sections[0].info",
+     "around": "203\n干潮時刻：気象庁HPや潮見表アプリで事前確認"
+    },
+    {
+     "id": "miyajima",
+     "field": "article.sections[1].info",
+     "around": "\n干潮時間：宮島観光協会HPで事前確認を推奨"
+    },
+    {
+     "id": "nomaike",
+     "field": "article.sections[2].info",
+     "around": "刻表は季節変動あり。公式HPで要確認"
+    },
+    {
+     "id": "tanba-sasayama",
+     "field": "article.tips",
+     "around": "からバスが正解。\n事前にHPで確認してから動くと確実"
+    }
+   ]
+  },
+  {
+   "word": "Japanese",
+   "n": 12,
+   "hits": [
+    {
+     "id": "kurokawa-k",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Si-take. at Japanese Wikipedia(し"
+    },
+    {
+     "id": "tosa-shimizu",
+     "field": "dest.imageCredit.author",
+     "around": "京浜にけ at Japanese Wikipedia"
+    },
+    {
+     "id": "itoshima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "新幹線 at Japanese Wikipedia"
+    },
+    {
+     "id": "akan",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "コムケ at Japanese Wikipedia"
+    },
+    {
+     "id": "wakasa-obama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "おはぐろ蜻蛉 at Japanese Wikipedia"
+    },
+    {
+     "id": "urabandai",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "のりまき at Japanese Wikipedia"
+    },
+    {
+     "id": "kuchinoerabu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Si-take. at Japanese Wikipedia(し"
+    },
+    {
+     "id": "minamidaitojima",
+     "field": "dest.imageCredit.author",
+     "around": "衛兵隊衛士 at Japanese Wikipedia"
+    },
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": " was 常陸介 at Japanese Wikipedia.."
+    },
+    {
+     "id": "uozu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "蜃氣楼 at Japanese Wikipedia"
+    },
+    {
+     "id": "fukushima",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "のりまき at Japanese Wikipedia"
+    },
+    {
+     "id": "fukaya",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "京浜にけ at Japanese Wikipedia"
+    }
+   ]
+  },
+  {
+   "word": "Wikipedia",
+   "n": 12,
+   "hits": [
+    {
+     "id": "kurokawa-k",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "at Japanese Wikipedia(しいたけ)"
+    },
+    {
+     "id": "tosa-shimizu",
+     "field": "dest.imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "itoshima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "akan",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "wakasa-obama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "urabandai",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "kuchinoerabu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "at Japanese Wikipedia(しいたけ)"
+    },
+    {
+     "id": "minamidaitojima",
+     "field": "dest.imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "at Japanese Wikipedia.."
+    },
+    {
+     "id": "uozu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "fukushima",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    },
+    {
+     "id": "fukaya",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "at Japanese Wikipedia"
+    }
+   ]
+  },
+  {
+   "word": "NG",
+   "n": 12,
+   "hits": [
+    {
+     "id": "jigokudani",
+     "field": "dest.description",
+     "around": "禁止、撮影のフラッシュもNGと定められている。公苑を"
+    },
+    {
+     "id": "biei",
+     "field": "article.tips",
+     "around": "の畑への立ち入りは絶対にNG。"
+    },
+    {
+     "id": "gen_北海_就実の丘",
+     "field": "article.sections[2].body",
+     "around": "\n\nただし、畑に入るのはNG。\nあくまで農家の畑だと"
+    },
+    {
+     "id": "gen_北海_音更山",
+     "field": "article.tips",
+     "around": "ガイドなし・単独は絶対にNG。\nビーコン・プローブ・"
+    },
+    {
+     "id": "gen_栃木_日光東照宮",
+     "field": "article.tips",
+     "around": "め。\n参道の石畳はヒールNG。\n歩きやすいスニーカー"
+    },
+    {
+     "id": "gen_茨城_伊佐城",
+     "field": "article.tips",
+     "around": "草が多いので、サンダルはNG。\nスニーカー以上の靴で"
+    },
+    {
+     "id": "ikata",
+     "field": "article.sections[2].body",
+     "around": "\nただ、畑の中に入るのはNG。\n撮るなら道路脇の展望"
+    },
+    {
+     "id": "jigokudani",
+     "field": "article.tips",
+     "around": "はOKだが、フラッシュはNG。"
+    },
+    {
+     "id": "magome",
+     "field": "article.tips",
+     "around": "坂道が続くので、ヒールはNG。\n五平餅は複数の店で味"
+    },
+    {
+     "id": "misasa-onsen",
+     "field": "article.sections[0].body",
+     "around": "必要。\nただし、ズック靴NGで登山装備が必要だ。\n\n"
+    },
+    {
+     "id": "sefa-utaki",
+     "field": "article.sections[2].body",
+     "around": "\n\nヒールや革靴は絶対にNG。\nスポーツサンダルでも"
+    },
+    {
+     "id": "shiraishijima",
+     "field": "article.groups[1].tips",
+     "around": "確実。\n猫へのエサやりはNG。島のルールを守って。"
+    }
+   ]
+  },
+  {
+   "word": "AERU",
+   "n": 12,
+   "hits": [
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.lead",
+     "around": "。\nうらかわ優駿ビレッジAERU。\n「乗馬リゾート」とい"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[0].title",
+     "around": "うらかわ優駿ビレッジAERU｜馬と過ごす朝が、ここに"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[0].body",
+     "around": "りしている感覚。\nそれがAERUの本質だ。"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[0].info",
+     "around": "■ うらかわ優駿ビレッジAERU\n住所：北海道浦河郡浦河"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[1].body",
+     "around": "AERUの敷地は約80ヘクタール"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[1].info",
+     "around": "レッキングコース\n場所：AERU敷地内\n所要時間：約60"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[2].title",
+     "around": "AERUの食堂｜馬の産地で食べる"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[2].body",
+     "around": "てつやつやしている。\n\nAERUは「施設」というよりコミ"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[2].info",
+     "around": "■ AERUレストラン\n場所：うらか"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.sections[2].info",
+     "around": "所：うらかわ優駿ビレッジAERU内\n夕食：宿泊プランに含"
+    },
+    {
+     "id": "gen_北海_うらかわ優駿ビレッジAERU",
+     "field": "article.tips",
+     "around": "たい。\n浦河町中心部からAERUまで車で約10分。\n公共"
+    },
+    {
+     "id": "gen_北海_豊似岳",
+     "field": "article.tips",
+     "around": "の「うらかわ優駿ビレッジAERU」（大人700円）が便利"
+    }
+   ]
+  },
+  {
+   "word": "URL",
+   "n": 12,
+   "hits": [
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "\n駐車場：あり（無料）\nURL：https://www"
+    },
+    {
+     "id": "gen_北海_社台滝",
+     "field": "article.sections[2].info",
+     "around": "：火曜（繁忙期は無休）\nURL：https://upo"
+    },
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "article.sections[2].info",
+     "around": "278-72-3055\nURL：https://tat"
+    },
+    {
+     "id": "gen_青森_秋元温泉",
+     "field": "article.sections[2].info",
+     "around": "03号経由で車約30分\nURL：https://www"
+    },
+    {
+     "id": "ikata",
+     "field": "article.sections[1].info",
+     "around": "8〜9便程度（要確認）\nURL：https://www"
+    },
+    {
+     "id": "kakunodate",
+     "field": "article.sections[2].info",
+     "around": "角館駅から徒歩約15分\nURL：https://www"
+    },
+    {
+     "id": "kinugawa-onsen",
+     "field": "article.sections[2].info",
+     "around": "泉駅よりバスで約15分\nURL：edowonderla"
+    },
+    {
+     "id": "nanjo-okinawa",
+     "field": "article.sections[1].info",
+     "around": "南城市玉城前川1336\nURL：https://www"
+    },
+    {
+     "id": "okuhida-onsen",
+     "field": "article.sections[1].info",
+     "around": "温泉郷神坂710-58\nURL：https://www"
+    },
+    {
+     "id": "sannai-maruyama",
+     "field": "article.sections[2].info",
+     "around": "内丸山遺跡前」下車すぐ\nURL：https://san"
+    },
+    {
+     "id": "shibu-onsen",
+     "field": "article.sections[1].info",
+     "around": "渋温泉から徒歩約30分\nURL：https://jig"
+    },
+    {
+     "id": "toshima",
+     "field": "article.sections[2].info",
+     "around": "3-5472-9999\nURL：https://www"
+    }
+   ]
+  },
+  {
+   "word": "MIHO",
+   "n": 11,
+   "hits": [
+    {
+     "id": "shigaraki",
+     "field": "dest.description",
+     "around": "を歩きながら鑑賞できる。MIHO MUSEUMはトンネル"
+    },
+    {
+     "id": "koka",
+     "field": "dest.spots[1].name",
+     "around": "MIHO MUSEUM（近郊）"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].title",
+     "around": "MIHO MUSEUM｜山の奥に"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].imageAlt",
+     "around": "MIHO MUSEUM外観と山並"
+    },
+    {
+     "id": "koka",
+     "field": "article.sections[1].info",
+     "around": "■ MIHO MUSEUM\n住所：滋"
+    },
+    {
+     "id": "koka",
+     "field": "article.modelCourse.daytrip",
+     "around": " 甲賀市内でランチ → MIHO MUSEUM → 解散"
+    },
+    {
+     "id": "koka",
+     "field": "article.modelCourse.onenight",
+     "around": "り → 信楽泊。2日目：MIHO MUSEUM → 信楽"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].title",
+     "around": "MIHO MUSEUM｜山の中に"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].imageAlt",
+     "around": "MIHO MUSEUMのトンネル"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.sections[2].info",
+     "around": "■ MIHO MUSEUM\n住所：滋"
+    },
+    {
+     "id": "shigaraki",
+     "field": "article.modelCourse.onenight",
+     "around": "2日目：朝ゆっくり → MIHO MUSEUM（午前中が"
+    }
+   ]
+  },
+  {
+   "word": "HOTEL",
+   "n": 10,
+   "hits": [
+    {
+     "id": "shiretoko",
+     "field": "dest.featured_stay.name",
+     "around": "北こぶし知床 HOTEL&RESORT"
+    },
+    {
+     "id": "takehara",
+     "field": "dest.description",
+     "around": "並ぶ。NIPPONIA HOTEL 竹原 製塩町は築100"
+    },
+    {
+     "id": "takehara",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 竹原 製塩町"
+    },
+    {
+     "id": "ozu",
+     "field": "dest.description",
+     "around": "。宿はNIPPONIA HOTEL 大洲 城下町。城下町全"
+    },
+    {
+     "id": "ozu",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 大洲 城下町"
+    },
+    {
+     "id": "dazaifu",
+     "field": "dest.description",
+     "around": "の光明禅寺の石庭が待つ。HOTEL CULTIA 太宰府は"
+    },
+    {
+     "id": "dazaifu",
+     "field": "dest.featured_stay.name",
+     "around": "HOTEL CULTIA 太宰府"
+    },
+    {
+     "id": "yame",
+     "field": "dest.description",
+     "around": "ある。NIPPONIA HOTEL 八女福島 商家町は茶商"
+    },
+    {
+     "id": "yame",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 八女福島 商家町"
+    },
+    {
+     "id": "misasa2",
+     "field": "dest.featured_stay.name",
+     "around": "HOTEL星取テラスせきがね"
+    }
+   ]
+  },
+  {
+   "word": "NIPPONIA",
+   "n": 9,
+   "hits": [
+    {
+     "id": "takehara",
+     "field": "dest.description",
+     "around": "生家で、白壁の蔵が並ぶ。NIPPONIA HOTEL 竹原 製塩"
+    },
+    {
+     "id": "takehara",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 竹原 製塩"
+    },
+    {
+     "id": "ozu",
+     "field": "dest.description",
+     "around": "ケ地として知られる。宿はNIPPONIA HOTEL 大洲 城下"
+    },
+    {
+     "id": "ozu",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 大洲 城下"
+    },
+    {
+     "id": "tanba-sasayama",
+     "field": "dest.featured_stay.name",
+     "around": "篠山城下町ホテルNIPPONIA"
+    },
+    {
+     "id": "sawara",
+     "field": "dest.description",
+     "around": "る。宿は佐原商家町ホテルNIPPONIAがあり、JR佐原駅から徒"
+    },
+    {
+     "id": "sawara",
+     "field": "dest.featured_stay.name",
+     "around": "佐原商家町ホテル NIPPONIA"
+    },
+    {
+     "id": "yame",
+     "field": "dest.description",
+     "around": "女は玉露の産地でもある。NIPPONIA HOTEL 八女福島 "
+    },
+    {
+     "id": "yame",
+     "field": "dest.featured_stay.name",
+     "around": "NIPPONIA HOTEL 八女福島 "
+    }
+   ]
+  },
+  {
+   "word": "QRAUD",
+   "n": 9,
+   "hits": [
+    {
+     "id": "kochi-ino",
+     "field": "dest.description",
+     "around": "から近い。土佐和紙工芸村QRAUDは国道沿いに立ち、職人の"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "dest.spots[0].name",
+     "around": "土佐和紙工芸村QRAUD"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "dest.mainSpot",
+     "around": "土佐和紙工芸村QRAUD"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.sections[0].title",
+     "around": "土佐和紙工芸村QRAUD｜紙を漉いた手の感触が、"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.sections[0].info",
+     "around": "■ 土佐和紙工芸村QRAUD\n住所：高知県吾川郡いの"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.sections[2].body",
+     "around": "う間に2時間が過ぎる。\nQRAUDでの体験と組み合わせると"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.modelCourse.daytrip",
+     "around": "物館 → 土佐和紙工芸村QRAUD（漉き体験）→ 昼食 →"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.modelCourse.onenight",
+     "around": "目】いの紙の博物館 → QRAUD体験 → 仁淀川沿いの宿"
+    },
+    {
+     "id": "kochi-ino",
+     "field": "article.tips",
+     "around": "には押さえておきたい。\nQRAUDの和紙体験は当日でも空き"
+    }
+   ]
+  },
+  {
+   "word": "co",
+   "n": 9,
+   "hits": [
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "ww.hoheikyo.co.jp"
+    },
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[2].info",
+     "around": "ww.ashikaga.co.jp/"
+    },
+    {
+     "id": "jigokudani",
+     "field": "article.sections[0].info",
+     "around": "ni-yaenkoen.co.jp"
+    },
+    {
+     "id": "nanjo-okinawa",
+     "field": "article.sections[1].info",
+     "around": ".gyokusendo.co.jp/"
+    },
+    {
+     "id": "okuhida-onsen",
+     "field": "article.sections[1].info",
+     "around": "www.ropeway.co.jp/"
+    },
+    {
+     "id": "otaki",
+     "field": "article.sections[2].info",
+     "around": "ww.kominato.co.jp/"
+    },
+    {
+     "id": "ryoishi",
+     "field": "article.sections[2].info",
+     "around": "rikutetsudo.co.jp/"
+    },
+    {
+     "id": "shibu-onsen",
+     "field": "article.sections[1].info",
+     "around": "ni-yaenkoen.co.jp"
+    },
+    {
+     "id": "toshima",
+     "field": "article.sections[2].info",
+     "around": ".tokaikisen.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "PL",
+   "n": 8,
+   "hits": [
+    {
+     "id": "tondabayashi",
+     "field": "dest.description",
+     "around": "町家だ。毎年8月1日にはPL花火芸術の約2万発が夜空"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "dest.spots[2].name",
+     "around": "PL花火芸術（お盆）"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.sections[2].title",
+     "around": "PL花火芸術｜8月1日の夜、"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.sections[2].body",
+     "around": "年8月1日、お盆前夜。\nPLの花火が上がる。\n\n打ち"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.sections[2].imageAlt",
+     "around": "PLの夜空を染める大輪の花火"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.sections[2].info",
+     "around": "■ PL花火芸術\n開催日：毎年8"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.sections[2].info",
+     "around": "（荒天時は翌日）\n場所：PL教団周辺（富田林市喜志町"
+    },
+    {
+     "id": "tondabayashi",
+     "field": "article.tips",
+     "around": "話は必ず聞いてほしい。\nPL花火は当日の交通規制が早"
+    }
+   ]
+  },
+  {
+   "word": "MOO",
+   "n": 8,
+   "hits": [
+    {
+     "id": "hokkaido-kushiro",
+     "field": "dest.description",
+     "around": "フィッシャーマンズワーフMOOは川沿いの複合施設で、市"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "dest.spots[2].name",
+     "around": "フィッシャーマンズワーフMOO"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.sections[2].title",
+     "around": "フィッシャーマンズワーフMOO｜夜に行く市場には、ちゃ"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.sections[2].body",
+     "around": "\n川沿いにある複合施設がMOO。\n建物の中に市場があっ"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.sections[2].imageAlt",
+     "around": "フィッシャーマンズワーフMOOの炉ばた"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.sections[2].info",
+     "around": "フィッシャーマンズワーフMOO\n住所：北海道釧路市錦町"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.modelCourse.daytrip",
+     "around": "：幣舞橋で夕日 → 夜：MOOで炉ばた"
+    },
+    {
+     "id": "hokkaido-kushiro",
+     "field": "article.modelCourse.onenight",
+     "around": " 夕方に幣舞橋 → 夜はMOOで炉ばた／2日目：朝霧の"
+    }
+   ]
+  },
+  {
+   "word": "Suica",
+   "n": 8,
+   "hits": [
+    {
+     "id": "ishinomaki",
+     "field": "article.tips",
+     "around": "街の雰囲気がつかめる。\nSuicaが使えない店も多いので現"
+    },
+    {
+     "id": "kanagawa-yokohama",
+     "field": "article.tips",
+     "around": "動したほうが絶対いい。\nSuicaで全部動ける。現金は中華"
+    },
+    {
+     "id": "koyasan",
+     "field": "article.tips",
+     "around": "高野山への電車はSuica・ICOCAが使えない区"
+    },
+    {
+     "id": "matsushima",
+     "field": "article.tips",
+     "around": "降だと別の顔が見える。\nSuicaは使えるが、屋台は現金の"
+    },
+    {
+     "id": "miyanoshita",
+     "field": "article.sections[2].body",
+     "around": "のを聞いた。\n\n乗車は Suica 対応。\n混雑する週末を"
+    },
+    {
+     "id": "miyanoshita",
+     "field": "article.sections[2].info",
+     "around": "駅〜宮ノ下駅：約40分\nSuica・PASMO対応\n宮ノ下"
+    },
+    {
+     "id": "ogaki",
+     "field": "article.tips",
+     "around": "なら養老鉄道が便利だ。\nSuicaは使えないので小銭を用意"
+    },
+    {
+     "id": "yugawara-onsen",
+     "field": "article.tips",
+     "around": "「温泉場」行きに乗る。\nSuicaが使えるので小銭は不要。"
+    }
+   ]
+  },
+  {
+   "word": "MOA",
+   "n": 7,
+   "hits": [
+    {
+     "id": "atami",
+     "field": "dest.description",
+     "around": "熱海駅から徒歩15分だ。MOA美術館は駅からバスで10"
+    },
+    {
+     "id": "atami",
+     "field": "dest.spots[2].name",
+     "around": "MOA美術館"
+    },
+    {
+     "id": "atami",
+     "field": "article.sections[2].title",
+     "around": "MOA美術館｜エスカレーターを"
+    },
+    {
+     "id": "atami",
+     "field": "article.sections[2].imageAlt",
+     "around": "MOA美術館の円形ホールと展示"
+    },
+    {
+     "id": "atami",
+     "field": "article.sections[2].info",
+     "around": "■ MOA美術館\n住所：静岡県熱海"
+    },
+    {
+     "id": "atami",
+     "field": "article.modelCourse.daytrip",
+     "around": "MOA美術館→起雲閣→熱海銀座"
+    },
+    {
+     "id": "atami",
+     "field": "article.modelCourse.onenight",
+     "around": "1日目：MOA美術館→起雲閣→熱海銀座"
+    }
+   ]
+  },
+  {
+   "word": "Jnn",
+   "n": 7,
+   "hits": [
+    {
+     "id": "tanba-sasayama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "makurazaki",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "makurazaki",
+     "field": "dest.imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "mimasaka",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "kaizu-osaki",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "metasequoia",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "日:Jnn"
+    },
+    {
+     "id": "hikone-2",
+     "field": "dest.imageCredit.author",
+     "around": "日:Jnn"
+    }
+   ]
+  },
+  {
+   "word": "INAX",
+   "n": 7,
+   "hits": [
+    {
+     "id": "tokoname",
+     "field": "dest.description",
+     "around": "あることが実感に変わる。INAXライブミュージアムは焼き"
+    },
+    {
+     "id": "tokoname",
+     "field": "dest.spots[2].name",
+     "around": "INAX ライブミュージアム"
+    },
+    {
+     "id": "tokoname",
+     "field": "article.sections[2].title",
+     "around": "INAXライブミュージアム｜タイ"
+    },
+    {
+     "id": "tokoname",
+     "field": "article.sections[2].imageAlt",
+     "around": "INAXライブミュージアムの窯と"
+    },
+    {
+     "id": "tokoname",
+     "field": "article.sections[2].info",
+     "around": "■ INAXライブミュージアム\n住所"
+    },
+    {
+     "id": "tokoname",
+     "field": "article.modelCourse.daytrip",
+     "around": "ショップで急須を選ぶ→：INAXライブミュージアム→：名"
+    },
+    {
+     "id": "tokoname",
+     "field": "article.modelCourse.onenight",
+     "around": "日を見る。2日目：午前にINAXライブミュージアム→工房"
+    }
+   ]
+  },
+  {
+   "word": "Fujitani",
+   "n": 7,
+   "hits": [
+    {
+     "id": "katsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "藤谷良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "takeda-castle",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "藤谷良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cape",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "秀(Yoshihide Fujitani)"
+    },
+    {
+     "id": "echizen-cape",
+     "field": "dest.imageCredit.author",
+     "around": "秀(Yoshihide Fujitani)"
+    },
+    {
+     "id": "mikuni-minato",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "藤谷良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cliff",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "藤谷良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cliff",
+     "field": "dest.imageCredit.author",
+     "around": "藤谷良秀(Fujitani Yoshihide)"
+    }
+   ]
+  },
+  {
+   "word": "Yoshihide",
+   "n": 7,
+   "hits": [
+    {
+     "id": "katsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "takeda-castle",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cape",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "藤谷良秀(Yoshihide Fujitani)"
+    },
+    {
+     "id": "echizen-cape",
+     "field": "dest.imageCredit.author",
+     "around": "藤谷良秀(Yoshihide Fujitani)"
+    },
+    {
+     "id": "mikuni-minato",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cliff",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "良秀(Fujitani Yoshihide)"
+    },
+    {
+     "id": "echizen-cliff",
+     "field": "dest.imageCredit.author",
+     "around": "良秀(Fujitani Yoshihide)"
+    }
+   ]
+  },
+  {
+   "word": "docomo",
+   "n": 7,
+   "hits": [
+    {
+     "id": "gen_北海_アポイ岳",
+     "field": "article.sections[1].info",
+     "around": "須\n携帯電波：山頂付近はdocomoのみ繋がる場合あり\n※単"
+    },
+    {
+     "id": "gen_北海_シタバヌプリ山",
+     "field": "article.sections[1].info",
+     "around": "こと）\n電波：山頂付近でdocomoがかろうじて入る程度"
+    },
+    {
+     "id": "gen_北海_佐幌岳",
+     "field": "article.sections[1].info",
+     "around": "し\n携帯電波：山頂付近はdocomoで微弱につながる程度"
+    },
+    {
+     "id": "gen_北海_臼別温泉",
+     "field": "article.sections[1].info",
+     "around": "と\n携帯電波：ほぼ不通（docomo含む）"
+    },
+    {
+     "id": "hiburi",
+     "field": "article.tips",
+     "around": "意していくこと。\n電波はdocomoが比較的つながりやすかっ"
+    },
+    {
+     "id": "kashiwajima",
+     "field": "article.tips",
+     "around": "は数台しかない。\n電波はdocomoが比較的安定している。"
+    },
+    {
+     "id": "nishinoshima",
+     "field": "article.groups[0].tips",
+     "around": "達しておくこと。\n電波はdocomoが比較的安定している。"
+    }
+   ]
+  },
+  {
+   "word": "iPhone",
+   "n": 6,
+   "hits": [
+    {
+     "id": "kurashiki-o",
+     "field": "dest.imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    },
+    {
+     "id": "marugame",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    },
+    {
+     "id": "kanonji",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    },
+    {
+     "id": "kanonji",
+     "field": "dest.imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    },
+    {
+     "id": "zentsuji",
+     "field": "dest.imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    },
+    {
+     "id": "niche_香川_6",
+     "field": "dest.imageCredit.author",
+     "around": "iPhone修理/カスタマイズパーツ"
+    }
+   ]
+  },
+  {
+   "word": "ANDO",
+   "n": 6,
+   "hits": [
+    {
+     "id": "naoshima",
+     "field": "dest.description",
+     "around": "を歩きながら作品を探す。ANDO MUSEAMは外観が築"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].title",
+     "around": "ANDO MUSEUM｜安藤忠雄"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].imageAlt",
+     "around": "ANDO MUSEUMの外観"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.sections[2].info",
+     "around": "■ ANDO MUSEUM\n住所：香"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.modelCourse.daytrip",
+     "around": "食 → 家プロジェクト＋ANDO MUSEUM（3時間）"
+    },
+    {
+     "id": "naoshima",
+     "field": "article.modelCourse.onenight",
+     "around": "→ 家プロジェクト → ANDO MUSEUM → 昼過"
+    }
+   ]
+  },
+  {
+   "word": "GALA",
+   "n": 6,
+   "hits": [
+    {
+     "id": "nozawa-onsen-niigata",
+     "field": "dest.description",
+     "around": "山々が連なる眺めが待つ。GALA湯沢は新幹線駅に直結した"
+    },
+    {
+     "id": "nozawa-onsen-niigata",
+     "field": "dest.spots[2].name",
+     "around": "GALA湯沢"
+    },
+    {
+     "id": "nozawa-onsen-niigata",
+     "field": "dest.seo.title",
+     "around": "場】湯沢高原・湯沢温泉・GALA湯沢｜新潟県"
+    },
+    {
+     "id": "nozawa-onsen-niigata",
+     "field": "dest.seo.description",
+     "around": "ッキングの拠点にもなる。GALA湯沢は新幹線駅に直結した"
+    },
+    {
+     "id": "niigata-uono",
+     "field": "dest.description",
+     "around": "格的な滑走を楽しめます。GALA湯沢は上越新幹線の駅に直"
+    },
+    {
+     "id": "niigata-uono",
+     "field": "dest.spots[1].name",
+     "around": "GALA湯沢"
+    }
+   ]
+  },
+  {
+   "word": "Google",
+   "n": 6,
+   "hits": [
+    {
+     "id": "gen_栃木_神田城",
+     "field": "article.tips",
+     "around": "の場所がわかりにくい。\nGoogle マップで「神田城跡」と"
+    },
+    {
+     "id": "gen_茨城_伊佐城",
+     "field": "article.tips",
+     "around": "案内板も少ない。\n事前にGoogleマップに「伊佐城跡」と入"
+    },
+    {
+     "id": "gen_茨城_羽田山",
+     "field": "article.sections[2].info",
+     "around": "により異なる）\n※事前にGoogle マップで「那珂市 食堂"
+    },
+    {
+     "id": "hioki",
+     "field": "article.sections[2].body",
+     "around": "内板はあるが、小さい。\nGoogleマップでも迷う。\n\n細い"
+    },
+    {
+     "id": "irabu-island",
+     "field": "article.sections[2].body",
+     "around": "\n場所がわかりにくい。\nGoogleマップで「伊良部島 三角"
+    },
+    {
+     "id": "irabu-island",
+     "field": "article.sections[2].info",
+     "around": "県宮古島市伊良部（詳細はGoogleマップ参照）\n所要時間："
+    }
+   ]
+  },
+  {
+   "word": "RESORT",
+   "n": 5,
+   "hits": [
+    {
+     "id": "beppu",
+     "field": "dest.description",
+     "around": "せない。宿はAMANE RESORT SEIKAIが代表格で"
+    },
+    {
+     "id": "beppu",
+     "field": "dest.featured_stay.name",
+     "around": "AMANE RESORT SEIKAI（潮騒の宿"
+    },
+    {
+     "id": "shiretoko",
+     "field": "dest.featured_stay.name",
+     "around": "こぶし知床 HOTEL&RESORT"
+    },
+    {
+     "id": "ie-island",
+     "field": "dest.featured_stay.name",
+     "around": "YYY CLUB iE RESORT"
+    },
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.featured_stay.name",
+     "around": "雲閣 MOUNTAIN RESORT 1923"
+    }
+   ]
+  },
+  {
+   "word": "by",
+   "n": 5,
+   "hits": [
+    {
+     "id": "goto",
+     "field": "dest.featured_stay.name",
+     "around": "五島リトリート ray by 温故知新"
+    },
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "s. Uploaded by 百楽兎"
+    },
+    {
+     "id": "hokkaido-asahikawa",
+     "field": "dest.featured_stay.name",
+     "around": "OMO7旭川 by 星野リゾート"
+    },
+    {
+     "id": "fukue-island",
+     "field": "dest.description",
+     "around": "五島リトリート ray by 温故知新は全26室で、"
+    },
+    {
+     "id": "fukue-island",
+     "field": "dest.featured_stay.name",
+     "around": "五島リトリート ray by 温故知新"
+    }
+   ]
+  },
+  {
+   "word": "Tea-making",
+   "n": 5,
+   "hits": [
+    {
+     "id": "nyuto-onsen",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "akita-semboku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    }
+   ]
+  },
+  {
+   "word": "tea",
+   "n": 5,
+   "hits": [
+    {
+     "id": "nyuto-onsen",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "tazawako",
+     "field": "dest.imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    },
+    {
+     "id": "akita-semboku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "(Tea-making tea) 掬茶"
+    }
+   ]
+  },
+  {
+   "word": "User",
+   "n": 5,
+   "hits": [
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ja:User:Fluffy nns."
+    },
+    {
+     "id": "tokoname",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ja:User:To-emonにより撮"
+    },
+    {
+     "id": "gen_北海_多和平",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "User:欅"
+    },
+    {
+     "id": "tobishima-island",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "User:あばさー"
+    },
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "l uploader: User:金翅大鹏鸟 at zh"
+    }
+   ]
+  },
+  {
+   "word": "DL",
+   "n": 5,
+   "hits": [
+    {
+     "id": "gen_北海_サマッカリヌプリ",
+     "field": "article.tips",
+     "around": "は事前にオフライン地図をDLしておく。\n電波がほぼ入"
+    },
+    {
+     "id": "gen_北海_チトカニウシ山",
+     "field": "article.tips",
+     "around": "」のオフライン地図は必ずDLしておく。\n携行食は多め"
+    },
+    {
+     "id": "gen_北海_豊似岳",
+     "field": "article.tips",
+     "around": "のオフライン地図を事前にDL。\n水は1L以上。行動食"
+    },
+    {
+     "id": "hachimantai-onsen",
+     "field": "article.tips",
+     "around": "オフラインマップを事前にDLしておくと安心。"
+    },
+    {
+     "id": "ikata",
+     "field": "article.tips",
+     "around": "でオフライン地図は事前にDLしておくと安心。"
+    }
+   ]
+  },
+  {
+   "word": "ph",
+   "n": 5,
+   "hits": [
+    {
+     "id": "gen_北海_サマッケヌプリ山",
+     "field": "article.sections[2].body",
+     "around": "くような感覚があった。\nph1.8という強酸性の湯。"
+    },
+    {
+     "id": "gen_北海_遠音別岳",
+     "field": "article.sections[2].body",
+     "around": "呂だ。\n無料で入れる。\nph値が高く、肌がきしきしす"
+    },
+    {
+     "id": "gen_群馬_万座温泉",
+     "field": "article.sections[0].body",
+     "around": "内屈指と言われている。\nphは約2〜3の強酸性。\n肌"
+    },
+    {
+     "id": "gen_群馬_白砂山",
+     "field": "article.sections[2].body",
+     "around": "。\n草津の湯は強酸性。\nph2.1。\n金属アクセサリ"
+    },
+    {
+     "id": "myoko-kogen",
+     "field": "article.sections[2].body",
+     "around": "かいというより、熱い。\nph9以上のアルカリ性で、肌"
+    }
+   ]
+  },
+  {
+   "word": "flickr",
+   "n": 4,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "https://www.flickr.com/photos/"
+    },
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "https://www.flickr.com/photos/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "https://www.flickr.com/photos/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "https://www.flickr.com/photos/"
+    }
+   ]
+  },
+  {
+   "word": "photos",
+   "n": 4,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": ".flickr.com/photos/kinden/"
+    },
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": ".flickr.com/photos/ted_chi/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": ".flickr.com/photos/wallslide/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": ".flickr.com/photos/wallslide/"
+    }
+   ]
+  },
+  {
+   "word": "Bandai",
+   "n": 4,
+   "hits": [
+    {
+     "id": "niigata-city",
+     "field": "dest.description",
+     "around": "。港の再開発エリア、ピアBandaiは木製デッキ沿いに鮮魚店"
+    },
+    {
+     "id": "niigata-city",
+     "field": "dest.spots[0].name",
+     "around": "ピアBandai"
+    },
+    {
+     "id": "niigata-city",
+     "field": "dest.mainSpot",
+     "around": "ピアBandai"
+    },
+    {
+     "id": "niigata-city",
+     "field": "dest.seo.description",
+     "around": "。港の再開発エリア、ピアBandaiは木製デッキ沿いに鮮魚店"
+    }
+   ]
+  },
+  {
+   "word": "TR",
+   "n": 4,
+   "hits": [
+    {
+     "id": "hinokage-onsen",
+     "field": "dest.description",
+     "around": "なった車両二両を改装したTR列車の宿で、実際に列車の"
+    },
+    {
+     "id": "hinokage-onsen",
+     "field": "dest.spots[0].name",
+     "around": "TR列車の宿"
+    },
+    {
+     "id": "hinokage-onsen",
+     "field": "dest.mainSpot",
+     "around": "TR列車の宿"
+    },
+    {
+     "id": "hinokage-onsen",
+     "field": "dest.featured_stay.name",
+     "around": "日之影温泉駅 TR列車の宿"
+    }
+   ]
+  },
+  {
+   "word": "NPO",
+   "n": 4,
+   "hits": [
+    {
+     "id": "gen_北海_タウシュベツ山",
+     "field": "article.sections[0].info",
+     "around": "：ガイドツアー参加必須（NPO法人ひがし大雪自然ガイド"
+    },
+    {
+     "id": "gen_北海_タウシュベツ山",
+     "field": "article.sections[1].info",
+     "around": "■ NPO法人ひがし大雪自然ガイド"
+    },
+    {
+     "id": "gen_北海_糠平山",
+     "field": "article.sections[1].info",
+     "around": "金：大人3,500円〜（NPO法人ひがし大雪自然ガイド"
+    },
+    {
+     "id": "teshima",
+     "field": "article.sections[2].body",
+     "around": "んで荒れていたらしい。\nNPOや地域の人たちが何年もか"
+    }
+   ]
+  },
+  {
+   "word": "RAC",
+   "n": 4,
+   "hits": [
+    {
+     "id": "kitadaitojima",
+     "field": "article.sections[0].info",
+     "around": "：沖縄県島尻郡北大東村\nRAC（琉球エアコミューター）"
+    },
+    {
+     "id": "minamidaitojima",
+     "field": "article.sections[0].body",
+     "around": "那覇空港からRAC（琉球エアーコミューター"
+    },
+    {
+     "id": "minamidaitojima",
+     "field": "article.sections[0].info",
+     "around": "郡南大東村\n那覇空港からRAC便で約55分\n1日2〜3"
+    },
+    {
+     "id": "tarama-island",
+     "field": "article.sections[2].info",
+     "around": "琉球エアーコミューター（RAC）宮古〜多良間：所要約2"
+    }
+   ]
+  },
+  {
+   "word": "Ent",
+   "n": 4,
+   "hits": [
+    {
+     "id": "nishinoshima",
+     "field": "article.groups[2].description",
+     "around": "、島の窓口になっている。Entôは隠岐ユネスコ世界ジオ"
+    },
+    {
+     "id": "nishinoshima",
+     "field": "article.groups[2].stay.name",
+     "around": "Entô（エントウ）"
+    },
+    {
+     "id": "nishinoshima",
+     "field": "article.groups[3].description",
+     "around": "が長い年月を物語る。宿のEntô（エントウ）は菱浦港か"
+    },
+    {
+     "id": "nishinoshima",
+     "field": "article.groups[3].stay.name",
+     "around": "Entô（エントウ）"
+    }
+   ]
+  },
+  {
+   "word": "Ryokan",
+   "n": 3,
+   "hits": [
+    {
+     "id": "onomichi",
+     "field": "dest.description",
+     "around": "日を締めくくれる。宿の「Ryokan 尾道西山（西山別館）」"
+    },
+    {
+     "id": "onomichi",
+     "field": "dest.featured_stay.name",
+     "around": "Ryokan 尾道西山（西山別館）"
+    },
+    {
+     "id": "yobuko",
+     "field": "dest.featured_stay.name",
+     "around": "尾ノ上Ryokan"
+    }
+   ]
+  },
+  {
+   "word": "ray",
+   "n": 3,
+   "hits": [
+    {
+     "id": "goto",
+     "field": "dest.featured_stay.name",
+     "around": "五島リトリート ray by 温故知新"
+    },
+    {
+     "id": "fukue-island",
+     "field": "dest.description",
+     "around": "見える。五島リトリート ray by 温故知新は全26"
+    },
+    {
+     "id": "fukue-island",
+     "field": "dest.featured_stay.name",
+     "around": "五島リトリート ray by 温故知新"
+    }
+   ]
+  },
+  {
+   "word": "of",
+   "n": 3,
+   "hits": [
+    {
+     "id": "minami-izu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "n Authority of Japan)"
+    },
+    {
+     "id": "tsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "lic Library of Tsuyama"
+    },
+    {
+     "id": "niche_岡山_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "lic Library of Tsuyama"
+    }
+   ]
+  },
+  {
+   "word": "machine-readable",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "No machine-readable author prov"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "No machine-readable author prov"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "No machine-readable author prov"
+    }
+   ]
+  },
+  {
+   "word": "author",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ne-readable author provided. お"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ne-readable author provided. ほ"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ne-readable author provided. お"
+    }
+   ]
+  },
+  {
+   "word": "provided",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "able author provided. おぉたむすねィく探検"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "able author provided. ほくなん assum"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "able author provided. おぉたむすねィく探検"
+    }
+   ]
+  },
+  {
+   "word": "assumed",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "おぉたむすねィく探検隊 assumed (based on c"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "vided. ほくなん assumed (based on c"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "おぉたむすねィく探検隊 assumed (based on c"
+    }
+   ]
+  },
+  {
+   "word": "based",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "検隊 assumed (based on copyrigh"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "なん assumed (based on copyrigh"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "検隊 assumed (based on copyrigh"
+    }
+   ]
+  },
+  {
+   "word": "on",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "umed (based on copyright c"
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "umed (based on copyright c"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "umed (based on copyright c"
+    }
+   ]
+  },
+  {
+   "word": "copyright",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "d (based on copyright claims)."
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "d (based on copyright claims)."
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "d (based on copyright claims)."
+    }
+   ]
+  },
+  {
+   "word": "claims",
+   "n": 3,
+   "hits": [
+    {
+     "id": "sakaiminato",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "n copyright claims)."
+    },
+    {
+     "id": "tomakomai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "n copyright claims)."
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "n copyright claims)."
+    }
+   ]
+  },
+  {
+   "word": "from",
+   "n": 3,
+   "hits": [
+    {
+     "id": "ichinoseki",
+     "field": "dest.imageCredit.author",
+     "around": "uyoh (田中十洋) from Japan"
+    },
+    {
+     "id": "shonai",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ひきこもりたい from Japan."
+    },
+    {
+     "id": "fukushima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "水村 亜里 from Fukushima, "
+    }
+   ]
+  },
+  {
+   "word": "YOU",
+   "n": 3,
+   "hits": [
+    {
+     "id": "gen_北海_上の湯温泉",
+     "field": "article.sections[2].info",
+     "around": "■ 道の駅 YOU・遊・もり\n住所：北海道"
+    },
+    {
+     "id": "gen_北海_見市温泉",
+     "field": "article.sections[2].info",
+     "around": "■ 道の駅 YOU・遊・もり（八雲町）\n住"
+    },
+    {
+     "id": "yakumo",
+     "field": "article.sections[1].info",
+     "around": " 噴火湾展望館（道の駅 YOU・遊・もり内）\n住所：北"
+    }
+   ]
+  },
+  {
+   "word": "BC",
+   "n": 3,
+   "hits": [
+    {
+     "id": "gen_北海_西クマネシリ岳",
+     "field": "article.sections[0].body",
+     "around": "でもいい。\nでもその日はBCスキーを選んだ。\n\n樹林"
+    },
+    {
+     "id": "gen_北海_西クマネシリ岳",
+     "field": "article.sections[0].info",
+     "around": "は積雪状況の確認が必須。BCスキーまたはスノーシュー"
+    },
+    {
+     "id": "gen_北海_西クマネシリ岳",
+     "field": "article.sections[1].body",
+     "around": "間が40分になる快感は、BCの醍醐味そのものだ。"
+    }
+   ]
+  },
+  {
+   "word": "TAOYA",
+   "n": 3,
+   "hits": [
+    {
+     "id": "gen_栃木_TAOYA日光霧降",
+     "field": "article.sections[0].title",
+     "around": "TAOYA日光霧降｜露天に入った瞬"
+    },
+    {
+     "id": "gen_栃木_TAOYA日光霧降",
+     "field": "article.sections[0].info",
+     "around": "■ TAOYA日光霧降\n住所：栃木県日"
+    },
+    {
+     "id": "gen_栃木_TAOYA日光霧降",
+     "field": "article.modelCourse.daytrip",
+     "around": "平天空回廊→16:00 TAOYA日光霧降で日帰り入浴→1"
+    }
+   ]
+  },
+  {
+   "word": "suica",
+   "n": 3,
+   "hits": [
+    {
+     "id": "goshogawara",
+     "field": "article.sections[1].body",
+     "around": "雪に埋もれるらしい。\n\nsuicaは使えない。"
+    },
+    {
+     "id": "goshogawara",
+     "field": "article.sections[1].info",
+     "around": "）\n所要時間：約50分\nsuica・icカード使用不可"
+    },
+    {
+     "id": "goshogawara",
+     "field": "article.tips",
+     "around": "津軽鉄道はsuicaが使えない。\n小銭を用意"
+    }
+   ]
+  },
+  {
+   "word": "TOTOCO",
+   "n": 3,
+   "hits": [
+    {
+     "id": "odawara",
+     "field": "article.sections[1].body",
+     "around": "リアは「小田原漁港の駅 TOTOCO小田原」も隣接。\n2階の"
+    },
+    {
+     "id": "odawara",
+     "field": "article.sections[1].info",
+     "around": "■ TOTOCO小田原（小田原漁港の駅）"
+    },
+    {
+     "id": "odawara",
+     "field": "article.modelCourse.daytrip",
+     "around": "かまぼこ（試食・土産）→TOTOCO小田原で海鮮ランチ→漁港"
+    }
+   ]
+  },
+  {
+   "word": "AMANE",
+   "n": 2,
+   "hits": [
+    {
+     "id": "beppu",
+     "field": "dest.description",
+     "around": "ーランドも外せない。宿はAMANE RESORT SEIK"
+    },
+    {
+     "id": "beppu",
+     "field": "dest.featured_stay.name",
+     "around": "AMANE RESORT SEIK"
+    }
+   ]
+  },
+  {
+   "word": "SEIKAI",
+   "n": 2,
+   "hits": [
+    {
+     "id": "beppu",
+     "field": "dest.description",
+     "around": "MANE RESORT SEIKAIが代表格で、別府大学駅か"
+    },
+    {
+     "id": "beppu",
+     "field": "dest.featured_stay.name",
+     "around": "MANE RESORT SEIKAI（潮騒の宿 晴海）"
+    }
+   ]
+  },
+  {
+   "word": "Si-take",
+   "n": 2,
+   "hits": [
+    {
+     "id": "kurokawa-k",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Si-take. at Japanes"
+    },
+    {
+     "id": "kuchinoerabu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Si-take. at Japanes"
+    }
+   ]
+  },
+  {
+   "word": "Mt",
+   "n": 2,
+   "hits": [
+    {
+     "id": "unzen",
+     "field": "dest.description",
+     "around": "がれる。1917年創業のMt.Resort 雲仙九州"
+    },
+    {
+     "id": "unzen",
+     "field": "dest.featured_stay.name",
+     "around": "Mt.Resort 雲仙九州"
+    }
+   ]
+  },
+  {
+   "word": "Resort",
+   "n": 2,
+   "hits": [
+    {
+     "id": "unzen",
+     "field": "dest.description",
+     "around": "。1917年創業のMt.Resort 雲仙九州ホテルは雲仙地"
+    },
+    {
+     "id": "unzen",
+     "field": "dest.featured_stay.name",
+     "around": "Mt.Resort 雲仙九州ホテル"
+    }
+   ]
+  },
+  {
+   "word": "ja",
+   "n": 2,
+   "hits": [
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ja:User:Fluffy"
+    },
+    {
+     "id": "tokoname",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ja:User:To-emo"
+    }
+   ]
+  },
+  {
+   "word": "Zai",
+   "n": 2,
+   "hits": [
+    {
+     "id": "misasa-onsen",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "Zai零細系統保護協会"
+    },
+    {
+     "id": "yonago",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Zai零細系統保護協会"
+    }
+   ]
+  },
+  {
+   "word": "Public",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "津山市立図書館 Public Library of "
+    },
+    {
+     "id": "niche_岡山_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "津山市立図書館 Public Library of "
+    }
+   ]
+  },
+  {
+   "word": "Library",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "立図書館 Public Library of Tsuyama"
+    },
+    {
+     "id": "niche_岡山_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "立図書館 Public Library of Tsuyama"
+    }
+   ]
+  },
+  {
+   "word": "Tsuyama",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tsuyama",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": " Library of Tsuyama"
+    },
+    {
+     "id": "niche_岡山_3",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": " Library of Tsuyama"
+    }
+   ]
+  },
+  {
+   "word": "TENGU",
+   "n": 2,
+   "hits": [
+    {
+     "id": "shikoku-karst",
+     "field": "dest.description",
+     "around": "冷たい。星ふるヴィレッジTENGUにはプラネタリウムと星空"
+    },
+    {
+     "id": "shikoku-karst",
+     "field": "dest.featured_stay.name",
+     "around": "星ふるヴィレッジTENGU"
+    }
+   ]
+  },
+  {
+   "word": "UTC",
+   "n": 2,
+   "hits": [
+    {
+     "id": "ryusendo",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": " (土) 01:03 (UTC)"
+    },
+    {
+     "id": "ryusendo",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": " (土) 01:03 (UTC)"
+    }
+   ]
+  },
+  {
+   "word": "CP",
+   "n": 2,
+   "hits": [
+    {
+     "id": "kakegawa",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "観光・CP課"
+    },
+    {
+     "id": "katsunuma",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "観光・CP課"
+    }
+   ]
+  },
+  {
+   "word": "CULTIA",
+   "n": 2,
+   "hits": [
+    {
+     "id": "dazaifu",
+     "field": "dest.description",
+     "around": "石庭が待つ。HOTEL CULTIA 太宰府は門前町の歴史的"
+    },
+    {
+     "id": "dazaifu",
+     "field": "dest.featured_stay.name",
+     "around": "HOTEL CULTIA 太宰府"
+    }
+   ]
+  },
+  {
+   "word": "user",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_北海_旭岳温泉",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "user:ほくなん"
+    },
+    {
+     "id": "gen_北海_東川町",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "user:ほくなん"
+    }
+   ]
+  },
+  {
+   "word": "KIKI",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.description",
+     "around": "ーミナルまでアクセスし、KIKI知床 ナチュラルリゾート"
+    },
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.featured_stay.name",
+     "around": "KIKI知床 ナチュラルリゾート"
+    }
+   ]
+  },
+  {
+   "word": "Wiki",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_群馬_敷島温泉",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ウィキ太郎 (Wiki Taro)"
+    },
+    {
+     "id": "gen_群馬_法師温泉",
+     "field": "dest.imageCredit.author",
+     "around": "ウィキ太郎 (Wiki Taro)"
+    }
+   ]
+  },
+  {
+   "word": "Taro",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_群馬_敷島温泉",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ウィキ太郎 (Wiki Taro)"
+    },
+    {
+     "id": "gen_群馬_法師温泉",
+     "field": "dest.imageCredit.author",
+     "around": "ウィキ太郎 (Wiki Taro)"
+    }
+   ]
+  },
+  {
+   "word": "arita",
+   "n": 2,
+   "hits": [
+    {
+     "id": "arita",
+     "field": "dest.description",
+     "around": "静かに歩くなら秋がいい。arita huisは全10室の宿"
+    },
+    {
+     "id": "arita",
+     "field": "dest.featured_stay.name",
+     "around": "arita huis（アリタハウス"
+    }
+   ]
+  },
+  {
+   "word": "huis",
+   "n": 2,
+   "hits": [
+    {
+     "id": "arita",
+     "field": "dest.description",
+     "around": "ら秋がいい。arita huisは全10室の宿だ。町の中"
+    },
+    {
+     "id": "arita",
+     "field": "dest.featured_stay.name",
+     "around": "arita huis（アリタハウス）"
+    }
+   ]
+  },
+  {
+   "word": "Jeremy",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "Jeremy Hall さん htt"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "Jeremy Hall さん htt"
+    }
+   ]
+  },
+  {
+   "word": "Hall",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "Jeremy Hall さん https://"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "Jeremy Hall さん https://"
+    }
+   ]
+  },
+  {
+   "word": "wallslide",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tobe",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": ".com/photos/wallslide/"
+    },
+    {
+     "id": "tobe",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": ".com/photos/wallslide/"
+    }
+   ]
+  },
+  {
+   "word": "uploader",
+   "n": 2,
+   "hits": [
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "he original uploader was 常陸介 at "
+    },
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Original uploader: User:金翅大鹏鸟"
+    }
+   ]
+  },
+  {
+   "word": "talk",
+   "n": 2,
+   "hits": [
+    {
+     "id": "kawaji-onsen",
+     "field": "dest.imageCredit.author",
+     "around": "妖精書士 (talk)"
+    },
+    {
+     "id": "zuiryuji",
+     "field": "dest.spots[1].imageCredit.author",
+     "around": "柑橘類 (talk)"
+    }
+   ]
+  },
+  {
+   "word": "TOYAMA",
+   "n": 2,
+   "hits": [
+    {
+     "id": "toyama-glass",
+     "field": "dest.description",
+     "around": "富山駅前に立つTOYAMAキラリは、隈研吾設計の複"
+    },
+    {
+     "id": "toyama-glass",
+     "field": "dest.spots[1].name",
+     "around": "TOYAMAキラリ"
+    }
+   ]
+  },
+  {
+   "word": "EN",
+   "n": 2,
+   "hits": [
+    {
+     "id": "takeda-castle",
+     "field": "dest.description",
+     "around": "3室の竹田城城下町ホテルENがある。石垣と霧、静かな"
+    },
+    {
+     "id": "takeda-castle",
+     "field": "dest.featured_stay.name",
+     "around": "竹田城 城下町ホテルEN"
+    }
+   ]
+  },
+  {
+   "word": "umie",
+   "n": 2,
+   "hits": [
+    {
+     "id": "kobe-port",
+     "field": "dest.description",
+     "around": "十分まわれる。中心にあるumieは港に面したショッピング"
+    },
+    {
+     "id": "kobe-port",
+     "field": "dest.seo.description",
+     "around": "合観光地区だ。中心にあるumieは港に面したショッピング"
+    }
+   ]
+  },
+  {
+   "word": "EXPO",
+   "n": 2,
+   "hits": [
+    {
+     "id": "senri",
+     "field": "dest.description",
+     "around": "ながら登ることができる。EXPO70パビリオンは1970"
+    },
+    {
+     "id": "senri",
+     "field": "dest.spots[1].name",
+     "around": "EXPO 70パビリオン"
+    }
+   ]
+  },
+  {
+   "word": "ZOZO",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tokyo",
+     "field": "dest.description",
+     "around": "た自由が丘、幕張メッセとZOZOマリンスタジアムが並ぶ幕"
+    },
+    {
+     "id": "tokyo",
+     "field": "dest.spots[6].description",
+     "around": "幕張メッセの白い建造物、ZOZOマリンスタジアムの曲線、"
+    }
+   ]
+  },
+  {
+   "word": "SCOT",
+   "n": 2,
+   "hits": [
+    {
+     "id": "niche_富山_2",
+     "field": "dest.description",
+     "around": "、劇作家・鈴木忠志率いるSCOTの本拠地である利賀芸術公"
+    },
+    {
+     "id": "niche_富山_2",
+     "field": "dest.spots[2].description",
+     "around": "SCOTの劇場群が点在する演劇の"
+    }
+   ]
+  },
+  {
+   "word": "PDF",
+   "n": 2,
+   "hits": [
+    {
+     "id": "niche_長野_1",
+     "field": "dest.featured_stay.shuttleInfo",
+     "around": "運行。時刻は公式サイトのPDFで案内"
+    },
+    {
+     "id": "hinoemata-onsen",
+     "field": "dest.carFree.timetable[1].label",
+     "around": "令和8年3月14日改正・PDF）"
+    }
+   ]
+  },
+  {
+   "word": "Digital",
+   "n": 2,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "h Canon IXY Digital 70 (Digital"
+    },
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "Digital 70 (Digital IXUS 60)"
+    }
+   ]
+  },
+  {
+   "word": "ONSEN",
+   "n": 2,
+   "hits": [
+    {
+     "id": "sapporo",
+     "field": "dest.description",
+     "around": "スープカレーの店が近い。ONSEN RYOKAN 由縁 札"
+    },
+    {
+     "id": "sapporo",
+     "field": "dest.featured_stay.name",
+     "around": "ONSEN RYOKAN 由縁 札"
+    }
+   ]
+  },
+  {
+   "word": "RYOKAN",
+   "n": 2,
+   "hits": [
+    {
+     "id": "sapporo",
+     "field": "dest.description",
+     "around": "の店が近い。ONSEN RYOKAN 由縁 札幌はすすきのの"
+    },
+    {
+     "id": "sapporo",
+     "field": "dest.featured_stay.name",
+     "around": "ONSEN RYOKAN 由縁 札幌"
+    }
+   ]
+  },
+  {
+   "word": "Instagram",
+   "n": 2,
+   "hits": [
+    {
+     "id": "awashima-kagawa",
+     "field": "article.sections[1].info",
+     "around": "開局のため事前確認必須\nInstagram：@hyoryupost"
+    },
+    {
+     "id": "gen_北海_神威脇温泉",
+     "field": "article.sections[2].body",
+     "around": "。\nみやげ物屋もない。\nInstagram映えもしない。\n\n旅って"
+    }
+   ]
+  },
+  {
+   "word": "B-",
+   "n": 2,
+   "hits": [
+    {
+     "id": "fujinomiya",
+     "field": "article.sections[2].title",
+     "around": "富士宮やきそば｜B-1グランプリ日本一が、な"
+    },
+    {
+     "id": "fujinomiya",
+     "field": "article.sections[2].body",
+     "around": "富士宮やきそばは、B-1グランプリで2連覇した"
+    }
+   ]
+  },
+  {
+   "word": "GIZA",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_北海_オホーツクとっかりセンター",
+     "field": "article.sections[1].title",
+     "around": "流氷科学センター（GIZA）｜オホーツクの海が、こ"
+    },
+    {
+     "id": "gen_北海_オホーツクとっかりセンター",
+     "field": "article.sections[1].info",
+     "around": "■ 流氷科学センター（GIZA）\n住所：北海道紋別市元"
+    }
+   ]
+  },
+  {
+   "word": "tenki",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_北海_カムイエクウチカウシ山",
+     "field": "article.sections[2].info",
+     "around": "帰りが原則）\n天気予報：tenki.jp登山天気・SCW推"
+    },
+    {
+     "id": "gen_北海_美瑛岳",
+     "field": "article.sections[1].info",
+     "around": "締まる時期）\n気象情報：tenki.jp山の天気を必ず前日"
+    }
+   ]
+  },
+  {
+   "word": "SCW",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_北海_カムイエクウチカウシ山",
+     "field": "article.sections[2].info",
+     "around": "enki.jp登山天気・SCW推奨\n冬季日帰り山頂アタ"
+    },
+    {
+     "id": "gen_北海_上ホロカメットク山",
+     "field": "article.tips",
+     "around": "プで可能。\n天気予報は「SCW」で風速まで確認すること"
+    }
+   ]
+  },
+  {
+   "word": "Wi-Fi",
+   "n": 2,
+   "hits": [
+    {
+     "id": "gen_青森_谷地温泉",
+     "field": "article.sections[2].info",
+     "around": "ドコモ一部可（不安定）\nWi-Fi：なし（2023年時点）"
+    },
+    {
+     "id": "yusuhara",
+     "field": "article.sections[1].body",
+     "around": "の外は山しか見えない。\nWi-Fiはある。でも使わない。\n"
+    }
+   ]
+  },
+  {
+   "word": "jigokudani-yaenkoen",
+   "n": 2,
+   "hits": [
+    {
+     "id": "jigokudani",
+     "field": "article.sections[0].info",
+     "around": "サイト：https://jigokudani-yaenkoen.co.jp"
+    },
+    {
+     "id": "shibu-onsen",
+     "field": "article.sections[1].info",
+     "around": "URL：https://jigokudani-yaenkoen.co.jp"
+    }
+   ]
+  },
+  {
+   "word": "IPA",
+   "n": 2,
+   "hits": [
+    {
+     "id": "kanagawa-yokohama",
+     "field": "article.sections[3].body",
+     "around": "そこで飲んだ横浜ビール（IPA、980円）が、\nおかし"
+    },
+    {
+     "id": "kanagawa-yokohama",
+     "field": "article.sections[3].info",
+     "around": "り異なる）\n横浜ビール：IPA 980円〜"
+    }
+   ]
+  },
+  {
+   "word": "Web",
+   "n": 2,
+   "hits": [
+    {
+     "id": "keta-taisha",
+     "field": "article.tips",
+     "around": "行規制があるので、事前にWebで確認を。"
+    },
+    {
+     "id": "kure",
+     "field": "article.sections[2].info",
+     "around": "舗以上\n※呉市観光協会のWebサイトで加盟店マップを確"
+    }
+   ]
+  },
+  {
+   "word": "alpen-route",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tateyama-toyama",
+     "field": "article.sections[0].info",
+     "around": "https://www.alpen-route.com"
+    },
+    {
+     "id": "tateyama-toyama",
+     "field": "article.sections[1].info",
+     "around": "https://www.alpen-route.com"
+    }
+   ]
+  },
+  {
+   "word": "MonET",
+   "n": 2,
+   "hits": [
+    {
+     "id": "tsumari",
+     "field": "article.sections[2].info",
+     "around": "越後妻有里山現代美術館 MonET\nアクセス：十日町駅を拠"
+    },
+    {
+     "id": "tsumari",
+     "field": "article.modelCourse.onenight",
+     "around": "十日町エリアのアート→ MonET（越後妻有里山現代美術館"
+    }
+   ]
+  },
+  {
+   "word": "sankara",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yakushima",
+     "field": "dest.featured_stay.name",
+     "around": "sankara hotel&spa 屋"
+    }
+   ]
+  },
+  {
+   "word": "hotel",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yakushima",
+     "field": "dest.featured_stay.name",
+     "around": "sankara hotel&spa 屋久島"
+    }
+   ]
+  },
+  {
+   "word": "spa",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yakushima",
+     "field": "dest.featured_stay.name",
+     "around": "nkara hotel&spa 屋久島"
+    }
+   ]
+  },
+  {
+   "word": "MUSEAM",
+   "n": 1,
+   "hits": [
+    {
+     "id": "naoshima",
+     "field": "dest.description",
+     "around": "ら作品を探す。ANDO MUSEAMは外観が築100年以上の"
+    }
+   ]
+  },
+  {
+   "word": "Kinden",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "Kinden K さん https:"
+    }
+   ]
+  },
+  {
+   "word": "kinden",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": ".com/photos/kinden/"
+    }
+   ]
+  },
+  {
+   "word": "Ted",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Ted Chi さん http"
+    }
+   ]
+  },
+  {
+   "word": "Chi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Ted Chi さん https://"
+    }
+   ]
+  },
+  {
+   "word": "ted",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": ".com/photos/ted_chi/"
+    }
+   ]
+  },
+  {
+   "word": "chi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "noboribetsu",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "/photos/ted_chi/"
+    }
+   ]
+  },
+  {
+   "word": "Nagamasa",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sakata",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Nagamasa Eishō (牧野永昌"
+    }
+   ]
+  },
+  {
+   "word": "Eish",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sakata",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Nagamasa Eishō (牧野永昌) (17"
+    }
+   ]
+  },
+  {
+   "word": "Fluffy",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "ja:User:Fluffy nns. Upload"
+    }
+   ]
+  },
+  {
+   "word": "nns",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "User:Fluffy nns. Uploaded b"
+    }
+   ]
+  },
+  {
+   "word": "Uploaded",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ouchi-juku",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Fluffy nns. Uploaded by 百楽兎"
+    }
+   ]
+  },
+  {
+   "word": "sui-",
+   "n": 1,
+   "hits": [
+    {
+     "id": "suwa",
+     "field": "dest.featured_stay.name",
+     "around": "寛ぎの諏訪の湯宿 萃sui-諏訪湖"
+    }
+   ]
+  },
+  {
+   "word": "Geospatial",
+   "n": 1,
+   "hits": [
+    {
+     "id": "minami-izu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "国土地理院 (Geospatial Information"
+    }
+   ]
+  },
+  {
+   "word": "Information",
+   "n": 1,
+   "hits": [
+    {
+     "id": "minami-izu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "(Geospatial Information Authority o"
+    }
+   ]
+  },
+  {
+   "word": "Authority",
+   "n": 1,
+   "hits": [
+    {
+     "id": "minami-izu",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Information Authority of Japan)"
+    }
+   ]
+  },
+  {
+   "word": "Lincun",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tanegashima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "元ファイル作者：Lincun、改変：Sakoppi"
+    }
+   ]
+  },
+  {
+   "word": "Sakoppi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tanegashima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "者：Lincun、改変：Sakoppi"
+    }
+   ]
+  },
+  {
+   "word": "YYY",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ie-island",
+     "field": "dest.featured_stay.name",
+     "around": "ホテルYYY CLUB iE RES"
+    }
+   ]
+  },
+  {
+   "word": "CLUB",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ie-island",
+     "field": "dest.featured_stay.name",
+     "around": "ホテルYYY CLUB iE RESORT"
+    }
+   ]
+  },
+  {
+   "word": "iE",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ie-island",
+     "field": "dest.featured_stay.name",
+     "around": "ホテルYYY CLUB iE RESORT"
+    }
+   ]
+  },
+  {
+   "word": "INN",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yakake",
+     "field": "dest.featured_stay.name",
+     "around": "矢掛屋 INN&SUITES"
+    }
+   ]
+  },
+  {
+   "word": "SUITES",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yakake",
+     "field": "dest.featured_stay.name",
+     "around": "矢掛屋 INN&SUITES"
+    }
+   ]
+  },
+  {
+   "word": "BYAKU",
+   "n": 1,
+   "hits": [
+    {
+     "id": "narai-juku",
+     "field": "dest.description",
+     "around": "店は中村邸の周りに多い。BYAKU Naraiは酒蔵と築約"
+    }
+   ]
+  },
+  {
+   "word": "Narai",
+   "n": 1,
+   "hits": [
+    {
+     "id": "narai-juku",
+     "field": "dest.description",
+     "around": "周りに多い。BYAKU Naraiは酒蔵と築約200年の商"
+    }
+   ]
+  },
+  {
+   "word": "To-emon",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tokoname",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "ja:User:To-emonにより撮影"
+    }
+   ]
+  },
+  {
+   "word": "SUI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "irabu-island",
+     "field": "dest.featured_stay.name",
+     "around": "イラフ SUI ラグジュアリーコレクシ"
+    }
+   ]
+  },
+  {
+   "word": "Twingo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "mizusawa",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "とく@Twingoな日々"
+    }
+   ]
+  },
+  {
+   "word": "NOGUCHI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "hokkaido-hakodate",
+     "field": "dest.featured_stay.name",
+     "around": "望楼NOGUCHI函館"
+    }
+   ]
+  },
+  {
+   "word": "OMO",
+   "n": 1,
+   "hits": [
+    {
+     "id": "hokkaido-asahikawa",
+     "field": "dest.featured_stay.name",
+     "around": "OMO7旭川 by 星野リゾー"
+    }
+   ]
+  },
+  {
+   "word": "PREMIUM",
+   "n": 1,
+   "hits": [
+    {
+     "id": "hokkaido-kushiro",
+     "field": "dest.featured_stay.name",
+     "around": " 幣舞の湯 ドーミーインPREMIUM釧路"
+    }
+   ]
+  },
+  {
+   "word": "RITA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "izumi-kagoshima",
+     "field": "dest.featured_stay.name",
+     "around": "RITA 出水麓"
+    }
+   ]
+  },
+  {
+   "word": "Masaharu",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Masaharu Fujikawa (藤"
+    }
+   ]
+  },
+  {
+   "word": "Fujikawa",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "dest.spots[3].imageCredit.author",
+     "around": "Masaharu Fujikawa (藤川正治)"
+    }
+   ]
+  },
+  {
+   "word": "MOUNTAIN",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_層雲峡温泉",
+     "field": "dest.featured_stay.name",
+     "around": "層雲閣 MOUNTAIN RESORT 1923"
+    }
+   ]
+  },
+  {
+   "word": "TOYA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_洞爺湖温泉",
+     "field": "dest.featured_stay.name",
+     "around": "ザ レイクビュー TOYA 乃の風リゾート"
+    }
+   ]
+  },
+  {
+   "word": "Kyoichi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "awashima-island",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "鳴神響一 （Kyoichi Narukami）"
+    }
+   ]
+  },
+  {
+   "word": "Narukami",
+   "n": 1,
+   "hits": [
+    {
+     "id": "awashima-island",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "響一 （Kyoichi Narukami）"
+    }
+   ]
+  },
+  {
+   "word": "WAKKA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "omishima-island",
+     "field": "dest.description",
+     "around": "だ。直売所で買うと安い。WAKKAは海辺に立つツーリズムの"
+    }
+   ]
+  },
+  {
+   "word": "Azumi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ikuchijima",
+     "field": "dest.description",
+     "around": "戸田港から徒歩2分の宿・Azumi Setodaは明治9年"
+    }
+   ]
+  },
+  {
+   "word": "Setoda",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ikuchijima",
+     "field": "dest.description",
+     "around": "歩2分の宿・Azumi Setodaは明治9年築の豪商邸を再"
+    }
+   ]
+  },
+  {
+   "word": "SHIOSAI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "manazuru",
+     "field": "dest.featured_stay.name",
+     "around": "天然温泉の宿 ペンションSHIOSAI"
+    }
+   ]
+  },
+  {
+   "word": "The",
+   "n": 1,
+   "hits": [
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "The original up"
+    }
+   ]
+  },
+  {
+   "word": "original",
+   "n": 1,
+   "hits": [
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "The original uploader wa"
+    }
+   ]
+  },
+  {
+   "word": "was",
+   "n": 1,
+   "hits": [
+    {
+     "id": "okitama",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "al uploader was 常陸介 at Japa"
+    }
+   ]
+  },
+  {
+   "word": "Original",
+   "n": 1,
+   "hits": [
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "Original uploader: U"
+    }
+   ]
+  },
+  {
+   "word": "zh",
+   "n": 1,
+   "hits": [
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "er:金翅大鹏鸟 at zh.wikipedia"
+    }
+   ]
+  },
+  {
+   "word": "wikipedia",
+   "n": 1,
+   "hits": [
+    {
+     "id": "shikanoshima",
+     "field": "dest.spots[0].imageCredit.author",
+     "around": "金翅大鹏鸟 at zh.wikipedia"
+    }
+   ]
+  },
+  {
+   "word": "One",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kouri-island",
+     "field": "dest.description",
+     "around": "刻む。宿泊には全22室のOne Suite THE G"
+    }
+   ]
+  },
+  {
+   "word": "Suite",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kouri-island",
+     "field": "dest.description",
+     "around": "泊には全22室のOne Suite THE GRANDがあ"
+    }
+   ]
+  },
+  {
+   "word": "THE",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kouri-island",
+     "field": "dest.description",
+     "around": "室のOne Suite THE GRANDがあり、イン"
+    }
+   ]
+  },
+  {
+   "word": "GRAND",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kouri-island",
+     "field": "dest.description",
+     "around": "e Suite THE GRANDがあり、インフィニティプ"
+    }
+   ]
+  },
+  {
+   "word": "GREENable",
+   "n": 1,
+   "hits": [
+    {
+     "id": "hiruzen",
+     "field": "dest.description",
+     "around": "水温は低く保たれている。GREENable HIRUZENは草原に"
+    }
+   ]
+  },
+  {
+   "word": "HIRUZEN",
+   "n": 1,
+   "hits": [
+    {
+     "id": "hiruzen",
+     "field": "dest.description",
+     "around": "る。GREENable HIRUZENは草原に立つ複合施設で、"
+    }
+   ]
+  },
+  {
+   "word": "film",
+   "n": 1,
+   "hits": [
+    {
+     "id": "fukiya",
+     "field": "dest.unsplashCredit",
+     "around": "雙 film"
+    }
+   ]
+  },
+  {
+   "word": "NIFREL",
+   "n": 1,
+   "hits": [
+    {
+     "id": "senri",
+     "field": "dest.spots[3].description",
+     "around": "塔を遠くに望む複合施設。NIFRELの水族館フロアからは湿っ"
+    }
+   ]
+  },
+  {
+   "word": "IT",
+   "n": 1,
+   "hits": [
+    {
+     "id": "akiba",
+     "field": "dest.description",
+     "around": "音が急に遠のく。境内にはIT情報安全守護という授与品"
+    }
+   ]
+  },
+  {
+   "word": "photo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "photo: Qurren (トー"
+    }
+   ]
+  },
+  {
+   "word": "Qurren",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "photo: Qurren (トーク) Taken"
+    }
+   ]
+  },
+  {
+   "word": "Taken",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "urren (トーク) Taken with Canon "
+    }
+   ]
+  },
+  {
+   "word": "with",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "(トーク) Taken with Canon IXY D"
+    }
+   ]
+  },
+  {
+   "word": "Canon",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": " Taken with Canon IXY Digital"
+    }
+   ]
+  },
+  {
+   "word": "IXY",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": " with Canon IXY Digital 70 "
+    }
+   ]
+  },
+  {
+   "word": "IXUS",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_愛知_5",
+     "field": "dest.imageCredit.author",
+     "around": "70 (Digital IXUS 60)"
+    }
+   ]
+  },
+  {
+   "word": "SenzanAn",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_和歌山_1",
+     "field": "dest.featured_stay.name",
+     "around": "民家・町屋の宿 千山庵 SenzanAn"
+    }
+   ]
+  },
+  {
+   "word": "Re",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_大分_3",
+     "field": "dest.carFree.items[7].label",
+     "around": "宿の送迎: かどやRe"
+    }
+   ]
+  },
+  {
+   "word": "BBC",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niche_大分_3",
+     "field": "dest.carFree.unconfirmed[3]",
+     "around": "万象の湯・BBC長湯の公式サイトに送迎の"
+    }
+   ]
+  },
+  {
+   "word": "Fukushima",
+   "n": 1,
+   "hits": [
+    {
+     "id": "fukushima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": "水村 亜里 from Fukushima, Jpan"
+    }
+   ]
+  },
+  {
+   "word": "Jpan",
+   "n": 1,
+   "hits": [
+    {
+     "id": "fukushima",
+     "field": "dest.spots[2].imageCredit.author",
+     "around": " Fukushima, Jpan"
+    }
+   ]
+  },
+  {
+   "word": "ONCRI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "furuyu-onsen",
+     "field": "dest.description",
+     "around": "うな老舗から、洗練されたONCRIまで幅がある。嘉瀬川の谷"
+    }
+   ]
+  },
+  {
+   "word": "kahusi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "shomyodaki",
+     "field": "dest.imageCredit.author",
+     "around": "kahusi (會話)"
+    }
+   ]
+  },
+  {
+   "word": "Land",
+   "n": 1,
+   "hits": [
+    {
+     "id": "iojima-nagasaki",
+     "field": "dest.description",
+     "around": "浜と温泉施設があり、i+Land nagasakiは温泉"
+    }
+   ]
+  },
+  {
+   "word": "nagasaki",
+   "n": 1,
+   "hits": [
+    {
+     "id": "iojima-nagasaki",
+     "field": "dest.description",
+     "around": "設があり、i+Land nagasakiは温泉とビーチを備えたリ"
+    }
+   ]
+  },
+  {
+   "word": "akankisen",
+   "n": 1,
+   "hits": [
+    {
+     "id": "akan",
+     "field": "article.sections[0].info",
+     "around": "https://www.akankisen.com/"
+    }
+   ]
+  },
+  {
+   "word": "akanainu",
+   "n": 1,
+   "hits": [
+    {
+     "id": "akan",
+     "field": "article.sections[1].info",
+     "around": "https://www.akanainu.jp/"
+    }
+   ]
+  },
+  {
+   "word": "JCT",
+   "n": 1,
+   "hits": [
+    {
+     "id": "akiyoshidai",
+     "field": "article.sections[2].info",
+     "around": "ス：中国自動車道「美祢東JCT」から約15分"
+    }
+   ]
+  },
+  {
+   "word": "UV",
+   "n": 1,
+   "hits": [
+    {
+     "id": "amami",
+     "field": "article.tips",
+     "around": "差しが本州と全然違う。\nUVカットは本気で準備するこ"
+    }
+   ]
+  },
+  {
+   "word": "hyoryupostal",
+   "n": 1,
+   "hits": [
+    {
+     "id": "awashima-kagawa",
+     "field": "article.sections[1].info",
+     "around": "\nInstagram：@hyoryupostal\nアクセス：粟島港から徒"
+    }
+   ]
+  },
+  {
+   "word": "awashimaartistvillage",
+   "n": 1,
+   "hits": [
+    {
+     "id": "awashima-kagawa",
+     "field": "article.sections[2].info",
+     "around": "サイト：https://awashimaartistvillage.com\nアクセス：粟島"
+    }
+   ]
+  },
+  {
+   "word": "CoCoLo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "echigo-yuzawa",
+     "field": "article.sections[1].info",
+     "around": "■ CoCoLo湯沢 ぽんしゅ館\n住所："
+    }
+   ]
+  },
+  {
+   "word": "pancake",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_イワケシ山",
+     "field": "article.lead",
+     "around": "北海道の道東、標高1,pancake——じゃなくて、1,le"
+    }
+   ]
+  },
+  {
+   "word": "leware",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_イワケシ山",
+     "field": "article.lead",
+     "around": "ke——じゃなくて、1,leware——\nいや、正直に言う。"
+    }
+   ]
+  },
+  {
+   "word": "SHINRA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_ウトロ温泉",
+     "field": "article.sections[2].info",
+     "around": "■ 流氷ウォーク（例：SHINRA）\n住所：北海道斜里郡斜"
+    }
+   ]
+  },
+  {
+   "word": "Space",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_オーロラ温泉",
+     "field": "article.tips",
+     "around": "。\nオーロラ予報アプリ「Space Weather Liv"
+    }
+   ]
+  },
+  {
+   "word": "Weather",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_オーロラ温泉",
+     "field": "article.tips",
+     "around": "予報アプリ「Space Weather Live」が役立った。"
+    }
+   ]
+  },
+  {
+   "word": "Live",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_オーロラ温泉",
+     "field": "article.tips",
+     "around": "ace Weather Live」が役立った。"
+    }
+   ]
+  },
+  {
+   "word": "WEB",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_タウシュベツ山",
+     "field": "article.sections[1].info",
+     "around": "頃まで（氷の状態次第）\nWEB予約推奨。前日までに要連"
+    }
+   ]
+  },
+  {
+   "word": "higashitaishetsuso",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_トムラウシ山",
+     "field": "article.sections[2].info",
+     "around": "・冬期は要確認）\n公式：higashitaishetsuso.com"
+    }
+   ]
+  },
+  {
+   "word": "IN",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_ファーム富田",
+     "field": "article.modelCourse.onenight",
+     "around": "1日目：旭川空港IN→富良野市内で夕食・宿泊"
+    }
+   ]
+  },
+  {
+   "word": "OUT",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_ファーム富田",
+     "field": "article.modelCourse.onenight",
+     "around": "瑛）に立ち寄り→旭川空港OUT"
+    }
+   ]
+  },
+  {
+   "word": "TOKACHI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_中札内美術村",
+     "field": "article.sections[2].info",
+     "around": "ミュゼ・ドゥ・アッシュ TOKACHI\n住所：北海道河西郡中札"
+    }
+   ]
+  },
+  {
+   "word": "Chelsea",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_十勝千年の森",
+     "field": "article.sections[0].body",
+     "around": "ガーデンのひとつとして、Chelsea Flower Show"
+    }
+   ]
+  },
+  {
+   "word": "Flower",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_十勝千年の森",
+     "field": "article.sections[0].body",
+     "around": "として、Chelsea Flower Showで金賞を受賞し"
+    }
+   ]
+  },
+  {
+   "word": "Show",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_十勝千年の森",
+     "field": "article.sections[0].body",
+     "around": "lsea Flower Showで金賞を受賞している。\n"
+    }
+   ]
+  },
+  {
+   "word": "GS",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_太田山神社",
+     "field": "article.sections[1].info",
+     "around": "で約30〜40分\n最寄りGS：せたな町内\nアクセス："
+    }
+   ]
+  },
+  {
+   "word": "city",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "https://www.city.chitose.lg."
+    }
+   ]
+  },
+  {
+   "word": "chitose",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "://www.city.chitose.lg.jp/hyoto"
+    }
+   ]
+  },
+  {
+   "word": "lg",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "ity.chitose.lg.jp/hyoto/"
+    }
+   ]
+  },
+  {
+   "word": "hyoto",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_支笏湖温泉",
+     "field": "article.sections[1].info",
+     "around": "itose.lg.jp/hyoto/"
+    }
+   ]
+  },
+  {
+   "word": "hoheikyo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_札幌岳",
+     "field": "article.sections[2].info",
+     "around": "https://www.hoheikyo.co.jp"
+    }
+   ]
+  },
+  {
+   "word": "GORE-TEX",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_狩振岳",
+     "field": "article.sections[1].body",
+     "around": "ウトだ。\nアウターは必ずGORE-TEX。\nフェイスマスクも必須"
+    }
+   ]
+  },
+  {
+   "word": "asahidake",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_白雲岳",
+     "field": "article.sections[1].info",
+     "around": "サイト：https://asahidake.hokkaido.jp"
+    }
+   ]
+  },
+  {
+   "word": "hokkaido",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_白雲岳",
+     "field": "article.sections[1].info",
+     "around": "//asahidake.hokkaido.jp\n※冬季は運休日あ"
+    }
+   ]
+  },
+  {
+   "word": "SUV",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_社台滝",
+     "field": "article.sections[1].body",
+     "around": "重に走る必要があった。\nSUVやミニバンの方が気楽だ。"
+    }
+   ]
+  },
+  {
+   "word": "upopoy",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_社台滝",
+     "field": "article.sections[2].info",
+     "around": "URL：https://upopoy.jp"
+    }
+   ]
+  },
+  {
+   "word": "AU",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_社満射岳",
+     "field": "article.sections[1].info",
+     "around": "付近はほぼ圏外（ドコモ・AU含む）\n持ち物：地形図ま"
+    }
+   ]
+  },
+  {
+   "word": "kangoku",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[1].info",
+     "around": "https://www.kangoku.jp/"
+    }
+   ]
+  },
+  {
+   "word": "ryuhyokan",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_網走湖畔温泉",
+     "field": "article.sections[2].info",
+     "around": "https://www.ryuhyokan.com/"
+    }
+   ]
+  },
+  {
+   "word": "CT",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_西クマネシリ岳",
+     "field": "article.sections[1].info",
+     "around": "台程度（路駐注意）\n参考CT（冬季）：ベースから山頂"
+    }
+   ]
+  },
+  {
+   "word": "QR",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_北海_馬髭岳",
+     "field": "article.sections[0].body",
+     "around": "がひとつ。\n派手な看板もQRコードもない。\nただ「馬"
+    }
+   ]
+  },
+  {
+   "word": "ashikaga",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_栃木_あしかがフラワーパーク",
+     "field": "article.sections[2].info",
+     "around": "https://www.ashikaga.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "tatumikan",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_群馬_上牧温泉",
+     "field": "article.sections[2].info",
+     "around": "URL：https://tatumikan.jp"
+    }
+   ]
+  },
+  {
+   "word": "michinoeki-namioka",
+   "n": 1,
+   "hits": [
+    {
+     "id": "gen_青森_秋元温泉",
+     "field": "article.sections[2].info",
+     "around": "https://www.michinoeki-namioka.jp/"
+    }
+   ]
+  },
+  {
+   "word": "UMA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ibusuki",
+     "field": "article.sections[2].body",
+     "around": "\n\nイッシーという伝説のUMA、スーパーイールが棲むと"
+    }
+   ]
+  },
+  {
+   "word": "koku",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ikata",
+     "field": "article.sections[1].info",
+     "around": "https://www.koku94.jp/"
+    }
+   ]
+  },
+  {
+   "word": "connects",
+   "n": 1,
+   "hits": [
+    {
+     "id": "isesaki",
+     "field": "article.sections[1].info",
+     "around": "）\n住所：群馬県伊勢崎市connects（要確認）\n※訪問前に最"
+    }
+   ]
+  },
+  {
+   "word": "WWF",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ishigaki",
+     "field": "article.sections[2].body",
+     "around": "その間を泳いでいた。\n\nWWFのサンゴ礁保護研究センタ"
+    }
+   ]
+  },
+  {
+   "word": "GHQ",
+   "n": 1,
+   "hits": [
+    {
+     "id": "itoman",
+     "field": "article.sections[1].body",
+     "around": "だ。\n1946年建立。\nGHQの占領下で、住民たちが自"
+    }
+   ]
+  },
+  {
+   "word": "tsumagoi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kakegawa",
+     "field": "article.sections[1].info",
+     "around": "https://www.tsumagoi.yamaha-reso"
+    }
+   ]
+  },
+  {
+   "word": "yamaha-resort",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kakegawa",
+     "field": "article.sections[1].info",
+     "around": "ww.tsumagoi.yamaha-resort.com/"
+    }
+   ]
+  },
+  {
+   "word": "samuraiworld",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kakunodate",
+     "field": "article.sections[2].info",
+     "around": "https://www.samuraiworld.com/"
+    }
+   ]
+  },
+  {
+   "word": "Reef",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kashiwajima",
+     "field": "article.sections[1].info",
+     "around": "周辺海域\n主なショップ：Reef（リーフ）、BLUE S"
+    }
+   ]
+  },
+  {
+   "word": "BLUE",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kashiwajima",
+     "field": "article.sections[1].info",
+     "around": "プ：Reef（リーフ）、BLUE SKY など"
+    }
+   ]
+  },
+  {
+   "word": "SKY",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kashiwajima",
+     "field": "article.sections[1].info",
+     "around": "f（リーフ）、BLUE SKY など"
+    }
+   ]
+  },
+  {
+   "word": "EDO",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kinugawa-onsen",
+     "field": "article.sections[2].info",
+     "around": "■ 日光江戸村（EDO WONDERLAND）"
+    }
+   ]
+  },
+  {
+   "word": "WONDERLAND",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kinugawa-onsen",
+     "field": "article.sections[2].info",
+     "around": "■ 日光江戸村（EDO WONDERLAND）\n住所：栃木県日光市柄"
+    }
+   ]
+  },
+  {
+   "word": "edowonderland",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kinugawa-onsen",
+     "field": "article.sections[2].info",
+     "around": "バスで約15分\nURL：edowonderland.net"
+    }
+   ]
+  },
+  {
+   "word": "net",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kinugawa-onsen",
+     "field": "article.sections[2].info",
+     "around": "owonderland.net"
+    }
+   ]
+  },
+  {
+   "word": "YMCA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kiyosato",
+     "field": "article.sections[0].body",
+     "around": "\n\nここはキリスト教系のYMCAが運営する施設だ。\n宿泊"
+    }
+   ]
+  },
+  {
+   "word": "CG",
+   "n": 1,
+   "hits": [
+    {
+     "id": "koka",
+     "field": "article.sections[0].body",
+     "around": "ひとつ、ちゃんと動く。\nCGじゃない。本物の木が、今"
+    }
+   ]
+  },
+  {
+   "word": "ICOCA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "koyasan",
+     "field": "article.tips",
+     "around": "山への電車はSuica・ICOCAが使えない区間がある。\n"
+    }
+   ]
+  },
+  {
+   "word": "SPF",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kujukuri",
+     "field": "article.tips",
+     "around": "ので日焼け止めは必須。\nSPF50でも2時間おきに塗り"
+    }
+   ]
+  },
+  {
+   "word": "xxxx",
+   "n": 1,
+   "hits": [
+    {
+     "id": "kurayoshi",
+     "field": "article.sections[2].info",
+     "around": "前確認（0858-22-xxxx）\nアクセス：白壁土蔵群"
+    }
+   ]
+  },
+  {
+   "word": "MIMOCA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "marugame",
+     "field": "article.sections[2].info",
+     "around": " 猪熊弦一郎現代美術館（MIMOCA）\n住所：香川県丸亀市浜"
+    }
+   ]
+  },
+  {
+   "word": "STATION",
+   "n": 1,
+   "hits": [
+    {
+     "id": "mashike",
+     "field": "article.sections[1].body",
+     "around": "にきしむ。\n\n映画「駅 STATION」のロケ地としても知られ"
+    }
+   ]
+  },
+  {
+   "word": "zuiganji",
+   "n": 1,
+   "hits": [
+    {
+     "id": "matsushima",
+     "field": "article.sections[1].info",
+     "around": "https://www.zuiganji.or.jp"
+    }
+   ]
+  },
+  {
+   "word": "SANYO",
+   "n": 1,
+   "hits": [
+    {
+     "id": "mishima-yamaguchi",
+     "field": "article.sections[1].info",
+     "around": "変動）\n※最新の時刻表はSANYO汽船に要確認"
+    }
+   ]
+  },
+  {
+   "word": "BI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "mitoyo",
+     "field": "article.tips",
+     "around": "見表アプリ「タイドグラフBI」が便利だ。\n三豊市内は"
+    }
+   ]
+  },
+  {
+   "word": "PASMO",
+   "n": 1,
+   "hits": [
+    {
+     "id": "miyanoshita",
+     "field": "article.sections[2].info",
+     "around": "：約40分\nSuica・PASMO対応\n宮ノ下駅：箱根登山"
+    }
+   ]
+  },
+  {
+   "word": "combination",
+   "n": 1,
+   "hits": [
+    {
+     "id": "miyota",
+     "field": "article.sections[2].info",
+     "around": "久郡御代田町大字馬瀬口1combination\nアクセス：御代田駅から"
+    }
+   ]
+  },
+  {
+   "word": "CNN",
+   "n": 1,
+   "hits": [
+    {
+     "id": "nagato-yamaguchi",
+     "field": "article.sections[0].body",
+     "around": "んと一緒に拍手した。\n\nCNNが「世界の夢の旅行先31"
+    }
+   ]
+  },
+  {
+   "word": "gyokusendo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "nanjo-okinawa",
+     "field": "article.sections[1].info",
+     "around": "https://www.gyokusendo.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "JPSA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niijima",
+     "field": "article.sections[1].body",
+     "around": "サーフィンのメッカだ。\nJPSAのプロ大会も開かれる。\n"
+    }
+   ]
+  },
+  {
+   "word": "Niseko",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niseko",
+     "field": "article.sections[0].info",
+     "around": "■ グラン・ヒラフ（Niseko Grand HIRAF"
+    }
+   ]
+  },
+  {
+   "word": "Grand",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niseko",
+     "field": "article.sections[0].info",
+     "around": "・ヒラフ（Niseko Grand HIRAFU）\n住所："
+    }
+   ]
+  },
+  {
+   "word": "HIRAFU",
+   "n": 1,
+   "hits": [
+    {
+     "id": "niseko",
+     "field": "article.sections[0].info",
+     "around": "iseko Grand HIRAFU）\n住所：北海道虻田郡倶"
+    }
+   ]
+  },
+  {
+   "word": "SF",
+   "n": 1,
+   "hits": [
+    {
+     "id": "norikura",
+     "field": "article.sections[2].body",
+     "around": "ムがふたつ並んでいる。\nSFの映画に出てきそうな見た"
+    }
+   ]
+  },
+  {
+   "word": "sanrikuhanabi",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ofunato",
+     "field": "article.sections[2].info",
+     "around": "サイト：https://sanrikuhanabi.com\n※シャトルバス"
+    }
+   ]
+  },
+  {
+   "word": "ropeway",
+   "n": 1,
+   "hits": [
+    {
+     "id": "okuhida-onsen",
+     "field": "article.sections[1].info",
+     "around": "https://www.ropeway.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "kominato",
+   "n": 1,
+   "hits": [
+    {
+     "id": "otaki",
+     "field": "article.sections[2].info",
+     "around": "https://www.kominato.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "TSUNAMI",
+   "n": 1,
+   "hits": [
+    {
+     "id": "rikuzentakata",
+     "field": "article.sections[1].info",
+     "around": "大震災津波伝承館（いわてTSUNAMIメモリアル）\n住所：岩手"
+    }
+   ]
+  },
+  {
+   "word": "sanrikutetsudo",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ryoishi",
+     "field": "article.sections[2].info",
+     "around": "https://www.sanrikutetsudo.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "sannaimaruyama",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sannai-maruyama",
+     "field": "article.sections[2].info",
+     "around": "URL：https://sannaimaruyama.pref.aomori"
+    }
+   ]
+  },
+  {
+   "word": "pref",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sannai-maruyama",
+     "field": "article.sections[2].info",
+     "around": "naimaruyama.pref.aomori.jp"
+    }
+   ]
+  },
+  {
+   "word": "aomori",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sannai-maruyama",
+     "field": "article.sections[2].info",
+     "around": "ruyama.pref.aomori.jp"
+    }
+   ]
+  },
+  {
+   "word": "Log",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sasebo",
+     "field": "article.sections[2].info",
+     "around": "■ ログキット（Log Kit）\n住所：長崎県"
+    }
+   ]
+  },
+  {
+   "word": "Kit",
+   "n": 1,
+   "hits": [
+    {
+     "id": "sasebo",
+     "field": "article.sections[2].info",
+     "around": "■ ログキット（Log Kit）\n住所：長崎県佐世保市"
+    }
+   ]
+  },
+  {
+   "word": "H-IIA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tanegashima",
+     "field": "article.sections[0].body",
+     "around": "遮るものが何もない。\n\nH-IIAロケットの実物エンジンが"
+    }
+   ]
+  },
+  {
+   "word": "JA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tateyama-chiba",
+     "field": "article.sections[2].body",
+     "around": "く場所もある。\n\n地元のJAやスタンドで花を買って帰"
+    }
+   ]
+  },
+  {
+   "word": "area",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tatsuno",
+     "field": "article.sections[2].info",
+     "around": "県たつの市龍野町龍野1-areaインフォへ要確認\n\n■ "
+    }
+   ]
+  },
+  {
+   "word": "tokaikisen",
+   "n": 1,
+   "hits": [
+    {
+     "id": "toshima",
+     "field": "article.sections[2].info",
+     "around": "https://www.tokaikisen.co.jp/"
+    }
+   ]
+  },
+  {
+   "word": "Headquarters",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tsubamesanjo",
+     "field": "article.sections[2].info",
+     "around": "■ スノーピーク本社・Headquarters Camp Field\n"
+    }
+   ]
+  },
+  {
+   "word": "Camp",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tsubamesanjo",
+     "field": "article.sections[2].info",
+     "around": "eadquarters Camp Field\n住所：新潟"
+    }
+   ]
+  },
+  {
+   "word": "Field",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tsubamesanjo",
+     "field": "article.sections[2].info",
+     "around": "arters Camp Field\n住所：新潟県三条市中野"
+    }
+   ]
+  },
+  {
+   "word": "tsukubasanjinja",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tsukuba",
+     "field": "article.sections[1].info",
+     "around": "https://www.tsukubasanjinja.jp/"
+    }
+   ]
+  },
+  {
+   "word": "AC",
+   "n": 1,
+   "hits": [
+    {
+     "id": "tsumagoi",
+     "field": "article.sections[2].info",
+     "around": "俣2401\nキャンプ場：AC電源サイトあり・要予約"
+    }
+   ]
+  },
+  {
+   "word": "UBE",
+   "n": 1,
+   "hits": [
+    {
+     "id": "ube",
+     "field": "article.sections[0].body",
+     "around": "\nただそこにある。\n\n「UBEビエンナーレ」という国際"
+    }
+   ]
+  },
+  {
+   "word": "MEGA",
+   "n": 1,
+   "hits": [
+    {
+     "id": "utsunomiya",
+     "field": "article.sections[2].info",
+     "around": "市馬場通り2-3-12 MEGAドン・キホーテラパーク宇"
+    }
+   ]
+  },
+  {
+   "word": "sarushima",
+   "n": 1,
+   "hits": [
+    {
+     "id": "yokosuka",
+     "field": "article.sections[0].info",
+     "around": "https://www.sarushima.jp/"
+    }
+   ]
+  }
+ ],
+ "suspect_sandwiched": [
+  {
+   "word": "GPS",
+   "id": "gen_北海_ウエンザル岳",
+   "field": "article.tips",
+   "around": "最低限の装備。\nスマホのGPSは電池が切れると終わり。"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_オダッシュ山",
+   "field": "article.sections[0].body",
+   "around": "少し違う。\n事前に地図とGPSは必須。\nこれは絶対に省"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_シアッシリ山",
+   "field": "article.tips",
+   "around": "冬の登山は必ずGPSアプリを入れておく。\nY"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_ソーキップ岳",
+   "field": "article.sections[1].info",
+   "around": "に標識は少ない。地形図とGPSは必ず携行\n※積雪期のト"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_トーノシケヌプリ",
+   "field": "article.sections[0].info",
+   "around": "標津郡標津町付近（詳細はGPS地図で要確認）\n料金：無"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_ニレシ岳",
+   "field": "article.tips",
+   "around": "冬のニレシ岳はGPSと地図読みが必須。\nスノ"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_ピパイロ岳",
+   "field": "article.tips",
+   "around": "冬のピパイロ岳はGPS必携。\nホワイトアウト時"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_喜登牛山",
+   "field": "article.tips",
+   "around": "冬の入山は必ずGPSアプリと紙の地図を両方持"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_奥徳富岳",
+   "field": "article.sections[0].body",
+   "around": "なしで入る場合、地形図とGPSは必須だ。"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_狩場山",
+   "field": "article.sections[0].body",
+   "around": "も多い。\n事前に地形図とGPSの確認は必須だ。\n冬の狩"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_狭薄山",
+   "field": "article.tips",
+   "around": "けたい。\nヤマップなどのGPSアプリを必ず起動しておく"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_石狩岳",
+   "field": "article.sections[0].body",
+   "around": "地形図とコンパス、それとGPSを全部持った。\nそれでも"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_社満射岳",
+   "field": "article.sections[1].info",
+   "around": "）\n持ち物：地形図またはGPSアプリ（オフライン対応）"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_美瑛富士",
+   "field": "article.tips",
+   "around": "が雪で消える。\n地形図とGPSは必携。\nガイドツアーは"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_北海_群別岳",
+   "field": "article.tips",
+   "around": "な標識がない。\n地形図とGPSは必須。\nビーコンも必ず"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_栃木_皇海山",
+   "field": "article.sections[2].body",
+   "around": "ースがない場合は、地図とGPSを使いながら慎重に進んだ"
+  },
+  {
+   "word": "GPS",
+   "id": "gen_群馬_白砂山",
+   "field": "article.tips",
+   "around": "あり。\nYAMAPなどのGPSアプリは必ず入れておく。"
+  },
+  {
+   "word": "pH",
+   "id": "umegashima",
+   "field": "dest.description",
+   "around": "スで一時間四十五分。湯はpH九・六のアルカリ性単純硫"
+  },
+  {
+   "word": "pH",
+   "id": "umegashima",
+   "field": "dest.featured_stay.catchcopy",
+   "around": "治元年創業。安倍川源流のpH九・六のアルカリ性硫黄泉"
+  },
+  {
+   "word": "pH",
+   "id": "umegashima",
+   "field": "dest.seo.description",
+   "around": "直線に並ぶ温泉地だ。湯はpH九・六のアルカリ性単純硫"
+  },
+  {
+   "word": "or",
+   "id": "ako",
+   "field": "article.modelCourse.daytrip",
+   "around": "間 → 昼食（塩ラーメンor海鮮）→ バスで赤穂御崎"
+  },
+  {
+   "word": "or",
+   "id": "aoshima",
+   "field": "article.modelCourse.onenight",
+   "around": "の洗濯板を撮影 → 青島or宮崎市内に宿泊。2日目："
+  },
+  {
+   "word": "or",
+   "id": "eiheiji",
+   "field": "article.modelCourse.daytrip",
+   "around": "金沢or福井発 → 永平寺着・早"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_イルムケップ山",
+   "field": "article.modelCourse.onenight",
+   "around": "浴 → 旭川で夕食・夜行or翌朝帰宅。体力を温存する"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_ノーザンホースパーク",
+   "field": "article.modelCourse.onenight",
+   "around": "＆ランチ → 苫小牧市内or支笏湖畔の宿へ。2日目："
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_太田山神社",
+   "field": "article.modelCourse.daytrip",
+   "around": "午前8時に函館or札幌方面を出発→国道22"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_奥尻島",
+   "field": "article.modelCourse.onenight",
+   "around": "1日目：奥尻空港or港着→津波館→海岸線ドラ"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_忠別岳",
+   "field": "article.modelCourse.onenight",
+   "around": "6時下山→天人峡温泉連泊or旭川で〆。入山前夜に体を"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_手稲山",
+   "field": "article.modelCourse.onenight",
+   "around": "ー→ナイター→温泉→手稲or小樽泊。2日目：朝一の新"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_水無海浜温泉",
+   "field": "article.modelCourse.onenight",
+   "around": "南茅部へ移動・宿泊（民宿or旅館）。2日目：早朝の海"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_白旗山",
+   "field": "article.modelCourse.onenight",
+   "around": "にチェックイン（札幌市内or清田区宿泊） → 18:"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_立牛岳",
+   "field": "article.modelCourse.onenight",
+   "around": "1日目：札幌or旭川を朝出発→現地泊（ゲ"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_立牛岳",
+   "field": "article.modelCourse.onenight",
+   "around": "発→現地泊（ゲストハウスor民宿）→夜は星空鑑賞。2"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_美幌岳",
+   "field": "article.modelCourse.daytrip",
+   "around": "駅で豚汁 → 午後 網走or弟子屈へ移動"
+  },
+  {
+   "word": "or",
+   "id": "gen_北海_長節湖",
+   "field": "article.modelCourse.daytrip",
+   "around": "根室or厚岸で食料調達 → 長節"
+  },
+  {
+   "word": "or",
+   "id": "gen_群馬_上牧温泉",
+   "field": "article.modelCourse.onenight",
+   "around": "ックアウト → 風和の湯or近隣散策 → 帰路"
+  },
+  {
+   "word": "or",
+   "id": "inujima",
+   "field": "article.modelCourse.onenight",
+   "around": "ジェクト→島内宿泊（民泊or近隣旅館）。2日目：朝の"
+  },
+  {
+   "word": "or",
+   "id": "kamikochi",
+   "field": "article.modelCourse.onenight",
+   "around": "童橋→宿泊（五千尺ホテルor西糸屋山荘）。2日目：早"
+  },
+  {
+   "word": "or",
+   "id": "konsen-daichi",
+   "field": "article.modelCourse.onenight",
+   "around": "リアドライブ→中標津空港or釧路へ。2日目は早起き推"
+  },
+  {
+   "word": "or",
+   "id": "marugame",
+   "field": "article.modelCourse.onenight",
+   "around": "ん→丸亀うちわ体験→坂出or高松へ移動。島へ渡るフェ"
+  },
+  {
+   "word": "or",
+   "id": "notsuke-hanto",
+   "field": "article.modelCourse.daytrip",
+   "around": "8:00 中標津or標津出発 → 9:00 "
+  },
+  {
+   "word": "or",
+   "id": "notsuke-hanto",
+   "field": "article.modelCourse.onenight",
+   "around": "ワラ・野付湾） → 標津or根室泊。2日目：朝霧のナ"
+  },
+  {
+   "word": "or",
+   "id": "okinoshima-kochi",
+   "field": "article.modelCourse.onenight",
+   "around": "大師像→午後にダイビングorシュノーケル→民宿泊。2"
+  },
+  {
+   "word": "or",
+   "id": "rishiri-island",
+   "field": "article.modelCourse.onenight",
+   "around": "オタトマリ沼→宿泊（鴛泊or沓形）。2日目：深夜3時"
+  },
+  {
+   "word": "HP",
+   "id": "gen_北海_ウペペサンケ山",
+   "field": "article.tips",
+   "around": "入山前日に上士幌町役場のHPで積雪・林道状況を確認す"
+  },
+  {
+   "word": "HP",
+   "id": "gen_北海_南部陣屋",
+   "field": "article.sections[1].info",
+   "around": "熊出没情報は事前に町役場HP等で確認を。"
+  },
+  {
+   "word": "HP",
+   "id": "gen_北海_戸切地陣屋",
+   "field": "article.sections[1].info",
+   "around": "開花状況：北斗市観光協会HPで確認可\n駐車場：花見シ"
+  },
+  {
+   "word": "HP",
+   "id": "gen_栃木_あしかがフラワーパーク",
+   "field": "article.sections[0].body",
+   "around": "は圧巻だ。\n\n開花情報はHPで毎日更新されているので"
+  },
+  {
+   "word": "HP",
+   "id": "gen_栃木_あしかがフラワーパーク",
+   "field": "article.tips",
+   "around": "の目の前。\n入場整理券はHPから事前取得できる日もあ"
+  },
+  {
+   "word": "HP",
+   "id": "gen_栃木_太平山神社",
+   "field": "article.sections[2].info",
+   "around": "6月開催（栃木市観光協会HP参照）\nライトアップ：日"
+  },
+  {
+   "word": "HP",
+   "id": "gen_群馬_草津白根山",
+   "field": "article.sections[1].info",
+   "around": "土交通省道路情報や群馬県HPで確認\n※冬季は4WD・"
+  },
+  {
+   "word": "HP",
+   "id": "mihara",
+   "field": "article.sections[2].info",
+   "around": "前予約推奨\n※詳細は公式HPまたは電話で確認"
+  },
+  {
+   "word": "HP",
+   "id": "minami-tokushima",
+   "field": "article.sections[0].body",
+   "around": "はある。\n事前に美波町のHPを確認してから行くほうが"
+  },
+  {
+   "word": "HP",
+   "id": "mitoyo",
+   "field": "article.sections[0].info",
+   "around": "203\n干潮時刻：気象庁HPや潮見表アプリで事前確認"
+  },
+  {
+   "word": "HP",
+   "id": "miyajima",
+   "field": "article.sections[1].info",
+   "around": "\n干潮時間：宮島観光協会HPで事前確認を推奨"
+  },
+  {
+   "word": "HP",
+   "id": "nomaike",
+   "field": "article.sections[2].info",
+   "around": "刻表は季節変動あり。公式HPで要確認"
+  },
+  {
+   "word": "HP",
+   "id": "tanba-sasayama",
+   "field": "article.tips",
+   "around": "からバスが正解。\n事前にHPで確認してから動くと確実"
+  },
+  {
+   "word": "NG",
+   "id": "jigokudani",
+   "field": "dest.description",
+   "around": "禁止、撮影のフラッシュもNGと定められている。公苑を"
+  },
+  {
+   "word": "NG",
+   "id": "misasa-onsen",
+   "field": "article.sections[0].body",
+   "around": "必要。\nただし、ズック靴NGで登山装備が必要だ。\n\n"
+  },
+  {
+   "word": "AERU",
+   "id": "gen_北海_うらかわ優駿ビレッジAERU",
+   "field": "article.sections[0].body",
+   "around": "りしている感覚。\nそれがAERUの本質だ。"
+  },
+  {
+   "word": "AERU",
+   "id": "gen_北海_うらかわ優駿ビレッジAERU",
+   "field": "article.sections[2].info",
+   "around": "所：うらかわ優駿ビレッジAERU内\n夕食：宿泊プランに含"
+  },
+  {
+   "word": "AERU",
+   "id": "gen_北海_うらかわ優駿ビレッジAERU",
+   "field": "article.tips",
+   "around": "たい。\n浦河町中心部からAERUまで車で約10分。\n公共"
+  },
+  {
+   "word": "NIPPONIA",
+   "id": "sawara",
+   "field": "dest.description",
+   "around": "る。宿は佐原商家町ホテルNIPPONIAがあり、JR佐原駅から徒"
+  },
+  {
+   "word": "QRAUD",
+   "id": "kochi-ino",
+   "field": "dest.description",
+   "around": "から近い。土佐和紙工芸村QRAUDは国道沿いに立ち、職人の"
+  },
+  {
+   "word": "PL",
+   "id": "tondabayashi",
+   "field": "dest.description",
+   "around": "町家だ。毎年8月1日にはPL花火芸術の約2万発が夜空"
+  },
+  {
+   "word": "MOO",
+   "id": "hokkaido-kushiro",
+   "field": "dest.description",
+   "around": "フィッシャーマンズワーフMOOは川沿いの複合施設で、市"
+  },
+  {
+   "word": "MOO",
+   "id": "hokkaido-kushiro",
+   "field": "article.sections[2].imageAlt",
+   "around": "フィッシャーマンズワーフMOOの炉ばた"
+  },
+  {
+   "word": "MOO",
+   "id": "hokkaido-kushiro",
+   "field": "article.modelCourse.onenight",
+   "around": " 夕方に幣舞橋 → 夜はMOOで炉ばた／2日目：朝霧の"
+  },
+  {
+   "word": "INAX",
+   "id": "tokoname",
+   "field": "article.modelCourse.onenight",
+   "around": "日を見る。2日目：午前にINAXライブミュージアム→工房"
+  },
+  {
+   "word": "docomo",
+   "id": "gen_北海_アポイ岳",
+   "field": "article.sections[1].info",
+   "around": "須\n携帯電波：山頂付近はdocomoのみ繋がる場合あり\n※単"
+  },
+  {
+   "word": "docomo",
+   "id": "gen_北海_シタバヌプリ山",
+   "field": "article.sections[1].info",
+   "around": "こと）\n電波：山頂付近でdocomoがかろうじて入る程度"
+  },
+  {
+   "word": "docomo",
+   "id": "gen_北海_佐幌岳",
+   "field": "article.sections[1].info",
+   "around": "し\n携帯電波：山頂付近はdocomoで微弱につながる程度"
+  },
+  {
+   "word": "docomo",
+   "id": "hiburi",
+   "field": "article.tips",
+   "around": "意していくこと。\n電波はdocomoが比較的つながりやすかっ"
+  },
+  {
+   "word": "docomo",
+   "id": "kashiwajima",
+   "field": "article.tips",
+   "around": "は数台しかない。\n電波はdocomoが比較的安定している。"
+  },
+  {
+   "word": "docomo",
+   "id": "nishinoshima",
+   "field": "article.groups[0].tips",
+   "around": "達しておくこと。\n電波はdocomoが比較的安定している。"
+  },
+  {
+   "word": "Google",
+   "id": "gen_茨城_伊佐城",
+   "field": "article.tips",
+   "around": "案内板も少ない。\n事前にGoogleマップに「伊佐城跡」と入"
+  },
+  {
+   "word": "Google",
+   "id": "irabu-island",
+   "field": "article.sections[2].info",
+   "around": "県宮古島市伊良部（詳細はGoogleマップ参照）\n所要時間："
+  },
+  {
+   "word": "DL",
+   "id": "gen_北海_サマッカリヌプリ",
+   "field": "article.tips",
+   "around": "は事前にオフライン地図をDLしておく。\n電波がほぼ入"
+  },
+  {
+   "word": "DL",
+   "id": "gen_北海_チトカニウシ山",
+   "field": "article.tips",
+   "around": "」のオフライン地図は必ずDLしておく。\n携行食は多め"
+  },
+  {
+   "word": "DL",
+   "id": "hachimantai-onsen",
+   "field": "article.tips",
+   "around": "オフラインマップを事前にDLしておくと安心。"
+  },
+  {
+   "word": "DL",
+   "id": "ikata",
+   "field": "article.tips",
+   "around": "でオフライン地図は事前にDLしておくと安心。"
+  },
+  {
+   "word": "Bandai",
+   "id": "niigata-city",
+   "field": "dest.description",
+   "around": "。港の再開発エリア、ピアBandaiは木製デッキ沿いに鮮魚店"
+  },
+  {
+   "word": "Bandai",
+   "id": "niigata-city",
+   "field": "dest.seo.description",
+   "around": "。港の再開発エリア、ピアBandaiは木製デッキ沿いに鮮魚店"
+  },
+  {
+   "word": "TR",
+   "id": "hinokage-onsen",
+   "field": "dest.description",
+   "around": "なった車両二両を改装したTR列車の宿で、実際に列車の"
+  },
+  {
+   "word": "RAC",
+   "id": "minamidaitojima",
+   "field": "article.sections[0].info",
+   "around": "郡南大東村\n那覇空港からRAC便で約55分\n1日2〜3"
+  },
+  {
+   "word": "BC",
+   "id": "gen_北海_西クマネシリ岳",
+   "field": "article.sections[0].body",
+   "around": "でもいい。\nでもその日はBCスキーを選んだ。\n\n樹林"
+  },
+  {
+   "word": "suica",
+   "id": "goshogawara",
+   "field": "article.tips",
+   "around": "津軽鉄道はsuicaが使えない。\n小銭を用意"
+  },
+  {
+   "word": "TENGU",
+   "id": "shikoku-karst",
+   "field": "dest.description",
+   "around": "冷たい。星ふるヴィレッジTENGUにはプラネタリウムと星空"
+  },
+  {
+   "word": "TOYAMA",
+   "id": "toyama-glass",
+   "field": "dest.description",
+   "around": "富山駅前に立つTOYAMAキラリは、隈研吾設計の複"
+  },
+  {
+   "word": "EN",
+   "id": "takeda-castle",
+   "field": "dest.description",
+   "around": "3室の竹田城城下町ホテルENがある。石垣と霧、静かな"
+  },
+  {
+   "word": "umie",
+   "id": "kobe-port",
+   "field": "dest.description",
+   "around": "十分まわれる。中心にあるumieは港に面したショッピング"
+  },
+  {
+   "word": "umie",
+   "id": "kobe-port",
+   "field": "dest.seo.description",
+   "around": "合観光地区だ。中心にあるumieは港に面したショッピング"
+  },
+  {
+   "word": "ZOZO",
+   "id": "tokyo",
+   "field": "dest.description",
+   "around": "た自由が丘、幕張メッセとZOZOマリンスタジアムが並ぶ幕"
+  },
+  {
+   "word": "SCOT",
+   "id": "niche_富山_2",
+   "field": "dest.description",
+   "around": "、劇作家・鈴木忠志率いるSCOTの本拠地である利賀芸術公"
+  },
+  {
+   "word": "PDF",
+   "id": "niche_長野_1",
+   "field": "dest.featured_stay.shuttleInfo",
+   "around": "運行。時刻は公式サイトのPDFで案内"
+  },
+  {
+   "word": "Web",
+   "id": "keta-taisha",
+   "field": "article.tips",
+   "around": "行規制があるので、事前にWebで確認を。"
+  },
+  {
+   "word": "Web",
+   "id": "kure",
+   "field": "article.sections[2].info",
+   "around": "舗以上\n※呉市観光協会のWebサイトで加盟店マップを確"
+  },
+  {
+   "word": "sui-",
+   "id": "suwa",
+   "field": "dest.featured_stay.name",
+   "around": "寛ぎの諏訪の湯宿 萃sui-諏訪湖"
+  },
+  {
+   "word": "NOGUCHI",
+   "id": "hokkaido-hakodate",
+   "field": "dest.featured_stay.name",
+   "around": "望楼NOGUCHI函館"
+  },
+  {
+   "word": "PREMIUM",
+   "id": "hokkaido-kushiro",
+   "field": "dest.featured_stay.name",
+   "around": " 幣舞の湯 ドーミーインPREMIUM釧路"
+  },
+  {
+   "word": "IT",
+   "id": "akiba",
+   "field": "dest.description",
+   "around": "音が急に遠のく。境内にはIT情報安全守護という授与品"
+  },
+  {
+   "word": "ONCRI",
+   "id": "furuyu-onsen",
+   "field": "dest.description",
+   "around": "うな老舗から、洗練されたONCRIまで幅がある。嘉瀬川の谷"
+  },
+  {
+   "word": "QR",
+   "id": "gen_北海_馬髭岳",
+   "field": "article.sections[0].body",
+   "around": "がひとつ。\n派手な看板もQRコードもない。\nただ「馬"
+  },
+  {
+   "word": "YMCA",
+   "id": "kiyosato",
+   "field": "article.sections[0].body",
+   "around": "\n\nここはキリスト教系のYMCAが運営する施設だ。\n宿泊"
+  },
+  {
+   "word": "SANYO",
+   "id": "mishima-yamaguchi",
+   "field": "article.sections[1].info",
+   "around": "変動）\n※最新の時刻表はSANYO汽船に要確認"
+  },
+  {
+   "word": "TSUNAMI",
+   "id": "rikuzentakata",
+   "field": "article.sections[1].info",
+   "around": "大震災津波伝承館（いわてTSUNAMIメモリアル）\n住所：岩手"
+  },
+  {
+   "word": "JA",
+   "id": "tateyama-chiba",
+   "field": "article.sections[2].body",
+   "around": "く場所もある。\n\n地元のJAやスタンドで花を買って帰"
+  }
+ ]
+}
