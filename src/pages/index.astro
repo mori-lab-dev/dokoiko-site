@@ -1515,7 +1515,7 @@ function showResults(animate = false) {
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
       <div class="g-share">
         <a class="g-btn" id="share-x" href="${esc(xHref)}" target="_blank" rel="noopener">Xで共有</a>
-        <button type="button" class="g-btn" id="share-img">画像を保存</button>
+        <button type="button" class="g-btn" id="share-img">${canShareImage() ? '画像を共有・保存' : '画像を保存'}</button>
       </div>
       <p class="g-links">${hubLink}<a href="/ouen-wari/">応援割のまとめ</a></p>
     </div>
@@ -1535,6 +1535,7 @@ function showResults(animate = false) {
   });
 
   document.getElementById('result')!.hidden = false;
+  if (canShareImage()) setTimeout(() => prepareShareImage(), 0);   // 2026-12-11: 共有シート用の画像を先に作っておく
 
   pushGa('event', 'view_destination', { departure: state.departure, destination: city.id });   // 送る値は今までと同じ。送る経路だけ dataLayer への直接の積みに直した（2026-12-08・gtag が window に無く送られていなかった）
 }
@@ -1545,9 +1546,63 @@ function showResult(_city: any) {
 
 // シェア画像（1200×630）。写真は使わず、写真なしの結果カードと同じデザイン（暗い地・県名の透かし・金の細線）で作る（2026-12-08）。
 // 入るのは 行き先・出発地・所要時間・日付・サイト名 だけ（写真が無いので、撮影者のクレジットは要らない）。Google のデータは使わない。
+// 2026-12-11: 画像ファイルを共有できる端末（iPhone の Safari など）では、共有シートを開く（写真への保存・X・LINE などを選べる）。
+// できない端末（PC など）は今までどおりダウンロード。共有の文と URL は「Xで共有」と同じ（shareText・shareUrl）
+function canShareImage(): boolean {
+  try {
+    const nav = navigator as any;
+    return !!(nav.share && nav.canShare && nav.canShare({ files: [new File([new Uint8Array(1)], 'x.png', { type: 'image/png' })] }));
+  } catch (_) { return false; }
+}
+
+function trackShare(method: string) {
+  const city = state.pool[state.poolIndex];
+  try { pushGa('event', 'share_click', { method, destination_id: city?.id || '', departure: state.departure }); } catch (_) { /* 計測は結果に影響させない */ }
+}
+
+// 画像は結果カードを出した時点で先に作っておく（iPhone の Safari は、押してすぐでないと共有シートを開けないため）
+let shareCache: { id: string; dep: string; blob: Promise<Blob | null> } | null = null;
+function prepareShareImage() {
+  const city = state.pool[state.poolIndex];
+  if (!city) return null;
+  if (!shareCache || shareCache.id !== city.id || shareCache.dep !== state.departure) {
+    shareCache = { id: city.id, dep: state.departure, blob: makeShareBlob(city) };
+  }
+  return shareCache;
+}
+
 async function saveShareImage() {
   const city = state.pool[state.poolIndex];
   if (!city) return;
+  const c = prepareShareImage();
+  const fname = `dokoiko-gacha-${city.id}.png`;
+  if (canShareImage()) {
+    trackShare('web_share');
+    const blob = await c!.blob;   // ふつうは作り終わっている（結果カードを出した時点で作り始めている）
+    if (!blob) return;
+    try {
+      await (navigator as any).share({ files: [new File([blob], fname, { type: 'image/png' })], text: shareText(city), url: shareUrl(city.id, state.departure) });
+      return;
+    } catch (e: any) {
+      if (e && e.name === 'AbortError') return;   // 共有シートを閉じただけ
+      // 共有に失敗したら、ダウンロードに切り替える
+    }
+  } else {
+    trackShare('download');
+  }
+  const blob = await c!.blob;
+  if (!blob) return;
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fname;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+async function makeShareBlob(city: any): Promise<Blob | null> {
   const W = 1200, H = 630;
   const cv = document.createElement('canvas');
   cv.width = W; cv.height = H;
@@ -1638,17 +1693,7 @@ async function saveShareImage() {
   g.fillText('どこ行こ？　tabidokoiko.com', W - 70, H - 40);
   g.textAlign = 'left';
 
-  cv.toBlob((blob) => {
-    if (!blob) return;
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `dokoiko-gacha-${city.id}.png`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 2000);
-  }, 'image/png');
+  return await new Promise((res) => cv.toBlob(res, 'image/png'));
 }
 
 document.addEventListener('click', (e) => {
@@ -1657,6 +1702,7 @@ document.addEventListener('click', (e) => {
   if (t.closest('#go-btn')) { go(); return; }
   if (t.closest('#retry-btn')) { retry(); return; }
   if (t.closest('#share-img')) { saveShareImage(); return; }
+  if (t.closest('#share-x')) { trackShare('x_intent'); return; }   // 2026-12-11: Xで共有も share_click（method=x_intent）を送る。リンクの動きは変えない
 });
 
 staySel?.addEventListener('change', () => {
