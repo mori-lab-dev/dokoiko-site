@@ -3,6 +3,8 @@ import AffiliateNotice from '../../components/AffiliateNotice.astro';
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
 import { hasCredit, creditedSpotImage } from '../../lib/imagePolicy.mjs';
+import departureStations from '../../data/departureStations.json';
+import routeDestByCoord from '../../data/routeDestByCoord.json';
 // スポット写真のクレジット行のライセンス表記（2026-12-10）。表示義務の無い写真（attributionRequired=false・CC0／パブリックドメイン）にもクレジット行を出すようにした。
 // そのとき、パブリックドメインの書き方（Public domain・パブリック・ドメイン）は「パブリックドメイン」にそろえる。表示義務のある写真（今まで出ていた行）は、データのまま（変えない）。
 const spotLicenseLabel = (sc: any): string => {
@@ -374,11 +376,17 @@ const coordQ = hasCoord ? `${_lat},${_lng}` : '';
 const gmapPlaceUrl: string = hasCoord
   ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coordQ)}`
   : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${dest.name} ${(dest as any).prefecture || ''}`.trim())}`;
-// 出発地→目的地の経路。destination を座標にすると宿泊検索に化けない。
+// 出発地→目的地の経路（2026-12-11 直し・本人の指示）。
+//  - 移動手段を必ず付ける（電車・バスは travelmode=transit、車のタブだけ driving）。付けないとスマホでは配車サービスが既定になっていた
+//  - 行き先は「旅先名 都道府県名」（座標だと「指定した地点」と出て、旅先の名前が出なかった）。名前だと別の場所に解決する旅先だけ、
+//    src/data/routeDestByCoord.json に載せて座標のままにする
+//  - 出発点は、出発地の代表駅（src/data/departureStations.json＝scripts/buildDepartureStations.mjs が作る。例: 大阪→「大阪駅 大阪府」）
+const routeByCoord: boolean = hasCoord && ((routeDestByCoord as any).ids || []).includes(dest.id);
 const gmapDirUrl = (from: string, driving = false): string => {
-  const to = hasCoord ? coordQ : `${dest.name} ${(dest as any).prefecture || ''}`.trim();
-  return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}`
-    + `&destination=${encodeURIComponent(to)}${driving ? '&travelmode=driving' : ''}`;
+  const to = routeByCoord || !(dest as any).prefecture ? (hasCoord ? coordQ : dest.name) : `${dest.name} ${(dest as any).prefecture}`;
+  const origin = (departureStations as any)[from]?.origin || from;
+  return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}`
+    + `&destination=${encodeURIComponent(to)}&travelmode=${driving ? 'driving' : 'transit'}`;
 };
 // spotは個別の座標を持たないので検索は名前のまま。ただし目的地の座標を中心に
 // 添えて、同名の別の場所を全国から拾わないようにする。
@@ -1954,7 +1962,6 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             const gmap = gmapDirUrl(city);
             // 車タブ用: 自動車モードを明示したGoogleマップのルート検索
             const gmapDrive = gmapDirUrl(city, true);
-            const yahooTransit = `https://transit.yahoo.co.jp/search/result?from=${encodeURIComponent(city)}&to=${encodeURIComponent(dest.name)}`;
             const origPref = CITY_TO_PREF[city] || '';
             const destPref = dest.prefecture || '';
             const service = pickJRService(origPref, destPref);
@@ -1972,16 +1979,11 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                     <span class="booking-btn-label">🚗 車のルートを検索</span>
                     <span class="booking-btn-arrow">→</span>
                   </a>
+                  {/* 2026-12-11: 「地図で経路を見る」（Googleマップ）と「電車・バスで行く」（Yahoo!乗換案内）は、どちらも電車・バスの経路で中身がかぶるので1つにまとめた（本人の指示） */}
                   <a href={gmap} target="_blank" rel="noopener noreferrer" class="booking-btn booking-btn-route mode-transit-only">
-                    <span class="booking-btn-label">地図で経路を見る</span>
+                    <span class="booking-btn-label">電車・バスの経路（Googleマップ）</span>
                     <span class="booking-btn-arrow">→</span>
                   </a>
-                  {isRailReachable && (
-                    <a href={yahooTransit} target="_blank" rel="noopener noreferrer" class="booking-btn booking-btn-navitime mode-transit-only">
-                      <span class="booking-btn-label">電車・バスで行く</span>
-                      <span class="booking-btn-arrow">→</span>
-                    </a>
-                  )}
                   {service === 'air' ? (
                     skyscannerUrl(city, dest) ? (
                       <a href={skyscannerUrl(city, dest)} target="_blank" rel="noopener noreferrer" class="booking-btn booking-btn-sky mode-transit-only">
