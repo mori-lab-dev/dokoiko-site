@@ -1021,7 +1021,10 @@ try {
             <option value="海">海</option>
             <option value="街歩き">街歩き</option>
             <option value="グルメ">グルメ</option>
+            <option value="車なしで行ける">車なしで行ける</option>
+            <option value="歴史">歴史</option>
           </select>
+          <p class="gc-theme-note" id="theme-note" hidden></p>
         </div>
       </div>
     </div>
@@ -1150,6 +1153,7 @@ try {
   }
   .gc-select:focus { outline: 2px solid rgba(42,96,73,0.35); outline-offset: 1px; }
   .gc-note { font-size: 12px; color: #6d7a73; margin: 6px 2px 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .gc-theme-note { font-size: 12px; color: #8a5a2b; margin: 6px 2px 0; }
   .gc-loc { font-size: 12px; color: #2A6049; background: none; border: 1px solid #c9d8cf; border-radius: 999px; padding: 3px 10px; cursor: pointer; }
   .gacha .gacha-btn { margin-top: 6px; }
   #result .result-wrap { max-width: 440px; margin: 28px auto 0; }
@@ -1210,7 +1214,7 @@ try {
 </style>
 
 <script>
-import { buildShuffledPool } from '../scripts/selectionEngine.js';
+import { buildShuffledPool, themedCandidates } from '../scripts/selectionEngine.js';
 import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } from '../scripts/dokoikoConstants.js';
 import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
 import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL } from '../scripts/gachaCore.js';
@@ -1225,6 +1229,7 @@ const state = {
   stayType: '1night',
   theme: null as string | null,
   pool: [] as any[],
+  themeFellBack: false,   // 2026-12-11: テーマが0件で、テーマなしの候補から引いたか
   poolIndex: 0,
   hotelIds: null as Set<string> | null,     // 旅先ページに宿のセクションがある旅先（ビルドが dist/data/hotelSections.json に出す。読めなければ「宿を探す」ボタンは出さない）
 };
@@ -1285,6 +1290,7 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
     const res = await fetch('/data/destinations.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.destinations = await res.json();
+    refreshThemeOptions(false);
 
     if (destParam) {
       buildPool();
@@ -1317,7 +1323,37 @@ function buildPool() {
     state.destinations, state.stayType, state.theme,
     state.departure, hub, false, null
   );
+  // 2026-12-11: テーマに合う旅先が0件で、テーマなしの候補から引いたか（結果カードにそう出す）
+  state.themeFellBack = !!state.theme && themedCandidates(state.destinations, state.stayType, state.theme, state.departure, hub, false, null).fellBack;
   state.poolIndex = 0;
+}
+
+// 2026-12-11: テーマの欄に、出発地と泊数で引ける旅先の数を出す。3件未満は選べなくする（灰色）。数えるのは選び方と同じ関数（themedCandidates）
+const THEME_MIN = 3;
+function refreshThemeOptions(resetIfFew = true) {   // resetIfFew=false: URL（?theme=）で開いたときは戻さない（0件なら結果カードに「条件なし」と出す）
+  if (!themeSel || !state.destinations.length) return;
+  const hub = DEPARTURE_CITY_INFO[state.departure]?.nearestHub ?? null;
+  let reset = '';
+  for (const o of [...themeSel.options]) {
+    const th = o.value || null;
+    const c = themedCandidates(state.destinations, state.stayType, th, state.departure, hub, false, null);
+    const n = c.fellBack ? 0 : c.themed.length;
+    const base = o.dataset.label || o.textContent || '';
+    o.dataset.label = base;
+    o.dataset.count = String(n);
+    const few = !!th && n < THEME_MIN;
+    o.disabled = few;
+    o.textContent = few ? `${base}（${n}件・少ないため選べません）` : `${base}（${n}件）`;
+    if (few && resetIfFew && themeSel.value === o.value) reset = base;
+  }
+  const note = document.getElementById('theme-note');
+  if (reset) {
+    themeSel.value = '';
+    state.theme = null;
+    if (note) { note.textContent = `「${reset}」は、この出発地と泊数では旅先が${THEME_MIN}件未満のため、「こだわらない」にしました`; note.hidden = false; }
+  } else if (note) {
+    note.hidden = true;
+  }
 }
 
 function go() {
@@ -1383,7 +1419,8 @@ function trackGacha(destId: string) {
     const last = Number(localStorage.getItem('gacha_last_sent') || 0);
     if (now - last < 60_000) return;
     localStorage.setItem('gacha_last_sent', String(now));
-    pushGa('event', 'gacha_result', { destination_id: destId, result_source: 'gacha' });
+    // 2026-12-11: theme を足した（選んだテーマ。こだわらないは「こだわらない」）。GA4 のカスタムディメンション theme（イベント）の登録が要る
+    pushGa('event', 'gacha_result', { destination_id: destId, result_source: 'gacha', theme: state.theme || 'こだわらない' });
   } catch (_) { /* 計測は結果に影響させない */ }
 }
 
@@ -1456,7 +1493,7 @@ function showResults(animate = false) {
   const hasBook = !!(state.hotelIds && state.hotelIds.has(city.id));   // 宿・レンタカーの枠は同じ条件で出る（旅先ページの #hotel・#rentacar）
   const inner = document.getElementById('result-inner')!;
   inner.innerHTML = `
-    <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${esc(theme)}</p>
+    <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${state.themeFellBack ? `（${esc(theme)}の旅先が無いため、条件なし）` : esc(theme)}</p>
     <div class="g-card nophoto">
       <span class="g-stamp">今日の行き先</span>
       ${city.map ? `<div class="g-map">${miniMapSvg(quizMap, city.map, { cls: 'g-map-svg' })}</div>` : ''}
@@ -1624,11 +1661,13 @@ document.addEventListener('click', (e) => {
 
 staySel?.addEventListener('change', () => {
   state.stayType = staySel.value;
+  refreshThemeOptions();
   updateCondText();
   if (!document.getElementById('result')?.hidden) go();
 });
 themeSel?.addEventListener('change', () => {
   state.theme = themeSel.value || null;
+  const note = document.getElementById('theme-note'); if (note) note.hidden = true;
   updateCondText();
   if (!document.getElementById('result')?.hidden) go();
 });
@@ -1636,6 +1675,7 @@ themeSel?.addEventListener('change', () => {
 sel?.addEventListener('change', (e) => {
   state.departure = (e.target as HTMLSelectElement).value;
   localStorage.setItem('departure', state.departure);
+  refreshThemeOptions();
   updateCondText();
   if (!document.getElementById('result')?.hidden) go();
 });
@@ -1660,6 +1700,7 @@ document.getElementById('location-btn')?.addEventListener('click', () => {
       state.departure = city;
       sel.value = city;
       localStorage.setItem('departure', city);
+      refreshThemeOptions();
       updateCondText();
       btn.textContent = '現在地から選ぶ';
       btn.disabled = false;

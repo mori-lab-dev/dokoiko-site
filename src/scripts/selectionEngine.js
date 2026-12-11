@@ -8,6 +8,8 @@ function matchTheme(dest, theme) {
   if (!theme) return true;
   if (theme === '温泉') return isValidOnsen(dest);
   if (theme === '海' && (dest.isIsland || dest.destType === 'island')) return true;
+  // 2026-12-11: 「車なしで行ける」は requiresCar（車が要る）でない旅先（buildShuffledPool の excludeCar と同じ根拠）
+  if (theme === '車なしで行ける') return !dest.requiresCar;
 
   const aliases = THEME_TAG_ALIASES[theme] ?? [theme];
   const primaryTags   = dest.primary   ?? [];
@@ -24,6 +26,7 @@ const THEME_TAG_ALIASES = {
   '海':     ['海', '海の幸', '離島', 'ダイビング', '港町', 'リゾート'],
   '街歩き': ['街歩き', '歴史', '城下町', '宿場町', '古都', '寺社', '城', '文化', '武家屋敷', '世界遺産'],
   'グルメ': ['グルメ', '海の幸', '食文化', '食'],
+  '歴史':   ['歴史', '城', '城下町', '古い町並み', '宿場町', '武家屋敷'],   // 2026-12-11 追加（止まる⑮の調べの別名表）
   '春':     ['春', '桜', '花見', '梅'],
   '夏':     ['夏', '海水浴', 'サーフィン', '海開き', 'ひまわり'],
   '秋':     ['秋', '紅葉', 'もみじ', 'コスモス'],
@@ -170,7 +173,14 @@ const SAPPORO = [43.0642, 141.3469];
 
 // rng: 0 以上 1 未満の乱数を返す関数。渡さなければ今まで通り Math.random（ブラウザの動きは変わらない）。
 // 月曜の X 投稿が日付の種で同じ旅先を再現できるように、外から渡せるようにした（2026-12-08）。
+// 2026-12-11: 候補を出す部分（themedCandidates）と並べる部分を分けた。トップのテーマの件数表示も、この同じ関数を呼ぶ（選び方を書き写さない）。
+// 戻り値: base＝テーマで絞る前の候補・themed＝テーマに合う候補・fellBack＝テーマが0件で、テーマなしの候補から引く（今までと同じ動き）
 export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random) {
+  const c = themedCandidates(destinations, stayType, theme, departure, nearestHub, excludeCar, situation);
+  return weightedShuffle(c.fellBack ? c.base : c.themed, theme, departure, rng);
+}
+
+export function themedCandidates(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null) {
   function matchesDeparture(d) {
     if (!d.departures || d.departures.length === 0) return true;
     if (d.departures.includes(departure)) return true;
@@ -236,7 +246,7 @@ export function buildShuffledPool(destinations, stayType, theme, departure = '',
 
   if (finalPool.length > 0) {
     const themed = theme ? finalPool.filter(d => matchTheme(d, theme)) : finalPool;
-    return weightedShuffle(themed.length > 0 ? themed : finalPool, theme, departure, rng);
+    return { base: finalPool, themed, fellBack: !!theme && themed.length === 0 };
   }
 
   const BAD_TYPES_GLOBAL = new Set(['airport', 'station', 'terminal', 'transport_hub', 'access_point']);
@@ -259,5 +269,5 @@ export function buildShuffledPool(destinations, stayType, theme, departure = '',
   const finalGlobalPool = globalWithStayAllowed.length > 0 ? globalWithStayAllowed : globalPool;
 
   const themedGlobal = theme ? finalGlobalPool.filter(d => matchTheme(d, theme)) : finalGlobalPool;
-  return weightedShuffle(themedGlobal.length > 0 ? themedGlobal : finalGlobalPool, theme, departure, rng);
+  return { base: finalGlobalPool, themed: themedGlobal, fellBack: !!theme && themedGlobal.length === 0 };
 }
