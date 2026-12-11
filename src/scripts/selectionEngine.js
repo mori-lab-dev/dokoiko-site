@@ -175,12 +175,25 @@ const SAPPORO = [43.0642, 141.3469];
 // 月曜の X 投稿が日付の種で同じ旅先を再現できるように、外から渡せるようにした（2026-12-08）。
 // 2026-12-11: 候補を出す部分（themedCandidates）と並べる部分を分けた。トップのテーマの件数表示も、この同じ関数を呼ぶ（選び方を書き写さない）。
 // 戻り値: base＝テーマで絞る前の候補・themed＝テーマに合う候補・fellBack＝テーマが0件で、テーマなしの候補から引く（今までと同じ動き）
-export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random) {
-  const c = themedCandidates(destinations, stayType, theme, departure, nearestHub, excludeCar, situation);
+// 2026-12-11: 泊数ごとの最低の所要時間（片道・分）。1泊で25分の旅先が出ないように（本人の判断: 全組で「こだわらない」が10件以上残る値）。
+// 日帰りは下限なし。1泊＝90分・2泊以上＝180分。足りない組だけ下げる（札幌1泊 75分＝10件・倉敷2泊 160分＝13件・米子2泊 170分＝10件）。
+export const MIN_TRAVEL_BY_STAY = { daytrip: 0, '1night': 90, '2night': 180 };
+export const MIN_TRAVEL_OVERRIDE = {
+  '札幌|1night': 75,
+  '倉敷|2night': 160,
+  '米子|2night': 170,
+};
+export function minTravelMinutes(stayType, departure = '') {
+  return MIN_TRAVEL_OVERRIDE[`${departure}|${stayType}`] ?? MIN_TRAVEL_BY_STAY[stayType] ?? 0;
+}
+
+// minMinutes: 片道の所要時間の下限（分）。渡さなければ minTravelMinutes（泊数と出発地から決まる）。0 で下限なし（12/11 より前と同じ）。
+export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random, minMinutes = minTravelMinutes(stayType, departure)) {
+  const c = themedCandidates(destinations, stayType, theme, departure, nearestHub, excludeCar, situation, minMinutes);
   return weightedShuffle(c.fellBack ? c.base : c.themed, theme, departure, rng);
 }
 
-export function themedCandidates(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null) {
+export function themedCandidates(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, minMinutes = minTravelMinutes(stayType, departure)) {
   function matchesDeparture(d) {
     if (!d.departures || d.departures.length === 0) return true;
     if (d.departures.includes(departure)) return true;
@@ -219,6 +232,7 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
     const oneWay = d.travelTimeMinutes;
     if (stayType === 'daytrip' && oneWay > 120) return false;
     if (stayType === '1night'  && oneWay > 240) return false;
+    if (minMinutes > 0 && oneWay < minMinutes) return false;   // 泊まるには近すぎる
     return true;
   }
 

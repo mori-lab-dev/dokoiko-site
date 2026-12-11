@@ -1194,8 +1194,9 @@ try {
   }
   .g-btn.pri { background: #2A6049; border-color: #2A6049; color: #fff; }
   .g-btn:hover { opacity: 0.88; }
-  .g-share { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .g-share .g-btn { justify-content: center; }
+  .g-tell { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .g-tell.one { grid-template-columns: 1fr; }
+  .g-tell .g-btn { justify-content: center; }
   .g-note { font-size: 12px; color: #7d887f; line-height: 1.7; margin: 2px 2px 0; }
   /* ── ほかの探し方（ガチャと同じ暗い地・金の細線）── */
   .other-ways { background: #fff; padding: 8px 24px 48px; }
@@ -1217,7 +1218,7 @@ try {
 import { buildShuffledPool, themedCandidates } from '../scripts/selectionEngine.js';
 import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } from '../scripts/dokoikoConstants.js';
 import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
-import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL } from '../scripts/gachaCore.js';
+import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL, formatTime } from '../scripts/gachaCore.js';
 import { miniMapSvg } from '../scripts/miniMap.js';
 import quizMap from '../data/quizMap.json';
 
@@ -1441,9 +1442,19 @@ function updateCondText() {
   void lead; void stay; void theme;
 }
 
+// 2026-12-11（本人の文）: X の投稿画面も共有シートも同じ文。所要時間は結果カードと同じ値（formatTime＝「約2時間10分」）。泊数・テーマは入れない
+//   旅先ガチャで今日の行き先が決まった。
+//   <旅先名>（<都道府県>）／<出発地>から約<所要時間>
+//   #旅先ガチャ #どこ行こ
+//   <共有URL>   ← X は文の4行目に入れる。共有シートは url として別に渡す（2回並ばないように）
 function shareText(city: any): string {
-  const { stay } = condLabels();
-  return `${state.departure}から${stay}、旅先ガチャを引いたら「${city.displayName || city.name}」が出た！ #どこ行こ`;
+  const tr = travelOf(city);
+  const t = formatTime(tr.minutes);
+  const pref = city.prefecture ? `（${city.prefecture}）` : '';
+  return `旅先ガチャで今日の行き先が決まった。\n${city.displayName || city.name}${pref}／${state.departure}から${t ?? ''}\n#旅先ガチャ #どこ行こ`;
+}
+function xIntentHref(city: any): string {
+  return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city) + '\n' + shareUrl(city.id, state.departure));
 }
 
 // 引いた瞬間の演出: 旅先名がスロットのように数回切り替わってから確定する（約 0.6 秒）。
@@ -1486,7 +1497,14 @@ function showResults(animate = false) {
   const hubs = JSON.parse(document.getElementById('app')!.dataset.hubs || '{}');
   const hubId = hubIdFor(state.departure, Object.entries(hubs).map(([n, id]) => ({ name: n, id })));
   const hubLink = hubId ? `<a href="/hub/${hubId}/">${esc(state.departure)}のハブ</a> ／ ` : '';
-  const xHref = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city)) + '&url=' + encodeURIComponent(shareUrl(city.id, state.departure));
+  // 2026-12-11: 共有のボタン。画像を共有できる端末（iPhone の Safari など）は横いっぱいの1つ「この旅先をシェア」（共有シートの中で X・LINE・写真に保存などを選ぶ）。
+  // できない端末（PC など）は「Xでシェア」「画像を保存」の2つ。
+  // コンテンツブロッカー（ソーシャルのボタンを隠す一覧）は、X の投稿画面へのリンク（a[href^="https://twitter.com/intent/…"]）や share を含む id・class を隠す。
+  // 隠されないよう、どれもリンクではなく button にして、押したときに X の画面を開く。id・class に share・twitter・tweet の語を使わない
+  const canFile = canShareImage();
+  const sendHtml = canFile
+    ? `<div class="g-tell one"><button type="button" class="g-btn pri" id="g-send"><span>この旅先をシェア</span></button></div>`
+    : `<div class="g-tell"><button type="button" class="g-btn" id="g-tox">Xでシェア</button><button type="button" class="g-btn" id="g-save">画像を保存</button></div>`;
 
   // 旅先ページへは出発地を渡す（?from）。旅先ページはその出発地を選んだ状態で開く（2026-12-08）。共有URL（shareUrl）は変えない
   const destHref = `/destinations/${esc(city.id)}/?from=${encodeURIComponent(state.departure)}`;
@@ -1513,10 +1531,7 @@ function showResults(animate = false) {
         ${hasBook ? `<a class="g-btn g-book-btn" id="g-car" data-cta="car" href="${destHref}#rentacar"><span>レンタカー・体験</span></a>` : ''}
       </div>
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
-      <div class="g-share">
-        <a class="g-btn" id="share-x" href="${esc(xHref)}" target="_blank" rel="noopener">Xで共有</a>
-        <button type="button" class="g-btn" id="share-img">${canShareImage() ? '画像を共有・保存' : '画像を保存'}</button>
-      </div>
+      ${sendHtml}
       <p class="g-links">${hubLink}<a href="/ouen-wari/">応援割のまとめ</a></p>
     </div>
   `;
@@ -1547,12 +1562,21 @@ function showResult(_city: any) {
 // シェア画像（1200×630）。写真は使わず、写真なしの結果カードと同じデザイン（暗い地・県名の透かし・金の細線）で作る（2026-12-08）。
 // 入るのは 行き先・出発地・所要時間・日付・サイト名 だけ（写真が無いので、撮影者のクレジットは要らない）。Google のデータは使わない。
 // 2026-12-11: 画像ファイルを共有できる端末（iPhone の Safari など）では、共有シートを開く（写真への保存・X・LINE などを選べる）。
-// できない端末（PC など）は今までどおりダウンロード。共有の文と URL は「Xで共有」と同じ（shareText・shareUrl）
+// できない端末（PC など）は今までどおりダウンロード。共有の文と URL は X の投稿画面と同じ（shareText・shareUrl）
 function canShareImage(): boolean {
   try {
     const nav = navigator as any;
     return !!(nav.share && nav.canShare && nav.canShare({ files: [new File([new Uint8Array(1)], 'x.png', { type: 'image/png' })] }));
   } catch (_) { return false; }
+}
+
+function openXIntent() {
+  const city = state.pool[state.poolIndex];
+  if (!city) return;
+  trackShare('x_intent');
+  const w = window.open(xIntentHref(city), '_blank');   // 'noopener' を付けると戻り値が必ず null になり、開けたかが分からないので、開いたあとで切る
+  if (w) { try { w.opener = null; } catch (_) { /* 切れなくても進む */ } }
+  else location.href = xIntentHref(city);   // 新しいタブを開けないとき（ポップアップの拒否など）は同じタブで開く
 }
 
 function trackShare(method: string) {
@@ -1701,8 +1725,8 @@ document.addEventListener('click', (e) => {
 
   if (t.closest('#go-btn')) { go(); return; }
   if (t.closest('#retry-btn')) { retry(); return; }
-  if (t.closest('#share-img')) { saveShareImage(); return; }
-  if (t.closest('#share-x')) { trackShare('x_intent'); return; }   // 2026-12-11: Xで共有も share_click（method=x_intent）を送る。リンクの動きは変えない
+  if (t.closest('#g-send') || t.closest('#g-save')) { saveShareImage(); return; }
+  if (t.closest('#g-tox')) { openXIntent(); return; }   // share_click（method=x_intent）を送って、X の投稿画面を新しいタブで開く
 });
 
 staySel?.addEventListener('change', () => {
