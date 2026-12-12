@@ -738,6 +738,11 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
   .fold-wrap .lead, .fold-wrap .dest-description {
     margin-bottom: 0;
   }
+  /* リードと説明文をまとめた折りたたみ（2026-12-12）: 閉じているときは、はじめの3行ぶん（上の余白 40px ＋ 17px×2.4×3）だけ見せる */
+  .fold-body .lead { margin-bottom: 0; }
+  .fold-body .dest-description { margin-top: 32px; }
+  .fold-body.folded { max-height: calc(40px + 17px * 2.4 * 3); overflow: hidden; position: relative; }
+  .fold-body.folded::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.6em; background: linear-gradient(rgba(255,255,255,0), #fff); }
   .lead.folded, .dest-description.folded {
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -1671,7 +1676,23 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     )}
 
     <!-- リード文: article.lead は導入詩として短い（最大163字）ため dest.description を併記 -->
-    {article?.lead && (
+    {/* 2026-12-12（本人の依頼）: リードと説明文が両方あるページは、1つの折りたたみ（「続きを読む」1つ）にまとめる。文・meta・ld+json は変えない */}
+    {article?.lead && dest.description ? (
+      (article.lead.length + dest.description.length) > 80 ? (
+        <div class="fold-wrap">
+          <div class="fold-body folded">
+            <p class="lead">{article.lead}</p>
+            <p class="dest-description">{dest.description}</p>
+          </div>
+          <button class="fold-btn" type="button" data-fold-btn>続きを読む ↓</button>
+        </div>
+      ) : (
+        <>
+          <p class="lead">{article.lead}</p>
+          <p class="dest-description">{dest.description}</p>
+        </>
+      )
+    ) : article?.lead ? (
       article.lead.length > 80 ? (
         <div class="fold-wrap">
           <p class="lead folded">{article.lead}</p>
@@ -1680,8 +1701,8 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       ) : (
         <p class="lead">{article.lead}</p>
       )
-    )}
-    {dest.description && (
+    ) : null}
+    {dest.description && !article?.lead && (
       dest.description.length > 80 ? (
         <div class="fold-wrap">
           <p class="dest-description folded">{dest.description}</p>
