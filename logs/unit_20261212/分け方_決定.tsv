@@ -1,0 +1,1288 @@
+id	旅先	県	destType	分け方	理由	陸	陸まで(km)
+kamakura	鎌倉	神奈川県	city	地域	destType=city	神奈川県#0	0.0
+atami	熱海	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+nikko	日光	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+karuizawa	軽井沢	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+fujikawaguchiko	富士河口湖	山梨県	onsen	地域	温泉地	山梨県#0	0.0
+nara	奈良	奈良県	sight	地域	名前が市町村名	奈良県#0	0.0
+ishigaki	石垣島	沖縄県	island	地域	離島	沖縄県#2	0.0
+ise	伊勢	三重県	city	地域	destType=city	三重県#0	0.0
+beppu	別府	大分県	onsen	地域	温泉地	大分県#0	0.0
+otaru	小樽	北海道	city	地域	destType=city	北海道#0	0.0
+furano	富良野	北海道	city	地域	destType=city	北海道#0	0.0
+matsushima	松島	宮城県	city	地域	destType=city	宮城県#0	0.2
+miyajima	宮島	広島県	island	地域	離島	広島県#6	0.1
+onomichi	尾道	広島県	city	地域	destType=city	広島県#0	0.0
+shodoshima	小豆島	香川県	island	地域	離島	香川県#4	0.0
+mihonoseki	美保関	島根県	city	地域	destType=city	島根県#0	0.2
+ryujin-onsen	龍神温泉	和歌山県	city	地域	温泉地	和歌山県#0	0.0
+tokashiki-jima	慶良間諸島	沖縄県	island	地域	離島	沖縄県#11	0.0
+kumejima	久米島	沖縄県	island	地域	離島	沖縄県#4	0.0
+miyakojima	宮古島	沖縄県	island	地域	離島	沖縄県#3	0.0
+kouzushima	神津島	東京都	island	地域	離島	東京都#9	0.0
+hakone	箱根	神奈川県	onsen	地域	温泉地	神奈川県#0	0.0
+shuzenji	修善寺	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+kusatsu-onsen	草津温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+shimoda	下田	静岡県	city	地域	destType=city	静岡県#0	0.0
+izu-oshima	伊豆大島	東京都	island	地域	離島	東京都#1	0.0
+shirakawago-t	白川郷	岐阜県	sight	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+arima-onsen	有馬温泉	兵庫県	onsen	地域	温泉地	兵庫県#0	0.0
+kinosaki-onsen	城崎温泉	兵庫県	onsen	地域	温泉地	兵庫県#0	0.0
+kurashiki-o	倉敷	岡山県	city	地域	destType=city	岡山県#0	0.0
+shirahama-o	白浜	和歌山県	onsen	地域	温泉地	和歌山県#0	0.1
+takayama-o	高山	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+toba	鳥羽	三重県	city	地域	destType=city	三重県#0	0.0
+yufuin	湯布院	大分県	onsen	地域	温泉地	大分県#0	0.0
+kurokawa-k	黒川温泉	熊本県	remote	地域	温泉地	熊本県#0	0.0
+aso	阿蘇	熊本県	sight	地域	名前が市町村名	熊本県#0	0.0
+yakushima	屋久島	鹿児島県	island	地域	離島	鹿児島県#2	0.2
+amakusa	天草	熊本県	sight	地域	名前が市町村名	熊本県#1	0.0
+hiraizumi	平泉	岩手県	sight	地域	名前が市町村名	岩手県#0	0.0
+kakunodate	角館	秋田県	city	地域	destType=city	秋田県#0	0.0
+aizu	会津若松	福島県	onsen	地域	温泉地	福島県#0	0.0
+zaosan	蔵王	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+hagi	萩	山口県	city	地域	destType=city	山口県#0	0.0
+shimonoseki	下関	山口県	city	地域	destType=city	山口県#0	0.0
+naoshima	直島	香川県	island	地域	離島	香川県#5	0.0
+kotohira	琴平	香川県	city	地域	destType=city	香川県#0	0.0
+uwajima	宇和島	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+toyako	洞爺湖	北海道	onsen	地域	温泉地	北海道#0	0.0
+noboribetsu	登別	北海道	onsen	地域	温泉地	北海道#0	0.0
+shiretoko	知床	北海道	remote	地域	決まらない（迷う）→ 地域	北海道#0	1.3
+wajima	輪島	石川県	sight	地域	名前が市町村名	石川県#0	0.0
+kaga-onsen	加賀温泉郷	石川県	onsen	地域	温泉地	石川県#0	0.0
+hakuba	白馬	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+amanohashidate	天橋立	京都府	sight	地域	名前が市町村名	京都府#0	0.0
+ine	伊根	京都府	city	地域	destType=city	京都府#0	0.0
+ibusuki	指宿	鹿児島県	onsen	地域	温泉地	鹿児島県#0	0.0
+sasebo	佐世保	長崎県	city	地域	destType=city	長崎県#0	0.1
+hirado	平戸	長崎県	city	地域	destType=city	長崎県#5	0.0
+tottori	鳥取	鳥取県	sight	地域	名前が市町村名	鳥取県#0	0.0
+akita	秋田	秋田県	city	地域	destType=city	秋田県#0	0.0
+awaji	淡路島	兵庫県	peninsula	地域	名前が市町村名	兵庫県#1	0.0
+takao	高尾山	東京都	sight	スポット	名前の語尾がスポット	東京都#0	0.0
+tateyama-chiba	館山	千葉県	sight	地域	名前が市町村名	千葉県#0	0.0
+gokayama	五箇山	富山県	sight	地域	説明文の1文目が町・エリアなど	富山県#0	0.0
+jozankei	定山渓	北海道	onsen	地域	温泉地	北海道#0	0.0
+biei	美瑛	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+miyako-iwate	宮古	岩手県	sight	地域	名前が市町村名	岩手県#0	0.0
+sakata	酒田	山形県	city	地域	destType=city	山形県#0	0.0
+takachiho	高千穂	宮崎県	remote	地域	名前が市町村名	宮崎県#0	0.0
+amami	奄美大島	鹿児島県	island	地域	離島	鹿児島県#1	0.0
+goto	五島列島	長崎県	island	地域	離島	長崎県#2	0.0
+unzen	雲仙	長崎県	onsen	地域	温泉地	長崎県#0	0.0
+ashizuri	足摺岬	高知県	sight	スポット	名前の語尾がスポット	高知県#0	0.0
+oboke	大歩危	徳島県	remote	地域	決まらない（迷う）→ 地域	徳島県#0	0.0
+tsuwano	津和野	島根県	city	地域	destType=city	島根県#0	0.0
+inuyama	犬山	愛知県	city	地域	destType=city	愛知県#0	0.0
+kiso	木曽	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+miyama	美山	京都府	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	京都府#0	0.0
+tateyama-kurobe	立山黒部アルペンルート	富山県	sight	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+himi	氷見	富山県	onsen	地域	温泉地	富山県#0	0.0
+nyuto-onsen	乳頭温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+yuda-onsen	湯田温泉	山口県	onsen	地域	温泉地	山口県#0	0.0
+ureshino-onsen	嬉野温泉	佐賀県	onsen	地域	温泉地	佐賀県#0	0.0
+obuse	小布施	長野県	city	地域	destType=city	長野県#0	0.0
+uchiko	内子	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+muroto	室戸	高知県	city	地域	destType=city	高知県#0	0.0
+iya	祖谷	徳島県	remote	地域	決まらない（迷う）→ 地域	徳島県#0	0.0
+oku-izumo	奥出雲	島根県	remote	地域	決まらない（迷う）→ 地域	島根県#0	0.0
+ginzan-onsen	銀山温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+ouchi-juku	大内宿	福島県	city	地域	destType=city	福島県#0	0.0
+nozawa-onsen	野沢温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+takehara	竹原	広島県	city	地域	destType=city	広島県#0	0.0
+tsumago	妻籠	長野県	city	地域	destType=city	長野県#0	0.0
+magome	馬籠	岐阜県	city	地域	destType=city	岐阜県#0	0.0
+nagahama	長浜	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+hikone	彦根	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+koyasan	高野山	和歌山県	sight	地域	説明文の1文目が町・エリアなど	和歌山県#0	0.0
+gero-onsen	下呂温泉	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+naruko-onsen	鳴子温泉	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+shima-onsen	四万温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+hirosaki	弘前	青森県	city	地域	destType=city	青森県#0	0.0
+oirase	奥入瀬	青森県	mountain	地域	決まらない（迷う）→ 地域	青森県#0	0.0
+mashiko	益子	栃木県	city	地域	destType=city	栃木県#0	0.0
+bessho-onsen	別所温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+izushi	出石	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+wakura-onsen	和倉温泉	石川県	onsen	地域	温泉地	石川県#0	0.0
+misasa-onsen	三朝温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+obi	飫肥	宮崎県	city	地域	destType=city	宮崎県#0	0.0
+hitoyoshi	人吉	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+kamikochi	上高地	長野県	sight	地域	決まらない（迷う）→ 地域	長野県#0	0.0
+minakami-onsen	水上温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+minami-aso	南阿蘇	熊本県	sight	地域	名前が市町村名	熊本県#0	0.0
+imabari	今治	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+ozu	大洲	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+shakotan	積丹	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+izumo	出雲	島根県	city	地域	destType=city	島根県#0	0.0
+suzu	珠洲	石川県	sight	地域	名前が市町村名	石川県#0	0.2
+yoshino	吉野	奈良県	sight	地域	名前が市町村名	奈良県#0	0.0
+iriomote	西表島	沖縄県	island	地域	離島	沖縄県#1	0.0
+takahashi	高梁	岡山県	sight	地域	名前が市町村名	岡山県#0	0.0
+hida-furukawa	飛騨古川	岐阜県	sight	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+bungo-takada	豊後高田	大分県	city	地域	destType=city	大分県#0	0.0
+izu-kogen	伊豆高原	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+tanabe	田辺	和歌山県	onsen	地域	温泉地	和歌山県#0	0.0
+tosa-shimizu	土佐清水	高知県	sight	地域	名前が市町村名	高知県#0	0.0
+nichinan	日南	宮崎県	city	地域	destType=city	宮崎県#0	0.0
+mojiko	門司港	福岡県	city	地域	destType=city	福岡県#0	0.0
+itoshima	糸島	福岡県	sight	地域	名前が市町村名	福岡県#0	0.0
+shimabara	島原	長崎県	sight	地域	名前が市町村名	長崎県#0	0.0
+tsuruga	敦賀	福井県	city	地域	destType=city	福井県#0	0.0
+sounkyo	層雲峡	北海道	mountain	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+rebun-island	礼文島	北海道	island	地域	離島	北海道#6	0.0
+rishiri-island	利尻島	北海道	island	地域	離島	北海道#4	0.0
+akan	阿寒湖	北海道	onsen	地域	温泉地	北海道#0	0.0
+abashiri	網走	北海道	city	地域	destType=city	北海道#0	0.0
+shikotsu	支笏湖	北海道	onsen	地域	温泉地	北海道#0	0.0
+tono	遠野	岩手県	city	地域	destType=city	岩手県#0	0.0
+oga	男鹿	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+yonezawa	米沢	山形県	city	地域	destType=city	山形県#0	0.0
+dewa-sanzan	出羽三山	山形県	sight	地域	名前の語尾（銀山・山地・高原など）	山形県#0	0.0
+sakunami-onsen	秋保温泉	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+goshogawara	五所川原	青森県	city	地域	destType=city	青森県#0	0.0
+kawagoe	川越	埼玉県	city	地域	destType=city	埼玉県#0	0.0
+nasu	那須	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+choshi	銚子	千葉県	city	地域	destType=city	千葉県#0	0.0
+ashikaga	足利	栃木県	city	地域	destType=city	栃木県#0	0.0
+shiobara-onsen	塩原温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+sado-island	佐渡島	新潟県	island	地域	離島	新潟県#1	0.0
+kiyosato	清里	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+tenryu-gorge	天竜峡	長野県	sight	地域	決まらない（迷う）→ 地域	長野県#0	0.0
+suwa	諏訪	長野県	onsen	地域	温泉地	長野県#0	0.0
+eiheiji	永平寺	福井県	sight	地域	名前が市町村名	福井県#0	0.0
+wakasa-obama	若狭小浜	福井県	city	地域	destType=city	福井県#0	0.0
+okuhida-onsen	奥飛騨温泉郷	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+minami-izu	南伊豆	静岡県	sight	地域	名前が市町村名	静岡県#0	0.0
+echizen	越前	福井県	city	地域	destType=city	福井県#0	0.0
+ito	伊東	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+iga	伊賀	三重県	city	地域	destType=city	三重県#0	0.0
+kashihara	橿原	奈良県	city	地域	destType=city	奈良県#0	0.0
+totsukawa	十津川	奈良県	remote	地域	名前が市町村名	奈良県#0	0.0
+maizuru	舞鶴	京都府	city	地域	destType=city	京都府#0	0.0
+asuka	飛鳥	奈良県	sight	地域	決まらない（迷う）→ 地域	奈良県#0	0.0
+daisen	大山	鳥取県	sight	地域	名前が市町村名	鳥取県#0	0.0
+yunotsu-onsen	温泉津温泉	島根県	onsen	地域	温泉地	島根県#0	0.0
+iwami-ginzan	石見銀山	島根県	sight	地域	名前の語尾（銀山・山地・高原など）	島根県#0	0.0
+iwakuni	岩国	山口県	city	地域	destType=city	山口県#0	0.0
+kurayoshi	倉吉	鳥取県	city	地域	destType=city	鳥取県#0	0.0
+suo-oshima	周防大島	山口県	island	地域	離島	山口県#1	0.0
+shimanto	四万十	高知県	sight	地域	名前が市町村名	高知県#0	0.0
+kashiwajima	柏島	高知県	island	地域	離島	高知県#0	0.0
+saijo	西条	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+ainan	愛南	愛媛県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	愛媛県#0	0.0
+taketa	竹田	大分県	onsen	地域	温泉地	大分県#0	0.0
+usuki	臼杵	大分県	city	地域	destType=city	大分県#0	0.0
+hita	日田	大分県	onsen	地域	温泉地	大分県#0	0.0
+hasami	波佐見	長崎県	city	地域	destType=city	長崎県#0	0.0
+takeo-onsen	武雄温泉	佐賀県	onsen	地域	温泉地	佐賀県#0	0.0
+kitsuki	杵築	大分県	city	地域	destType=city	大分県#0	0.0
+tsushima	対馬	長崎県	island	地域	離島	長崎県#3	0.0
+iki-island	壱岐	長崎県	island	地域	離島	長崎県#6	0.0
+tanegashima	種子島	鹿児島県	island	地域	離島	鹿児島県#3	1.4
+kikuchi	菊池	熊本県	remote	地域	名前が市町村名	熊本県#0	0.0
+taketomi-island	竹富島	沖縄県	island	地域	離島	沖縄県#23	0.0
+yonaguni-island	与那国島	沖縄県	island	地域	離島	沖縄県#7	0.0
+nakijin	今帰仁	沖縄県	sight	地域	名前が市町村名	沖縄県#0	0.0
+motobu	本部	沖縄県	sight	地域	名前が市町村名	沖縄県#0	0.1
+ie-island	伊江島	沖縄県	island	地域	離島	沖縄県#8	0.0
+kohama-island	小浜島	沖縄県	island	地域	離島	沖縄県#18	0.0
+matsushiro	松代	長野県	city	地域	destType=city	長野県#0	0.0
+iiyama	飯山	長野県	onsen	地域	温泉地	長野県#0	0.0
+yakake	矢掛	岡山県	city	地域	destType=city	岡山県#0	0.0
+tsuyama	津山	岡山県	city	地域	destType=city	岡山県#0	0.0
+tsurugi-san	剣山	徳島県	sight	スポット	名前の語尾がスポット	徳島県#0	0.0
+nobeoka	延岡	宮崎県	city	地域	destType=city	宮崎県#0	0.0
+kamaishi	釜石	岩手県	city	地域	destType=city	岩手県#0	0.0
+ofunato	大船渡	岩手県	city	地域	destType=city	岩手県#0	0.0
+kuji	久慈	岩手県	city	地域	destType=city	岩手県#0	0.0
+wakkanai	稚内	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+obihiro	帯広	北海道	city	地域	destType=city	北海道#0	0.0
+rausu	羅臼	北海道	remote	地域	名前が市町村名	北海道#0	0.0
+esashi-hokkaido	江差	北海道	city	地域	destType=city	北海道#0	0.0
+hanamaki	花巻	岩手県	onsen	地域	温泉地	岩手県#0	0.0
+hachimantai	八幡平	岩手県	mountain	地域	名前が市町村名	岩手県#0	0.0
+tazawako	田沢湖	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+yamadera	山寺	山形県	sight	スポット	名前の語尾がスポット	山形県#0	0.0
+kesennuma	気仙沼	宮城県	city	地域	destType=city	宮城県#0	0.0
+ikaho	伊香保	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+enoshima	江の島	神奈川県	island	地域	離島	神奈川県#9	0.0
+chichibu	秩父	埼玉県	sight	地域	名前が市町村名	埼玉県#0	0.0
+oarai	大洗	茨城県	sight	地域	説明文の1文目が町・エリアなど	茨城県#0	0.0
+sano	佐野	栃木県	city	地域	destType=city	栃木県#0	0.0
+gujo-hachiman	郡上八幡	岐阜県	city	地域	destType=city	岐阜県#0	0.0
+narai-juku	奈良井宿	長野県	city	地域	destType=city	長野県#0	0.0
+itoigawa	糸魚川	新潟県	city	地域	destType=city	新潟県#0	0.0
+murakami	村上	新潟県	city	地域	destType=city	新潟県#0	0.0
+shima	志摩	三重県	sight	地域	名前が市町村名	三重県#0	0.0
+ogaki	大垣	岐阜県	city	地域	destType=city	岐阜県#0	0.0
+echizen-kaigan	越前海岸	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+myoko-kogen	妙高高原	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+nagaoka	長岡	新潟県	city	地域	destType=city	新潟県#0	0.0
+tanba-sasayama	丹波篠山	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+nachikatsuura	那智勝浦	和歌山県	sight	地域	決まらない（迷う）→ 地域	和歌山県#0	0.0
+kumano-hongu	熊野本宮	和歌山県	remote	地域	名前の語尾はスポットだが destType=remote	和歌山県#0	0.0
+ako	赤穂	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+fushimi	伏見	京都府	city	地域	destType=city	京都府#0	0.0
+tomonoura	鞆の浦	広島県	city	地域	destType=city	広島県#0	0.1
+sakaiminato	境港	鳥取県	city	地域	destType=city	鳥取県#0	0.0
+ushimado	牛窓	岡山県	city	地域	destType=city	岡山県#18	0.3
+kasaoka	笠岡	岡山県	city	地域	destType=city	岡山県#0	0.0
+tsunoshima	角島	山口県	island	地域	離島	山口県#13	0.2
+marugame	丸亀	香川県	city	地域	destType=city	香川県#0	0.0
+misaki-sadamisaki	佐田岬	愛媛県	remote	地域	名前の語尾はスポットだが destType=remote	愛媛県#0	0.1
+yanagawa	柳川	福岡県	city	地域	destType=city	福岡県#0	0.0
+hyuga	日向	宮崎県	sight	地域	名前が市町村名	宮崎県#0	0.0
+koshikijima	甑島	鹿児島県	island	地域	離島	鹿児島県#10	0.0
+kirishima	霧島	鹿児島県	onsen	地域	温泉地	鹿児島県#0	0.0
+ebino-kogen	えびの高原	宮崎県	mountain	地域	名前の語尾（銀山・山地・高原など）	宮崎県#0	0.0
+onna	恩納村	沖縄県	sight	地域	決まらない（迷う）→ 地域	沖縄県#0	0.1
+nago	名護	沖縄県	city	地域	destType=city	沖縄県#0	0.0
+yomitanson	読谷村	沖縄県	city	地域	destType=city	沖縄県#0	0.0
+niseko	ニセコ	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+daisetsuzan	大雪山	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+shiraoi	白老	北海道	city	地域	destType=city	北海道#0	0.0
+tomamu	トマム	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+towada	十和田	青森県	sight	地域	名前が市町村名	青森県#0	0.0
+osorezan	恐山	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+urabandai	裏磐梯	福島県	sight	地域	説明文の1文目が町・エリアなど	福島県#0	0.0
+minami-sanriku	南三陸	宮城県	city	地域	destType=city	宮城県#0	0.0
+kitakami	北上	岩手県	city	地域	destType=city	岩手県#0	0.0
+kinugawa-onsen	鬼怒川温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+oze	尾瀬	群馬県	sight	地域	決まらない（迷う）→ 地域	群馬県#0	0.0
+tsukuba	つくば	茨城県	sight	地域	名前が市町村名	茨城県#0	0.0
+kasama	笠間	茨城県	city	地域	destType=city	茨城県#0	0.0
+naritasan	成田山・成田	千葉県	city	地域	destType=city	千葉県#0	0.0
+kujukuri	九十九里	千葉県	sight	地域	名前が市町村名	千葉県#0	0.8
+miura	三浦	神奈川県	city	地域	destType=city	神奈川県#7	0.0
+oku-tama	奥多摩	東京都	sight	地域	名前が市町村名	東京都#0	0.0
+jigokudani	地獄谷野猿公苑	長野県	sight	スポット	名前の語尾がスポット	長野県#0	0.0
+tateshina	蓼科	長野県	sight	地域	説明文の1文目が町・エリアなど	長野県#0	0.0
+echigo-yuzawa	越後湯沢	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+fujinomiya	富士宮	静岡県	sight	地域	名前が市町村名	静岡県#0	0.0
+norikura	乗鞍	長野県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	長野県#0	0.0
+tokoname	常滑	愛知県	city	地域	destType=city	愛知県#0	0.0
+korankei	香嵐渓	愛知県	sight	地域	決まらない（迷う）→ 地域	愛知県#0	0.0
+minamichita	南知多	愛知県	city	地域	destType=city	愛知県#0	0.0
+arashiyama	嵐山	京都府	city	地域	destType=city	京都府#0	0.0
+shigaraki	信楽	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+dorogawa-onsen	洞川温泉	奈良県	onsen	地域	温泉地	奈良県#0	0.0
+matsusaka	松阪	三重県	city	地域	destType=city	三重県#0	0.0
+sakai	堺	大阪府	city	地域	destType=city	大阪府#0	0.0
+akiyoshidai	秋吉台	山口県	sight	地域	決まらない（迷う）→ 地域	山口県#0	0.0
+yanai	柳井	山口県	city	地域	destType=city	山口県#0	0.0
+inujima	犬島	岡山県	island	地域	離島	岡山県#16	0.1
+teshima	豊島	香川県	island	地域	離島	香川県#2	0.0
+niyodogawa	仁淀川	高知県	remote	地域	名前が市町村名	高知県#0	0.0
+yusuhara	梼原	高知県	remote	地域	名前が市町村名	高知県#0	0.0
+anan	阿南	徳島県	sight	地域	名前が市町村名	徳島県#0	0.0
+shikoku-karst	四国カルスト	愛媛県・高知県	mountain	スポット	名前の語尾がスポット	高知県#0	0.0
+aoshima	青島	宮崎県	sight	地域	名前が市町村名	宮崎県#0	0.0
+yamaga	山鹿	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+yoshinogari	吉野ヶ里	佐賀県	city	地域	destType=city	佐賀県#0	0.0
+kunisaki	国東	大分県	sight	地域	名前が市町村名	大分県#0	0.0
+chiran	知覧	鹿児島県	city	地域	destType=city	鹿児島県#0	0.0
+ojika-island	小値賀島	長崎県	island	地域	離島	長崎県#175	0.7
+irabu-island	伊良部島	沖縄県	island	地域	離島	沖縄県#6	0.0
+aguni-island	粟国島	沖縄県	island	地域	離島	沖縄県#19	0.0
+itoman	糸満	沖縄県	city	地域	destType=city	沖縄県#0	0.0
+kijoka	喜如嘉	沖縄県	city	地域	destType=city	沖縄県#0	0.2
+miyakejima	三宅島	東京都	island	地域	離島	東京都#3	0.0
+hachijojima	八丈島	東京都	island	地域	離島	東京都#2	0.0
+niijima	新島	東京都	island	地域	離島	東京都#6	0.0
+shikinejima	式根島	東京都	island	地域	離島	東京都#16	0.0
+shirakawa	白河	福島県	city	地域	destType=city	福島県#0	0.0
+kitakata	喜多方	福島県	city	地域	destType=city	福島県#0	0.0
+koriyama	郡山	福島県	city	地域	destType=city	福島県#0	0.0
+ryusendo	龍泉洞	岩手県	sight	スポット	名前の語尾がスポット	岩手県#0	0.0
+ichinoseki	一関	岩手県	city	地域	destType=city	岩手県#0	0.0
+akita-oga	男鹿温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+kisakata	象潟	秋田県	sight	地域	決まらない（迷う）→ 地域	秋田県#0	0.0
+gassan	月山	山形県	mountain	スポット	名前の語尾がスポット	山形県#0	0.0
+higashine	東根	山形県	city	地域	destType=city	山形県#0	0.0
+akakura-onsen	赤倉温泉	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+yugawara-onsen	湯河原温泉	神奈川県	onsen	地域	温泉地	神奈川県#0	0.0
+yokosuka	横須賀	神奈川県	city	地域	destType=city	神奈川県#0	0.0
+mishima	三島	静岡県	city	地域	destType=city	静岡県#0	0.0
+numazu	沼津	静岡県	city	地域	destType=city	静岡県#0	0.0
+hamamatsu	浜松	静岡県	city	地域	destType=city	静岡県#0	0.0
+kakegawa	掛川	静岡県	city	地域	destType=city	静岡県#0	0.0
+okazaki	岡崎	愛知県	city	地域	destType=city	愛知県#0	0.0
+toyohashi	豊橋	愛知県	city	地域	destType=city	愛知県#0	0.0
+tajimi	多治見	岐阜県	city	地域	destType=city	岐阜県#0	0.0
+togakushi	戸隠	長野県	sight	地域	説明文の1文目が町・エリアなど	長野県#0	0.0
+omihachiman	近江八幡	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+takarazuka	宝塚	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+akashi	明石	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+naruto	鳴門	徳島県	city	地域	destType=city	徳島県#0	0.0
+innoshima	因島	広島県	island	地域	離島	広島県#4	0.0
+mihara	三原	広島県	city	地域	destType=city	広島県#0	0.0
+hofu	防府	山口県	city	地域	destType=city	山口県#0	0.0
+karatsu	唐津	佐賀県	city	地域	destType=city	佐賀県#0	0.0
+dazaifu	太宰府	福岡県	city	地域	destType=city	福岡県#0	0.0
+nakatsu	中津	大分県	city	地域	destType=city	大分県#0	0.0
+nemuro	根室	北海道	remote	地域	名前が市町村名	北海道#0	0.0
+muroran	室蘭	北海道	city	地域	destType=city	北海道#0	0.0
+tomakomai	苫小牧	北海道	city	地域	destType=city	北海道#0	0.0
+ishinomaki	石巻	宮城県	city	地域	destType=city	宮城県#0	0.0
+hitachi	日立	茨城県	city	地域	destType=city	茨城県#0	0.0
+kashima	鹿嶋	茨城県	city	地域	destType=city	茨城県#0	0.0
+shiraoishi	白石	宮城県	city	地域	destType=city	宮城県#0	0.0
+tendou	天童	山形県	city	地域	destType=city	山形県#0	0.0
+shonai	鶴岡	山形県	city	地域	destType=city	山形県#0	0.0
+rikuzentakata	陸前高田	岩手県	city	地域	destType=city	岩手県#0	0.0
+sanriku-miyako	浄土ヶ浜	岩手県	sight	スポット	名前の語尾がスポット	岩手県#0	0.1
+mizusawa	奥州	岩手県	city	地域	destType=city	岩手県#0	0.0
+ichinoseki-geibikei	猊鼻渓	岩手県	sight	地域	決まらない（迷う）→ 地域	岩手県#0	0.0
+akita-semboku	仙北	秋田県	city	地域	destType=city	秋田県#0	0.0
+sagae	寒河江	山形県	city	地域	destType=city	山形県#0	0.0
+nanao	七尾	石川県	city	地域	destType=city	石川県#0	0.0
+fukuchiyama	福知山	京都府	city	地域	destType=city	京都府#0	0.0
+koka	甲賀	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+tondabayashi	富田林	大阪府	city	地域	destType=city	大阪府#0	0.0
+kishiwada	岸和田	大阪府	city	地域	destType=city	大阪府#0	0.0
+nagi	奈義	岡山県	remote	地域	説明文の1文目が町・エリアなど	岡山県#0	0.0
+higashihiroshima	東広島	広島県	city	地域	destType=city	広島県#0	0.0
+fukuyama	福山	広島県	city	地域	destType=city	広島県#0	0.0
+otoyo	大豊	高知県	remote	地域	説明文の1文目が町・エリアなど	高知県#0	0.0
+sukumo	宿毛	高知県	city	地域	destType=city	高知県#0	0.0
+miyoshi-tokushima	三好	徳島県	city	地域	destType=city	徳島県#0	0.0
+yuwaku-onsen	湯涌温泉	石川県	onsen	地域	温泉地	石川県#0	0.0
+yura-wakayama	由良	和歌山県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	和歌山県#0	0.0
+kitakyushu	北九州	福岡県	city	地域	destType=city	福岡県#0	0.0
+asakura	朝倉	福岡県	city	地域	destType=city	福岡県#0	0.0
+ebino	えびの	宮崎県	mountain	地域	名前が市町村名	宮崎県#0	0.0
+minamikyushu	南九州	鹿児島県	city	地域	destType=city	鹿児島県#0	0.0
+minamiosumi	南大隅	鹿児島県	remote	地域	決まらない（迷う）→ 地域	鹿児島県#0	0.0
+chatan	北谷	沖縄県	city	地域	destType=city	沖縄県#0	0.3
+uruma	うるま	沖縄県	city	地域	destType=city	沖縄県#0	0.0
+nanto	南砺	富山県	sight	地域	名前が市町村名	富山県#0	0.0
+hakusan	白山	石川県	mountain	地域	名前が市町村名	石川県#0	0.0
+shingu-wakayama	新宮	和歌山県	city	地域	destType=city	和歌山県#0	0.0
+himeshima	姫島	大分県	island	地域	離島	大分県#1	0.0
+toshima	利島	東京都	island	地域	離島	東京都#15	0.0
+joetsu	上越	新潟県	city	地域	destType=city	新潟県#0	0.0
+myoko	妙高	新潟県	mountain	地域	名前が市町村名	新潟県#0	0.0
+hokkaido-hakodate	函館	北海道	city	地域	destType=city	北海道#0	0.0
+hokkaido-asahikawa	旭川	北海道	city	地域	destType=city	北海道#0	0.0
+hokkaido-kushiro	釧路	北海道	city	地域	destType=city	北海道#0	0.0
+yoichi	余市	北海道	city	地域	destType=city	北海道#0	0.0
+akkeshi	厚岸	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+kitami	北見	北海道	city	地域	destType=city	北海道#0	0.0
+monbetsu	紋別	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+omagari	大曲	秋田県	city	地域	destType=city	秋田県#0	0.0
+shinjou	新庄	山形県	city	地域	destType=city	山形県#0	0.0
+ibaraki-mito	水戸	茨城県	city	地域	destType=city	茨城県#0	0.0
+utsunomiya	宇都宮	栃木県	city	地域	destType=city	栃木県#0	0.0
+takasaki	高崎	群馬県	city	地域	destType=city	群馬県#0	0.0
+odawara	小田原	神奈川県	city	地域	destType=city	神奈川県#0	0.0
+sawara	佐原	千葉県	city	地域	destType=city	千葉県#0	0.0
+nokogiriyama	鋸山	千葉県	mountain	スポット	名前の語尾がスポット	千葉県#0	0.0
+katsuura-chiba	勝浦	千葉県	sight	地域	名前が市町村名	千葉県#0	0.3
+azumino	安曇野	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+nakatsugawa	中津川	岐阜県	city	地域	destType=city	岐阜県#0	0.0
+yaizu	焼津	静岡県	sight	地域	名前が市町村名	静岡県#0	0.0
+hamanako	浜名湖	静岡県	sight	地域	決まらない（迷う）→ 地域	静岡県#0	0.0
+gamagori	蒲郡	愛知県	sight	地域	名前が市町村名	愛知県#0	0.0
+toyota-city	豊田	愛知県	city	地域	destType=city	愛知県#0	0.0
+otsu-shiga	大津	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+kusatsu-shiga	草津	滋賀県	city	地域	destType=city	滋賀県#0	0.0
+takashima-shiga	高島	滋賀県	sight	地域	名前が市町村名	滋賀県#0	0.0
+tango-kyoto	丹後	京都府	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	京都府#0	0.0
+owase	尾鷲	三重県	sight	地域	名前が市町村名	三重県#0	0.0
+kushimoto	串本	和歌山県	sight	地域	名前が市町村名	和歌山県#0	0.0
+hamada-shimane	浜田	島根県	city	地域	destType=city	島根県#0	0.0
+kure	呉	広島県	city	地域	destType=city	広島県#0	0.0
+miyoshi-hiroshima	三次	広島県	city	地域	destType=city	広島県#0	0.0
+nagato-yamaguchi	長門	山口県	sight	地域	名前が市町村名	山口県#0	0.0
+mine-yamaguchi	美祢	山口県	sight	地域	名前が市町村名	山口県#0	0.0
+kagawa-takamatsu	高松	香川県	city	地域	destType=city	香川県#0	0.0
+kanonji	観音寺	香川県	city	地域	destType=city	香川県#0	0.0
+kurume	久留米	福岡県	city	地域	destType=city	福岡県#0	0.0
+yatsushiro	八代	熊本県	city	地域	destType=city	熊本県#0	0.0
+oguni-kumamoto	小国	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+izumi-kagoshima	出水	鹿児島県	sight	地域	名前が市町村名	鹿児島県#0	0.0
+makurazaki	枕崎	鹿児島県	sight	地域	名前が市町村名	鹿児島県#0	0.0
+miyakonojo	都城	宮崎県	city	地域	destType=city	宮崎県#0	0.0
+nanjo-okinawa	南城	沖縄県	sight	地域	名前が市町村名	沖縄県#0	0.0
+aogashima	青ヶ島	東京都	island	地域	離島	東京都#12	0.0
+kugashima	久賀島	長崎県	island	地域	離島	長崎県#2	0.0
+nakatosa	中土佐	高知県	sight	地域	名前が市町村名	高知県#0	0.0
+ikata	伊方	愛媛県	sight	地域	名前が市町村名	愛媛県#0	0.0
+muroto-cape	室戸岬	高知県	sight	スポット	名前の語尾がスポット	高知県#0	0.0
+niimi	新見	岡山県	sight	地域	名前が市町村名	岡山県#0	0.0
+uda-nara	宇陀	奈良県	sight	地域	名前が市町村名	奈良県#0	0.0
+mimasaka	美作	岡山県	onsen	地域	温泉地	岡山県#0	0.0
+kochi-shimanto	四万十川	高知県	sight	地域	名前が市町村名	高知県#0	0.0
+yonago	米子	鳥取県	city	地域	destType=city	鳥取県#0	0.0
+kaga-onsen2	山代温泉	石川県	onsen	地域	温泉地	石川県#0	0.0
+iga-ueno	伊賀上野	三重県	city	地域	destType=city	三重県#0	0.0
+miyanoshita	宮ノ下	神奈川県	onsen	地域	温泉地	神奈川県#0	0.0
+shibu-onsen	渋温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+togatta-onsen	遠刈田温泉	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+hachimantai-onsen	後生掛温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+ono-fukui	越前大野	福井県	city	地域	destType=city	福井県#0	0.0
+katsuyama	勝山	福井県	sight	地域	名前が市町村名	福井県#0	0.0
+hioki	日置	鹿児島県	city	地域	destType=city	鹿児島県#0	0.0
+shimokitazawa-nyuto	乳頭温泉郷	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+hirakawa	平川	青森県	sight	地域	名前が市町村名	青森県#0	0.0
+kurikoma	栗駒	宮城県	mountain	地域	説明文の1文目が「〜の町だ」「エリアだ」など	宮城県#0	0.0
+shimokita	下北半島	青森県	sight	地域	決まらない（迷う）→ 地域	青森県#0	0.0
+towada-lake	十和田湖	青森県	sight	地域	決まらない（迷う）→ 地域	青森県#0	0.0
+rikuchu-coast	大槌	岩手県	sight	地域	名前が市町村名	岩手県#0	0.0
+ichinoseki-hiraizumi2	平泉	岩手県	city	地域	destType=city	岩手県#0	0.0
+numata	沼田	群馬県	city	地域	destType=city	群馬県#0	0.0
+tsuchiura	土浦	茨城県	city	地域	destType=city	茨城県#0	0.0
+kujukuri-icho	東浪見	千葉県	sight	地域	説明文の1文目が町・エリアなど	千葉県#0	0.0
+miyota	御代田	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+saijo-hiroshima	西条	広島県	city	地域	destType=city	広島県#0	0.0
+fukaura	深浦	青森県	sight	地域	名前が市町村名	青森県#0	0.2
+isesaki	伊勢崎	群馬県	city	地域	destType=city	群馬県#0	0.0
+matsumoto-kaido	塩尻	長野県	city	地域	destType=city	長野県#0	0.0
+tateyama-toyama	立山	富山県	mountain	地域	名前が市町村名	富山県#0	0.0
+suo-sanbe	三瓶山	島根県	mountain	スポット	名前の語尾がスポット	島根県#0	0.0
+takachihogo-shishiku	椎葉村	宮崎県	mountain	地域	名前が市町村名	宮崎県#0	0.0
+kamishihoro	上士幌	北海道	sight	地域	名前が市町村名	北海道#0	0.0
+susaki	須崎	高知県	sight	地域	名前が市町村名	高知県#0	0.0
+ube	宇部	山口県	city	地域	destType=city	山口県#0	0.0
+agematsu	上松	長野県	sight	地域	名前が市町村名	長野県#0	0.0
+unzen2	雲仙温泉	長崎県	onsen	地域	温泉地	長崎県#0	1.8
+kochi-ino	いの	高知県	sight	地域	決まらない（迷う）→ 地域	高知県#0	0.0
+hiji	日出	大分県	city	地域	destType=city	大分県#0	0.0
+tsunan	津南	新潟県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	新潟県#0	0.0
+kurobe	黒部	富山県	sight	地域	名前が市町村名	富山県#0	0.0
+tsuruoka-kinzan	金山町	山形県	sight	地域	決まらない（迷う）→ 地域	山形県#0	0.0
+tomari-okinawa	伊平屋島	沖縄県	island	地域	離島	沖縄県#9	0.8
+gen_北海_愛山渓温泉	愛山渓温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_旭岳温泉	旭岳温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_朝里川温泉	朝里川温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_網走湖畔温泉	網走湖畔温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_岩尾別温泉	岩尾別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_ウトロ温泉	ウトロ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_北湯沢温泉	北湯沢温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_然別湖畔温泉	然別湖畔温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_支笏湖温泉	支笏湖温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_定山渓温泉	定山渓温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_層雲峡温泉	層雲峡温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_天人峡温泉	天人峡温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_洞爺湖温泉	洞爺湖温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_十勝岳温泉	十勝岳温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_豊富温泉	豊富温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_濁川温泉	濁川温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_ぬかびら温泉	糠平温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_登別温泉	登別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_水無海浜温泉	水無海浜温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_雌阿寒温泉	雌阿寒温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_谷地頭温泉	谷地頭温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_羅臼温泉	羅臼温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_奥尻島	奥尻島	北海道	island	地域	離島	北海道#5	0.0
+gen_北海_北海道	北海道	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_焼尻島	焼尻島	北海道	island	地域	離島	北海道#13	0.0
+gen_北海_襟裳岬	襟裳岬	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_小樽運河	小樽運河	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_就実の丘	就実の丘	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_知床国立公園	知床国立公園	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_チキウ岬	チキウ岬	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_トラピスト修道院	トラピスト修道院	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_納沙布岬	納沙布岬	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_東川町	東川町	北海道	sight	地域	説明文の1文目が町・エリアなど	北海道#0	0.0
+gen_北海_麓郷の森	麓郷の森	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_五稜郭	五稜郭	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_戸切地陣屋	戸切地陣屋	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_松前城	松前城	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_北海道神宮	北海道神宮	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_太田山神社	太田山神社	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_大雪展望台	大雪展望台	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_多和平	多和平	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_天に続く道	天に続く道	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_十勝千年の森	十勝千年の森	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_相泊温泉	相泊温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_枝幸温泉	枝幸温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_長万部温泉	長万部温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_菅野温泉	菅野温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_北見温泉	北見温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_白老温泉	白老温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_瀬石温泉	瀬石温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_大雪高原温泉	大雪高原温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_滝の湯温泉	滝の湯温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_天塩温泉	天塩温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_天塩川温泉	天塩川温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_十勝川温泉	十勝川温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_浜頓別温泉	浜頓別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_びふか温泉	びふか温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_ピンネシリ温泉	ピンネシリ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_稚内温泉	稚内温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_さるふつ温泉	さるふつ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_雷電温泉	雷電温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_十勝岳望岳台	十勝岳望岳台	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_十勝ヒルズ	十勝ヒルズ	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_中札内美術村	中札内美術村	北海道	sight	地域	説明文の1文目が町・エリアなど	北海道#0	0.0
+gen_北海_花の拠点「はなふる」	花の拠点 はなふる	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_丸瀬布森林公園いこいの森	丸瀬布森林公園いこいの森	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_余市蒸溜所	余市蒸溜所	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_六花の森	六花の森	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_白ひげの滝	白ひげの滝	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_フレペの滝	フレペの滝	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_上の湯温泉	上の湯温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_かみゆうべつ温泉	かみゆうべつ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_神居岩温泉	神居岩温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_黒松内温泉	黒松内温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_見市温泉	見市温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_沙流川温泉	沙流川温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_支笏湖いとう温泉	支笏湖温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_初山別温泉	初山別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_伊達温泉	伊達温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_トムラウシ温泉	トムラウシ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_養老牛温泉	養老牛温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_茨城_牛久シャトー	牛久シャトー	茨城県	sight	地域	決まらない（迷う）→ 地域	茨城県#0	0.0
+gen_茨城_偕楽園	偕楽園	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_国営ひたち海浜公園	国営ひたち海浜公園	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_水郷筑波国定公園	水郷筑波国定公園	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_西山荘	西山荘	茨城県	sight	地域	決まらない（迷う）→ 地域	茨城県#0	0.0
+gen_茨城_袋田の滝	袋田の滝	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_大洗磯前神社	大洗磯前神社	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_大杉神社	大杉神社	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_笠間稲荷神社	笠間稲荷神社	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_鹿島神宮	鹿島神宮	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_酒列磯前神社	酒列磯前神社	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_常磐神社	常磐神社	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_水戸東照宮	水戸東照宮	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_茨城_水戸八幡宮	水戸八幡宮	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+gen_栃木_川俣温泉	川俣温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_三斗小屋温泉	三斗小屋温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_中禅寺温泉	中禅寺温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_那須温泉郷	那須温泉郷	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_日光湯元温泉	日光湯元温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_湯西川温泉	湯西川温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+gen_栃木_佐野プレミアム・アウトレット	佐野アウトレット	栃木県	sight	地域	決まらない（迷う）→ 地域	栃木県#0	0.0
+gen_栃木_殺生石	殺生石	栃木県	sight	地域	説明文の1文目が町・エリアなど	栃木県#0	0.0
+gen_栃木_那須高原	那須高原	栃木県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	栃木県#0	0.0
+gen_栃木_日光杉並木	日光杉並木	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_栃木_宇都宮城	宇都宮城	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_栃木_宇都宮二荒山神社	宇都宮二荒山神社	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_栃木_太平山神社	太平山神社	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_栃木_唐沢山神社	唐沢山神社	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_栃木_日光東照宮	日光東照宮	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+gen_群馬_老神温泉	老神温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_奥嬬恋温泉	奥嬬恋温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_鹿沢温泉	鹿沢温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_片品温泉	片品温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_上牧温泉	上牧温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_川中温泉	川中温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_川原湯温泉	川原湯温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_猿ヶ京温泉	猿ヶ京温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_敷島温泉	敷島温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_尻焼温泉	尻焼温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_花敷温泉	花敷温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_法師温泉	法師温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_群馬_万座温泉	万座温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+gen_北海_臼別温泉	臼別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_オーロラ温泉	オーロラ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_奥美利河温泉	奥美利河温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_オホーツクオムイ温泉	オホーツクオムイ温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_神威脇温泉	神威脇温泉	北海道	onsen	地域	温泉地	北海道#5	0.0
+gen_北海_塩別温泉	塩別温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_鹿部温泉	鹿部温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_瀬戸瀬温泉	瀬戸瀬温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_美利河温泉	美利河温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+gen_北海_真鍋庭園	真鍋庭園	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_山彦の滝	山彦の滝	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_石狩弁天社	石狩弁天社	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+gen_北海_浦臼神社	浦臼神社	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_北海_札幌八幡宮	札幌八幡宮	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+gen_青森_相乗温泉	相乗温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_青荷温泉	青荷温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_秋元温泉	秋元温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_板留温泉	板留温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_稲垣温泉	稲垣温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_奥入瀬渓流温泉	奥入瀬渓流温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_落合温泉	落合温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_黄金崎不老不死温泉	黄金崎不老不死温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_下風呂温泉	下風呂温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_城ヶ倉温泉	城ヶ倉温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_酸ヶ湯	酸ヶ湯	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_嶽温泉	嶽温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_蔦温泉	蔦温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_十和田湖畔温泉	十和田湖畔温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_馬門温泉	馬門温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+gen_青森_谷地温泉	谷地温泉	青森県	onsen	地域	温泉地	青森県#0	0.0
+zaou-onsen	蔵王温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+utsukushigahara	美ヶ原	長野県	mountain	地域	決まらない（迷う）→ 地域	長野県#0	0.0
+uji	宇治	京都府	city	地域	destType=city	京都府#0	0.0
+shirahone-onsen	白骨温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+matsunoyama-onsen	松之山温泉	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+hijori-onsen	肘折温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+takayu-onsen	高湯温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+oyu-onsen-akita	大湯温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+takarakawa-onsen	宝川温泉	群馬県	onsen	地域	温泉地	群馬県#0	0.0
+hateruma-island	波照間島	沖縄県	island	地域	離島	沖縄県#13	0.0
+yoron-island	与論島	鹿児島県	island	地域	離島	鹿児島県#14	0.0
+kakeroma-island	加計呂麻島	鹿児島県	island	地域	離島	鹿児島県#7	0.0
+tobishima-island	飛島	山形県	island	地域	離島	山形県#1	0.0
+awashima-island	粟島	新潟県	island	地域	離島	新潟県#2	2.0
+tarama-island	多良間島	沖縄県	island	地域	離島	沖縄県#10	0.0
+mishima-yamaguchi	見島	山口県	island	地域	離島	山口県#8	0.0
+teuri-island	天売島	北海道	island	地域	離島	北海道#12	2.0
+omishima-island	大三島	愛媛県	sight	地域	決まらない（迷う）→ 地域	愛媛県#1	0.0
+futamata-onsen	二岐温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+otari-onsen	小谷温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+yunokami-onsen	湯野上温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+saiki	佐伯	大分県	city	地域	destType=city	大分県#0	0.0
+omaezaki	御前崎	静岡県	sight	地域	名前が市町村名	静岡県#0	0.0
+yawatahama	八幡浜	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+ushibuka	牛深	熊本県	city	地域	destType=city	熊本県#1	0.0
+minami-aizu	南会津	福島県	remote	地域	名前が市町村名	福島県#0	0.0
+shosenkyo	昇仙峡	山梨県	mountain	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+isawa-onsen	石和温泉	山梨県	onsen	地域	温泉地	山梨県#0	0.0
+minobu	身延	山梨県	sight	地域	名前が市町村名	山梨県#0	0.0
+nagatoro	長瀞	埼玉県	sight	地域	名前が市町村名	埼玉県#0	0.0
+hanno	飯能	埼玉県	city	地域	destType=city	埼玉県#0	0.0
+yobuko	呼子	佐賀県	city	地域	destType=city	佐賀県#0	0.1
+arita	有田	佐賀県	city	地域	destType=city	佐賀県#0	0.0
+onuma	大沼公園	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+uradome	浦富海岸	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+chizu	智頭	鳥取県	city	地域	destType=city	鳥取県#0	0.0
+minami-tokushima	美波	徳島県	city	地域	destType=city	徳島県#0	0.0
+muroo	室生	奈良県	sight	地域	決まらない（迷う）→ 地域	奈良県#0	0.0
+tonami	砺波	富山県	city	地域	destType=city	富山県#0	0.0
+unazuki-onsen	宇奈月温泉	富山県	onsen	地域	温泉地	富山県#0	0.0
+mikatagoko	三方五湖	福井県	sight	地域	決まらない（迷う）→ 地域	福井県#0	0.0
+hakuto	白兎海岸	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+ibukijima	伊吹島	香川県	island	地域	離島	香川県#16	0.7
+ogijima	男木島	香川県	island	地域	離島	香川県#13	0.3
+megijima	女木島	香川県	island	地域	離島	香川県#9	0.5
+honjima	本島	香川県	island	地域	離島	香川県#18	0.3
+sanagijima	佐柳島	香川県	island	地域	離島	香川県#11	0.0
+okunoshima	大久野島	広島県	island	地域	離島	広島県#34	0.0
+ikuchijima	生口島	広島県	island	地域	離島	広島県#5	0.0
+sensui-jima	仙酔島	広島県	island	地域	離島	広島県#0	0.2
+shiraishijima	笠岡諸島	岡山県	island	地域	離島	広島県#71	1.8
+katsunuma	勝沼	山梨県	city	地域	destType=city	山梨県#0	0.0
+mitsuminejinja	三峯神社	埼玉県	sight	スポット	名前の語尾がスポット	埼玉県#0	0.0
+kashima-saga	鹿島	佐賀県	city	地域	destType=city	佐賀県#0	0.0
+ikeda-osaka	池田	大阪府	city	地域	destType=city	大阪府#0	0.0
+gojo-nara	五條	奈良県	city	地域	destType=city	奈良県#0	0.0
+yamatokoriyama	大和郡山	奈良県	city	地域	destType=city	奈良県#0	0.0
+kashiwara-wine	柏原	大阪府	city	地域	destType=city	大阪府#0	0.0
+tsubamesanjo	燕三条	新潟県	city	地域	destType=city	新潟県#0	0.0
+kashiwazaki	柏崎	新潟県	city	地域	destType=city	新潟県#0	0.0
+yobetsu	余別	北海道	remote	地域	説明文の1文目が町・エリアなど	北海道#0	0.0
+taro	田老	岩手県	city	地域	destType=city	岩手県#0	0.0
+manazuru	真鶴	神奈川県	sight	地域	名前が市町村名	神奈川県#0	0.0
+yugawara	湯河原	神奈川県	onsen	地域	温泉地	神奈川県#0	0.0
+ikuno	生野	兵庫県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	兵庫県#0	0.0
+tobe	砥部	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+sakurajima	桜島	鹿児島県	sight	地域	決まらない（迷う）→ 地域	鹿児島県#0	0.0
+shimekappu	占冠	北海道	remote	地域	名前が市町村名	北海道#0	0.0
+otaki	大多喜	千葉県	sight	地域	名前が市町村名	千葉県#0	0.0
+kamogawa	鴨川	千葉県	city	地域	destType=city	千葉県#0	0.0
+tatsuno	龍野	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+fuchu-hiroshima	府中	広島県	city	地域	destType=city	広島県#0	0.0
+niihama	新居浜	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+aji-peninsula	庵治半島	香川県	sight	地域	決まらない（迷う）→ 地域	香川県#0	0.0
+mitoyo	三豊	香川県	sight	地域	名前が市町村名	香川県#0	0.0
+shionoe	塩江	香川県	onsen	地域	温泉地	香川県#0	0.0
+shishikui	宍喰	徳島県	city	地域	destType=city	徳島県#0	0.0
+shimonada	下灘	愛媛県	sight	地域	決まらない（迷う）→ 地域	愛媛県#0	0.0
+misaki-kochi	三崎	高知県	sight	地域	決まらない（迷う）→ 地域	高知県#0	0.0
+gonosen	五能線沿線	青森県	remote	地域	説明文の1文目が町・エリアなど	青森県#0	0.0
+tanesashi	種差海岸	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+tsumagoi	嬬恋	群馬県	mountain	地域	説明文の1文目が町・エリアなど	群馬県#0	0.0
+tsumari	妻有	新潟県	remote	地域	説明文の1文目が「〜の町だ」「エリアだ」など	新潟県#0	0.0
+yogo	余呉湖	滋賀県	sight	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+nima	仁摩	島根県	sight	地域	決まらない（迷う）→ 地域	島根県#0	0.0
+hiraodai	平尾台	福岡県	sight	地域	決まらない（迷う）→ 地域	福岡県#0	0.0
+bihoro-pass	美幌峠	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+kamui-misaki	神威岬	北海道	sight	スポット	名前の語尾がスポット	北海道#0	4.6
+saroma-ko	サロマ湖	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+notsuke-hanto	野付半島	北海道	remote	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+mashu-ko	摩周湖	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+kussharo-ko	屈斜路湖	北海道	sight	地域	決まらない（迷う）→ 地域	北海道#0	0.0
+uryunuma	雨竜沼湿原	北海道	remote	地域	名前の語尾はスポットだが destType=remote	北海道#0	0.0
+chokai-san	鳥海山	秋田県・山形県	mountain	スポット	名前の語尾がスポット	山形県#0	0.0
+eshima-miyagi	江島	宮城県	sight	地域	決まらない（迷う）→ 地域	宮城県#30	2.8
+kirigamine	霧ヶ峰	長野県	mountain	地域	説明文の1文目が町・エリアなど	長野県#0	0.0
+nyukasa	入笠山	長野県	mountain	スポット	名前の語尾がスポット	長野県#0	0.0
+ontake	御嶽山	長野県・岐阜県	mountain	スポット	名前の語尾がスポット	長野県#0	0.0
+mitsuke-jima	見附島	石川県	sight	地域	決まらない（迷う）→ 地域	石川県#0	0.0
+rokkozaki	禄剛崎	石川県	sight	地域	決まらない（迷う）→ 地域	石川県#0	0.4
+sozogi	曽々木海岸	石川県	sight	スポット	名前の語尾がスポット	石川県#0	6.5
+shiroyone-senmaida	白米千枚田	石川県	sight	地域	決まらない（迷う）→ 地域	石川県#0	0.0
+tojinbo	東尋坊	福井県	sight	地域	決まらない（迷う）→ 地域	福井県#2	4.6
+shimanami-kaido	しまなみ海道	広島県・愛媛県	remote	地域	決まらない（迷う）→ 地域	広島県#7	0.1
+keta-taisha	気多大社	石川県	sight	スポット	名前の語尾がスポット	石川県#0	0.0
+kaizu-osaki	海津大崎	滋賀県	sight	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+chikubushima	竹生島	滋賀県	sight	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+metasequoia	メタセコイア並木	滋賀県	sight	スポット	名前の語尾がスポット	滋賀県#0	0.0
+tango-matsushima	丹後松島	京都府	sight	地域	決まらない（迷う）→ 地域	京都府#0	0.1
+kuju-kogen	久住高原	大分県	mountain	地域	名前の語尾（銀山・山地・高原など）	大分県#0	0.0
+gokase	五ヶ瀬	宮崎県	remote	地域	決まらない（迷う）→ 地域	宮崎県#0	0.0
+ikoma-kogen	生駒高原	宮崎県	remote	地域	名前の語尾（銀山・山地・高原など）	宮崎県#0	0.0
+chinen-misaki	知念岬	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	3.0
+bise	備瀬のフクギ並木	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	0.0
+kudakajima	久高島	沖縄県	island	地域	離島	沖縄県#43	3.8
+sefa-utaki	斎場御嶽	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	3.1
+hakkoda	八甲田山	青森県	mountain	スポット	名前の語尾がスポット	青森県#0	0.0
+sannai-maruyama	三内丸山遺跡	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+mikurajima	御蔵島	東京都	island	地域	離島	東京都#7	0.0
+hiburi	日振島	愛媛県	island	地域	離島	愛媛県#22	0.2
+tonaki	渡名喜島	沖縄県	island	地域	離島	沖縄県#26	0.5
+yorojima	与路島	鹿児島県	island	地域	離島	鹿児島県#1	0.0
+kuchinoerabu	口永良部島	鹿児島県	island	地域	離島	鹿児島県#11	0.0
+nishinoshima	隠岐諸島	島根県	island	地域	離島	島根県#2	0.3
+minamidaitojima	南大東島	沖縄県	island	地域	離島	沖縄県#5	0.0
+kitadaitojima	北大東島	沖縄県	island	地域	離島	沖縄県#14	0.0
+sakushima	佐久島	愛知県	island	地域	離島	愛知県#0	0.0
+shinojima	篠島	愛知県	island	地域	離島	愛知県#9	0.0
+himakajima	日間賀島	愛知県	island	地域	離島	愛知県#11	1.1
+ukujima	鵜来島	高知県	island	地域	離島	高知県#1	3.3
+hotokegaura	仏ヶ浦	青森県	sight	地域	名前が市町村名	青森県#0	0.0
+shiibamura	椎葉村	宮崎県	remote	地域	名前が市町村名	宮崎県#0	0.0
+tateyamasaki	楯ヶ崎	三重県	sight	地域	名前が市町村名	三重県#0	0.0
+okinoshima-kochi	沖ノ島	高知県	island	地域	離島	高知県#1	0.7
+nushima	沼島	兵庫県	island	地域	離島	兵庫県#8	0.0
+kasadojima	笠戸島	山口県	sight	地域	名前が市町村名	山口県#5	0.0
+noko-island	能古島	福岡県	island	地域	離島	福岡県#0	1.2
+akiyamago	秋山郷	長野県	remote	地域	名前が市町村名	長野県#0	0.0
+okitama	置賜	山形県	sight	地域	名前が市町村名	山形県#0	0.0
+tashirojima	田代島	宮城県	island	地域	離島	宮城県#5	0.0
+kinkasan	金華山	宮城県	island	地域	離島	宮城県#1	0.0
+chichijima	小笠原諸島	東京都	island	地域	離島	東京都#5	0.1
+jogashima	城ヶ島	神奈川県	island	地域	離島	神奈川県#7	0.1
+toushijima	答志島	三重県	island	地域	離島	三重県#1	0.0
+kamishima	神島	三重県	island	地域	離島	三重県#6	0.4
+okishima	沖島	滋賀県	island	地域	離島	滋賀県#0	0.0
+notojima	能登島	石川県	island	地域	離島	石川県#1	0.0
+kii-oshima	紀伊大島	和歌山県	island	地域	離島	和歌山県#3	1.6
+daikonshima	大根島	島根県	island	地域	離島	島根県#0	0.0
+etajima	江田島	広島県	island	地域	離島	広島県#1	0.6
+omijima	青海島	山口県	island	地域	離島	山口県#3	0.2
+iwaishima	祝島	山口県	island	地域	離島	山口県#9	0.0
+hakatajima	伯方島	愛媛県	island	地域	離島	愛媛県#1	0.2
+shikanoshima	志賀島	福岡県	island	地域	離島	福岡県#3	0.9
+hirado-island	平戸島	長崎県	island	地域	離島	長崎県#5	0.0
+ikitsukijima	生月島	長崎県	island	地域	離島	長崎県#13	0.0
+fukue-island	福江島	長崎県	island	地域	離島	長崎県#2	0.0
+ikeshima	池島	長崎県	island	地域	離島	長崎県#210	1.9
+kikai-island	喜界島	鹿児島県	island	地域	離島	鹿児島県#9	0.0
+tokunoshima	徳之島	鹿児島県	island	地域	離島	鹿児島県#4	0.0
+okinoerabu	沖永良部島	鹿児島県	island	地域	離島	鹿児島県#5	0.0
+hatoma-island	鳩間島	沖縄県	island	地域	離島	沖縄県#50	0.2
+yubu-island	由布島	沖縄県	island	地域	離島	沖縄県#1	0.0
+kuroshima-yaeyama	黒島	沖縄県	island	地域	離島	沖縄県#15	0.0
+kurima-island	来間島	沖縄県	island	地域	離島	沖縄県#3	0.8
+ikema-island	池間島	沖縄県	island	地域	離島	沖縄県#30	0.4
+kouri-island	古宇利島	沖縄県	island	地域	離島	沖縄県#28	0.0
+izena-island	伊是名島	沖縄県	island	地域	離島	沖縄県#12	0.1
+shirakami-sanchi	白神山地	青森県・秋田県	sight	地域	名前の語尾（銀山・山地・高原など）	青森県#0	0.0
+mihonomatsubara	三保の松原	静岡県	sight	スポット	名前の語尾がスポット	静岡県#0	0.0
+yamanakako	山中湖	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+motosuko	本栖湖	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+yatsugatake	八ヶ岳	山梨県・長野県	sight	地域	説明文の1文目が町・エリアなど	長野県#0	0.0
+ohara	大原	京都府	sight	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+kifune	貴船	京都府	sight	地域	説明文の1文目が町・エリアなど	京都府#0	0.0
+sumatakyo	寸又峡	静岡県	sight	地域	決まらない（迷う）→ 地域	静岡県#0	0.0
+nishi-izu	西伊豆	静岡県	sight	地域	説明文の1文目が町・エリアなど	静岡県#0	0.0
+toyama-city	富山	富山県	sight	地域	名前が市町村名	富山県#0	0.0
+ashinoko	芦ノ湖	神奈川県	sight	地域	決まらない（迷う）→ 地域	神奈川県#0	0.0
+minatomirai	横浜みなとみらい	神奈川県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	神奈川県#0	0.0
+kawaji-onsen	川治温泉	栃木県	sight	地域	温泉地	栃木県#0	0.0
+izumo-taisha	出雲大社	島根県	sight	スポット	名前の語尾がスポット	島根県#0	0.0
+adachi-museum	足立美術館	島根県	sight	スポット	名前の語尾がスポット	島根県#0	0.0
+tottori-sakyu	鳥取砂丘	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+tamatsukuri-onsen	玉造温泉	島根県	sight	地域	温泉地	島根県#0	0.0
+iya-vine-bridge	祖谷のかずら橋	徳島県	sight	スポット	名前の語尾がスポット	徳島県#0	0.0
+soja-okayama	総社	岡山県	sight	地域	説明文の1文目が町・エリアなど	岡山県#0	0.0
+hiruzen	蒜山高原	岡山県	sight	地域	名前の語尾（銀山・山地・高原など）	岡山県#0	0.0
+yubara-onsen	湯原温泉	岡山県	sight	地域	温泉地	岡山県#0	0.0
+yunogo	湯郷温泉	岡山県	sight	地域	温泉地	岡山県#0	0.0
+okutsu	奥津温泉	岡山県	sight	地域	温泉地	岡山県#0	0.0
+hinase	日生	岡山県	sight	地域	説明文の1文目が町・エリアなど	岡山県#0	0.0
+fukiya	吹屋ふるさと村	岡山県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	岡山県#0	0.0
+nagi-okayama	奈義町	岡山県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	岡山県#0	0.0
+ogose	越生	埼玉県	sight	地域	説明文の1文目が町・エリアなど	埼玉県#0	0.0
+ogawa-saitama	小川町	埼玉県	sight	地域	決まらない（迷う）→ 地域	埼玉県#0	0.0
+osaka-bay	大阪ベイエリア	大阪府	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	大阪府#0	0.0
+katsuoji	勝尾寺	大阪府	sight	スポット	名前の語尾がスポット	大阪府#0	0.0
+sennan	岬町	大阪府	sight	地域	説明文の1文目が町・エリアなど	大阪府#0	0.9
+takatsuki	高槻	大阪府	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	大阪府#0	0.0
+izumiotsu	泉佐野	大阪府	sight	地域	名前が市町村名	大阪府#0	0.0
+imari	伊万里	佐賀県	sight	地域	説明文の1文目が町・エリアなど	佐賀県#0	0.0
+obama-fukui	小浜	福井県	sight	地域	名前が市町村名	福井県#0	0.0
+echizen-pottery	越前焼の里	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+boso-hills	養老渓谷	千葉県	sight	地域	決まらない（迷う）→ 地域	千葉県#0	0.0
+isumi	いすみ鉄道沿線	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+sakura-city	佐倉	千葉県	sight	地域	決まらない（迷う）→ 地域	千葉県#0	0.0
+toyama-glass	富山市ガラス美術館	富山県	sight	スポット	名前の語尾がスポット	富山県#0	0.0
+zuiryuji	高岡	富山県	sight	地域	名前が市町村名	富山県#0	0.0
+hakushu	白州	山梨県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	山梨県#0	0.0
+hayakawa	早川町	山梨県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	山梨県#0	0.0
+inawashiro	猪苗代湖	福島県	sight	地域	決まらない（迷う）→ 地域	福島県#0	0.0
+iwaki-spa	いわき湯本温泉	福島県	sight	地域	温泉地	福島県#0	0.0
+miyama-kayabuki	美山かやぶきの里	京都府	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	京都府#0	0.0
+arashiyama-2	嵐山	京都府	sight	地域	名前が市町村名	京都府#0	0.0
+keihoku	京北	京都府	sight	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+takeda-castle	竹田城跡	兵庫県	sight	スポット	名前の語尾がスポット	兵庫県#0	0.0
+takamatsu-ritsurin	栗林公園	香川県	sight	スポット	名前の語尾がスポット	香川県#0	0.0
+zentsuji	善通寺	香川県	sight	スポット	名前の語尾がスポット	香川県#0	0.0
+katsurahama	桂浜	高知県	sight	スポット	名前の語尾がスポット	高知県#0	0.0
+takayama-2	高山	岐阜県	sight	地域	名前が市町村名	岐阜県#0	0.0
+kumamoto-castle	熊本城	熊本県	sight	スポット	名前の語尾がスポット	熊本県#0	0.0
+nichinan-coast	日南海岸	宮崎県	sight	スポット	名前の語尾がスポット	宮崎県#0	0.0
+niigata-city	新潟	新潟県	sight	地域	名前が市町村名	新潟県#0	0.0
+echigo-tsumari	越後妻有	新潟県	sight	地域	決まらない（迷う）→ 地域	新潟県#0	0.0
+nozawa-onsen-niigata	湯沢・苗場	新潟県	sight	地域	説明文の1文目が町・エリアなど	新潟県#0	0.0
+kanazawa-castle	金沢	石川県	sight	地域	名前が市町村名	石川県#0	0.0
+higashi-chaya	ひがし茶屋街	石川県	sight	地域	説明文の1文目が町・エリアなど	石川県#0	0.0
+soya-misaki	宗谷岬	北海道	sight	スポット	名前の語尾がスポット	北海道#0	0.0
+rebun-no-tour	礼文島	北海道	sight	地域	名前が市町村名	北海道#6	0.0
+senjojiki-aomori	千畳敷海岸	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+morioka	盛岡	岩手県	sight	地域	名前が市町村名	岩手県#0	0.0
+hanamaki-onsen	花巻温泉郷	岩手県	sight	地域	温泉地	岩手県#0	0.0
+zao-snow-monsters	蔵王樹氷	山形県	sight	地域	決まらない（迷う）→ 地域	山形県#0	0.0
+mogami-funakudari	最上川舟下り	山形県	sight	スポット	名前の語尾がスポット	山形県#0	0.0
+aizu-bandaisan	磐梯山	福島県	sight	スポット	名前の語尾がスポット	福島県#0	0.0
+miharu-takizakura	三春滝桜	福島県	sight	スポット	名前の語尾がスポット	福島県#0	0.0
+soma-noma	相馬野馬追	福島県	sight	地域	決まらない（迷う）→ 地域	福島県#0	0.0
+hitachi-seaside	ひたち海浜公園	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+tomioka-silk	富岡製糸場	群馬県	sight	スポット	名前の語尾がスポット	群馬県#0	0.0
+matsumoto-castle-2	松本城	長野県	sight	スポット	名前の語尾がスポット	長野県#0	0.0
+nakasendo-tsumago	妻籠宿	長野県	sight	地域	説明文の1文目が町・エリアなど	長野県#0	0.0
+wajima-asaichi	輪島朝市	石川県	sight	スポット	名前の語尾がスポット	石川県#0	0.0
+noto-kiriko	奥能登	石川県	sight	地域	説明文の1文目が町・エリアなど	石川県#0	0.0
+iseshima	伊勢神宮	三重県	sight	スポット	名前の語尾がスポット	三重県#0	0.0
+miho-museum	MIHO MUSEUM	滋賀県	sight	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+kibune-kurama	鞍馬・貴船	京都府	sight	地域	説明文の1文目が町・エリアなど	京都府#0	0.0
+koshien	甲子園	兵庫県	sight	スポット	名前の語尾がスポット	兵庫県#0	0.0
+kobe-port	神戸ハーバーランド	兵庫県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	兵庫県#0	0.0
+horyuji	法隆寺	奈良県	sight	スポット	名前の語尾がスポット	奈良県#0	0.0
+kumano-kodo	熊野古道	和歌山県	sight	地域	決まらない（迷う）→ 地域	和歌山県#0	0.0
+nachi-falls	那智の滝	和歌山県	sight	スポット	名前の語尾がスポット	和歌山県#0	0.0
+okayama-city	岡山	岡山県	sight	地域	名前が市町村名	岡山県#0	0.0
+akiyoshido	秋芳洞	山口県	sight	スポット	名前の語尾がスポット	山口県#0	0.0
+saga-castle	佐賀城	佐賀県	sight	スポット	名前の語尾がスポット	佐賀県#0	0.0
+nagasaki-city	長崎	長崎県	sight	地域	名前が市町村名	長崎県#0	0.0
+yufuin-2	由布院温泉	大分県	sight	地域	温泉地	大分県#0	0.0
+kagoshima-city	鹿児島	鹿児島県	sight	地域	名前が市町村名	鹿児島県#0	0.0
+ibusuki-onsen	指宿温泉	鹿児島県	sight	地域	温泉地	鹿児島県#0	0.0
+okinawa-naha	那覇	沖縄県	sight	地域	名前が市町村名	沖縄県#0	0.0
+narita	成田山新勝寺	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+sankeien	三溪園	神奈川県	sight	スポット	名前の語尾がスポット	神奈川県#0	0.5
+tokushima-city	徳島	徳島県	sight	地域	名前が市町村名	徳島県#0	0.0
+omiya-bonsai	大宮盆栽美術館	埼玉県	sight	スポット	名前の語尾がスポット	埼玉県#0	0.0
+hitsujiyama	羊山公園の芝桜	埼玉県	sight	スポット	名前の語尾がスポット	埼玉県#0	0.0
+mihashira	三十槌の氷柱	埼玉県	sight	地域	決まらない（迷う）→ 地域	埼玉県#0	0.0
+moroyama-saito	高麗神社	埼玉県	sight	スポット	名前の語尾がスポット	埼玉県#0	0.0
+saga-balloon	佐賀インターナショナルバ	佐賀県	sight	地域	決まらない（迷う）→ 地域	佐賀県#0	0.0
+mifuneyama	御船山楽園	佐賀県	sight	スポット	名前の語尾がスポット	佐賀県#0	0.0
+yutoku-inari	祐徳稲荷神社	佐賀県	sight	スポット	名前の語尾がスポット	佐賀県#0	0.0
+saga-arima	七ツ釜	佐賀県	sight	地域	決まらない（迷う）→ 地域	佐賀県#0	0.2
+niji-no-matsubara	虹の松原	佐賀県	sight	スポット	名前の語尾がスポット	佐賀県#0	0.6
+nara-park	奈良公園	奈良県	sight	スポット	名前の語尾がスポット	奈良県#0	0.0
+tenkawa	天川村	奈良県	sight	地域	説明文の1文目が町・エリアなど	奈良県#0	0.0
+soni-kogen	曽爾高原	奈良県	sight	地域	名前の語尾（銀山・山地・高原など）	奈良県#0	0.0
+mt-yamato	三輪山	奈良県	sight	スポット	名前の語尾がスポット	奈良県#0	0.0
+tottori-castle	鳥取城跡	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+tottori-sakyu-2	砂の美術館	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+mizuki-shigeru-road	水木しげるロード	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+shoji-ueshima	雨滝	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.0
+matsuba-gani	松葉ガニ	兵庫県	sight	地域	決まらない（迷う）→ 地域	兵庫県#0	0.0
+echizen-cape	越前岬	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+mikuni-minato	三国湊	福井県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	福井県#0	0.0
+hyo-sho	一乗谷朝倉氏遺跡	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+mihama-fukui	美浜	福井県	sight	地域	説明文の1文目が町・エリアなど	福井県#0	0.0
+echizen-cliff	越前竹人形の里	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+nagoya-castle	名古屋城	愛知県	sight	スポット	名前の語尾がスポット	愛知県#0	0.0
+atsuta	熱田神宮	愛知県	sight	スポット	名前の語尾がスポット	愛知県#0	0.0
+shitara	設楽	愛知県	sight	地域	決まらない（迷う）→ 地域	愛知県#0	0.0
+shinshiro-nagasinotown	長篠城址	愛知県	sight	スポット	名前の語尾がスポット	愛知県#0	0.0
+mt-fuji-fifth	富士山五合目	山梨県	sight	スポット	名前の語尾がスポット	山梨県#0	0.0
+saiko	西湖	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+shoji-lake	精進湖	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+saiko-kawaguchi	河口湖	山梨県	sight	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+ryujin-suspension	竜神大吊橋	茨城県	sight	スポット	名前の語尾がスポット	茨城県#0	0.0
+seki	関	岐阜県	sight	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+shirotori	白鳥	岐阜県	sight	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+mino-washi	美濃和紙の里	岐阜県	sight	スポット	名前の語尾がスポット	岐阜県#0	0.0
+yoro-falls	養老の滝	岐阜県	sight	スポット	名前の語尾がスポット	岐阜県#0	0.0
+kasuga-gifu	飛騨大鍾乳洞	岐阜県	sight	スポット	名前の語尾がスポット	岐阜県#0	0.0
+naruto-uzu	鳴門の渦潮	徳島県	sight	スポット	名前の語尾がスポット	兵庫県#1	0.8
+iya-vine-2	かずら橋	徳島県	sight	スポット	名前の語尾がスポット	徳島県#0	0.0
+mt-bizan	眉山（徳島）	徳島県	sight	スポット	名前の語尾がスポット	徳島県#0	0.0
+hiwasa	日和佐	徳島県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	徳島県#0	0.3
+nakasu	中洲屋台	福岡県	sight	地域	決まらない（迷う）→ 地域	福岡県#0	0.0
+umi-jigoku	宇美八幡宮	福岡県	sight	スポット	名前の語尾がスポット	福岡県#0	0.0
+chikugogawa	原鶴温泉	福岡県	sight	地域	温泉地	福岡県#0	0.0
+asakuradan	秋月城下町	福岡県	sight	地域	説明文の1文目が町・エリアなど	福岡県#0	0.0
+shin-sekai	新世界	大阪府	sight	地域	説明文の1文目が町・エリアなど	大阪府#0	0.0
+senri	万博記念公園	大阪府	sight	スポット	名前の語尾がスポット	大阪府#0	0.0
+izumi	大鳥神社	大阪府	sight	スポット	名前の語尾がスポット	大阪府#0	0.0
+senri-bamboo	万博公園の桜	大阪府	sight	スポット	名前の語尾がスポット	大阪府#0	0.0
+shibuya	渋谷	東京都	sight	地域	決まらない（迷う）→ 地域	東京都#0	0.0
+shinjuku	新宿	東京都	sight	地域	名前が市町村名	東京都#0	0.0
+ueno	上野	東京都	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	東京都#0	0.0
+asakusa	浅草	東京都	sight	地域	決まらない（迷う）→ 地域	東京都#0	0.0
+akiba	秋葉原	東京都	sight	地域	決まらない（迷う）→ 地域	東京都#0	0.0
+kurobe-gorge	黒部峡谷	富山県	sight	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+amaharashi	雨晴海岸	富山県	sight	スポット	名前の語尾がスポット	富山県#0	0.0
+gokayama-2	五箇山・相倉合掌集落	富山県	sight	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+uozu	魚津	富山県	sight	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+wakayama-castle	和歌山城	和歌山県	sight	スポット	名前の語尾がスポット	和歌山県#0	0.0
+shirahama	白浜温泉	和歌山県	sight	地域	温泉地	和歌山県#0	0.2
+totsukawa-2	十津川温泉	奈良県	sight	地域	温泉地	奈良県#0	0.0
+kawayu	川湯温泉	和歌山県	sight	地域	温泉地	和歌山県#0	0.0
+yamadera-2	山寺（立石寺）	山形県	sight	スポット	名前の語尾がスポット	山形県#0	0.0
+sendai-2	仙台城	宮城県	sight	スポット	名前の語尾がスポット	宮城県#0	0.0
+zuiganji	瑞巌寺	宮城県	sight	スポット	名前の語尾がスポット	宮城県#0	0.1
+hakone-2	箱根湯本	神奈川県	sight	地域	説明文の1文目が町・エリアなど	神奈川県#0	0.0
+owakudani	大涌谷	神奈川県	sight	地域	説明文の1文目が町・エリアなど	神奈川県#0	0.0
+shichirigahama	七里ヶ浜	神奈川県	sight	スポット	名前の語尾がスポット	神奈川県#0	0.0
+zushi	逗子	神奈川県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	神奈川県#0	0.0
+biwako	琵琶湖	滋賀県	sight	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+hikone-2	彦根城	滋賀県	sight	スポット	名前の語尾がスポット	滋賀県#0	0.0
+shigaraki-2-pottery	信楽焼の里	滋賀県	sight	スポット	名前の語尾がスポット	滋賀県#0	0.0
+hira	比良山系	滋賀県	sight	地域	名前の語尾（銀山・山地・高原など）	滋賀県#0	0.0
+ise-okage	おかげ横丁	三重県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	三重県#0	0.0
+meoto-iwa	夫婦岩	三重県	sight	スポット	名前の語尾がスポット	三重県#0	0.3
+toba-pearl	ミキモト真珠島	三重県	sight	地域	決まらない（迷う）→ 地域	三重県#0	0.3
+akame-falls	赤目四十八滝	三重県	sight	スポット	名前の語尾がスポット	三重県#0	0.0
+nabari	名張	三重県	sight	地域	説明文の1文目が町・エリアなど	三重県#0	0.0
+saitobaru	西都原古墳群	宮崎県	sight	スポット	名前の語尾がスポット	宮崎県#0	0.0
+nichinan-onsen	北郷温泉	宮崎県	sight	地域	温泉地	宮崎県#0	0.0
+chiba-zoo	千葉動物公園	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+himeji-castle-2	姫路城	兵庫県	sight	スポット	名前の語尾がスポット	兵庫県#0	0.0
+izu-jogasaki	城ヶ崎海岸	静岡県	sight	スポット	名前の語尾がスポット	静岡県#0	0.0
+hiroshima-2	広島平和記念公園	広島県	sight	スポット	名前の語尾がスポット	広島県#0	0.0
+itsukushima	厳島神社	広島県	sight	スポット	名前の語尾がスポット	広島県#6	0.0
+shobara-2	帝釈峡	広島県	sight	地域	決まらない（迷う）→ 地域	広島県#0	0.0
+iwakuni-castle	錦帯橋・岩国城	山口県	sight	スポット	名前の語尾がスポット	山口県#0	0.0
+yamaguchi-city	山口市	山口県	sight	地域	名前が市町村名	山口県#0	0.0
+motonosumi	元乃隅稲成神社	山口県	sight	スポット	名前の語尾がスポット	山口県#0	0.1
+nagano-zenkoji	善光寺	長野県	sight	スポット	名前の語尾がスポット	長野県#0	0.0
+mt-yatsugatake	蓼科高原	長野県	sight	地域	名前の語尾（銀山・山地・高原など）	長野県#0	0.0
+niigata-spa	月岡温泉	新潟県	sight	地域	温泉地	新潟県#0	0.0
+niigata-uono	湯沢高原	新潟県	sight	地域	名前の語尾（銀山・山地・高原など）	新潟県#0	0.0
+takada-jo	高田城址公園	新潟県	sight	スポット	名前の語尾がスポット	新潟県#0	0.0
+aizu-2	七日町通り	福島県	sight	地域	説明文の1文目が町・エリアなど	福島県#0	0.0
+fukushima-iwaki	いわき市	福島県	sight	地域	決まらない（迷う）→ 地域	福島県#0	0.0
+iwate-chuson	中尊寺	岩手県	sight	スポット	名前の語尾がスポット	岩手県#0	0.0
+aomori-hirosaki-2	弘前城	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+aomori-aomori-2	青森ねぶた祭	青森県	sight	スポット	名前の語尾がスポット	青森県#0	0.0
+akita-yokote	横手	秋田県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	秋田県#0	0.0
+akita-oga-peninsula	男鹿半島	秋田県	sight	地域	決まらない（迷う）→ 地域	秋田県#0	0.0
+shodoshima-canyon	寒霞渓	香川県	sight	地域	決まらない（迷う）→ 地域	香川県#1	0.0
+kochi-castle	高知城	高知県	sight	スポット	名前の語尾がスポット	高知県#0	0.0
+kumamoto-suizenji	水前寺成趣園	熊本県	sight	スポット	名前の語尾がスポット	熊本県#0	0.0
+iso	仙巌園	鹿児島県	sight	スポット	名前の語尾がスポット	鹿児島県#0	0.0
+sakurajima-onsen	古里温泉	鹿児島県	sight	地域	温泉地	鹿児島県#0	0.0
+shuri-castle	首里城	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	0.0
+okinawa-chinen	知念岬公園	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	1.7
+kanazawa-21st	金沢21世紀美術館	石川県	sight	スポット	名前の語尾がスポット	石川県#0	0.0
+chinatown	横浜中華街	神奈川県	sight	地域	説明文の1文目が町・エリアなど	神奈川県#0	0.0
+oze-2	尾瀬ヶ原	福島県	sight	地域	決まらない（迷う）→ 地域	福島県#0	0.0
+cape-zampa	残波岬	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	0.4
+okinawa-cape-hedo	辺戸岬	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#0	0.0
+hakuto-tottori	白兎神社	鳥取県	sight	スポット	名前の語尾がスポット	鳥取県#0	0.4
+fukui-castle	丸岡城	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+nara-park-2	若草山	奈良県	sight	スポット	名前の語尾がスポット	奈良県#0	0.0
+shiga-otsu	比叡山延暦寺	滋賀県	sight	スポット	名前の語尾がスポット	滋賀県#0	0.0
+biwako-valley	びわ湖バレイ	滋賀県	sight	スポット	名前の語尾がスポット	滋賀県#0	0.0
+shizu-shimizu	清水	静岡県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	静岡県#0	0.0
+chiba-ko	幸手	埼玉県	sight	地域	決まらない（迷う）→ 地域	埼玉県#0	0.0
+akita-nyuto	田沢湖高原	秋田県	sight	地域	名前の語尾（銀山・山地・高原など）	秋田県#0	0.0
+fukushima-aizu-2	塔のへつり	福島県	sight	地域	決まらない（迷う）→ 地域	福島県#0	0.0
+niigata-bandai	弥彦神社	新潟県	sight	スポット	名前の語尾がスポット	新潟県#0	0.0
+saga-yoshino	吉野ヶ里歴史公園	佐賀県	sight	スポット	名前の語尾がスポット	佐賀県#0	0.0
+tottori-mt-mitoku	三徳山投入堂	鳥取県	sight	地域	決まらない（迷う）→ 地域	鳥取県#0	0.0
+miyagi-matsushima-2	塩釜	宮城県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	宮城県#0	0.0
+toyama-himi-2	黒部・宇奈月温泉	富山県	sight	地域	温泉地	富山県#0	0.0
+niigata-sado-3	たらい舟	新潟県	sight	地域	決まらない（迷う）→ 地域	新潟県#1	0.0
+iwami-kagura	石見神楽の里	島根県	sight	スポット	名前の語尾がスポット	島根県#0	0.0
+matsuyama	松山	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+ryugado	龍河洞	高知県	sight	スポット	名前の語尾がスポット	高知県#0	0.0
+kyoto	京都	京都府	city	地域	destType=city	京都府#0	0.0
+osaka	大阪	大阪府	city	地域	destType=city	大阪府#0	0.0
+tokyo	東京	東京都	city	地域	destType=city	東京都#0	0.0
+kobe	神戸	兵庫県	city	地域	destType=city	兵庫県#0	0.0
+yokohama	横浜	神奈川県	city	地域	destType=city	神奈川県#0	0.0
+fukuoka	福岡	福岡県	city	地域	destType=city	福岡県#0	0.0
+kanazawa	金沢	石川県	city	地域	destType=city	石川県#0	0.0
+niche_青森_4	黒石こみせ通り	青森県	town	地域	決まらない（迷う）→ 地域	青森県#0	0.0
+niche_岩手_1	北山崎	岩手県	sight	地域	決まらない（迷う）→ 地域	岩手県#0	0.0
+niche_宮城_1	女川漁港と海産物市場	宮城県	food	地域	説明文の1文目が「〜の町だ」「エリアだ」など	宮城県#0	0.0
+niche_宮城_3	七ヶ宿町のダム湖	宮城県	nature	地域	決まらない（迷う）→ 地域	宮城県#0	0.0
+niche_宮城_5	登米の蔵の町並み	宮城県	historic	地域	説明文の1文目が町・エリアなど	宮城県#0	0.0
+niche_秋田_1	湯瀬温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+niche_秋田_4	小坂鉄道遺産と銀山跡	秋田県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	秋田県#0	0.0
+niche_秋田_5	太平湖と奥ノ松渓谷	秋田県	nature	地域	説明文の1文目が町・エリアなど	秋田県#0	0.0
+niche_山形_1	白鷹町べにばな温泉郷	山形県	onsen	地域	温泉地	山形県#0	0.0
+niche_山形_2	庄内町庭月観音温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+niche_福島_1	只見町ブナ林と清流	福島県	nature	地域	説明文の1文目が町・エリアなど	福島県#0	0.0
+niche_福島_2	柳津虚空蔵尊温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+niche_福島_4	小高区歴史的町並み	福島県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	福島県#0	0.0
+niche_福島_5	棚倉城跡	福島県	historic	スポット	名前の語尾がスポット	福島県#0	0.0
+niche_福島_6	昭和村	福島県	historic	地域	説明文の1文目が町・エリアなど	福島県#0	0.0
+niche_茨城_1	真壁の古い町並み	茨城県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	茨城県#0	0.0
+niche_茨城_2	磯原漁港	茨城県	onsen	地域	温泉地	茨城県#0	0.0
+niche_栃木_2	新湯温泉	栃木県	onsen	地域	温泉地	栃木県#0	0.0
+niche_栃木_4	馬頭温泉郷	栃木県	town	地域	温泉地	栃木県#0	0.0
+niche_群馬_1	佐野の門前町	栃木県	historic	地域	説明文の1文目が町・エリアなど	栃木県#0	0.0
+niche_群馬_4	桐生の工場跡と町並み	群馬県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	群馬県#0	0.0
+niche_埼玉_1	寄居町の荒川渓谷	埼玉県	nature	地域	説明文の1文目が町・エリアなど	埼玉県#0	0.0
+niche_千葉_1	飯岡刑部岬	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+niche_千葉_2	小湊鐵道沿線	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+niche_千葉_4	片貝海岸	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+niche_千葉_5	御宿中央海岸	千葉県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	千葉県#0	0.0
+niche_東京_1	檜原村	東京都	nature	地域	説明文の1文目が町・エリアなど	東京都#0	0.0
+niche_東京_2	御岳山	東京都	sight	スポット	名前の語尾がスポット	東京都#0	0.0
+niche_東京_3	青梅赤塚不二夫会館	東京都	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	東京都#0	0.0
+niche_東京_4	奥多摩湖	東京都	sight	地域	決まらない（迷う）→ 地域	東京都#0	0.0
+niche_東京_6	江戸東京たてもの園	東京都	historic	スポット	名前の語尾がスポット	東京都#0	0.0
+niche_神奈川_4	大磯照ヶ崎海岸	神奈川県	historic	スポット	名前の語尾がスポット	神奈川県#0	0.0
+niche_神奈川_5	開成町水田	神奈川県	nature	地域	決まらない（迷う）→ 地域	神奈川県#0	0.0
+niche_新潟_1	瀬波温泉	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+niche_新潟_2	寺泊アメの横丁	新潟県	food	地域	説明文の1文目が町・エリアなど	新潟県#0	0.0
+niche_新潟_3	越後松代の棚田と旧街道	新潟県	nature	地域	説明文の1文目が町・エリアなど	新潟県#0	0.0
+niche_新潟_6	加茂の古い酒蔵群と職人街	新潟県	food	地域	説明文の1文目が町・エリアなど	新潟県#0	0.0
+niche_富山_1	庄川峡	富山県	nature	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+niche_富山_2	利賀村	富山県	historic	地域	説明文の1文目が町・エリアなど	富山県#0	0.0
+niche_富山_3	福光地区	富山県	historic	地域	説明文の1文目が町・エリアなど	富山県#0	0.0
+niche_富山_4	舟川べり	富山県	nature	地域	決まらない（迷う）→ 地域	富山県#0	0.0
+niche_富山_6	五箇山平村	富山県	historic	地域	説明文の1文目が町・エリアなど	富山県#0	0.0
+niche_石川_1	大白川温泉	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+niche_石川_3	木場潟	石川県	nature	地域	決まらない（迷う）→ 地域	石川県#0	0.0
+niche_石川_4	加佐ノ岬	石川県	sight	スポット	名前の語尾がスポット	石川県#0	0.0
+niche_石川_6	九谷陶芸村	石川県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	石川県#0	0.0
+niche_福井_1	河野海岸の三角波紋	福井県	sight	地域	決まらない（迷う）→ 地域	福井県#0	0.0
+niche_福井_2	白山平泉寺門前町	福井県	historic	地域	説明文の1文目が町・エリアなど	福井県#0	0.0
+niche_福井_3	あわら温泉	福井県	onsen	地域	温泉地	福井県#0	0.0
+niche_福井_4	九頭竜湖・西野ダム展望台	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.0
+niche_山梨_1	道志村渓谷	山梨県	nature	地域	説明文の1文目が「〜の町だ」「エリアだ」など	山梨県#0	0.0
+niche_山梨_2	南部町・湯船温泉	山梨県	onsen	地域	温泉地	山梨県#0	0.0
+niche_山梨_3	丹波山温泉・多摩川源流	山梨県	onsen	地域	温泉地	山梨県#0	0.0
+niche_山梨_4	猿橋宿場町	山梨県	historic	地域	決まらない（迷う）→ 地域	山梨県#0	0.0
+niche_山梨_5	猿が城跡	山梨県	sight	スポット	名前の語尾がスポット	山梨県#0	0.0
+niche_山梨_7	塩山梅林	山梨県	food	スポット	名前の語尾がスポット	山梨県#0	0.0
+niche_長野_1	昼神温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+niche_長野_2	馬籠宿	岐阜県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	岐阜県#0	0.0
+niche_長野_4	結東温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+niche_岐阜_1	恵那峡	岐阜県	nature	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+niche_岐阜_4	付知峡	岐阜県	nature	地域	決まらない（迷う）→ 地域	岐阜県#0	0.0
+niche_岐阜_5	根尾谷淡墨桜	岐阜県	sight	スポット	名前の語尾がスポット	岐阜県#0	0.0
+niche_岐阜_6	太田宿	岐阜県	town	地域	説明文の1文目が町・エリアなど	岐阜県#0	0.0
+niche_岐阜_7	春日集落	岐阜県	sight	地域	説明文の1文目が町・エリアなど	岐阜県#0	0.0
+niche_岐阜_8	養老公園	岐阜県	nature	スポット	名前の語尾がスポット	岐阜県#0	0.0
+niche_静岡_2	須走温泉	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+niche_静岡_3	石部棚田	静岡県	sight	スポット	名前の語尾がスポット	静岡県#0	0.0
+niche_静岡_4	ヒリゾ浜	静岡県	sight	スポット	名前の語尾がスポット	静岡県#0	0.1
+niche_静岡_6	奥大井湖上駅	静岡県	sight	スポット	名前の語尾がスポット	静岡県#0	0.0
+niche_愛知_1	伊良湖岬	愛知県	sight	スポット	名前の語尾がスポット	愛知県#0	0.1
+niche_愛知_2	奥三河温泉郷	愛知県	onsen	地域	温泉地	愛知県#0	0.0
+niche_愛知_3	鳳来峡	愛知県	nature	地域	決まらない（迷う）→ 地域	愛知県#0	0.0
+niche_愛知_4	内子町の三間町並み	愛媛県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	愛媛県#0	0.0
+niche_愛知_5	南木曽宿場町	長野県	historic	地域	決まらない（迷う）→ 地域	長野県#0	0.0
+niche_愛知_7	吉良町漁村	愛知県	food	地域	説明文の1文目が町・エリアなど	愛知県#0	0.0
+niche_三重_2	宮川渓谷	三重県	nature	地域	決まらない（迷う）→ 地域	三重県#0	0.0
+niche_三重_3	海山湾	三重県	sight	地域	説明文の1文目が町・エリアなど	三重県#0	0.0
+niche_滋賀_1	日野商人の町並み	滋賀県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	滋賀県#0	0.0
+niche_滋賀_3	永源寺門前と愛知川	滋賀県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	滋賀県#0	0.0
+niche_滋賀_4	五個荘近江商人の館	滋賀県	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	滋賀県#0	0.0
+niche_滋賀_6	賤ヶ岳と湖北山里	滋賀県	historic	地域	決まらない（迷う）→ 地域	滋賀県#0	0.0
+niche_京都_1	加悦谷	京都府	historic	地域	説明文の1文目が町・エリアなど	京都府#0	0.0
+niche_京都_3	青谷地区	京都府	sight	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+niche_京都_5	由良川渓谷	京都府	nature	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+niche_京都_6	北の宿温泉	京都府	onsen	地域	温泉地	京都府#0	0.0
+niche_大阪_1	能勢白滝	大阪府	nature	スポット	名前の語尾がスポット	大阪府#0	0.0
+niche_大阪_2	太子町の古刹群	大阪府	historic	地域	説明文の1文目が「〜の町だ」「エリアだ」など	大阪府#0	0.0
+niche_大阪_3	山崎の古い町並み	京都府	town	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+niche_兵庫_1	武庫川渓谷	兵庫県	nature	地域	決まらない（迷う）→ 地域	兵庫県#0	0.0
+niche_兵庫_2	湯村温泉・荒湯地獄	兵庫県	onsen	地域	温泉地	兵庫県#0	0.0
+niche_兵庫_4	鳥飼漁港と丸島番所跡	兵庫県	sight	地域	説明文の1文目が「〜の町だ」「エリアだ」など	兵庫県#1	0.0
+niche_奈良_1	黒滝村の清流と黒滝	奈良県	nature	スポット	名前の語尾がスポット	奈良県#0	0.0
+niche_奈良_2	野迫川村の深山と秘湯群	奈良県	onsen	地域	温泉地	奈良県#0	0.0
+niche_奈良_3	月ヶ瀬温泉と梅林の里	奈良県	onsen	地域	温泉地	奈良県#0	0.0
+niche_奈良_4	上北山村	奈良県	nature	地域	説明文の1文目が町・エリアなど	奈良県#0	0.0
+niche_奈良_6	吉野川源流	奈良県	nature	地域	説明文の1文目が町・エリアなど	奈良県#0	0.0
+niche_奈良_8	土佐街道	奈良県	town	地域	決まらない（迷う）→ 地域	奈良県#0	0.0
+niche_和歌山_1	湯浅醤油蔵と古い町並み	和歌山県	town	地域	決まらない（迷う）→ 地域	和歌山県#0	0.0
+niche_和歌山_2	三輪崎の漁港と海鮮食堂街	和歌山県	food	地域	説明文の1文目が「〜の町だ」「エリアだ」など	和歌山県#0	0.0
+niche_和歌山_3	北山村いかだ下り	和歌山県	nature	地域	説明文の1文目が町・エリアなど	和歌山県#1	0.0
+niche_和歌山_6	高野龍神スカイライン	和歌山県	sight	スポット	名前の語尾がスポット	和歌山県#0	0.0
+niche_和歌山_8	印南くじらの浜	和歌山県	town	地域	説明文の1文目が町・エリアなど	和歌山県#0	0.0
+niche_鳥取_1	東郷湖	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+niche_鳥取_2	若桜町商店街	鳥取県	historic	地域	決まらない（迷う）→ 地域	鳥取県#0	0.0
+niche_鳥取_5	小松温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+niche_鳥取_8	琴浦町の漁村風景	鳥取県	town	地域	決まらない（迷う）→ 地域	鳥取県#0	0.0
+niche_島根_1	斐伊川荒島地区	島根県	nature	地域	説明文の1文目が「〜の町だ」「エリアだ」など	島根県#0	0.0
+niche_島根_4	掛合町の鐘乳洞群	島根県	nature	地域	決まらない（迷う）→ 地域	島根県#0	0.0
+niche_島根_6	黒淵の滝	島根県	nature	スポット	名前の語尾がスポット	島根県#0	0.0
+niche_岡山_3	閑谷学校	岡山県	historic	スポット	名前の語尾がスポット	岡山県#0	0.0
+niche_広島_6	世羅ラベンダー畑	広島県	food	スポット	名前の語尾がスポット	広島県#0	0.0
+niche_山口_2	錦川峡谷	山口県	town	地域	決まらない（迷う）→ 地域	山口県#0	0.0
+niche_山口_4	仙崎漁港	山口県	town	地域	決まらない（迷う）→ 地域	山口県#0	0.0
+niche_山口_6	須佐ホルンフェルス	山口県	sight	スポット	名前の語尾がスポット	山口県#0	0.0
+niche_徳島_2	勝浦川峡谷	徳島県	onsen	地域	温泉地	徳島県#0	0.0
+niche_徳島_4	藍住町	徳島県	historic	地域	決まらない（迷う）→ 地域	徳島県#0	0.0
+niche_徳島_6	神山町	徳島県	town	地域	説明文の1文目が町・エリアなど	徳島県#0	0.0
+niche_香川_1	与島PA展望台	香川県	sight	スポット	名前の語尾がスポット	香川県#0	0.0
+niche_香川_2	仁尾の町並みと造り酒屋	香川県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	香川県#0	0.0
+niche_香川_6	満濃池	香川県	nature	スポット	名前の語尾がスポット	香川県#0	0.0
+niche_高知_1	佐川町の酒蔵と古い町並み	高知県	town	地域	決まらない（迷う）→ 地域	高知県#0	0.0
+niche_高知_5	本山町	高知県	nature	地域	決まらない（迷う）→ 地域	高知県#0	0.0
+niche_高知_6	日高村	高知県	food	地域	説明文の1文目が町・エリアなど	高知県#0	0.0
+niche_福岡_2	うきは市	福岡県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	福岡県#0	0.0
+niche_福岡_3	嘉穂劇場	福岡県	historic	スポット	名前の語尾がスポット	福岡県#0	0.0
+niche_福岡_4	三井三池炭鉱	福岡県	historic	地域	決まらない（迷う）→ 地域	福岡県#0	0.0
+niche_福岡_6	英彦山	福岡県	historic	スポット	名前の語尾がスポット	福岡県#0	0.0
+niche_福岡_7	福智山	福岡県	onsen	地域	温泉地	福岡県#0	0.0
+niche_佐賀_1	白石温泉	佐賀県	food	地域	温泉地	佐賀県#0	0.0
+niche_佐賀_5	黒髪山	佐賀県	historic	スポット	名前の語尾がスポット	佐賀県#0	0.0
+niche_佐賀_6	太良町の海中鳥居	佐賀県	food	地域	説明文の1文目が町・エリアなど	佐賀県#0	0.0
+niche_長崎_3	鶴御崎灯台	大分県	sight	スポット	名前の語尾がスポット	大分県#0	0.0
+niche_長崎_4	権現山展望台	長崎県	sight	スポット	名前の語尾がスポット	長崎県#0	0.0
+niche_長崎_7	高島炭鉱遺跡	長崎県	historic	地域	離島	長崎県#46	0.0
+niche_熊本_1	五木村の清流と棚田	熊本県	nature	地域	説明文の1文目が町・エリアなど	熊本県#0	0.0
+niche_熊本_2	産山村の星の宮古墳	熊本県	historic	地域	説明文の1文目が町・エリアなど	熊本県#0	0.0
+niche_熊本_5	菊池渓谷の滝群	熊本県	nature	地域	決まらない（迷う）→ 地域	熊本県#0	0.0
+niche_熊本_6	白糸台地の棚田	熊本県	nature	スポット	名前の語尾がスポット	熊本県#0	0.0
+niche_熊本_8	三角町の漁師町	熊本県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	熊本県#0	0.0
+niche_大分_1	佐賀関漁港と三浦海岸	大分県	food	地域	説明文の1文目が「〜の町だ」「エリアだ」など	大分県#0	0.0
+niche_大分_2	青の洞門と耶馬渓	大分県	historic	地域	決まらない（迷う）→ 地域	大分県#0	0.0
+niche_大分_3	長湯温泉	大分県	onsen	地域	温泉地	大分県#0	0.0
+niche_大分_4	稲積水中鍾乳洞	大分県	nature	スポット	名前の語尾がスポット	大分県#0	0.0
+niche_宮崎_2	西米良村 仙人の湯	宮崎県	onsen	地域	温泉地	宮崎県#0	0.0
+niche_宮崎_3	みやざき地鶏の里	宮崎県	food	スポット	名前の語尾がスポット	宮崎県#0	0.0
+niche_宮崎_4	渡川温泉	宮崎県	onsen	地域	温泉地	宮崎県#0	0.0
+niche_宮崎_6	観音池公園	宮崎県	food	スポット	名前の語尾がスポット	宮崎県#0	0.0
+niche_宮崎_7	湯の元温泉	宮崎県	onsen	地域	温泉地	宮崎県#0	0.0
+niche_鹿児島_1	串木野港周辺の漁師町	鹿児島県	town	地域	説明文の1文目が「〜の町だ」「エリアだ」など	鹿児島県#0	0.0
+niche_鹿児島_2	関之尾滝	宮崎県	nature	スポット	名前の語尾がスポット	宮崎県#0	0.0
+niche_鹿児島_3	白糸の滝	鹿児島県	nature	スポット	名前の語尾がスポット	鹿児島県#0	0.0
+niche_鹿児島_5	栗野岳温泉郷	鹿児島県	onsen	地域	温泉地	鹿児島県#0	0.0
+niche_沖縄_1	瀬長島	沖縄県	island	地域	離島	沖縄県#0	0.0
+sapporo	札幌	北海道	city	地域	destType=city	北海道#0	0.0
+aomori	青森	青森県	city	地域	destType=city	青森県#0	0.0
+maebashi	前橋	群馬県	city	地域	destType=city	群馬県#0	0.0
+yamagata	山形	山形県	city	地域	destType=city	山形県#0	0.0
+fukushima	福島	福島県	city	地域	destType=city	福島県#0	0.0
+kofu	甲府	山梨県	city	地域	destType=city	山梨県#0	0.0
+matsue	松江	島根県	city	地域	destType=city	島根県#0	0.0
+yamaguchi	山口	山口県	city	地域	destType=city	山口県#0	0.0
+kochi	高知	高知県	city	地域	destType=city	高知県#0	0.0
+saga	佐賀	佐賀県	city	地域	destType=city	佐賀県#0	0.0
+oita	大分	大分県	city	地域	destType=city	大分県#0	0.0
+miyazaki	宮崎	宮崎県	city	地域	destType=city	宮崎県#0	0.0
+wakimachi	脇町	徳島県	town	地域	名前が市町村名	徳島県#0	0.0
+arimatsu	有松	愛知県	town	地域	名前が市町村名	愛知県#0	0.0
+asuke	足助	愛知県	town	地域	名前が市町村名	愛知県#0	0.0
+unno-juku	海野宿	長野県	town	地域	名前が市町村名	長野県#0	0.0
+yame	八女	福岡県	town	地域	名前が市町村名	福岡県#0	0.0
+takatori	高取	奈良県	town	地域	名前が市町村名	奈良県#0	0.0
+seki-juku	関宿	三重県	town	地域	名前が市町村名	三重県#0	0.0
+hiketa	引田	香川県	town	地域	名前が市町村名	香川県#0	0.0
+ubayu-onsen	姥湯温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+jindaiji	深大寺	東京都	sight	スポット	名前の語尾がスポット	東京都#0	0.0
+kunitachi	国立	東京都	city	地域	destType=city	東京都#0	0.0
+todoroki-keikoku	等々力渓谷	東京都	sight	地域	決まらない（迷う）→ 地域	東京都#0	0.0
+gyoda	行田	埼玉県	city	地域	destType=city	埼玉県#0	0.0
+kinchakuda	巾着田	埼玉県	sight	地域	決まらない（迷う）→ 地域	埼玉県#0	0.0
+soka-matsubara	草加松原	埼玉県	sight	スポット	名前の語尾がスポット	埼玉県#0	0.0
+fukaya	深谷	埼玉県	city	地域	destType=city	埼玉県#0	0.0
+higashichichibu	東秩父村	埼玉県	town	地域	説明文の1文目が町・エリアなど	埼玉県#0	0.0
+kisarazu	木更津	千葉県	city	地域	destType=city	千葉県#0	0.0
+futtsu-misaki	富津岬	千葉県	sight	スポット	名前の語尾がスポット	千葉県#0	0.0
+kasamori-kannon	笠森観音	千葉県	sight	地域	決まらない（迷う）→ 地域	千葉県#0	0.0
+shirahama-boso	南房総白浜	千葉県	sight	地域	説明文の1文目が町・エリアなど	千葉県#0	0.1
+kawasaki-daishi	川崎大師	神奈川県	sight	スポット	名前の語尾がスポット	神奈川県#0	0.0
+miyagase	宮ヶ瀬湖	神奈川県	sight	地域	決まらない（迷う）→ 地域	神奈川県#0	0.0
+oyama-afuri	大山阿夫利神社	神奈川県	sight	スポット	名前の語尾がスポット	神奈川県#0	0.0
+shomyoji	称名寺	神奈川県	sight	スポット	名前の語尾がスポット	神奈川県#0	0.0
+kannojigoku	寒の地獄温泉	大分県	onsen	地域	温泉地	大分県#0	0.0
+yunohira-onsen	湯平温泉	大分県	onsen	地域	温泉地	大分県#0	0.0
+hagenoyu-onsen	はげの湯温泉	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+yunotsuru-onsen	湯の鶴温泉	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+tsuetate-onsen	杖立温泉	熊本県	onsen	地域	温泉地	熊本県#0	0.0
+funagoya-onsen	船小屋温泉	福岡県	onsen	地域	温泉地	福岡県#0	0.0
+kumanokawa-onsen	熊の川温泉	佐賀県	onsen	地域	温泉地	佐賀県#0	0.0
+furuyu-onsen	古湯温泉	佐賀県	onsen	地域	温泉地	佐賀県#0	0.0
+hinokage-onsen	日之影温泉	宮崎県	onsen	地域	温泉地	宮崎県#0	0.0
+namari-onsen	鉛温泉	岩手県	onsen	地域	温泉地	岩手県#0	0.0
+geto-onsen	夏油温泉	岩手県	onsen	地域	温泉地	岩手県#0	0.0
+matsukawa-iwate	松川温泉	岩手県	onsen	地域	温泉地	岩手県#0	0.0
+gaga-onsen	峩々温泉	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+kuroyu	黒湯温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+doroyu	泥湯温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+tokusa	木賊温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+kaikake	貝掛温泉	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+nakabusa	中房温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+kuronagi	黒薙温泉	富山県	onsen	地域	温泉地	富山県#0	0.0
+nigorigo	濁河温泉	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+nishiyama-yama	西山温泉	山梨県	onsen	地域	温泉地	山梨県#0	0.0
+umegashima	梅ヶ島温泉	静岡県	onsen	地域	温泉地	静岡県#0	0.0
+horoka	幌加温泉	北海道	onsen	地域	温泉地	北海道#0	0.0
+osawa-onsen	大沢温泉	岩手県	onsen	地域	温泉地	岩手県#0	0.0
+yubama	湯浜温泉	宮城県	onsen	地域	温泉地	宮城県#0	0.0
+kanigasaki	蟹場温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+utto	打当温泉	秋田県	onsen	地域	温泉地	秋田県#0	0.0
+seorasou	瀬見温泉	山形県	onsen	地域	温泉地	山形県#0	0.0
+yunohana-fk	湯ノ花温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+tsubame-onsen	燕温泉	新潟県	onsen	地域	温泉地	新潟県#0	0.0
+yumata	湯俣温泉	長野県	onsen	地域	温泉地	長野県#0	0.0
+kamikitayama	入之波温泉	奈良県	onsen	地域	温泉地	奈良県#0	0.0
+iwai-tottori	岩井温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+misasa2	関金温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+yuki-hiroshima	湯来温泉	広島県	onsen	地域	温泉地	広島県#0	0.0
+yunoyama	湯の山温泉	三重県	onsen	地域	温泉地	三重県#0	0.0
+yumura-hyogo	湯村温泉	兵庫県	onsen	地域	温泉地	兵庫県#0	0.0
+shioda	塩田温泉	兵庫県	onsen	地域	温泉地	兵庫県#0	0.0
+sumoto-onsen	洲本温泉	兵庫県	onsen	地域	温泉地	兵庫県#1	0.0
+arifuku	有福温泉	島根県	onsen	地域	温泉地	島根県#0	0.0
+izumoyumura	出雲湯村温泉	島根県	onsen	地域	温泉地	島根県#0	0.0
+shikano	鹿野温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+togo	東郷温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+yoshioka	吉岡温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+miyahama	宮浜温泉	広島県	onsen	地域	温泉地	広島県#0	0.0
+nagatoyumoto	長門湯本温泉	山口県	onsen	地域	温泉地	山口県#0	0.0
+tawarayama	俵山温泉	山口県	onsen	地域	温泉地	山口県#0	0.0
+yuno-yamaguchi	湯野温泉	山口県	onsen	地域	温泉地	山口県#0	0.0
+nibukawa	鈍川温泉	愛媛県	onsen	地域	温泉地	愛媛県#0	0.0
+yunoura	湯ノ浦温泉	愛媛県	onsen	地域	温泉地	愛媛県#0	0.0
+chugu	中宮温泉	石川県	onsen	地域	温泉地	石川県#0	0.0
+yunomine	湯の峰温泉	和歌山県	onsen	地域	温泉地	和歌山県#0	0.0
+iizaka	飯坂温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+higashiyama-aizu	東山温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+yamanaka-onsen	山中温泉	石川県	onsen	地域	温泉地	石川県#0	0.0
+hirayu	平湯温泉	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+shinhotaka	新穂高温泉	岐阜県	onsen	地域	温泉地	岐阜県#0	0.0
+kaike	皆生温泉	鳥取県	onsen	地域	温泉地	鳥取県#0	0.0
+imajo	今庄宿	福井県	city	地域	destType=city	福井県#0	0.0
+mitarai	御手洗	広島県	city	地域	destType=city	広島県#9	0.0
+unomachi	卯之町	愛媛県	city	地域	destType=city	愛媛県#0	0.0
+murata-miyagi	村田の蔵の町	宮城県	city	地域	destType=city	宮城県#0	0.0
+akaiwa-gunma	六合赤岩	群馬県	city	地域	destType=city	群馬県#0	0.0
+inariyama	稲荷山宿	長野県	city	地域	destType=city	長野県#0	0.0
+fukiware	吹割の滝	群馬県	sight	スポット	名前の語尾がスポット	群馬県#0	0.0
+myogisan	妙義山	群馬県	sight	スポット	名前の語尾がスポット	群馬県#0	0.0
+sasagawa	笹川流れ	新潟県	sight	地域	決まらない（迷う）→ 地域	新潟県#0	0.0
+shomyodaki	称名滝	富山県	sight	スポット	名前の語尾がスポット	富山県#0	0.0
+sotomo	蘇洞門	福井県	sight	スポット	名前の語尾がスポット	福井県#0	0.1
+rurikei	るり渓	京都府	sight	地域	決まらない（迷う）→ 地域	京都府#0	0.0
+kasumi-kaigan	香住海岸	兵庫県	sight	地域	説明文の1文目が町・エリアなど	兵庫県#0	0.3
+ojika	小鹿渓	鳥取県	sight	地域	決まらない（迷う）→ 地域	鳥取県#0	0.0
+dangyokei	断魚渓	島根県	sight	地域	決まらない（迷う）→ 地域	島根県#0	0.0
+sandankyo	三段峡	広島県	sight	地域	決まらない（迷う）→ 地域	広島県#0	0.0
+chomonkyo	長門峡	山口県	sight	地域	決まらない（迷う）→ 地域	山口県#0	0.0
+omogokei	面河渓	愛媛県	sight	地域	決まらない（迷う）→ 地域	愛媛県#0	0.0
+toriike	通り池	沖縄県	sight	スポット	名前の語尾がスポット	沖縄県#16	0.0
+nasonoshirataki	奈曽の白瀑	秋田県	sight	地域	決まらない（迷う）→ 地域	秋田県#0	0.0
+sekichukei	石柱渓	山口県	sight	地域	決まらない（迷う）→ 地域	山口県#0	0.0
+inunakiyama	犬鳴山温泉	大阪府	onsen	地域	温泉地	大阪府#0	0.0
+naguri	名栗温泉	埼玉県	onsen	地域	温泉地	埼玉県#0	0.0
+ryokami	両神温泉	埼玉県	onsen	地域	温泉地	埼玉県#0	0.0
+takagoya	高越山	徳島県	sight	スポット	名前の語尾がスポット	徳島県#0	0.0
+naruko-kyo	鳴子峡	宮城県	sight	地域	決まらない（迷う）→ 地域	宮城県#0	0.0
+hoshida	ほしだ園地	大阪府	sight	地域	決まらない（迷う）→ 地域	大阪府#0	0.0
+iojima-nagasaki	伊王島	長崎県	sight	地域	決まらない（迷う）→ 地域	長崎県#44	0.0
+kirifuri	霧降滝	栃木県	sight	スポット	名前の語尾がスポット	栃木県#0	0.0
+hinoemata-onsen	檜枝岐温泉	福島県	onsen	地域	温泉地	福島県#0	0.0
+nakanosawa-onsen	中ノ沢温泉	福島県	onsen	地域	温泉地	福島県#0	0.0

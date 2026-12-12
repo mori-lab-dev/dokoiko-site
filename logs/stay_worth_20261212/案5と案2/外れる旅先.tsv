@@ -1,0 +1,327 @@
+id	旅先	県	destType	stayAllowed	stayRecommendation	宿のカード	検索の表示(28日)	外れる組の数	どこにも出なくなる	印
+ikoma-kogen	生駒高原	宮崎県	remote	1night	daytrip	7	97	9	はい	検索の表示 97回（28日）／名前に「高原」
+gen_茨城_鹿島神宮	鹿島神宮	茨城県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊／名前に「島」
+niigata-uono	湯沢高原	新潟県	sight	daytrip,1night,2night	daytrip	7	0	17	はい	泊まりの手がかり: stayAllowed に2泊／名前に「高原」
+tango-matsushima	丹後松島	京都府	sight	2night	daytrip	7	0	22	はい	泊まりの手がかり: stayAllowed に2泊／名前に「島」
+obama-fukui	小浜	福井県	sight	1night	daytrip	7	66	11	はい	検索の表示 66回（28日）
+hira	比良山系	滋賀県	sight	daytrip,1night	daytrip	7	45	7	はい	検索の表示 45回（28日）
+takagoya	高越山	徳島県	sight	1night	1night	5	12	1	はい	検索の表示 12回（28日）
+gen_茨城_大杉神社	大杉神社	茨城県	sight	2night	1night	7	8	45	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_北海_白ひげの滝	白ひげの滝	北海道	sight	2night	1night	7	6	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+eshima-miyagi	江島	宮城県	sight	daytrip,1night	daytrip	7	1	16	はい	名前に「島」
+anan	阿南	徳島県	sight	2night	daytrip	7	0	17	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+aoshima	青島	宮崎県	sight	daytrip,1night	daytrip	7	0	9	はい	名前に「島」
+biwako	琵琶湖	滋賀県	sight	daytrip,1night,2night	daytrip	5	0	13	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+chokai-san	鳥海山	秋田県・山形県	mountain	2night	1night	7	0	17	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+daisetsuzan	大雪山	北海道	sight	1night,2night	1night	7	0	9	いいえ	泊まりの手がかり: stayAllowed に2泊
+gassan	月山	山形県	mountain	1night,2night	2night	7	0	6	はい	泊まりの手がかり: stayAllowed に2泊
+gen_茨城_笠間稲荷神社	笠間稲荷神社	茨城県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_茨城_国営ひたち海浜公園	国営ひたち海浜公園	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_茨城_酒列磯前神社	酒列磯前神社	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_茨城_常磐神社	常磐神社	茨城県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_茨城_水郷筑波国定公園	水郷筑波国定公園	茨城県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_茨城_水戸東照宮	水戸東照宮	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_茨城_水戸八幡宮	水戸八幡宮	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_茨城_袋田の滝	袋田の滝	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_茨城_大洗磯前神社	大洗磯前神社	茨城県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_茨城_偕楽園	偕楽園	茨城県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_栃木_宇都宮城	宇都宮城	栃木県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_栃木_宇都宮二荒山神社	宇都宮二荒山神社	栃木県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_栃木_太平山神社	太平山神社	栃木県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_栃木_唐沢山神社	唐沢山神社	栃木県	sight	2night	1night	7	0	45	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_栃木_日光杉並木	日光杉並木	栃木県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_栃木_日光東照宮	日光東照宮	栃木県	sight	2night	1night	7	0	47	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_北海_チキウ岬	チキウ岬	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_トラピスト修道院	トラピスト修道院	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_フレペの滝	フレペの滝	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_浦臼神社	浦臼神社	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_丸瀬布森林公園いこいの森	丸瀬布森林公園いこいの森	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_襟裳岬	襟裳岬	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_戸切地陣屋	戸切地陣屋	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_北海_札幌八幡宮	札幌八幡宮	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_山彦の滝	山彦の滝	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_十勝千年の森	十勝千年の森	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_小樽運河	小樽運河	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_松前城	松前城	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_真鍋庭園	真鍋庭園	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_太田山神社	太田山神社	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_大雪展望台	大雪展望台	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_知床国立公園	知床国立公園	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_納沙布岬	納沙布岬	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_北海道神宮	北海道神宮	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: stayBias=hub・stayAllowed に2泊
+gen_北海_六花の森	六花の森	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+gen_北海_麓郷の森	麓郷の森	北海道	sight	2night	1night	7	0	54	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayBias=hub・stayAllowed に2泊
+hiroshima-2	広島平和記念公園	広島県	sight	daytrip,1night	daytrip	5	0	4	はい	名前に「島」
+itoman	糸満	沖縄県	city	daytrip,2night	daytrip	7	0	27	はい	泊まりの手がかり: stayAllowed に2泊
+itsukushima	厳島神社	広島県	sight	daytrip,1night	daytrip	7	0	4	はい	名前に「島」
+izumo-taisha	出雲大社	島根県	sight	1night,2night	1night	7	0	17	はい	泊まりの手がかり: stayAllowed に2泊
+kaizu-osaki	海津大崎	滋賀県	sight	2night	daytrip	7	0	15	はい	泊まりの手がかり: stayAllowed に2泊
+keta-taisha	気多大社	石川県	sight	2night	daytrip	7	0	19	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+metasequoia	メタセコイア並木	滋賀県	sight	2night	daytrip	7	0	15	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+mishima	三島	静岡県	city	daytrip,1night	daytrip	7	0	1	はい	名前に「島」
+niche_佐賀_1	白石温泉	佐賀県	food	daytrip,1night	daytrip	7	0	8	はい	名前に「温泉」
+niche_島根_1	斐伊川荒島地区	島根県	nature	1night	daytrip	7	0	1	はい	名前に「島」
+niche_栃木_4	馬頭温泉郷	栃木県	town	daytrip,1night	daytrip	7	0	8	はい	名前に「温泉」
+niyodogawa	仁淀川	高知県	remote	2night	daytrip	7	0	16	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+onuma	大沼公園	北海道	sight	2night	daytrip	7	0	5	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+ryusendo	龍泉洞	岩手県	sight	1night,2night	2night	7	0	8	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+sanriku-miyako	浄土ヶ浜	岩手県	sight	1night,2night	2night	7	0	8	はい	泊まりの手がかり: stayAllowed に2泊
+shikoku-karst	四国カルスト	愛媛県・高知県	mountain	2night	1night	7	0	16	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+soni-kogen	曽爾高原	奈良県	sight	1night	daytrip	5	0	11	はい	名前に「高原」
+soya-misaki	宗谷岬	北海道	sight	1night,2night	1night	5	0	10	はい	泊まりの手がかり: stayAllowed に2泊
+sozogi	曽々木海岸	石川県	sight	2night	1night	7	0	29	はい	泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊
+takashima-shiga	高島	滋賀県	sight	daytrip,1night	daytrip	7	0	12	はい	名前に「島」
+tanesashi	種差海岸	青森県	sight	2night	1night	7	0	14	はい	泊まりの手がかり: stayAllowed に2泊
+tateyamasaki	楯ヶ崎	三重県	sight	1night,2night	daytrip	7	0	24	はい	泊まりの手がかり: stayAllowed に2泊
+toba-pearl	ミキモト真珠島	三重県	sight	daytrip,1night	daytrip	7	0	2	はい	名前に「島」
+tsurugi-san	剣山	徳島県	sight	1night,2night	1night	7	0	79	はい	泊まりの手がかり: stayAllowed に2泊
+uradome	浦富海岸	鳥取県	sight	2night	1night	7	0	17	いいえ	泊まりの手がかり: stayAllowed に2泊
+wajima-asaichi	輪島朝市	石川県	sight	1night	daytrip	7	0	1	はい	名前に「島」
+tottori-sakyu-2	砂の美術館	鳥取県	sight	1night	daytrip	7	7	11	はい	
+iwami-kagura	石見神楽の里	島根県	sight	1night	1night	7	6	4	はい	
+adachi-museum	足立美術館	島根県	sight	daytrip,1night	daytrip	7	3	6	はい	
+ryujin-suspension	竜神大吊橋	茨城県	sight	1night	daytrip	5	3	10	はい	
+kirifuri	霧降滝	栃木県	sight	1night	1night	5	2	12	はい	
+myogisan	妙義山	群馬県	sight	1night	1night	5	2	12	はい	
+niche_岡山_3	閑谷学校	岡山県	historic	daytrip,1night	daytrip	7	2	1	はい	
+sefa-utaki	斎場御嶽	沖縄県	sight	daytrip,1night	daytrip	7	2	30	はい	
+hiketa	引田	香川県	town	daytrip,1night	daytrip	7	1	15	はい	
+shimonada	下灘	愛媛県	sight	1night	daytrip	7	1	17	はい	
+shomyodaki	称名滝	富山県	sight	1night	1night	5	1	1	はい	
+aizu-bandaisan	磐梯山	福島県	sight	1night	1night	7	0	6	はい	
+akame-falls	赤目四十八滝	三重県	sight	daytrip,1night	daytrip	5	0	11	はい	
+akita-yokote	横手	秋田県	sight	1night	daytrip	7	0	5	はい	
+akiyoshidai	秋吉台	山口県	sight	daytrip,1night	daytrip	7	0	14	はい	
+akiyoshido	秋芳洞	山口県	sight	1night	daytrip	5	0	1	はい	
+amaharashi	雨晴海岸	富山県	sight	daytrip,1night	daytrip	7	0	1	はい	
+aomori-aomori-2	青森ねぶた祭	青森県	sight	1night	daytrip	7	0	6	はい	
+aomori-hirosaki-2	弘前城	青森県	sight	1night	daytrip	7	0	5	はい	
+arimatsu	有松	愛知県	town	daytrip,1night	daytrip	7	0	11	はい	
+asakusa	浅草	東京都	sight	daytrip,1night	daytrip	7	0	6	はい	
+bise	備瀬のフクギ並木	沖縄県	sight	daytrip,1night	1night	7	0	30	はい	
+cape-zampa	残波岬	沖縄県	sight	daytrip,1night	daytrip	7	0	2	はい	
+chinatown	横浜中華街	神奈川県	sight	daytrip,1night	daytrip	7	0	6	はい	
+chinen-misaki	知念岬	沖縄県	sight	daytrip,1night	daytrip	7	0	30	はい	
+chiran	知覧	鹿児島県	city	1night	daytrip	7	0	9	はい	
+echizen-cape	越前岬	福井県	sight	daytrip,1night	daytrip	7	0	1	はい	
+echizen-kaigan	越前海岸	福井県	sight	1night	1night	7	0	1	はい	
+fujinomiya	富士宮	静岡県	sight	daytrip,1night	daytrip	7	0	15	はい	
+fukiware	吹割の滝	群馬県	sight	1night	1night	5	0	1	はい	
+fukui-castle	丸岡城	福井県	sight	daytrip,1night	daytrip	7	0	1	はい	
+fukushima-aizu-2	塔のへつり	福島県	sight	1night	daytrip	7	0	5	はい	
+fukuyama	福山	広島県	city	daytrip,1night	daytrip	7	0	3	はい	
+fushimi	伏見	京都府	city	daytrip,1night	daytrip	7	0	5	はい	
+hakkoda	八甲田山	青森県	mountain	daytrip,1night	1night	7	0	4	はい	
+hakushu	白州	山梨県	sight	1night	daytrip	7	0	10	はい	
+hakuto-tottori	白兎神社	鳥取県	sight	1night	daytrip	7	0	9	はい	
+hiji	日出	大分県	city	daytrip,1night	daytrip	7	0	2	はい	
+hikone-2	彦根城	滋賀県	sight	daytrip,1night	daytrip	7	0	11	はい	
+himeji-castle-2	姫路城	兵庫県	sight	daytrip,1night	daytrip	7	0	7	はい	
+hinase	日生	岡山県	sight	daytrip,1night	daytrip	7	0	11	はい	
+hitachi-seaside	ひたち海浜公園	茨城県	sight	daytrip,1night	daytrip	5	0	10	はい	
+hofu	防府	山口県	city	daytrip,1night	daytrip	7	0	2	はい	
+horyuji	法隆寺	奈良県	sight	daytrip,1night	daytrip	7	0	7	はい	
+hyo-sho	一乗谷朝倉氏遺跡	福井県	sight	daytrip,1night	daytrip	7	0	1	はい	
+ibaraki-mito	水戸	茨城県	city	daytrip,1night	daytrip	5	0	2	はい	
+iga-ueno	伊賀上野	三重県	city	daytrip,1night	daytrip	7	0	1	はい	
+imari	伊万里	佐賀県	sight	daytrip,1night	daytrip	7	0	7	はい	
+ise-okage	おかげ横丁	三重県	sight	daytrip,1night	daytrip	7	0	2	はい	
+isesaki	伊勢崎	群馬県	city	daytrip,1night	daytrip	7	0	2	はい	
+iseshima	伊勢神宮	三重県	sight	1night	1night	7	0	2	はい	
+iso	仙巌園	鹿児島県	sight	daytrip,1night	daytrip	7	0	7	はい	
+isumi	いすみ鉄道沿線	千葉県	sight	daytrip,1night	daytrip	7	0	10	はい	
+iwakuni-castle	錦帯橋・岩国城	山口県	sight	daytrip,1night	daytrip	7	0	4	はい	
+iwate-chuson	中尊寺	岩手県	sight	daytrip,1night	daytrip	7	0	6	はい	
+iya-vine-2	かずら橋	徳島県	sight	1night	1night	7	0	3	はい	
+iya-vine-bridge	祖谷のかずら橋	徳島県	sight	daytrip,1night	daytrip	5	0	3	はい	
+izu-jogasaki	城ヶ崎海岸	静岡県	sight	1night	daytrip	5	0	10	はい	
+jigokudani	地獄谷野猿公苑	長野県	sight	1night	1night	7	0	12	はい	
+kakegawa	掛川	静岡県	city	daytrip,1night	daytrip	7	0	1	はい	
+kamui-misaki	神威岬	北海道	sight	daytrip,1night	1night	7	0	5	はい	
+kasama	笠間	茨城県	city	daytrip,1night	daytrip	7	0	12	はい	
+kasaoka	笠岡	岡山県	city	daytrip,1night	daytrip	7	0	1	はい	
+kashihara	橿原	奈良県	city	daytrip,1night	daytrip	7	0	32	はい	
+kasuga-gifu	飛騨大鍾乳洞	岐阜県	sight	1night	daytrip	5	0	2	はい	
+katsurahama	桂浜	高知県	sight	1night	daytrip	7	0	3	はい	
+katsuura-chiba	勝浦	千葉県	sight	daytrip,1night	daytrip	7	0	3	はい	
+keihoku	京北	京都府	sight	1night	daytrip	7	0	11	はい	
+kirigamine	霧ヶ峰	長野県	mountain	daytrip,1night	daytrip	7	0	15	はい	
+kishiwada	岸和田	大阪府	city	daytrip,1night	daytrip	7	0	8	はい	
+kiso	木曽	長野県	sight	daytrip,1night	daytrip	7	0	3	はい	
+kitakami	北上	岩手県	city	daytrip,1night	daytrip	7	0	7	はい	
+kobe-port	神戸ハーバーランド	兵庫県	sight	daytrip,1night	daytrip	7	0	7	はい	
+kochi-castle	高知城	高知県	sight	1night	daytrip	7	0	3	はい	
+koka	甲賀	滋賀県	city	daytrip,1night	daytrip	7	0	6	はい	
+korankei	香嵐渓	愛知県	sight	daytrip,1night	daytrip	7	0	1	はい	
+kujukuri	九十九里	千葉県	sight	daytrip,1night	daytrip	7	0	12	はい	
+kujukuri-icho	東浪見	千葉県	sight	daytrip,1night	daytrip	7	0	3	はい	
+kumamoto-castle	熊本城	熊本県	sight	daytrip,1night	daytrip	7	0	7	はい	
+kusatsu-shiga	草津	滋賀県	city	daytrip,1night	daytrip	7	0	6	はい	
+marugame	丸亀	香川県	city	daytrip,1night	daytrip	7	0	24	はい	
+matsumoto-castle-2	松本城	長野県	sight	1night	daytrip	7	0	2	はい	
+meoto-iwa	夫婦岩	三重県	sight	1night	daytrip	7	0	2	はい	
+mifuneyama	御船山楽園	佐賀県	sight	daytrip,1night	daytrip	7	0	3	はい	
+mihara	三原	広島県	city	daytrip,1night	daytrip	7	0	4	はい	
+miharu-takizakura	三春滝桜	福島県	sight	daytrip,1night	daytrip	5	0	6	はい	
+mihonomatsubara	三保の松原	静岡県	sight	daytrip,1night	daytrip	7	0	10	はい	
+mikuni-minato	三国湊	福井県	sight	daytrip,1night	daytrip	7	0	1	はい	
+minamichita	南知多	愛知県	city	daytrip,1night	daytrip	7	0	1	はい	
+minatomirai	横浜みなとみらい	神奈川県	sight	daytrip,1night	daytrip	7	0	6	はい	
+mino-washi	美濃和紙の里	岐阜県	sight	daytrip,1night	daytrip	7	0	2	はい	
+mitsuminejinja	三峯神社	埼玉県	sight	daytrip,1night	1night	7	0	3	はい	
+miura	三浦	神奈川県	city	daytrip,1night	daytrip	7	0	12	はい	
+miyagi-matsushima-2	塩釜	宮城県	sight	daytrip,1night	daytrip	7	0	6	はい	
+miyota	御代田	長野県	sight	daytrip,1night	daytrip	7	0	1	はい	
+mizuki-shigeru-road	水木しげるロード	鳥取県	sight	1night	daytrip	7	0	9	はい	
+mogami-funakudari	最上川舟下り	山形県	sight	1night	daytrip	7	0	6	はい	
+motonosumi	元乃隅稲成神社	山口県	sight	1night	1night	7	0	1	はい	
+mt-fuji-fifth	富士山五合目	山梨県	sight	1night	daytrip	7	0	8	はい	
+nabari	名張	三重県	sight	daytrip,1night	daytrip	7	0	11	はい	
+nachi-falls	那智の滝	和歌山県	sight	1night	1night	5	0	9	はい	
+nagano-zenkoji	善光寺	長野県	sight	daytrip,1night	daytrip	7	0	10	はい	
+nagi-okayama	奈義町	岡山県	sight	1night	daytrip	7	0	11	はい	
+nakatsu	中津	大分県	city	daytrip,1night	daytrip	7	0	2	はい	
+narita	成田山新勝寺	千葉県	sight	daytrip,1night	daytrip	7	0	6	はい	
+niche_愛知_1	伊良湖岬	愛知県	sight	daytrip,1night	daytrip	5	0	1	はい	
+niche_愛知_3	鳳来峡	愛知県	nature	daytrip,1night	daytrip	5	0	1	はい	
+niche_愛知_5	南木曽宿場町	長野県	historic	daytrip,1night	daytrip	7	0	1	はい	
+niche_愛知_7	吉良町漁村	愛知県	food	daytrip,1night	daytrip	7	0	1	はい	
+niche_茨城_1	真壁の古い町並み	茨城県	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_岐阜_1	恵那峡	岐阜県	nature	1night	daytrip	5	0	2	はい	
+niche_岐阜_4	付知峡	岐阜県	nature	1night	daytrip	5	0	2	はい	
+niche_岐阜_5	根尾谷淡墨桜	岐阜県	sight	1night	daytrip	7	0	2	はい	
+niche_岐阜_6	太田宿	岐阜県	town	1night	daytrip	7	0	2	はい	
+niche_岐阜_7	春日集落	岐阜県	sight	1night	daytrip	7	0	2	はい	
+niche_岐阜_8	養老公園	岐阜県	nature	1night	daytrip	5	0	2	はい	
+niche_宮崎_3	みやざき地鶏の里	宮崎県	food	daytrip,1night	daytrip	7	0	8	はい	
+niche_宮崎_6	観音池公園	宮崎県	food	daytrip,1night	daytrip	5	0	8	はい	
+niche_宮城_1	女川漁港と海産物市場	宮城県	food	daytrip,1night	daytrip	7	0	6	はい	
+niche_宮城_3	七ヶ宿町のダム湖	宮城県	nature	daytrip,1night	daytrip	5	0	6	はい	
+niche_宮城_5	登米の蔵の町並み	宮城県	historic	daytrip,1night	daytrip	7	0	6	はい	
+niche_群馬_1	佐野の門前町	栃木県	historic	1night	daytrip	7	0	9	はい	
+niche_群馬_4	桐生の工場跡と町並み	群馬県	historic	1night	daytrip	7	0	8	はい	
+niche_広島_6	世羅ラベンダー畑	広島県	food	daytrip,1night	daytrip	7	0	4	はい	
+niche_佐賀_5	黒髪山	佐賀県	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_佐賀_6	太良町の海中鳥居	佐賀県	food	daytrip,1night	daytrip	5	0	8	はい	
+niche_埼玉_1	寄居町の荒川渓谷	埼玉県	nature	daytrip,1night	daytrip	5	0	7	はい	
+niche_三重_2	宮川渓谷	三重県	nature	daytrip,1night	daytrip	5	0	3	はい	
+niche_三重_3	海山湾	三重県	sight	daytrip,1night	daytrip	7	0	3	はい	
+niche_山口_2	錦川峡谷	山口県	town	1night	daytrip	5	0	4	はい	
+niche_山口_4	仙崎漁港	山口県	town	1night	daytrip	7	0	4	はい	
+niche_山口_6	須佐ホルンフェルス	山口県	sight	1night	daytrip	7	0	4	はい	
+niche_山梨_1	道志村渓谷	山梨県	nature	1night	daytrip	7	0	9	はい	
+niche_山梨_4	猿橋宿場町	山梨県	historic	1night	daytrip	7	0	9	はい	
+niche_山梨_5	猿が城跡	山梨県	sight	1night	daytrip	7	0	9	はい	
+niche_山梨_7	塩山梅林	山梨県	food	1night	daytrip	7	0	9	はい	
+niche_滋賀_1	日野商人の町並み	滋賀県	historic	daytrip,1night	daytrip	7	0	12	はい	
+niche_滋賀_3	永源寺門前と愛知川	滋賀県	historic	daytrip,1night	daytrip	5	0	12	はい	
+niche_滋賀_4	五個荘近江商人の館	滋賀県	historic	daytrip,1night	daytrip	7	0	12	はい	
+niche_滋賀_6	賤ヶ岳と湖北山里	滋賀県	historic	daytrip,1night	daytrip	7	0	12	はい	
+niche_鹿児島_2	関之尾滝	宮崎県	nature	1night	daytrip	5	0	9	はい	
+niche_神奈川_4	大磯照ヶ崎海岸	神奈川県	historic	daytrip,1night	daytrip	5	0	7	はい	
+niche_神奈川_5	開成町水田	神奈川県	nature	daytrip,1night	daytrip	7	0	7	はい	
+niche_静岡_3	石部棚田	静岡県	sight	daytrip,1night	daytrip	5	0	11	はい	
+niche_静岡_4	ヒリゾ浜	静岡県	sight	daytrip,1night	daytrip	7	0	11	はい	
+niche_静岡_6	奥大井湖上駅	静岡県	sight	daytrip,1night	daytrip	7	0	11	はい	
+niche_石川_3	木場潟	石川県	nature	1night	daytrip	7	0	1	はい	
+niche_石川_4	加佐ノ岬	石川県	sight	1night	daytrip	7	0	1	はい	
+niche_石川_6	九谷陶芸村	石川県	historic	1night	daytrip	7	0	1	はい	
+niche_千葉_1	飯岡刑部岬	千葉県	sight	daytrip,1night	daytrip	5	0	8	はい	
+niche_千葉_2	小湊鐵道沿線	千葉県	sight	daytrip,1night	daytrip	7	0	8	はい	
+niche_千葉_4	片貝海岸	千葉県	sight	daytrip,1night	daytrip	5	0	8	はい	
+niche_千葉_5	御宿中央海岸	千葉県	town	daytrip,1night	daytrip	5	0	8	はい	
+niche_大阪_1	能勢白滝	大阪府	nature	daytrip,1night	daytrip	5	0	5	はい	
+niche_大阪_2	太子町の古刹群	大阪府	historic	daytrip,1night	daytrip	7	0	5	はい	
+niche_大阪_3	山崎の古い町並み	京都府	town	daytrip,1night	daytrip	7	0	5	はい	
+niche_大分_1	佐賀関漁港と三浦海岸	大分県	food	1night	daytrip	5	0	8	はい	
+niche_大分_2	青の洞門と耶馬渓	大分県	historic	1night	daytrip	5	0	8	はい	
+niche_大分_4	稲積水中鍾乳洞	大分県	nature	1night	daytrip	5	0	8	はい	
+niche_長崎_3	鶴御崎灯台	大分県	sight	daytrip,1night	daytrip	5	0	9	はい	
+niche_長野_2	馬籠宿	岐阜県	historic	daytrip,1night	daytrip	7	0	15	はい	
+niche_島根_4	掛合町の鐘乳洞群	島根県	nature	1night	daytrip	7	0	1	はい	
+niche_島根_6	黒淵の滝	島根県	nature	1night	daytrip	5	0	1	はい	
+niche_東京_1	檜原村	東京都	nature	daytrip,1night	daytrip	7	0	8	はい	
+niche_東京_2	御岳山	東京都	sight	daytrip,1night	daytrip	7	0	8	はい	
+niche_東京_3	青梅赤塚不二夫会館	東京都	town	daytrip,1night	daytrip	7	0	8	はい	
+niche_東京_4	奥多摩湖	東京都	sight	daytrip,1night	daytrip	5	0	8	はい	
+niche_東京_6	江戸東京たてもの園	東京都	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_奈良_1	黒滝村の清流と黒滝	奈良県	nature	daytrip,1night	daytrip	5	0	7	はい	
+niche_奈良_4	上北山村	奈良県	nature	daytrip,1night	daytrip	7	0	7	はい	
+niche_奈良_6	吉野川源流	奈良県	nature	daytrip,1night	daytrip	7	0	7	はい	
+niche_奈良_8	土佐街道	奈良県	town	daytrip,1night	daytrip	7	0	7	はい	
+niche_福岡_2	うきは市	福岡県	town	daytrip,1night	daytrip	7	0	8	はい	
+niche_福岡_3	嘉穂劇場	福岡県	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_福岡_4	三井三池炭鉱	福岡県	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_福岡_6	英彦山	福岡県	historic	daytrip,1night	daytrip	7	0	8	はい	
+niche_福島_1	只見町ブナ林と清流	福島県	nature	daytrip,1night	daytrip	7	0	6	はい	
+niche_福島_4	小高区歴史的町並み	福島県	historic	daytrip,1night	daytrip	7	0	6	はい	
+niche_福島_5	棚倉城跡	福島県	historic	daytrip,1night	daytrip	5	0	6	はい	
+niche_福島_6	昭和村	福島県	historic	daytrip,1night	daytrip	7	0	6	はい	
+niche_和歌山_2	三輪崎の漁港と海鮮食堂街	和歌山県	food	1night	daytrip	7	0	9	はい	
+niche_和歌山_3	北山村いかだ下り	和歌山県	nature	1night	daytrip	7	0	9	はい	
+niche_和歌山_6	高野龍神スカイライン	和歌山県	sight	1night	daytrip	7	0	9	はい	
+niche_和歌山_8	印南くじらの浜	和歌山県	town	1night	daytrip	7	0	9	はい	
+nichinan-coast	日南海岸	宮崎県	sight	1night	1night	5	0	7	はい	
+niigata-bandai	弥彦神社	新潟県	sight	1night	daytrip	7	0	8	はい	
+niji-no-matsubara	虹の松原	佐賀県	sight	daytrip,1night	daytrip	7	0	3	はい	
+nokogiriyama	鋸山	千葉県	mountain	daytrip,1night	daytrip	7	0	3	はい	
+numata	沼田	群馬県	city	daytrip,1night	daytrip	7	0	2	はい	
+numazu	沼津	静岡県	city	daytrip,1night	daytrip	7	0	1	はい	
+nyukasa	入笠山	長野県	mountain	daytrip,1night	daytrip	7	0	15	はい	
+odawara	小田原	神奈川県	city	daytrip,1night	daytrip	7	0	2	はい	
+okayama-city	岡山	岡山県	sight	daytrip,1night	daytrip	7	0	11	はい	
+okinawa-cape-hedo	辺戸岬	沖縄県	sight	1night	1night	5	0	2	はい	
+ontake	御嶽山	長野県・岐阜県	mountain	daytrip,1night	daytrip	7	0	14	はい	
+osaka-bay	大阪ベイエリア	大阪府	sight	daytrip,1night	daytrip	7	0	7	はい	
+osorezan	恐山	青森県	sight	daytrip,1night	1night	7	0	5	はい	
+saga-balloon	佐賀インターナショナルバ	佐賀県	sight	daytrip,1night	daytrip	7	0	3	はい	
+saga-yoshino	吉野ヶ里歴史公園	佐賀県	sight	daytrip,1night	daytrip	5	0	3	はい	
+saiko	西湖	山梨県	sight	1night	daytrip	7	0	10	はい	
+saitobaru	西都原古墳群	宮崎県	sight	1night	daytrip	5	0	7	はい	
+sakai	堺	大阪府	city	daytrip,1night	daytrip	7	0	5	はい	
+sakura-city	佐倉	千葉県	sight	daytrip,1night	daytrip	7	0	6	はい	
+seki	関	岐阜県	sight	daytrip,1night	daytrip	7	0	2	はい	
+senjojiki-aomori	千畳敷海岸	青森県	sight	1night	daytrip	5	0	5	はい	
+sennan	岬町	大阪府	sight	daytrip,1night	daytrip	7	0	7	はい	
+senri	万博記念公園	大阪府	sight	daytrip,1night	daytrip	5	0	7	はい	
+shibuya	渋谷	東京都	sight	daytrip,1night	daytrip	7	0	6	はい	
+shichirigahama	七里ヶ浜	神奈川県	sight	daytrip,1night	daytrip	7	0	6	はい	
+shiga-otsu	比叡山延暦寺	滋賀県	sight	daytrip,1night	daytrip	7	0	7	はい	
+shigaraki	信楽	滋賀県	city	daytrip,1night	daytrip	7	0	8	はい	
+shigaraki-2-pottery	信楽焼の里	滋賀県	sight	daytrip,1night	daytrip	7	0	11	はい	
+shinjuku	新宿	東京都	sight	daytrip,1night	daytrip	7	0	6	はい	
+shirakawa	白河	福島県	city	daytrip,1night	daytrip	7	0	4	はい	
+shizu-shimizu	清水	静岡県	sight	daytrip,1night	daytrip	7	0	6	はい	
+shobara-2	帝釈峡	広島県	sight	1night	daytrip	5	0	4	はい	
+shoji-ueshima	雨滝	鳥取県	sight	1night	daytrip	5	0	9	はい	
+shosenkyo	昇仙峡	山梨県	mountain	daytrip,1night	daytrip	7	0	11	はい	
+soja-okayama	総社	岡山県	sight	daytrip,1night	daytrip	7	0	11	はい	
+soma-noma	相馬野馬追	福島県	sight	daytrip,1night	daytrip	7	0	6	はい	
+sotomo	蘇洞門	福井県	sight	1night	1night	5	0	1	はい	
+takada-jo	高田城址公園	新潟県	sight	1night	daytrip	7	0	8	はい	
+takasaki	高崎	群馬県	city	daytrip,1night	daytrip	7	0	1	はい	
+takatori	高取	奈良県	town	daytrip,1night	daytrip	7	0	8	はい	
+takatsuki	高槻	大阪府	sight	daytrip,1night	daytrip	7	0	7	はい	
+takeda-castle	竹田城跡	兵庫県	sight	1night	daytrip	7	0	11	はい	
+tokoname	常滑	愛知県	city	daytrip,1night	daytrip	7	0	11	はい	
+tomioka-silk	富岡製糸場	群馬県	sight	1night	daytrip	7	0	10	はい	
+tondabayashi	富田林	大阪府	city	daytrip,1night	daytrip	7	0	8	はい	
+toriike	通り池	沖縄県	sight	1night	1night	5	0	2	はい	
+tottori-castle	鳥取城跡	鳥取県	sight	1night	daytrip	5	0	11	はい	
+tottori-sakyu	鳥取砂丘	鳥取県	sight	daytrip,1night	daytrip	7	0	11	はい	
+toyama-glass	富山市ガラス美術館	富山県	sight	daytrip,1night	daytrip	7	0	1	はい	
+tsuchiura	土浦	茨城県	city	daytrip,1night	daytrip	7	0	2	はい	
+tsuruga	敦賀	福井県	city	daytrip,1night	daytrip	7	0	17	はい	
+ube	宇部	山口県	city	daytrip,1night	daytrip	7	0	2	はい	
+unno-juku	海野宿	長野県	town	daytrip,1night	daytrip	7	0	5	はい	
+uryunuma	雨竜沼湿原	北海道	remote	daytrip,1night	daytrip	7	0	4	いいえ	
+utsunomiya	宇都宮	栃木県	city	daytrip,1night	daytrip	5	0	1	はい	
+wakayama-castle	和歌山城	和歌山県	sight	daytrip,1night	daytrip	7	0	7	はい	
+wakimachi	脇町	徳島県	town	daytrip,1night	daytrip	7	0	5	はい	
+yaizu	焼津	静岡県	sight	daytrip,1night	daytrip	7	0	1	はい	
+yamadera	山寺	山形県	sight	daytrip,1night	1night	7	0	3	はい	
+yanai	柳井	山口県	city	daytrip,1night	daytrip	7	0	14	はい	
+yokosuka	横須賀	神奈川県	city	daytrip,1night	daytrip	7	0	3	はい	
+yoshinogari	吉野ヶ里	佐賀県	city	daytrip,1night	daytrip	7	0	2	はい	
+zuiryuji	高岡	富山県	sight	daytrip,1night	daytrip	7	0	1	はい	
+zushi	逗子	神奈川県	sight	daytrip,1night	daytrip	7	0	6	はい	

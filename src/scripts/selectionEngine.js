@@ -1,4 +1,5 @@
 import { calculateTravelTimeDetail, calculateDistanceStars, haversineKm } from './distanceCalculator.js';
+import { SPOT_IDS } from '../lib/destUnit.mjs';   // 2026-12-12: スポット（1か所）の旅先の表（scripts/buildDestUnit.py で作る・データは変えない）
 
 function isValidOnsen(dest) {
   return (dest.onsenLevel ?? 0) >= 2;
@@ -245,11 +246,15 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
       };
     });
 
-  // 泊まりのときだけ、日帰り向きで手がかりの無い旅先を外す。外すと STAY_FILTER_MIN より少なくなる組は外さない（テーマで絞る前の数で決める）
+  // 泊まりのときだけ、順に絞る。どちらも、外すと STAY_FILTER_MIN より少なくなる組は外さない（テーマで絞る前の数で決める）
+  //   案5: 日帰り向きで泊まる手がかりの無い旅先を外す
+  //   案2（2026-12-12 本人の決定）: スポット（山・滝・寺社・城・公園・施設など1か所）を外す。地域だけを引く
   function stayFilter(pool) {
     if (stayType === 'daytrip') return pool;
-    const kept = pool.filter(d => !isWeakForStay(d));
-    return kept.length >= STAY_FILTER_MIN ? kept : pool;
+    const k5 = pool.filter(d => !isWeakForStay(d));
+    const p5 = k5.length >= STAY_FILTER_MIN ? k5 : pool;
+    const k2 = p5.filter(d => !SPOT_IDS.has(d.id));
+    return k2.length >= STAY_FILTER_MIN ? k2 : p5;
   }
 
   function matchesStayType(d) {
