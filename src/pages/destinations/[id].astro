@@ -25,6 +25,7 @@ import { rakutenKeywordSearchTarget } from '../../../scripts/rakutenUrl.js';
 import fs from 'fs';
 import path from 'path';
 import { relatedFor } from '../../lib/related';
+import { NEARBY, AREA_OF } from '../../lib/destNearby.mjs';   // 2026-12-12: 近くの見どころ（地域 → 15km 以内のスポット）／この辺りの旅先（スポット → 地域）。scripts/buildDestUnit.py で作る
 
 export function getStaticPaths() {
   return destinations.map(dest => ({
@@ -458,6 +459,10 @@ const rentacarJalanUrl = toJalanAffiliate('https://www.jalan.net/rentacar/');
 const related = relatedFor(dest, destinations as any[]);
 const nearbyDests = related.nearby;               // [{ d, km }]
 const nearbyMore = related.nearbyMore;
+// 2026-12-12（本人の決定）: 地域のページには「近くの見どころ：◯◯（約◯km）」（最大5）、スポットのページには「この辺りの旅先：◯◯」。文はこれだけ（説明文は付けない）
+const _byId = new Map((destinations as any[]).map((d: any) => [d.id, d]));
+const nearSpots = ((NEARBY as any)[dest.id] || []).map(([id, km]: [string, number]) => ({ d: _byId.get(id), km: Math.max(1, Math.round(km)) })).filter((x: any) => x.d);
+const areaOf = (AREA_OF as any)[dest.id] ? _byId.get((AREA_OF as any)[dest.id][0]) : null;
 const samePrefDests = related.samePref;
 const samePrefMore = related.samePrefMore;
 // 見出しは prefecture の表記をそのまま使う（「長野県・岐阜県の他の旅先」）。
@@ -2373,6 +2378,18 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       <p class="sibling-link" style="margin: 0 0 24px; padding: 14px 16px; background: #f3f6f4; border-radius: 10px; font-size: 14px; line-height: 1.8;">
         同じ「{dest.name}」の別エリア：<a href={`/destinations/${(dest as any).sibling.id}/`} style="color: #2A6049;">{(dest as any).sibling.label}</a>
       </p>
+    )}
+
+    <!-- 近くの見どころ（地域 → スポット）／この辺りの旅先（スポット → 地域）。2026-12-12 -->
+    {(nearSpots.length > 0 || areaOf) && (
+      <div class="unit-links" style="margin: 0 0 32px; padding: 14px 16px; background: #f3f6f4; border-radius: 10px; font-size: 14px; line-height: 1.9;">
+        {nearSpots.map(({ d, km }: any) => (
+          <p style="margin: 0;">近くの見どころ：<a href={`/destinations/${d.id}/`} style="color: #2A6049;">{d.name}</a>（約{km}km）</p>
+        ))}
+        {areaOf && (
+          <p style="margin: 0;">この辺りの旅先：<a href={`/destinations/${areaOf.id}/`} style="color: #2A6049;">{areaOf.name}</a></p>
+        )}
+      </div>
     )}
 
     <!-- 近くの旅先（座標が近い順。県をまたぐ近隣も含む） -->
