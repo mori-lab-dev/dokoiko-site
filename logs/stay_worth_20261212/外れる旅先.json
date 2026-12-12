@@ -1,0 +1,5595 @@
+[
+ {
+  "id": "ikoma-kogen",
+  "name": "生駒高原",
+  "pref": "宮崎県",
+  "destType": "remote",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 97,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "検索の表示 97回（28日）",
+   "名前に「高原」"
+  ]
+ },
+ {
+  "id": "niigata-uono",
+  "name": "湯沢高原",
+  "pref": "新潟県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night",
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "水戸|2night",
+   "前橋|1night",
+   "前橋|2night",
+   "高崎|1night",
+   "高崎|2night",
+   "新潟|1night",
+   "新潟|2night",
+   "長野|1night",
+   "長野|2night",
+   "静岡|1night",
+   "静岡|2night",
+   "甲府|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: stayAllowed に2泊",
+   "名前に「高原」"
+  ]
+ },
+ {
+  "id": "tango-matsushima",
+  "name": "丹後松島",
+  "pref": "京都府",
+  "destType": "sight",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|2night",
+   "横浜|2night",
+   "千葉|2night",
+   "大宮|2night",
+   "宇都宮|2night",
+   "水戸|2night",
+   "前橋|2night",
+   "高崎|2night",
+   "新潟|2night",
+   "長野|2night",
+   "静岡|2night",
+   "名古屋|2night",
+   "金沢|2night",
+   "富山|2night",
+   "浜松|2night",
+   "岐阜|2night",
+   "甲府|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: stayAllowed に2泊",
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "obama-fukui",
+  "name": "小浜",
+  "pref": "福井県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 66,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "検索の表示 66回（28日）"
+  ]
+ },
+ {
+  "id": "hira",
+  "name": "比良山系",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 45,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "検索の表示 45回（28日）"
+  ]
+ },
+ {
+  "id": "eshima-miyagi",
+  "name": "江島",
+  "pref": "宮城県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 1,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night",
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "anan",
+  "name": "阿南",
+  "pref": "徳島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|2night",
+   "富山|2night",
+   "大阪|2night",
+   "京都|2night",
+   "神戸|2night",
+   "奈良|2night",
+   "和歌山|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "姫路|2night",
+   "鳥取|2night",
+   "高松|2night",
+   "松山|2night",
+   "高知|2night",
+   "徳島|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "aoshima",
+  "name": "青島",
+  "pref": "宮崎県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "biwako",
+  "name": "琵琶湖",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night",
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "和歌山|2night",
+   "新宮|1night",
+   "新宮|2night",
+   "田辺|1night",
+   "田辺|2night",
+   "白浜|1night",
+   "白浜|2night",
+   "串本|1night",
+   "串本|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "hiroshima-2",
+  "name": "広島平和記念公園",
+  "pref": "広島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "itoman",
+  "name": "糸満",
+  "pref": "沖縄県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|2night",
+   "横浜|2night",
+   "千葉|2night",
+   "大宮|2night",
+   "宇都宮|2night",
+   "水戸|2night",
+   "前橋|2night",
+   "高崎|2night",
+   "新潟|2night",
+   "長野|2night",
+   "静岡|2night",
+   "金沢|2night",
+   "富山|2night",
+   "甲府|2night",
+   "大阪|2night",
+   "京都|2night",
+   "神戸|2night",
+   "奈良|2night",
+   "和歌山|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "姫路|2night",
+   "鳥取|2night",
+   "石垣|2night",
+   "宮古|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "kaizu-osaki",
+  "name": "海津大崎",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|2night",
+   "横浜|2night",
+   "千葉|2night",
+   "大宮|2night",
+   "宇都宮|2night",
+   "水戸|2night",
+   "前橋|2night",
+   "高崎|2night",
+   "新潟|2night",
+   "甲府|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "keta-taisha",
+  "name": "気多大社",
+  "pref": "石川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|2night",
+   "横浜|2night",
+   "千葉|2night",
+   "大宮|2night",
+   "宇都宮|2night",
+   "水戸|2night",
+   "前橋|2night",
+   "高崎|2night",
+   "新潟|2night",
+   "浜松|2night",
+   "岐阜|2night",
+   "福井|2night",
+   "甲府|2night",
+   "和歌山|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "metasequoia",
+  "name": "メタセコイア並木",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|2night",
+   "横浜|2night",
+   "千葉|2night",
+   "大宮|2night",
+   "宇都宮|2night",
+   "水戸|2night",
+   "前橋|2night",
+   "高崎|2night",
+   "新潟|2night",
+   "甲府|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "mishima",
+  "name": "三島",
+  "pref": "静岡県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "niche_佐賀_1",
+  "name": "白石温泉",
+  "pref": "佐賀県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「温泉」"
+  ]
+ },
+ {
+  "id": "niche_島根_1",
+  "name": "斐伊川荒島地区",
+  "pref": "島根県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "米子|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "niche_栃木_4",
+  "name": "馬頭温泉郷",
+  "pref": "栃木県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「温泉」"
+  ]
+ },
+ {
+  "id": "niyodogawa",
+  "name": "仁淀川",
+  "pref": "高知県",
+  "destType": "remote",
+  "stayAllowed": [
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|2night",
+   "富山|2night",
+   "大阪|2night",
+   "京都|2night",
+   "神戸|2night",
+   "奈良|2night",
+   "和歌山|2night",
+   "新宮|2night",
+   "田辺|2night",
+   "白浜|2night",
+   "串本|2night",
+   "姫路|2night",
+   "鳥取|2night",
+   "高松|2night",
+   "松山|2night",
+   "徳島|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: タグ「ゆっくり滞在」・stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "soni-kogen",
+  "name": "曽爾高原",
+  "pref": "奈良県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「高原」"
+  ]
+ },
+ {
+  "id": "takashima-shiga",
+  "name": "高島",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "tateyamasaki",
+  "name": "楯ヶ崎",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night",
+   "2night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "名古屋|2night",
+   "金沢|1night",
+   "金沢|2night",
+   "富山|1night",
+   "富山|2night",
+   "浜松|2night",
+   "岐阜|2night",
+   "大阪|2night",
+   "京都|2night",
+   "神戸|2night",
+   "奈良|2night",
+   "和歌山|1night",
+   "和歌山|2night",
+   "新宮|1night",
+   "新宮|2night",
+   "田辺|1night",
+   "田辺|2night",
+   "白浜|1night",
+   "白浜|2night",
+   "串本|1night",
+   "串本|2night",
+   "姫路|2night",
+   "鳥取|2night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "泊まりの手がかり: stayAllowed に2泊"
+  ]
+ },
+ {
+  "id": "toba-pearl",
+  "name": "ミキモト真珠島",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "wajima-asaichi",
+  "name": "輪島朝市",
+  "pref": "石川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": [
+   "名前に「島」"
+  ]
+ },
+ {
+  "id": "tottori-sakyu-2",
+  "name": "砂の美術館",
+  "pref": "鳥取県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 7,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "ryujin-suspension",
+  "name": "竜神大吊橋",
+  "pref": "茨城県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 3,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岡山_3",
+  "name": "閑谷学校",
+  "pref": "岡山県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 2,
+  "removedIn": [
+   "倉敷|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "sefa-utaki",
+  "name": "斎場御嶽",
+  "pref": "沖縄県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 2,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "金沢|1night",
+   "富山|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "姫路|1night",
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night",
+   "石垣|1night",
+   "宮古|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hiketa",
+  "name": "引田",
+  "pref": "香川県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 1,
+  "removedIn": [
+   "名古屋|1night",
+   "金沢|1night",
+   "富山|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shimonada",
+  "name": "下灘",
+  "pref": "愛媛県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 1,
+  "removedIn": [
+   "青森|1night",
+   "新潟|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "倉敷|1night",
+   "姫路|1night",
+   "松江|1night",
+   "米子|1night",
+   "高松|1night",
+   "高知|1night",
+   "徳島|1night",
+   "那覇|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "akame-falls",
+  "name": "赤目四十八滝",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "akita-yokote",
+  "name": "横手",
+  "pref": "秋田県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "akiyoshidai",
+  "name": "秋吉台",
+  "pref": "山口県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night",
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "akiyoshido",
+  "name": "秋芳洞",
+  "pref": "山口県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "aomori-aomori-2",
+  "name": "青森ねぶた祭",
+  "pref": "青森県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "aomori-hirosaki-2",
+  "name": "弘前城",
+  "pref": "青森県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "arimatsu",
+  "name": "有松",
+  "pref": "愛知県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "asakusa",
+  "name": "浅草",
+  "pref": "東京都",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "chinatown",
+  "name": "横浜中華街",
+  "pref": "神奈川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "chiran",
+  "name": "知覧",
+  "pref": "鹿児島県",
+  "destType": "city",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "echizen-cape",
+  "name": "越前岬",
+  "pref": "福井県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "fujinomiya",
+  "name": "富士宮",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "fukui-castle",
+  "name": "丸岡城",
+  "pref": "福井県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "fukushima-aizu-2",
+  "name": "塔のへつり",
+  "pref": "福島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "fukuyama",
+  "name": "福山",
+  "pref": "広島県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "fushimi",
+  "name": "伏見",
+  "pref": "京都府",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hakushu",
+  "name": "白州",
+  "pref": "山梨県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hakuto-tottori",
+  "name": "白兎神社",
+  "pref": "鳥取県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hiji",
+  "name": "日出",
+  "pref": "大分県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "himeji-castle-2",
+  "name": "姫路城",
+  "pref": "兵庫県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hinase",
+  "name": "日生",
+  "pref": "岡山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hitachi-seaside",
+  "name": "ひたち海浜公園",
+  "pref": "茨城県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hofu",
+  "name": "防府",
+  "pref": "山口県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "山口|1night",
+   "下関|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "hyo-sho",
+  "name": "一乗谷朝倉氏遺跡",
+  "pref": "福井県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "ibaraki-mito",
+  "name": "水戸",
+  "pref": "茨城県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "iga-ueno",
+  "name": "伊賀上野",
+  "pref": "三重県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "imari",
+  "name": "伊万里",
+  "pref": "佐賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "ise-okage",
+  "name": "おかげ横丁",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "isesaki",
+  "name": "伊勢崎",
+  "pref": "群馬県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "isumi",
+  "name": "いすみ鉄道沿線",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "iwate-chuson",
+  "name": "中尊寺",
+  "pref": "岩手県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "iya-vine-bridge",
+  "name": "祖谷のかずら橋",
+  "pref": "徳島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "松山|1night",
+   "高知|1night",
+   "徳島|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "izu-jogasaki",
+  "name": "城ヶ崎海岸",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kakegawa",
+  "name": "掛川",
+  "pref": "静岡県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kasama",
+  "name": "笠間",
+  "pref": "茨城県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kasaoka",
+  "name": "笠岡",
+  "pref": "岡山県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "倉敷|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kashihara",
+  "name": "橿原",
+  "pref": "奈良県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "金沢|1night",
+   "富山|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night",
+   "高松|1night",
+   "松山|1night",
+   "高知|1night",
+   "徳島|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "那覇|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kasuga-gifu",
+  "name": "飛騨大鍾乳洞",
+  "pref": "岐阜県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "katsuura-chiba",
+  "name": "勝浦",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "keihoku",
+  "name": "京北",
+  "pref": "京都府",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kirigamine",
+  "name": "霧ヶ峰",
+  "pref": "長野県",
+  "destType": "mountain",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kishiwada",
+  "name": "岸和田",
+  "pref": "大阪府",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kiso",
+  "name": "木曽",
+  "pref": "長野県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "長野|1night",
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kitakami",
+  "name": "北上",
+  "pref": "岩手県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kobe-port",
+  "name": "神戸ハーバーランド",
+  "pref": "兵庫県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "koka",
+  "name": "甲賀",
+  "pref": "滋賀県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "korankei",
+  "name": "香嵐渓",
+  "pref": "愛知県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kujukuri",
+  "name": "九十九里",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kujukuri-icho",
+  "name": "東浪見",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "kusatsu-shiga",
+  "name": "草津",
+  "pref": "滋賀県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "marugame",
+  "name": "丸亀",
+  "pref": "香川県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "金沢|1night",
+   "富山|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night",
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night",
+   "那覇|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "meoto-iwa",
+  "name": "夫婦岩",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mihara",
+  "name": "三原",
+  "pref": "広島県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "miharu-takizakura",
+  "name": "三春滝桜",
+  "pref": "福島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mihonomatsubara",
+  "name": "三保の松原",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mikuni-minato",
+  "name": "三国湊",
+  "pref": "福井県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "minamichita",
+  "name": "南知多",
+  "pref": "愛知県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "minatomirai",
+  "name": "横浜みなとみらい",
+  "pref": "神奈川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mino-washi",
+  "name": "美濃和紙の里",
+  "pref": "岐阜県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "miura",
+  "name": "三浦",
+  "pref": "神奈川県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "miyagi-matsushima-2",
+  "name": "塩釜",
+  "pref": "宮城県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "miyota",
+  "name": "御代田",
+  "pref": "長野県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mizuki-shigeru-road",
+  "name": "水木しげるロード",
+  "pref": "鳥取県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mogami-funakudari",
+  "name": "最上川舟下り",
+  "pref": "山形県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "mt-fuji-fifth",
+  "name": "富士山五合目",
+  "pref": "山梨県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "nabari",
+  "name": "名張",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "nagi-okayama",
+  "name": "奈義町",
+  "pref": "岡山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "nakatsu",
+  "name": "中津",
+  "pref": "大分県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "narita",
+  "name": "成田山新勝寺",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_愛知_1",
+  "name": "伊良湖岬",
+  "pref": "愛知県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_愛知_3",
+  "name": "鳳来峡",
+  "pref": "愛知県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_愛知_5",
+  "name": "南木曽宿場町",
+  "pref": "長野県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_愛知_7",
+  "name": "吉良町漁村",
+  "pref": "愛知県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_茨城_1",
+  "name": "真壁の古い町並み",
+  "pref": "茨城県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_1",
+  "name": "恵那峡",
+  "pref": "岐阜県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_4",
+  "name": "付知峡",
+  "pref": "岐阜県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_5",
+  "name": "根尾谷淡墨桜",
+  "pref": "岐阜県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_6",
+  "name": "太田宿",
+  "pref": "岐阜県",
+  "destType": "town",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_7",
+  "name": "春日集落",
+  "pref": "岐阜県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_岐阜_8",
+  "name": "養老公園",
+  "pref": "岐阜県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_宮崎_3",
+  "name": "みやざき地鶏の里",
+  "pref": "宮崎県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_宮崎_6",
+  "name": "観音池公園",
+  "pref": "宮崎県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_宮城_1",
+  "name": "女川漁港と海産物市場",
+  "pref": "宮城県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_宮城_3",
+  "name": "七ヶ宿町のダム湖",
+  "pref": "宮城県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_宮城_5",
+  "name": "登米の蔵の町並み",
+  "pref": "宮城県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_群馬_1",
+  "name": "佐野の門前町",
+  "pref": "栃木県",
+  "destType": "historic",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_群馬_4",
+  "name": "桐生の工場跡と町並み",
+  "pref": "群馬県",
+  "destType": "historic",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_広島_6",
+  "name": "世羅ラベンダー畑",
+  "pref": "広島県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_佐賀_5",
+  "name": "黒髪山",
+  "pref": "佐賀県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_佐賀_6",
+  "name": "太良町の海中鳥居",
+  "pref": "佐賀県",
+  "destType": "food",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_埼玉_1",
+  "name": "寄居町の荒川渓谷",
+  "pref": "埼玉県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_三重_2",
+  "name": "宮川渓谷",
+  "pref": "三重県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_三重_3",
+  "name": "海山湾",
+  "pref": "三重県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山口_2",
+  "name": "錦川峡谷",
+  "pref": "山口県",
+  "destType": "town",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山口_4",
+  "name": "仙崎漁港",
+  "pref": "山口県",
+  "destType": "town",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山口_6",
+  "name": "須佐ホルンフェルス",
+  "pref": "山口県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山梨_1",
+  "name": "道志村渓谷",
+  "pref": "山梨県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山梨_4",
+  "name": "猿橋宿場町",
+  "pref": "山梨県",
+  "destType": "historic",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山梨_5",
+  "name": "猿が城跡",
+  "pref": "山梨県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_山梨_7",
+  "name": "塩山梅林",
+  "pref": "山梨県",
+  "destType": "food",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_滋賀_1",
+  "name": "日野商人の町並み",
+  "pref": "滋賀県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_滋賀_3",
+  "name": "永源寺門前と愛知川",
+  "pref": "滋賀県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_滋賀_4",
+  "name": "五個荘近江商人の館",
+  "pref": "滋賀県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_滋賀_6",
+  "name": "賤ヶ岳と湖北山里",
+  "pref": "滋賀県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_鹿児島_2",
+  "name": "関之尾滝",
+  "pref": "宮崎県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_神奈川_4",
+  "name": "大磯照ヶ崎海岸",
+  "pref": "神奈川県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_神奈川_5",
+  "name": "開成町水田",
+  "pref": "神奈川県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_静岡_3",
+  "name": "石部棚田",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_静岡_4",
+  "name": "ヒリゾ浜",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_静岡_6",
+  "name": "奥大井湖上駅",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_石川_3",
+  "name": "木場潟",
+  "pref": "石川県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_石川_4",
+  "name": "加佐ノ岬",
+  "pref": "石川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_石川_6",
+  "name": "九谷陶芸村",
+  "pref": "石川県",
+  "destType": "historic",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_千葉_1",
+  "name": "飯岡刑部岬",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_千葉_2",
+  "name": "小湊鐵道沿線",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_千葉_4",
+  "name": "片貝海岸",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_千葉_5",
+  "name": "御宿中央海岸",
+  "pref": "千葉県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大阪_1",
+  "name": "能勢白滝",
+  "pref": "大阪府",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大阪_2",
+  "name": "太子町の古刹群",
+  "pref": "大阪府",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大阪_3",
+  "name": "山崎の古い町並み",
+  "pref": "京都府",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大分_1",
+  "name": "佐賀関漁港と三浦海岸",
+  "pref": "大分県",
+  "destType": "food",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大分_2",
+  "name": "青の洞門と耶馬渓",
+  "pref": "大分県",
+  "destType": "historic",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_大分_4",
+  "name": "稲積水中鍾乳洞",
+  "pref": "大分県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_長崎_3",
+  "name": "鶴御崎灯台",
+  "pref": "大分県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_長野_2",
+  "name": "馬籠宿",
+  "pref": "岐阜県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_島根_4",
+  "name": "掛合町の鐘乳洞群",
+  "pref": "島根県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "米子|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_島根_6",
+  "name": "黒淵の滝",
+  "pref": "島根県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "米子|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_東京_1",
+  "name": "檜原村",
+  "pref": "東京都",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_東京_2",
+  "name": "御岳山",
+  "pref": "東京都",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_東京_3",
+  "name": "青梅赤塚不二夫会館",
+  "pref": "東京都",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_東京_4",
+  "name": "奥多摩湖",
+  "pref": "東京都",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_東京_6",
+  "name": "江戸東京たてもの園",
+  "pref": "東京都",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_奈良_1",
+  "name": "黒滝村の清流と黒滝",
+  "pref": "奈良県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_奈良_4",
+  "name": "上北山村",
+  "pref": "奈良県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_奈良_6",
+  "name": "吉野川源流",
+  "pref": "奈良県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_奈良_8",
+  "name": "土佐街道",
+  "pref": "奈良県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福岡_2",
+  "name": "うきは市",
+  "pref": "福岡県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福岡_3",
+  "name": "嘉穂劇場",
+  "pref": "福岡県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福岡_4",
+  "name": "三井三池炭鉱",
+  "pref": "福岡県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福岡_6",
+  "name": "英彦山",
+  "pref": "福岡県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "下関|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福島_1",
+  "name": "只見町ブナ林と清流",
+  "pref": "福島県",
+  "destType": "nature",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福島_4",
+  "name": "小高区歴史的町並み",
+  "pref": "福島県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福島_5",
+  "name": "棚倉城跡",
+  "pref": "福島県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_福島_6",
+  "name": "昭和村",
+  "pref": "福島県",
+  "destType": "historic",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "仙台|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_和歌山_2",
+  "name": "三輪崎の漁港と海鮮食堂街",
+  "pref": "和歌山県",
+  "destType": "food",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_和歌山_3",
+  "name": "北山村いかだ下り",
+  "pref": "和歌山県",
+  "destType": "nature",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_和歌山_6",
+  "name": "高野龍神スカイライン",
+  "pref": "和歌山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niche_和歌山_8",
+  "name": "印南くじらの浜",
+  "pref": "和歌山県",
+  "destType": "town",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "niji-no-matsubara",
+  "name": "虹の松原",
+  "pref": "佐賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "numata",
+  "name": "沼田",
+  "pref": "群馬県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "numazu",
+  "name": "沼津",
+  "pref": "静岡県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "nyukasa",
+  "name": "入笠山",
+  "pref": "長野県",
+  "destType": "mountain",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "甲府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "odawara",
+  "name": "小田原",
+  "pref": "神奈川県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "okayama-city",
+  "name": "岡山",
+  "pref": "岡山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "ontake",
+  "name": "御嶽山",
+  "pref": "長野県・岐阜県",
+  "destType": "mountain",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night",
+   "名古屋|1night",
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "osaka-bay",
+  "name": "大阪ベイエリア",
+  "pref": "大阪府",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "saga-balloon",
+  "name": "佐賀インターナショナルバ",
+  "pref": "佐賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "saga-yoshino",
+  "name": "吉野ヶ里歴史公園",
+  "pref": "佐賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "saiko",
+  "name": "西湖",
+  "pref": "山梨県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "saitobaru",
+  "name": "西都原古墳群",
+  "pref": "宮崎県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "sakai",
+  "name": "堺",
+  "pref": "大阪府",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "sakura-city",
+  "name": "佐倉",
+  "pref": "千葉県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "seki",
+  "name": "関",
+  "pref": "岐阜県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "senjojiki-aomori",
+  "name": "千畳敷海岸",
+  "pref": "青森県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "sennan",
+  "name": "岬町",
+  "pref": "大阪府",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "senri",
+  "name": "万博記念公園",
+  "pref": "大阪府",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shibuya",
+  "name": "渋谷",
+  "pref": "東京都",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shichirigahama",
+  "name": "七里ヶ浜",
+  "pref": "神奈川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shigaraki",
+  "name": "信楽",
+  "pref": "滋賀県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shigaraki-2-pottery",
+  "name": "信楽焼の里",
+  "pref": "滋賀県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shinjuku",
+  "name": "新宿",
+  "pref": "東京都",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shirakawa",
+  "name": "白河",
+  "pref": "福島県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shizu-shimizu",
+  "name": "清水",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shobara-2",
+  "name": "帝釈峡",
+  "pref": "広島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shoji-ueshima",
+  "name": "雨滝",
+  "pref": "鳥取県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "shosenkyo",
+  "name": "昇仙峡",
+  "pref": "山梨県",
+  "destType": "mountain",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "東京|1night",
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "soja-okayama",
+  "name": "総社",
+  "pref": "岡山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "soma-noma",
+  "name": "相馬野馬追",
+  "pref": "福島県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "青森|1night",
+   "盛岡|1night",
+   "秋田|1night",
+   "山形|1night",
+   "福島|1night",
+   "八戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "takada-jo",
+  "name": "高田城址公園",
+  "pref": "新潟県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "takasaki",
+  "name": "高崎",
+  "pref": "群馬県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "takatori",
+  "name": "高取",
+  "pref": "奈良県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night",
+   "岐阜|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "takatsuki",
+  "name": "高槻",
+  "pref": "大阪府",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tokoname",
+  "name": "常滑",
+  "pref": "愛知県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tomioka-silk",
+  "name": "富岡製糸場",
+  "pref": "群馬県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "横浜|1night",
+   "千葉|1night",
+   "大宮|1night",
+   "宇都宮|1night",
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tondabayashi",
+  "name": "富田林",
+  "pref": "大阪府",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tottori-castle",
+  "name": "鳥取城跡",
+  "pref": "鳥取県",
+  "destType": "sight",
+  "stayAllowed": [
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "toyama-glass",
+  "name": "富山市ガラス美術館",
+  "pref": "富山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tsuchiura",
+  "name": "土浦",
+  "pref": "茨城県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "tsuruga",
+  "name": "敦賀",
+  "pref": "福井県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "金沢|1night",
+   "富山|1night",
+   "浜松|1night",
+   "岐阜|1night",
+   "福井|1night",
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night",
+   "姫路|1night",
+   "鳥取|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "ube",
+  "name": "宇部",
+  "pref": "山口県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "山口|1night",
+   "下関|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "unno-juku",
+  "name": "海野宿",
+  "pref": "長野県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "名古屋|1night",
+   "金沢|1night",
+   "富山|1night",
+   "浜松|1night",
+   "岐阜|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "uryunuma",
+  "name": "雨竜沼湿原",
+  "pref": "北海道",
+  "destType": "remote",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "函館|1night",
+   "釧路|1night",
+   "帯広|1night",
+   "北見|1night"
+  ],
+  "fullyGone": false,
+  "marks": []
+ },
+ {
+  "id": "utsunomiya",
+  "name": "宇都宮",
+  "pref": "栃木県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 5,
+  "gsc28": 0,
+  "removedIn": [
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "wakayama-castle",
+  "name": "和歌山城",
+  "pref": "和歌山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "金沢|1night",
+   "富山|1night",
+   "和歌山|1night",
+   "新宮|1night",
+   "田辺|1night",
+   "白浜|1night",
+   "串本|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "wakimachi",
+  "name": "脇町",
+  "pref": "徳島県",
+  "destType": "town",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大阪|1night",
+   "京都|1night",
+   "神戸|1night",
+   "奈良|1night",
+   "姫路|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "yaizu",
+  "name": "焼津",
+  "pref": "静岡県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "浜松|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "yanai",
+  "name": "柳井",
+  "pref": "山口県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "広島|1night",
+   "福山|1night",
+   "岡山|1night",
+   "松江|1night",
+   "山口|1night",
+   "下関|1night",
+   "福岡|1night",
+   "熊本|1night",
+   "鹿児島|1night",
+   "長崎|1night",
+   "宮崎|1night",
+   "佐賀|1night",
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "yokosuka",
+  "name": "横須賀",
+  "pref": "神奈川県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "yoshinogari",
+  "name": "吉野ヶ里",
+  "pref": "佐賀県",
+  "destType": "city",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "大分|1night",
+   "別府|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "zuiryuji",
+  "name": "高岡",
+  "pref": "富山県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "福井|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ },
+ {
+  "id": "zushi",
+  "name": "逗子",
+  "pref": "神奈川県",
+  "destType": "sight",
+  "stayAllowed": [
+   "daytrip",
+   "1night"
+  ],
+  "stayRecommendation": "daytrip",
+  "cards": 7,
+  "gsc28": 0,
+  "removedIn": [
+   "水戸|1night",
+   "前橋|1night",
+   "高崎|1night",
+   "新潟|1night",
+   "長野|1night",
+   "静岡|1night"
+  ],
+  "fullyGone": true,
+  "marks": []
+ }
+]
