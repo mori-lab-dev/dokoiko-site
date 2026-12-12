@@ -14,7 +14,8 @@
   5 名前の語尾が 山・滝・寺・神社・城・公園・館・岬・海岸 など → スポット（destType が city・town・onsen・island・remote・peninsula のときは地域）
   6 それ以外（12/12 の調べで「迷う」だったもの）→ 地域（本人の決定）
 近くの見どころ（つなぐ条件）: 座標で 15km 以内・prefecture 欄が1県でも重なる・同じ陸（県の形の同じ多角形＝本土どうしか同じ島。海の上の座標は最も近い多角形）。
-  同じ場所の重複（50m 未満か、1km 未満で名前がもう片方を含む）は近いほう1つ。1ページ最大5
+  同じ場所の重複（50m 未満か、1km 未満で名前がもう片方を含む）は近いほう1つ。1ページ最大5。
+  座標が名前の場所と違う疑いの旅先（COORD_SUSPECT）は、出す側・出される側とも外す（座標を直すまで）
 使い方: python3 scripts/buildDestUnit.py <県の形.geojson>（国土数値情報 N03 由来の 47 県・手元の LifeTrace 同梱データ）
 """
 import json
@@ -108,8 +109,17 @@ for d in D:
         L[d["id"]] = land(d["lat"], d["lng"])
     rows.append((d["id"], d["name"], d.get("prefecture") or "", d.get("destType") or "", u, why, L.get(d["id"], (None, 0))[0] or "", round(L.get(d["id"], (None, 0))[1], 1)))
 byId = {d["id"]: d for d in D}
-regions = [d for d in D if unit[d["id"]] == "地域" and d["id"] in L]
-spots = [d for d in D if unit[d["id"]] == "スポット" and d["id"] in L]
+# 座標が名前の場所と違う疑いの旅先（座標を直すまで、近くの見どころ・この辺りの旅先のどちらにも出さない。2026-12-12 本人の決定）
+#   12/11 の調べ（logs/id_name_check_20261211/まとめ_座標と名前.md）の「名前と座標が別の場所を指している疑い」11 と、同じ調べで座標がずれている疑いとした雲仙温泉（unzen2）
+#   ＋ 12/12 の見本で見つかった同じ型の1件（九頭竜湖・西野ダム展望台: 座標が越前大野の町の中にあり、越前大野と 0.4km）
+COORD_SUSPECT = {
+    "niche_島根_4", "niche_島根_1", "shimokitazawa-nyuto", "saga-arima", "echizen-cliff", "kasuga-gifu",
+    "uryunuma", "mt-yatsugatake", "niche_宮崎_6", "sakunami-onsen", "okishima",
+    "unzen2",
+    "niche_福井_4",
+}
+regions = [d for d in D if unit[d["id"]] == "地域" and d["id"] in L and d["id"] not in COORD_SUSPECT]
+spots = [d for d in D if unit[d["id"]] == "スポット" and d["id"] in L and d["id"] not in COORD_SUSPECT]
 NEAR, AREA = {}, {}
 for s in spots:
     for r in regions:
