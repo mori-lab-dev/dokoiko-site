@@ -70,9 +70,12 @@ export function buildPool(destinations, { departure, stayType = '1night', theme 
   return buildShuffledPool(destinations, stayType, theme, departure, hub, false, null, rng);
 }
 
-/** 共有 URL。旅先ページの既存 OGP（その旅先の写真・題名）をそのまま使う。canonical は旅先ページのまま変わらない。 */
-export function shareUrl(destId, departure) {
-  return `${SITE}/destinations/${destId}/?from=${encodeURIComponent(departure)}&via=gacha`;
+/** 共有 URL。旅先ページの既存 OGP（その旅先の写真・題名）をそのまま使う。canonical は旅先ページのまま変わらない。
+ *  2026-12-14: 泊数（stayType）を渡したときだけ末尾に &nights= を足す（受け取った人の「自分も引いてみる」で同じ泊数を入れるため）。
+ *  今までの形 ?from=…&via=gacha は先頭にそのまま残る。月曜の X 投稿（scripts/gachaPick.mjs）は泊数を渡さないので今までと同じ。 */
+export function shareUrl(destId, departure, stayType) {
+  const base = `${SITE}/destinations/${destId}/?from=${encodeURIComponent(departure)}&via=gacha`;
+  return stayType && STAY_LABEL[stayType] ? `${base}&nights=${stayType}` : base;
 }
 
 /** 1件引く。pool の先頭から poolIndex 番目（今まで通り「引き直し」は次の候補へ進む）。 */

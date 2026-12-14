@@ -1282,6 +1282,16 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
     state.theme = themeParam || null;
     if (themeSel && [...themeSel.options].some(o => o.value === (state.theme || ''))) themeSel.value = state.theme || '';
   }
+  // 2026-12-14: 共有URLで来た人が旅先ページの「自分も引いてみる」を押したとき、出発地と泊数を入れた状態で開く（引くのは本人が押してから）。
+  // URL は変えず、旅先ページが sessionStorage に置いた値を1回だけ読む。値が今の選択肢に無ければ使わない
+  if (!fromParam && !nightsParam && !themeParam && !destParam && regionParam === null) {
+    try {
+      const pre = JSON.parse(sessionStorage.getItem('dk_gacha_preset') || 'null');
+      sessionStorage.removeItem('dk_gacha_preset');
+      if (pre && DEPARTURES.includes(pre.from)) { state.departure = pre.from; sel.value = pre.from; }
+      if (pre && staySel && [...staySel.options].some(o => o.value === pre.nights)) { state.stayType = pre.nights; staySel.value = pre.nights; }
+    } catch (_) { /* 読めなければ今までどおり */ }
+  }
 
   updateCondText();
 
@@ -1446,17 +1456,22 @@ function updateCondText() {
 
 // 2026-12-11（本人の文）: X の投稿画面も共有シートも同じ文。所要時間は結果カードと同じ値（formatTime＝「約2時間10分」）。泊数・テーマは入れない
 //   旅先ガチャで今日の行き先が決まった。
-//   <旅先名>（<都道府県>）／<出発地>から約<所要時間>
+//   <旅先名>（<都道府県>）／<出発地>から<所要時間>の目安   ← 2026-12-14（本人の文）: 「約」をやめて「の目安」に
 //   #旅先ガチャ #どこ行こ
 //   <共有URL>   ← X は文の4行目に入れる。共有シートは url として別に渡す（2回並ばないように）
+// 所要時間が出せない旅先（700分以上など）は「／<出発地>から…」を付けない
 function shareText(city: any): string {
   const tr = travelOf(city);
-  const t = formatTime(tr.minutes);
+  const parts = travelParts(tr.minutes, tr.rounded);
   const pref = city.prefecture ? `（${city.prefecture}）` : '';
-  return `旅先ガチャで今日の行き先が決まった。\n${city.displayName || city.name}${pref}／${state.departure}から${t ?? ''}\n#旅先ガチャ #どこ行こ`;
+  const time = parts ? `／${state.departure}から${parts.main}の目安` : '';
+  return `旅先ガチャで今日の行き先が決まった。\n${city.displayName || city.name}${pref}${time}\n#旅先ガチャ #どこ行こ`;
+}
+function myShareUrl(city: any): string {
+  return shareUrl(city.id, state.departure, state.stayType);   // 2026-12-14: 泊数を末尾に足す
 }
 function xIntentHref(city: any): string {
-  return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city) + '\n' + shareUrl(city.id, state.departure));
+  return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(city) + '\n' + myShareUrl(city));
 }
 
 // 引いた瞬間の演出: 旅先名がスロットのように数回切り替わってから確定する（約 0.6 秒）。
@@ -1610,7 +1625,7 @@ async function saveShareImage() {
     const blob = await c!.blob;   // ふつうは作り終わっている（結果カードを出した時点で作り始めている）
     if (!blob) return;
     try {
-      await (navigator as any).share({ files: [new File([blob], fname, { type: 'image/png' })], text: shareText(city), url: shareUrl(city.id, state.departure) });
+      await (navigator as any).share({ files: [new File([blob], fname, { type: 'image/png' })], text: shareText(city), url: myShareUrl(city) });
       return;
     } catch (e: any) {
       if (e && e.name === 'AbortError') return;   // 共有シートを閉じただけ
