@@ -223,7 +223,7 @@ const jsonLd = JSON.stringify({
     <div class={`kf-status kf-status-${s.status}`} data-scheme-status={s.status} data-starts={s.startsOn ?? ''} data-ends={s.endsOn ?? ''}>
       <span class="kf-status-badge" data-status-badge>{STATUS_LABEL[s.status]}</span>
       <span class="kf-status-checked">{s.checked}に公式サイトで確認</span>
-      {s.jalanWatch && <JalanWatchNote />}
+      {s.jalanWatch && <JalanWatchNote official={s.official[0]} />}
       {s.state && <p class="kf-status-text">{s.state}</p>}
       {successor && (
         <p class="kf-status-text">

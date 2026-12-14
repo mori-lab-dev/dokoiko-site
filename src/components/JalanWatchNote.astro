@@ -3,14 +3,12 @@
  * じゃらん公式の宮崎県欄の「受付停止の表示」を、取得時刻つきで出す（2026-11-09）。
  * 元データ: src/data/jalanWatch.json（scripts/genJalanWatch.mjs が見張りの保存データから作る。ページの文章は写さない）。
  *
- * 古さの扱い（STALE_HOURS = 24）:
- *  - ビルドの時点で取得から 24 時間を超えていたら、「確認できません」の文を出す
- *  - 公開したあとに 24 時間を超えたら、ブラウザが同じ文に置き換える（ビルドし直さなくても古い状態を言い続けないように）
+ * 古さの扱い（2026-12-14 から）: 保存分の内容に「（YYYY年M月D日に確認）最新の情報は<公式ページ>で確認してください。」を付けて出す。
+ *  official（制度の公式ページ）を渡すとリンクにする。渡さないとき（まとめのページのカードの中＝カード全体がリンク）は文字だけ。
  * どの文にも「割引が使えるかは、予約画面でご確認ください」を付ける。
  */
 import watch from '../data/jalanWatch.json';
 
-const STALE_HOURS = 24;
 const fetched = new Date(watch.fetchedAt);
 const jst = new Date(fetched.getTime() + 9 * 3600 * 1000);
 const when = `${jst.getUTCMonth() + 1}月${jst.getUTCDate()}日${jst.getUTCHours()}時`;
@@ -29,19 +27,11 @@ if (stopped.length) {
 } else {
   fresh = `じゃらん公式の宮崎県欄の表示を、${when}の取得では読み取れませんでした。`;
 }
-fresh += `再開や最新の状態は、じゃらん公式の案内でご確認ください。${tail}`;
-const stale = `じゃらん公式の受付状況は、いま確認できません（最後の取得は${when}）。じゃらん公式の案内でご確認ください。${tail}`;
-const isStale = Date.now() - fetched.getTime() > STALE_HOURS * 3600 * 1000;
+// 2026-12-14 本人の判断: じゃらんのページは robots.txt で不許可になり、取り直さない。最後の保存分をそのまま出し、確認した日と公式ページへの案内を付ける。
+// 前の「24時間を超えたら『確認できません』に置き換える」はやめた（数字や期間は書き換えない。保存分の内容と確認日を出す）
+const checkedNote = `（${jst.getUTCFullYear()}年${jst.getUTCMonth() + 1}月${jst.getUTCDate()}日に確認）最新の情報は`;
+const { official } = Astro.props as { official?: { label: string; url: string } };
 ---
-<p class="jw-note" data-jalan-watch data-fetched={watch.fetchedAt} data-stale-hours={STALE_HOURS} data-stale-text={stale}>
-  {isStale ? stale : fresh}
+<p class="jw-note" data-jalan-watch data-fetched={watch.fetchedAt}>
+  {fresh}{checkedNote}{official ? <a href={official.url} target="_blank" rel="noopener">{official.label}</a> : '公式ページ'}で確認してください。{tail}
 </p>
-<script is:inline>
-  (function () {
-    document.querySelectorAll('[data-jalan-watch]').forEach(function (el) {
-      var t = Date.parse(el.getAttribute('data-fetched'));
-      var h = Number(el.getAttribute('data-stale-hours')) || 24;
-      if (!isNaN(t) && Date.now() - t > h * 3600 * 1000) el.textContent = el.getAttribute('data-stale-text');
-    });
-  })();
-</script>
