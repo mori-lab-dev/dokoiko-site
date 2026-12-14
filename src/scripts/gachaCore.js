@@ -91,3 +91,49 @@ export function pick(pool, poolIndex = 0) {
     dest: d,
   };
 }
+
+// ───────── 駅の行先表示（デザイン案B・2026-12-15 本人の決定）の旅先名の大きさ ─────────
+// トップの板・シェア画像の両方がここを使う（確かめの道具もここを呼ぶ）。
+
+/** 名前の幅を全角1文字＝1で数える（半角の英数字・記号・半角カナは 0.55）。 */
+export function nameUnits(s) {
+  let u = 0;
+  for (const ch of String(s || '')) u += /[\x20-\x7E｡-ﾟ]/.test(ch) ? 0.55 : 1;
+  return u;
+}
+
+/** トップの板: 1行に並べる字数（この字数で板の幅いっぱい）。7字分までは1行、それより長ければ2行に分ける。短い名前は4字分を下限にして大きくなりすぎないようにする。 */
+export const BOARD_ONE_LINE_MAX = 7;
+export function boardPerLine(name) {
+  const u = nameUnits(name);
+  if (u <= BOARD_ONE_LINE_MAX) return Math.max(u, 4);
+  // 2行のとき、行頭に置けない字（・」）や行末に置けない字（「（）を含む名前は、折り返しの位置がずれて3行になることがあるので1字分ゆとりを持たせる
+  return Math.ceil(u / 2) + (/[・「」『』（）、。ー]/.test(String(name)) ? 1 : 0);
+}
+
+/**
+ * シェア画像: 旅先名を枠（幅 maxW・高さ maxH）に収める大きさと行（1行か2行）を決める。
+ * measure(text, size) は、その大きさで描いたときの幅を返す関数（canvas の measureText を渡す）。
+ * 1行で maxSize〜minOne の大きさに収まればそれ。収まらなければ2行（区切りは真ん中に近い「・」・空白の後、無ければ真ん中）で、2行が収まる大きさ。
+ */
+export function fitShareName(name, measure, { maxW, maxH, maxSize = 190, minOne = 96, lineHeight = 1.05, step = 4, minSize = 40 } = {}) {
+  const s = String(name || '');
+  for (let size = maxSize; size >= minOne; size -= step) {
+    if (measure(s, size) <= maxW && size * lineHeight <= maxH) return { size, lines: [s] };
+  }
+  const chars = [...s];
+  const mid = Math.ceil(chars.length / 2);
+  let cut = mid;
+  for (let d = 0; d <= 3; d++) {
+    for (const k of [mid + d, mid - d]) {
+      if (k > 0 && k < chars.length && /[・\s　]/.test(chars[k - 1])) { cut = k; d = 99; break; }
+    }
+  }
+  // 行末に開き括弧、行頭に閉じ括弧・中黒・長音・小さい字が来ないようにずらす
+  if (/[「『（]/.test(chars[cut - 1] || '') && cut > 1) cut -= 1;
+  while (cut < chars.length - 1 && /[」』）・、。ーァィゥェォッャュョヮぁぃぅぇぉっゃゅょ]/.test(chars[cut])) cut += 1;
+  const lines = [chars.slice(0, cut).join('').trim(), chars.slice(cut).join('').trim()].filter(Boolean);
+  let size = Math.min(maxSize, Math.floor(maxH / (lineHeight * lines.length)));
+  while (size > minSize && lines.some((l) => measure(l, size) > maxW)) size -= step;
+  return { size, lines };
+}
