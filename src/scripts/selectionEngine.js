@@ -1,4 +1,5 @@
 import { calculateTravelTimeDetail, calculateDistanceStars, haversineKm } from './distanceCalculator.js';
+import { SPOT_IDS } from '../lib/destUnit.mjs';   // 2026-12-12: スポット（1か所）の旅先の表（scripts/buildDestUnit.py で作る・データは変えない）
 
 function isValidOnsen(dest) {
   return (dest.onsenLevel ?? 0) >= 2;
@@ -113,7 +114,23 @@ function travelTimeScore(minutes, theme = null) {
   return Math.exp(-minutes / decay);
 }
 
-function getWeight(city, theme) {
+// 2026-12-12（本人の決定）: 泊まり（1泊・2泊）のガチャで「泊まる理由」のある旅先を優先する。日帰りは変えない。データは変えず、規則はこの関数の中で持つ。
+// 泊まる手がかり = 宿の例（featured_stay の宿の名前）・温泉地（onsenLevel 2 以上＝テーマ「温泉」と同じ）・離島
+export function stayReason(dest) {
+  const fs = dest && dest.featured_stay;
+  if (fs && typeof fs.name === 'string' && fs.name.trim()) return { kind: 'stay', text: `宿の例：${fs.name.trim()}` };
+  if (isValidOnsen(dest)) return { kind: 'onsen', text: '温泉地' };
+  if (dest && (dest.isIsland || dest.destType === 'island')) return { kind: 'island', text: '島に泊まる' };
+  return null;
+}
+// 泊まりで出さない旅先: 日帰り向き（stayRecommendation が daytrip）で、泊まる手がかりが1つも無い
+export function isWeakForStay(dest) {
+  return dest.stayRecommendation === 'daytrip' && !stayReason(dest);
+}
+export const STAY_REASON_WEIGHT = 2;     // 泊まる手がかりのある旅先の重み（泊まりのときだけ）
+export const STAY_FILTER_MIN = 10;       // 外したあと「こだわらない」がこの数より少なくなる組は外さない（重みだけ。今は札幌の1泊）
+
+function getWeight(city, theme, stayType = null) {
   const base = city.weight ?? 1;
   const capW = PREF_CAPITALS.has(city.name) ? 0.6 : 1;
   const dtW  = DEST_TYPE_BOOST[city.destType] ?? 1;
@@ -124,12 +141,13 @@ function getWeight(city, theme) {
   if (theme) {
     themeW = matchTheme(city, theme) ? 3.0 : 0.3;
   }
-  return base * capW * dtW * ttW * nearCityW * themeW;
+  const stayW = (stayType && stayType !== 'daytrip' && stayReason(city)) ? STAY_REASON_WEIGHT : 1;
+  return base * capW * dtW * ttW * nearCityW * themeW * stayW;
 }
 
-function weightedShuffle(arr, theme, departure = '', rng = Math.random) {
+function weightedShuffle(arr, theme, departure = '', rng = Math.random, stayType = null) {
   const result = [];
-  const pool = arr.map(item => ({ item, w: getWeight(item, theme) }));
+  const pool = arr.map(item => ({ item, w: getWeight(item, theme, stayType) }));
   let lastType = null;
   const typeCounts = {};
 
@@ -190,7 +208,7 @@ export function minTravelMinutes(stayType, departure = '') {
 // minMinutes: 片道の所要時間の下限（分）。渡さなければ minTravelMinutes（泊数と出発地から決まる）。0 で下限なし（12/11 より前と同じ）。
 export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random, minMinutes = minTravelMinutes(stayType, departure)) {
   const c = themedCandidates(destinations, stayType, theme, departure, nearestHub, excludeCar, situation, minMinutes);
-  return weightedShuffle(c.fellBack ? c.base : c.themed, theme, departure, rng);
+  return weightedShuffle(c.fellBack ? c.base : c.themed, theme, departure, rng, stayType);
 }
 
 export function themedCandidates(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, minMinutes = minTravelMinutes(stayType, departure)) {
@@ -228,6 +246,17 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
       };
     });
 
+  // 泊まりのときだけ、順に絞る。どちらも、外すと STAY_FILTER_MIN より少なくなる組は外さない（テーマで絞る前の数で決める）
+  //   案5: 日帰り向きで泊まる手がかりの無い旅先を外す
+  //   案2（2026-12-12 本人の決定）: スポット（山・滝・寺社・城・公園・施設など1か所）を外す。地域だけを引く
+  function stayFilter(pool) {
+    if (stayType === 'daytrip') return pool;
+    const k5 = pool.filter(d => !isWeakForStay(d));
+    const p5 = k5.length >= STAY_FILTER_MIN ? k5 : pool;
+    const k2 = p5.filter(d => !SPOT_IDS.has(d.id));
+    return k2.length >= STAY_FILTER_MIN ? k2 : p5;
+  }
+
   function matchesStayType(d) {
     const oneWay = d.travelTimeMinutes;
     if (stayType === 'daytrip' && oneWay > 120) return false;
@@ -256,7 +285,7 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
     return d.stayAllowed.includes(stayType);
   });
 
-  const finalPool = withStayAllowed.length > 0 ? withStayAllowed : departurePool;
+  const finalPool = stayFilter(withStayAllowed.length > 0 ? withStayAllowed : departurePool);
 
   if (finalPool.length > 0) {
     const themed = theme ? finalPool.filter(d => matchTheme(d, theme)) : finalPool;
@@ -280,7 +309,7 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
     if (!d.stayAllowed || d.stayAllowed.length === 0) return true;
     return d.stayAllowed.includes(stayType);
   });
-  const finalGlobalPool = globalWithStayAllowed.length > 0 ? globalWithStayAllowed : globalPool;
+  const finalGlobalPool = stayFilter(globalWithStayAllowed.length > 0 ? globalWithStayAllowed : globalPool);
 
   const themedGlobal = theme ? finalGlobalPool.filter(d => matchTheme(d, theme)) : finalGlobalPool;
   return { base: finalGlobalPool, themed: themedGlobal, fellBack: !!theme && themedGlobal.length === 0 };
