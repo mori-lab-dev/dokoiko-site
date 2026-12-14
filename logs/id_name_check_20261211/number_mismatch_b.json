@@ -1,0 +1,332 @@
+[
+ {
+  "place": "古宇利島",
+  "kind": "全長",
+  "values": {
+   "1960m": [
+    "nakijin:dest.description"
+   ],
+   "2020m": [
+    "kouri-island:dest.spots[0].description"
+   ]
+  }
+ },
+ {
+  "place": "遊歩道",
+  "kind": "全長",
+  "values": {
+   "4km": [
+    "ofunato:article.sections[0].body",
+    "sensui-jima:article.sections[2].body",
+    "sensui-jima:dest.description"
+   ],
+   "2km": [
+    "gen_茨城_小田城:article.sections[0].body"
+   ],
+   "14km": [
+    "gen_青森_奥入瀬渓流温泉:article.sections[0].info"
+   ],
+   "1km": [
+    "sakunami-onsen:article.sections[1].body"
+   ],
+   "800m": [
+    "tosa-shimizu:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "北海道",
+  "kind": "周囲",
+  "values": {
+   "43km": [
+    "toyako:dest.description"
+   ],
+   "12km": [
+    "teuri-island:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "スキー場",
+  "kind": "標高",
+  "values": {
+   "1000m": [
+    "gokase:dest.description"
+   ],
+   "1464m": [
+    "gokase:article.sections[0].body"
+   ],
+   "1831m": [
+    "hakuba:article.sections[0].body"
+   ]
+  }
+ },
+ {
+  "place": "主峰",
+  "kind": "標高",
+  "values": {
+   "1660m": [
+    "gen_北海_岩尾別温泉:dest.spots[1].description"
+   ],
+   "2053m": [
+    "gen_北海_日高山岳ビラパーク:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "北海道",
+  "kind": "標高",
+  "values": {
+   "1660m": [
+    "gen_北海_岩尾別温泉:dest.description"
+   ],
+   "2291m": [
+    "gen_北海_ぬかびら温泉:dest.spots[1].description"
+   ],
+   "930m": [
+    "gen_北海_十勝岳望岳台:dest.description"
+   ],
+   "525m": [
+    "bihoro-pass:dest.description"
+   ],
+   "1632m": [
+    "gen_北海_チトカニウシ山:article.lead"
+   ],
+   "810m": [
+    "gen_北海_西ヌプカウシヌプリ:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "半島",
+  "kind": "標高",
+  "values": {
+   "1660m": [
+    "gen_北海_岩尾別温泉:dest.spots[1].description"
+   ],
+   "735m": [
+    "gen_北海_フレペの滝:dest.spots[1].description"
+   ],
+   "1254m": [
+    "gen_北海_知床岳:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "展望台",
+  "kind": "標高",
+  "values": {
+   "1000m": [
+    "gen_栃木_高原山:article.sections[1].title"
+   ],
+   "820m": [
+    "gen_青森_釜臥山:article.sections[0].title"
+   ]
+  }
+ },
+ {
+  "place": "弥山",
+  "kind": "標高",
+  "values": {
+   "433m": [
+    "miyajima:dest.description"
+   ],
+   "1709m": [
+    "daisen:article.sections[0].body"
+   ],
+   "535m": [
+    "miyajima:article.sections[2].title"
+   ]
+  }
+ },
+ {
+  "place": "日光",
+  "kind": "標高",
+  "values": {
+   "1269m": [
+    "gen_栃木_中禅寺温泉:dest.description"
+   ],
+   "1470m": [
+    "gen_栃木_日光湯元温泉:dest.description"
+   ],
+   "1478m": [
+    "gen_栃木_女峰山:article.sections[2].body"
+   ]
+  }
+ },
+ {
+  "place": "最高峰",
+  "kind": "標高",
+  "values": {
+   "2291m": [
+    "gen_北海_ぬかびら温泉:dest.spots[1].description"
+   ],
+   "2034m": [
+    "utsukushigahara:article.sections[1].body",
+    "utsukushigahara:dest.description",
+    "utsukushigahara:dest.spots[1].description"
+   ],
+   "297m": [
+    "yorojima:dest.description"
+   ],
+   "1214m": [
+    "hira:dest.description"
+   ],
+   "1828m": [
+    "gen_群馬_赤城山:article.sections[2].body"
+   ],
+   "1022m": [
+    "gen_茨城_八溝山:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "樹氷",
+  "kind": "標高",
+  "values": {
+   "800m": [
+    "gen_北海_標津岳:article.sections[1].info"
+   ],
+   "1000m": [
+    "gen_北海_鬱岳:article.sections[1].body"
+   ]
+  }
+ },
+ {
+  "place": "登山",
+  "kind": "標高",
+  "values": {
+   "940m": [
+    "otari-onsen:dest.description"
+   ],
+   "2180m": [
+    "ontake:article.sections[2].info",
+    "ontake:dest.description"
+   ],
+   "800m": [
+    "gen_北海_サマッケヌプリ:article.sections[1].body"
+   ],
+   "1100m": [
+    "gen_北海_トーノシケヌプリ:article.sections[1].info"
+   ],
+   "930m": [
+    "gen_北海_美瑛岳:article.sections[0].info"
+   ],
+   "280m": [
+    "gen_北海_西別岳:article.sections[0].info"
+   ],
+   "1973m": [
+    "gen_群馬_浅間山:article.sections[0].info"
+   ]
+  }
+ },
+ {
+  "place": "知床",
+  "kind": "標高",
+  "values": {
+   "738m": [
+    "rausu:dest.spots[1].description"
+   ],
+   "1660m": [
+    "gen_北海_岩尾別温泉:dest.spots[1].description"
+   ],
+   "735m": [
+    "gen_北海_フレペの滝:dest.spots[1].description"
+   ],
+   "1254m": [
+    "gen_北海_知床岳:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "磐梯山",
+  "kind": "標高",
+  "values": {
+   "1326m": [
+    "koriyama:dest.description"
+   ],
+   "1816m": [
+    "fukushima:dest.description"
+   ],
+   "1000m": [
+    "nakanosawa-onsen:dest.description"
+   ]
+  }
+ },
+ {
+  "place": "秋田",
+  "kind": "標高",
+  "values": {
+   "1637m": [
+    "akita-nyuto:dest.description"
+   ],
+   "1000m": [
+    "hachimantai-onsen:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "美瑛",
+  "kind": "標高",
+  "values": {
+   "1550m": [
+    "gen_北海_美瑛富士:article.sections[1].info"
+   ],
+   "2052m": [
+    "gen_北海_美瑛岳:article.lead"
+   ]
+  }
+ },
+ {
+  "place": "釜臥山",
+  "kind": "標高",
+  "values": {
+   "879m": [
+    "gen_青森_釜臥山:article.lead"
+   ],
+   "820m": [
+    "gen_青森_釜臥山:article.sections[0].title"
+   ]
+  }
+ },
+ {
+  "place": "黒岳",
+  "kind": "標高",
+  "values": {
+   "1984m": [
+    "gen_北海_層雲峡温泉:dest.description"
+   ],
+   "1300m": [
+    "gen_北海_大雪高原温泉:dest.spots[1].description"
+   ]
+  }
+ },
+ {
+  "place": "支笏湖",
+  "kind": "水深",
+  "values": {
+   "363m": [
+    "shikotsu:article.sections[0].body",
+    "shikotsu:dest.description",
+    "shikotsu:dest.seo.description"
+   ],
+   "360m": [
+    "gen_北海_支笏湖いとう温泉:article.sections[0].body"
+   ]
+  }
+ },
+ {
+  "place": "白糸の滝",
+  "kind": "落差",
+  "values": {
+   "20m": [
+    "fujinomiya:article.sections[1].body",
+    "fujinomiya:dest.description"
+   ],
+   "30m": [
+    "niche_福岡_7:dest.description",
+    "niche_福岡_7:dest.seo.description"
+   ]
+  }
+ }
+]

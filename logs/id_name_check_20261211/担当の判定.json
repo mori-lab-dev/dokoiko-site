@@ -1,0 +1,342 @@
+{
+ "食い違い": [
+  {
+   "id": "sakunami-onsen",
+   "name": "秋保温泉",
+   "prefecture": "宮城県",
+   "id_reads_as": "作並温泉",
+   "why": "作並温泉と秋保温泉は仙台市内の別の温泉地。本文・hotelKeyword は秋保"
+  },
+  {
+   "id": "shimokitazawa-nyuto",
+   "name": "乳頭温泉郷",
+   "prefecture": "秋田県",
+   "id_reads_as": "下北沢＋乳頭",
+   "why": "下北沢は東京の地名。乳頭温泉郷（秋田）とは無関係"
+  },
+  {
+   "id": "suo-sanbe",
+   "name": "三瓶山",
+   "prefecture": "島根県",
+   "id_reads_as": "周防・三瓶",
+   "why": "周防は山口県の旧国名。三瓶山は島根県（石見）"
+  },
+  {
+   "id": "tsuruoka-kinzan",
+   "name": "金山町",
+   "prefecture": "山形県",
+   "id_reads_as": "鶴岡・金山",
+   "why": "鶴岡市（庄内）と金山町（最上）は別の市町"
+  },
+  {
+   "id": "tomari-okinawa",
+   "name": "伊平屋島",
+   "prefecture": "沖縄県",
+   "id_reads_as": "泊（那覇の泊港）",
+   "why": "泊は那覇の地名。伊平屋島は別の離島（航路も運天港発）"
+  },
+  {
+   "id": "okishima",
+   "name": "沖島",
+   "prefecture": "滋賀県",
+   "id_reads_as": "沖島",
+   "why": "id・name は沖島（滋賀）だが hotelKeyword が「大阪」で別の場所"
+  },
+  {
+   "id": "izumiotsu",
+   "name": "泉佐野",
+   "prefecture": "大阪府",
+   "id_reads_as": "泉大津",
+   "why": "泉大津市と泉佐野市は大阪府の別の市"
+  },
+  {
+   "id": "nozawa-onsen-niigata",
+   "name": "湯沢・苗場",
+   "prefecture": "新潟県",
+   "id_reads_as": "野沢温泉",
+   "why": "野沢温泉は長野県。name は新潟の湯沢・苗場"
+  },
+  {
+   "id": "moroyama-saito",
+   "name": "高麗神社",
+   "prefecture": "埼玉県",
+   "id_reads_as": "毛呂山",
+   "why": "毛呂山町と高麗神社（日高市）は隣の別の市町"
+  },
+  {
+   "id": "saga-arima",
+   "name": "七ツ釜",
+   "prefecture": "佐賀県",
+   "id_reads_as": "佐賀・有馬",
+   "why": "有馬は七ツ釜（唐津市屋形石）の地名ではない"
+  },
+  {
+   "id": "echizen-cliff",
+   "name": "越前竹人形の里",
+   "prefecture": "福井県",
+   "id_reads_as": "越前の断崖",
+   "why": "id は越前海岸の崖を指すが name は越前竹人形の里（坂井市丸岡）"
+  },
+  {
+   "id": "saiko-kawaguchi",
+   "name": "河口湖",
+   "prefecture": "山梨県",
+   "id_reads_as": "西湖・河口",
+   "why": "西湖と河口湖は富士五湖の別の湖（西湖は別に saiko がある）"
+  },
+  {
+   "id": "kasuga-gifu",
+   "name": "飛騨大鍾乳洞",
+   "prefecture": "岐阜県",
+   "id_reads_as": "春日（岐阜・揖斐川町）",
+   "why": "春日（揖斐川町）と飛騨大鍾乳洞（高山市）は別の場所"
+  },
+  {
+   "id": "umi-jigoku",
+   "name": "宇美八幡宮",
+   "prefecture": "福岡県",
+   "id_reads_as": "海地獄",
+   "why": "海地獄は別府（大分）。宇美八幡宮は福岡県宇美町"
+  },
+  {
+   "id": "fukui-castle",
+   "name": "丸岡城",
+   "prefecture": "福井県",
+   "id_reads_as": "福井城",
+   "why": "福井城（福井市）と丸岡城（坂井市）は別の城"
+  },
+  {
+   "id": "chiba-ko",
+   "name": "幸手",
+   "prefecture": "埼玉県",
+   "id_reads_as": "千葉",
+   "why": "千葉県を指すが name は埼玉県の幸手"
+  },
+  {
+   "id": "niigata-bandai",
+   "name": "弥彦神社",
+   "prefecture": "新潟県",
+   "id_reads_as": "新潟・万代",
+   "why": "万代は新潟市中心部。弥彦神社は弥彦村"
+  },
+  {
+   "id": "miyagi-matsushima-2",
+   "name": "塩釜",
+   "prefecture": "宮城県",
+   "id_reads_as": "松島",
+   "why": "松島町と塩竈市は隣の別の市町"
+  },
+  {
+   "id": "toyama-himi-2",
+   "name": "黒部・宇奈月温泉",
+   "prefecture": "富山県",
+   "id_reads_as": "氷見",
+   "why": "氷見市（富山県西部）と黒部・宇奈月（東部）は別の場所"
+  },
+  {
+   "id": "niche_群馬_1",
+   "name": "佐野の門前町",
+   "prefecture": "栃木県",
+   "id_reads_as": "群馬",
+   "why": "id は群馬だが name・県は栃木県の佐野"
+  },
+  {
+   "id": "niche_石川_1",
+   "name": "大白川温泉",
+   "prefecture": "岐阜県",
+   "id_reads_as": "石川",
+   "why": "id は石川だが大白川温泉は岐阜県白川村"
+  },
+  {
+   "id": "niche_愛知_4",
+   "name": "内子町の三間町並み",
+   "prefecture": "愛媛県",
+   "id_reads_as": "愛知",
+   "why": "id は愛知だが name は愛媛県内子町（『三間』も宇和島市の地名）"
+  },
+  {
+   "id": "niche_愛知_5",
+   "name": "南木曽宿場町",
+   "prefecture": "長野県",
+   "id_reads_as": "愛知",
+   "why": "id は愛知だが南木曽は長野県"
+  },
+  {
+   "id": "niche_長崎_3",
+   "name": "鶴御崎灯台",
+   "prefecture": "大分県",
+   "id_reads_as": "長崎",
+   "why": "id は長崎だが鶴御崎灯台は大分県佐伯市"
+  },
+  {
+   "id": "niche_鹿児島_2",
+   "name": "関之尾滝",
+   "prefecture": "宮崎県",
+   "id_reads_as": "鹿児島",
+   "why": "id は鹿児島だが関之尾滝は宮崎県都城市"
+  },
+  {
+   "id": "kamikitayama",
+   "name": "入之波温泉",
+   "prefecture": "奈良県",
+   "id_reads_as": "上北山村",
+   "why": "入之波温泉は川上村。上北山村は隣の別の村"
+  },
+  {
+   "id": "misasa2",
+   "name": "関金温泉",
+   "prefecture": "鳥取県",
+   "id_reads_as": "三朝温泉",
+   "why": "関金温泉は倉吉市で、三朝温泉とは別の温泉地"
+  }
+ ],
+ "判断できない": [
+  {
+   "id": "matsumoto-kaido",
+   "name": "塩尻",
+   "prefecture": "長野県",
+   "id_reads_as": "松本・街道",
+   "why": "松本と塩尻は別の市。街道の名としてなら塩尻を含む可能性あり"
+  },
+  {
+   "id": "takachihogo-shishiku",
+   "name": "椎葉村",
+   "prefecture": "宮崎県",
+   "id_reads_as": "高千穂郷・shishiku（不明）",
+   "why": "高千穂郷・椎葉山地域なら椎葉村を含むが shishiku が読めない"
+  },
+  {
+   "id": "sennan",
+   "name": "岬町",
+   "prefecture": "大阪府",
+   "id_reads_as": "泉南",
+   "why": "泉南市なら岬町とは別。泉南地域（泉南郡）なら岬町を含む"
+  },
+  {
+   "id": "mihashira",
+   "name": "三十槌の氷柱",
+   "prefecture": "埼玉県",
+   "id_reads_as": "三柱？",
+   "why": "三十槌（みそつち）の読みにならない"
+  },
+  {
+   "id": "mt-yatsugatake",
+   "name": "蓼科高原",
+   "prefecture": "長野県",
+   "id_reads_as": "八ヶ岳",
+   "why": "蓼科高原は八ヶ岳の北側だが、八ヶ岳全体を指すかは不明（別に tateshina あり）"
+  },
+  {
+   "id": "mt-yamato",
+   "name": "三輪山",
+   "prefecture": "奈良県",
+   "id_reads_as": "大和の山",
+   "why": "三輪山とは読めない。大和の山なら含む"
+  },
+  {
+   "id": "shoji-ueshima",
+   "name": "雨滝",
+   "prefecture": "鳥取県",
+   "id_reads_as": "上島？",
+   "why": "雨滝（鳥取市国府町）の地名として読めない"
+  },
+  {
+   "id": "hyo-sho",
+   "name": "一乗谷朝倉氏遺跡",
+   "prefecture": "福井県",
+   "id_reads_as": "不明",
+   "why": "一乗谷朝倉氏遺跡の読みにならない"
+  },
+  {
+   "id": "shinshiro-nagasinotown",
+   "name": "長篠城址",
+   "prefecture": "愛知県",
+   "id_reads_as": "新城・長篠",
+   "why": "id・name は一致。本文が長篠城址を北設楽郡としている（実際は新城市）"
+  },
+  {
+   "id": "senri-bamboo",
+   "name": "万博公園の桜",
+   "prefecture": "大阪府",
+   "id_reads_as": "千里・竹",
+   "why": "場所は同じ万博公園だが、id は竹・name は桜で中身がずれている"
+  },
+  {
+   "id": "niche_茨城_2",
+   "name": "磯原漁港",
+   "prefecture": "茨城県",
+   "id_reads_as": "茨城",
+   "why": "磯原は北茨城市。hotelKeyword の常陸多賀は日立市で別の場所"
+  },
+  {
+   "id": "niche_長野_2",
+   "name": "馬籠宿",
+   "prefecture": "岐阜県",
+   "id_reads_as": "長野",
+   "why": "馬籠宿は現在岐阜県（2005年まで長野県山口村）"
+  },
+  {
+   "id": "niche_大阪_3",
+   "name": "山崎の古い町並み",
+   "prefecture": "京都府",
+   "id_reads_as": "大阪",
+   "why": "山崎は大阪府島本町と京都府大山崎町にまたがる。hotelKeyword の『渡月橋』は嵐山で別の場所"
+  },
+  {
+   "id": "niche_島根_1",
+   "name": "斐伊川荒島地区",
+   "prefecture": "島根県",
+   "id_reads_as": "島根",
+   "why": "荒島地区は安来市。本文の『奥出雲の山々に囲まれた渓谷』『斐伊川』と合わない"
+  },
+  {
+   "id": "niche_島根_4",
+   "name": "掛合町の鐘乳洞群",
+   "prefecture": "島根県",
+   "id_reads_as": "島根",
+   "why": "掛合町（雲南市）に hotelKeyword の『日野川』（鳥取県の川）"
+  },
+  {
+   "id": "niche_福岡_3",
+   "name": "嘉穂劇場",
+   "prefecture": "福岡県",
+   "id_reads_as": "福岡",
+   "why": "嘉穂劇場は飯塚市。本文・hotelKeyword は嘉麻市（稲築町）としている"
+  },
+  {
+   "id": "niche_佐賀_5",
+   "name": "黒髪山",
+   "prefecture": "佐賀県",
+   "id_reads_as": "佐賀",
+   "why": "黒髪山は武雄市・有田町。hotelKeyword が『多久の黒髪山』"
+  },
+  {
+   "id": "niche_宮崎_6",
+   "name": "観音池公園",
+   "prefecture": "宮崎県",
+   "id_reads_as": "宮崎",
+   "why": "観音池公園は都城市と思われるが本文・hotelKeyword は宮崎市高岡町"
+  },
+  {
+   "id": "seorasou",
+   "name": "瀬見温泉",
+   "prefecture": "山形県",
+   "id_reads_as": "不明",
+   "why": "瀬見温泉（せみ）の読みにならない"
+  },
+  {
+   "id": "uryunuma",
+   "name": "雨竜沼湿原",
+   "prefecture": "北海道",
+   "id_reads_as": "雨竜沼",
+   "why": "id・name は一致。hotelKeyword の旭川は約100km離れている"
+  }
+ ],
+ "表記の違いだけの数": 1087,
+ "別件": [
+  {
+   "id": "wajima-asaichi",
+   "why": "本文の頭が『輪Island朝市』と崩れている（場所は同じ）"
+  }
+ ]
+}

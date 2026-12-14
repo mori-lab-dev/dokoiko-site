@@ -1,0 +1,767 @@
+[
+ {
+  "id": "arima-onsen",
+  "verdict": "一致",
+  "why": "本文の3文目"
+ },
+ {
+  "id": "chinen-misaki",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "daisetsuzan",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "eiheiji",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "fushimi",
+  "verdict": "一致",
+  "why": "本文の4・5文目"
+ },
+ {
+  "id": "gassan",
+  "verdict": "一致",
+  "why": "本文の3文目"
+ },
+ {
+  "id": "gen_北海_トラピスト修道院",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_丸瀬布森林公園いこいの森",
+  "verdict": "一致",
+  "why": "本文の1・2・4文目"
+ },
+ {
+  "id": "gen_北海_十勝ヒルズ",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "gen_北海_十勝岳望岳台",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_天人峡温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_雷電温泉",
+  "verdict": "一致",
+  "why": "本文の1・6文目"
+ },
+ {
+  "id": "gen_栃木_宇都宮城",
+  "verdict": "一致",
+  "why": "本文の2文目"
+ },
+ {
+  "id": "gen_茨城_袋田の滝",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "gen_青森_蔦温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "goshogawara",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "hateruma-island",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "hida-furukawa",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "higashihiroshima",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "irabu-island",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "izumo",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "kamui-misaki",
+  "verdict": "一致",
+  "why": "本文の1・3・7文目"
+ },
+ {
+  "id": "kashima",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "kisakata",
+  "verdict": "一致",
+  "why": "本文の1文目"
+ },
+ {
+  "id": "kishiwada",
+  "verdict": "一致",
+  "why": "本文の2・4文目"
+ },
+ {
+  "id": "kitadaitojima",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "matsusaka",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "matsushima",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "matsushiro",
+  "verdict": "一致",
+  "why": "本文の2・3・4文目"
+ },
+ {
+  "id": "minami-aizu",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "minami-aso",
+  "verdict": "一致",
+  "why": "本文の1・3・5文目"
+ },
+ {
+  "id": "misasa-onsen",
+  "verdict": "一致",
+  "why": "本文の1・2・4文目"
+ },
+ {
+  "id": "miyakejima",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "nokogiriyama",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "onna",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "oze",
+  "verdict": "一致",
+  "why": "本文の1・2・4・5文目"
+ },
+ {
+  "id": "rikuzentakata",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "sano",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "shinojima",
+  "verdict": "一致",
+  "why": "本文の2・4文目"
+ },
+ {
+  "id": "sounkyo",
+  "verdict": "一致",
+  "why": "本文の1文目"
+ },
+ {
+  "id": "takachiho",
+  "verdict": "一致",
+  "why": "本文の1・2・4文目"
+ },
+ {
+  "id": "tanabe",
+  "verdict": "一致",
+  "why": "本文の2・3・4文目"
+ },
+ {
+  "id": "tateyamasaki",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "tenryu-gorge",
+  "verdict": "一致",
+  "why": "本文の1・2・4文目"
+ },
+ {
+  "id": "teuri-island",
+  "verdict": "一致",
+  "why": "本文の1・2・7文目"
+ },
+ {
+  "id": "tomamu",
+  "verdict": "一致",
+  "why": "本文の1・5・6文目"
+ },
+ {
+  "id": "tomonoura",
+  "verdict": "一致",
+  "why": "本文の2・4・5文目"
+ },
+ {
+  "id": "toshima",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "yonaguni-island",
+  "verdict": "一致",
+  "why": "本文の3・4・5文目"
+ },
+ {
+  "id": "aguni-island",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "aji-peninsula",
+  "verdict": "一致",
+  "why": "本文の1・4・9文目"
+ },
+ {
+  "id": "akakura-onsen",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "akita",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "amanohashidate",
+  "verdict": "一致",
+  "why": "本文の1文目"
+ },
+ {
+  "id": "arita",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "asakura",
+  "verdict": "確認できない",
+  "why": "大刀洗の平和記念館は本文4文目に「大刀洗では」とあるだけで、朝倉にあるとは書いていない（秋月城跡は2文目で可）"
+ },
+ {
+  "id": "bihoro-pass",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "daisen",
+  "verdict": "一致",
+  "why": "本文の1・7文目"
+ },
+ {
+  "id": "echigo-yuzawa",
+  "verdict": "一致",
+  "why": "本文の4・5文目"
+ },
+ {
+  "id": "fukuchiyama",
+  "verdict": "確認できない",
+  "why": "長安寺は6文目に出るが、直前の5文目が綾部の話で、福知山にあるとは書いていない（城・由良川は1・2文目で可）"
+ },
+ {
+  "id": "fukuyama",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "futamata-onsen",
+  "verdict": "確認できない",
+  "why": "大丸あすなろ荘は1文目「この谷」で可。旅館大黒屋は4文目「国道から細い山道を30分走った先」とあるだけで、二岐温泉にあるとは書いていない"
+ },
+ {
+  "id": "gen_北海_びふか温泉",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "gen_北海_大雪展望台",
+  "verdict": "一致",
+  "why": "本文の1文目"
+ },
+ {
+  "id": "gen_北海_奥美利河温泉",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "gen_北海_岩尾別温泉",
+  "verdict": "一致",
+  "why": "本文の1・2・3文目（羅臼岳の標高は本ページ1660m、羅臼のページは1661mで、ページ間で食い違い）"
+ },
+ {
+  "id": "gen_北海_旭岳温泉",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "gen_北海_札幌八幡宮",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "gen_北海_松前城",
+  "verdict": "一致",
+  "why": "本文の1・5文目"
+ },
+ {
+  "id": "gen_北海_水無海浜温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_焼尻島",
+  "verdict": "一致",
+  "why": "本文の1〜4文目"
+ },
+ {
+  "id": "gen_北海_白老温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_納沙布岬",
+  "verdict": "一致",
+  "why": "2回目（直した案）: 北海道東端に位置=1文目・1872年初点灯の日本最東端の灯台が立つ=2文目（1文目の岬の説明に続く文で主語は岬）"
+ },
+ {
+  "id": "gen_北海_花の拠点「はなふる」",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "gen_北海_菅野温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_谷地頭温泉",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gen_北海_雌阿寒温泉",
+  "verdict": "一致",
+  "why": "2回目（直した案）: 道東の山あいの温泉地=1文目・北海道=prefecture・背後に標高1,370mの雌阿寒岳=2文目。「小さな」「火山」を落としただけで足した事実なし"
+ },
+ {
+  "id": "gen_北海_麓郷の森",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "gokase",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "hanno",
+  "verdict": "一致",
+  "why": "本文の4・5文目"
+ },
+ {
+  "id": "hikone",
+  "verdict": "一致",
+  "why": "本文の1・5・6文目"
+ },
+ {
+  "id": "hiraodai",
+  "verdict": "一致",
+  "why": "本文の1・2・4・6文目"
+ },
+ {
+  "id": "hokkaido-hakodate",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "hotokegaura",
+  "verdict": "一致",
+  "why": "本文の1・2・8文目"
+ },
+ {
+  "id": "ichinoseki",
+  "verdict": "一致",
+  "why": "本文の1・2文目（本文2文目「約2つの渓谷」の「約」は誤記の疑い）"
+ },
+ {
+  "id": "ikeda-osaka",
+  "verdict": "一致",
+  "why": "本文の3・5・6文目"
+ },
+ {
+  "id": "imabari",
+  "verdict": "一致",
+  "why": "本文の4・5文目"
+ },
+ {
+  "id": "ishinomaki",
+  "verdict": "一致",
+  "why": "本文の1・4・8文目"
+ },
+ {
+  "id": "itoman",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "izu-kogen",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "izu-oshima",
+  "verdict": "一致",
+  "why": "本文の1・4・5文目"
+ },
+ {
+  "id": "joetsu",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "kakeroma-island",
+  "verdict": "一致",
+  "why": "本文の2・3・6文目"
+ },
+ {
+  "id": "karatsu",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "kashihara",
+  "verdict": "確認できない",
+  "why": "2回目（直した案）: 神宮（1文目）・博物館の入館料400円（3文目）・今井町（5文目）は本文にあるが、これらが「橿原にある」とは本文に書かれておらず、ページの並びからの推し量り（特に今井町）"
+ },
+ {
+  "id": "kashiwazaki",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "keta-taisha",
+  "verdict": "一致",
+  "why": "本文の1・2・5文目"
+ },
+ {
+  "id": "kitakyushu",
+  "verdict": "一致",
+  "why": "本文の2・4文目"
+ },
+ {
+  "id": "kohama-island",
+  "verdict": "一致",
+  "why": "本文の2・3・5文目"
+ },
+ {
+  "id": "kouzushima",
+  "verdict": "一致",
+  "why": "本文の1・3・5・6文目"
+ },
+ {
+  "id": "kudakajima",
+  "verdict": "一致",
+  "why": "本文の1・3・5文目"
+ },
+ {
+  "id": "kuju-kogen",
+  "verdict": "一致",
+  "why": "本文の2・5文目"
+ },
+ {
+  "id": "kumejima",
+  "verdict": "一致",
+  "why": "本文の2・4文目"
+ },
+ {
+  "id": "kusatsu-onsen",
+  "verdict": "一致",
+  "why": "本文の1・2・3文目"
+ },
+ {
+  "id": "mishima-yamaguchi",
+  "verdict": "一致",
+  "why": "2回目（直した案）: 山口県=prefecture・島（1文目のフェリーと2文目「島には」）・見島牛の放牧=2文目・弥生時代の集落跡=3文目・人口200人を切る=4文目"
+ },
+ {
+  "id": "mitsuke-jima",
+  "verdict": "一致",
+  "why": "本文の1・2・3文目"
+ },
+ {
+  "id": "miyajima",
+  "verdict": "一致",
+  "why": "本文の1・2・4文目"
+ },
+ {
+  "id": "miyota",
+  "verdict": "一致",
+  "why": "本文の3・4・5文目"
+ },
+ {
+  "id": "mizusawa",
+  "verdict": "一致",
+  "why": "本文の2・4・5・6文目"
+ },
+ {
+  "id": "monbetsu",
+  "verdict": "一致",
+  "why": "本文の3・5文目"
+ },
+ {
+  "id": "muroran",
+  "verdict": "一致",
+  "why": "本文の3・5文目"
+ },
+ {
+  "id": "nachikatsuura",
+  "verdict": "一致",
+  "why": "本文の1・3・8文目"
+ },
+ {
+  "id": "nagahama",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "nagato-yamaguchi",
+  "verdict": "一致",
+  "why": "本文の2・5文目"
+ },
+ {
+  "id": "nago",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "nara",
+  "verdict": "一致",
+  "why": "本文の1・3・4・5文目"
+ },
+ {
+  "id": "narai-juku",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "nima",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "noko-island",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "nushima",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "oirase",
+  "verdict": "一致",
+  "why": "本文の1・3・4文目"
+ },
+ {
+  "id": "okazaki",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "oku-izumo",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "oku-tama",
+  "verdict": "一致",
+  "why": "本文の2・3・5文目"
+ },
+ {
+  "id": "okuhida-onsen",
+  "verdict": "確認できない",
+  "why": "5つの温泉地をまとめた呼び名は6文目で可。平湯温泉・新穂高温泉がその5つに入るとは本文に書いていない（4文目は平湯を「奥飛騨の玄関口」とするだけ）"
+ },
+ {
+  "id": "omaezaki",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "ontake",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "rausu",
+  "verdict": "一致",
+  "why": "本文の2・4文目（羅臼岳の標高は本ページ1661m、岩尾別温泉のページは1660mで、ページ間で食い違い）"
+ },
+ {
+  "id": "rishiri-island",
+  "verdict": "一致",
+  "why": "本文の1・3文目"
+ },
+ {
+  "id": "ryusendo",
+  "verdict": "一致",
+  "why": "2回目（直した案）: 岩手県=prefecture・日本三大鍾乳洞のひとつ／全長約4,088m／第三地底湖の透明度98m=4文目。「とも言われる」が掛かる「日本一」は入れていない"
+ },
+ {
+  "id": "saijo-hiroshima",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "saiki",
+  "verdict": "一致",
+  "why": "本文の1・6文目"
+ },
+ {
+  "id": "sakaiminato",
+  "verdict": "一致",
+  "why": "本文の3・4文目"
+ },
+ {
+  "id": "sanriku-miyako",
+  "verdict": "一致",
+  "why": "本文の1・6文目"
+ },
+ {
+  "id": "sefa-utaki",
+  "verdict": "一致",
+  "why": "本文の1・2・4・5文目"
+ },
+ {
+  "id": "shigaraki",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "shikoku-karst",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "shima-onsen",
+  "verdict": "一致",
+  "why": "本文の1文目"
+ },
+ {
+  "id": "shimoda",
+  "verdict": "一致",
+  "why": "本文の4文目"
+ },
+ {
+  "id": "shinjou",
+  "verdict": "一致",
+  "why": "本文の4・5文目"
+ },
+ {
+  "id": "shirahone-onsen",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "shirakawago-t",
+  "verdict": "一致",
+  "why": "本文の1・4文目"
+ },
+ {
+  "id": "suo-sanbe",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "takeo-onsen",
+  "verdict": "一致",
+  "why": "本文の2・4・5文目"
+ },
+ {
+  "id": "tanesashi",
+  "verdict": "一致",
+  "why": "本文の2・4文目"
+ },
+ {
+  "id": "tonaki",
+  "verdict": "一致",
+  "why": "本文の2・3文目"
+ },
+ {
+  "id": "tsuchiura",
+  "verdict": "一致",
+  "why": "本文の4・5・6文目"
+ },
+ {
+  "id": "tsurugi-san",
+  "verdict": "一致",
+  "why": "本文の1・8文目"
+ },
+ {
+  "id": "wakkanai",
+  "verdict": "一致",
+  "why": "本文の2・3・4文目"
+ },
+ {
+  "id": "yakushima",
+  "verdict": "一致",
+  "why": "本文の1・3・4・5文目"
+ },
+ {
+  "id": "yawatahama",
+  "verdict": "一致",
+  "why": "本文の1・2文目"
+ },
+ {
+  "id": "yunokami-onsen",
+  "verdict": "確認できない",
+  "why": "塔のへつり（4・5文目）・大内宿（6文目）の説明は本文どおりだが、大内宿が湯野上温泉にあるとは書いていない（塔のへつりは駅から徒歩20分とあるのみ）"
+ },
+ {
+  "id": "yuwaku-onsen",
+  "verdict": "一致",
+  "why": "本文の2・3・5文目"
+ }
+]
