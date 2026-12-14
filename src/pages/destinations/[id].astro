@@ -1,4 +1,5 @@
 ---
+import { shownInfo } from '../../lib/infoHide.mjs';   // 2026-12-14: 正しい値が分からない住所・伏せ字の電話の行は出さない（データは残す）
 import AffiliateNotice from '../../components/AffiliateNotice.astro';
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
@@ -1775,7 +1776,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                       <div class="spot-body">
                         {String(section.body || '').split('\n').map((x: string) => x.trim()).filter(Boolean).map((x: string) => (<p>{x}</p>))}
                       </div>
-                      {section.info && <div class="spot-info">{section.info}</div>}
+                      {shownInfo(dest.id, section.info) && <div class="spot-info">{shownInfo(dest.id, section.info)}</div>}
                       <a href={gmapSpotUrl(section.mapName || sectionTitle)} target="_blank" rel="noopener noreferrer" class="spot-map">地図で見る →</a>
                     </div>
                   </div>
@@ -1835,7 +1836,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                       <p>{p}</p>
                     ))}
                   </div>
-                  {section.info && <div class="spot-info">{section.info}</div>}
+                  {shownInfo(dest.id, section.info) && <div class="spot-info">{shownInfo(dest.id, section.info)}</div>}
                   <a href={gmapSpotUrl(sectionTitle)} target="_blank" rel="noopener noreferrer" class="spot-map">地図で見る →</a>
                 </div>
               </div>
