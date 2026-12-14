@@ -4,6 +4,7 @@ import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import { dimAttrs } from '../../data/imgAttrs';
 import { hasCredit, creditedSpotImage } from '../../lib/imagePolicy.mjs';
 import { visibleChips } from '../../lib/chipPolicy.mjs';
+import { metaDescriptionOf } from '../../lib/metaDescription.mjs';
 import departureStations from '../../data/departureStations.json';
 import routeDestByCoord from '../../data/routeDestByCoord.json';
 // スポット写真のクレジット行のライセンス表記（2026-12-10）。表示義務の無い写真（attributionRequired=false・CC0／パブリックドメイン）にもクレジット行を出すようにした。
@@ -72,20 +73,10 @@ const carFreeSeo = ((dest as any).seo ?? (dest as any).carFree?.seo) as { title:
 // 見どころが1件のときは「1選」が不自然なので数を付けない（2件以上は従来どおり「N選」）。事実は足さない（2026-11-19）
 const spotCount = dest.spots?.length || 3;
 const seoTitle = carFreeSeo?.title ?? (spotCount === 1 ? `【${dest.name}】おすすめ観光スポット｜${dest.prefecture}の旅` : `【${dest.name}】おすすめ観光スポット${spotCount}選｜${dest.prefecture}の旅`);
-// meta description は 120字前後に整形する。dest.description（200〜300字）を
-// そのまま使うと検索結果で途中切りされるため、文境界（。）で 120字以内へ丸める。
-function toMetaDescription(text: string): string {
-  if (!text) return '';
-  if (text.length <= 130) return text;
-  const head = text.slice(0, 130);
-  const cut = head.lastIndexOf('。');
-  return cut >= 60 ? head.slice(0, cut + 1) : head.slice(0, 118) + '…';
-}
-const description =
-  carFreeSeo?.description
-  || article?.lead?.slice(0, 120)
-  || toMetaDescription(dest.description)
-  || `${dest.name}（${dest.prefecture}）への行き方・宿・観光スポット情報。`;
+// meta description は src/lib/metaDescription.mjs（監査 auditTravelTime.mjs と同じ関数）。
+// 順は今までどおり seo / carFree.seo → 記事のリードの先頭120字 → 説明文（文の切れ目で130字以内）。
+// 2026-12-11（案A）: 説明文から作るときは、所要時間の文を飛ばす（データは変えない）
+const description = metaDescriptionOf(dest as any, article?.lead).text;
 
 const CITY_NAMES: Record<string, string> = {
   tokyo: '東京', osaka: '大阪', nagoya: '名古屋', fukuoka: '福岡',

@@ -15,21 +15,18 @@ const dry = process.argv.includes('--dry');
 const FILE = path.join(root, 'src/data/destinations.json');
 const dests = JSON.parse(fs.readFileSync(FILE, 'utf8'));
 
-// 所要時間の文: 時間の数字（分・時間・時間半）と、移動の語を同じ文に含む
-const DURATION = /[0-9０-９]+\s*(?:分|時間)|[一二三四五六七八九十]+時間|時間半/;
-const MOVE = /から|より|発|着く|着け|行ける|行け|アクセス|車|電車|特急|新幹線|急行|快速|バス|船|フェリー|飛行機|フライト|徒歩|歩いて|乗り換え|乗換|ドライブ|運転/;
-export const isTravelTimeSentence = (s) => DURATION.test(s) && MOVE.test(s);
+// 所要時間の文: 時間の数字（分・時間・時間半）と、移動の語を同じ文に含む。
+// 2026-12-11: 判定とページの meta の作り方は src/lib/metaDescription.mjs に移した（ページと監査が同じ関数を呼ぶ）
+import { isTravelTimeSentence, metaDescriptionOf } from '../src/lib/metaDescription.mjs';
+export { isTravelTimeSentence };
 const EVAL = /正解|気持ちい|気持ちよ|最高|おすすめ|オススメ|絶対|ぜひ|贅沢|素晴らしい|すばらしい|見逃せ|間違いな|たまらな|堪らな|感動|心地|至福|格別|正直|と思う|と感じ|癒/;
 const bad = (s) => EVAL.test(s) || NG_PHRASES.some((p) => s.includes(p)) || NG_HEDGE.some((p) => s.includes(p));
 
+// ページ（[id].astro）と同じ関数で、今の meta を出す
 export const metaNow = (d) => {
-  const sc = d.seo ?? d.carFree?.seo;
-  if (sc?.description) return { text: sc.description, src: 'seo' };
   const art = path.join(root, 'src/data/articles', `${d.id}.json`);
-  if (fs.existsSync(art)) { const lead = JSON.parse(fs.readFileSync(art, 'utf8')).lead; if (lead) return { text: lead.slice(0, 120), src: 'lead' }; }
-  const t = d.description || '';
-  const text = t.length <= 130 ? t : (() => { const head = t.slice(0, 130); const cut = head.lastIndexOf('。'); return cut >= 60 ? head.slice(0, cut + 1) : head.slice(0, 118) + '…'; })();
-  return { text, src: 'description' };
+  const lead = fs.existsSync(art) ? JSON.parse(fs.readFileSync(art, 'utf8')).lead : '';
+  return metaDescriptionOf(d, lead);
 };
 
 export function buildMeta(d) {
