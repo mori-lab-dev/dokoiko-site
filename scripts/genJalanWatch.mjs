@@ -9,7 +9,7 @@
  * 保存データの場所は環境変数 JALAN_WATCH_DIR（既定 ~/.private/jalan_kyushu_watch）。
  * 読めないときは何も書かずに終了コード 1（前の jalanWatch.json がそのまま使われ、ページ側が取得時刻で古さを判定する）。
  */
-import { readFileSync, writeFileSync } from 'fs';
+import { readFileSync, writeFileSync, statSync } from 'fs';
 import { homedir } from 'os';
 import path from 'path';
 
@@ -22,7 +22,9 @@ function load() {
   const snap = JSON.parse(readFileSync(path.join(DIR, 'snapshot.json'), 'utf8'));
   const times = JSON.parse(readFileSync(path.join(DIR, 'fetch_times.json'), 'utf8'));
   if (!Array.isArray(times) || times.length === 0) throw new Error('取得時刻の記録が空');
-  const fetchedAt = new Date(Math.max(...times) * 1000);
+  // 2026-12-14: 取得時刻の記録（fetch_times.json）は、robots.txt で不許可になった試みも数える（上限の数え方）。
+  // そのため、ページに出す取得時刻は「中身を保存した時刻」＝ snapshot.json の更新時刻にする（公開の道具 publish_dokoiko.py の saved_state と同じ）
+  const fetchedAt = statSync(path.join(DIR, 'snapshot.json')).mtime;
   const pages = {};
   for (const [key, label] of [['stay', '国内宿・ホテル'], ['pack', 'じゃらんパック']]) {
     const p = snap[key] || {};
