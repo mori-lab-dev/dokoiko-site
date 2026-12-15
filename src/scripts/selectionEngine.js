@@ -1,5 +1,5 @@
 import { calculateTravelTimeDetail, calculateDistanceStars, haversineKm } from './distanceCalculator.js';
-import { SPOT_IDS } from '../lib/destUnit.mjs';   // 2026-12-12: スポット（1か所）の旅先の表（scripts/buildDestUnit.py で作る・データは変えない）
+import { SPOT_IDS, UNSURE_IDS, LEGACY_SPOT_IDS } from '../lib/destUnit.mjs';   // 2026-12-12: スポット（1か所）の旅先の表（scripts/buildDestUnit.py で作る・データは変えない）
 
 function isValidOnsen(dest) {
   return (dest.onsenLevel ?? 0) >= 2;
@@ -206,6 +206,26 @@ export function minTravelMinutes(stayType, departure = '') {
 }
 
 // minMinutes: 片道の所要時間の下限（分）。渡さなければ minTravelMinutes（泊数と出発地から決まる）。0 で下限なし（12/11 より前と同じ）。
+/**
+ * 地域だけに絞る（2026-12-15・本人の判断）。pool: 絞る前の候補。
+ * tier: 'strict' = 地域だけ（スポットも迷うも外した）／'unsure' = 件数が足りないので、迷うも入れた（スポットは外した）／'asis' = それでも足りないので今のまま（12/12 の規則: 日帰りは絞らない・泊まりは旧スポットを外す）。
+ * 件数の数え方は、テーマで絞る前の候補（「こだわらない」）。
+ */
+export function unitFilter(pool, stayType = '1night') {
+  const strict = pool.filter(d => !SPOT_IDS.has(d.id) && !UNSURE_IDS.has(d.id));
+  const info = { n: pool.length, strict: strict.length };
+  if (strict.length >= STAY_FILTER_MIN) return { pool: strict, tier: 'strict', ...info };
+  const noSpot = pool.filter(d => !SPOT_IDS.has(d.id));
+  info.noSpot = noSpot.length;
+  if (noSpot.length >= STAY_FILTER_MIN) return { pool: noSpot, tier: 'unsure', ...info };
+  // 今のまま（12/12 の規則）: 日帰りは絞らない。泊まりは旧スポットを外す（外して足りなければ外さない）
+  if (stayType !== 'daytrip') {
+    const k = pool.filter(d => !LEGACY_SPOT_IDS.has(d.id));
+    if (k.length >= STAY_FILTER_MIN) return { pool: k, tier: 'asis', ...info };
+  }
+  return { pool, tier: 'asis', ...info };
+}
+
 export function buildShuffledPool(destinations, stayType, theme, departure = '', nearestHub = null, excludeCar = false, situation = null, rng = Math.random, minMinutes = minTravelMinutes(stayType, departure)) {
   const c = themedCandidates(destinations, stayType, theme, departure, nearestHub, excludeCar, situation, minMinutes);
   return weightedShuffle(c.fellBack ? c.base : c.themed, theme, departure, rng, stayType);
@@ -248,13 +268,18 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
 
   // 泊まりのときだけ、順に絞る。どちらも、外すと STAY_FILTER_MIN より少なくなる組は外さない（テーマで絞る前の数で決める）
   //   案5: 日帰り向きで泊まる手がかりの無い旅先を外す
-  //   案2（2026-12-12 本人の決定）: スポット（山・滝・寺社・城・公園・施設など1か所）を外す。地域だけを引く
+  //   案2（2026-12-12 本人の決定）→ 2026-12-15 に厳しくし直した（本人の判断）: スポット（施設・1か所）を、日帰りも含めて外す。地域だけを引く。
+  //     「迷う」（地域かスポットか決めきれないもの）も外す。外すと STAY_FILTER_MIN 未満になる組は、その組だけ「迷う」を入れる（スポットは外す）。
+  //     それでも足りない組だけ、今のまま（日帰りは絞らない・泊まりは案5 まで＝例外の組。unitFilter の tier が 'asis'）
+  let unitInfo = null;                                              // 地域だけに絞ったときの段（件数表・例外の組の確かめ用）
   function stayFilter(pool) {
-    if (stayType === 'daytrip') return pool;
-    const k5 = pool.filter(d => !isWeakForStay(d));
-    const p5 = k5.length >= STAY_FILTER_MIN ? k5 : pool;
-    const k2 = p5.filter(d => !SPOT_IDS.has(d.id));
-    return k2.length >= STAY_FILTER_MIN ? k2 : p5;
+    let p = pool;
+    if (stayType !== 'daytrip') {                                  // 案5（泊まりのときだけ）
+      const k5 = pool.filter(d => !isWeakForStay(d));
+      p = k5.length >= STAY_FILTER_MIN ? k5 : pool;
+    }
+    unitInfo = unitFilter(p, stayType);
+    return unitInfo.pool;
   }
 
   function matchesStayType(d) {
@@ -289,7 +314,7 @@ export function themedCandidates(destinations, stayType, theme, departure = '', 
 
   if (finalPool.length > 0) {
     const themed = theme ? finalPool.filter(d => matchTheme(d, theme)) : finalPool;
-    return { base: finalPool, themed, fellBack: !!theme && themed.length === 0 };
+    return { base: finalPool, themed, fellBack: !!theme && themed.length === 0, unit: unitInfo };
   }
 
   const BAD_TYPES_GLOBAL = new Set(['airport', 'station', 'terminal', 'transport_hub', 'access_point']);
