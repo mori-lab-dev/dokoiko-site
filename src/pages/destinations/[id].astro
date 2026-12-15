@@ -1853,13 +1853,6 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                 </div>
               );
             })}
-            {g.modelCourse && (
-              <div class="course-section">
-                <h3>{g.title}のモデルコース</h3>
-                {g.modelCourse.daytrip && (<div class="course-card course-daytrip"><span class="course-label">Day Trip</span>{g.modelCourse.daytrip}</div>)}
-                {g.modelCourse.onenight && (<div class="course-card course-onenight"><span class="course-label">1 Night</span>{g.modelCourse.onenight}</div>)}
-              </div>
-            )}
             {g.tips && (<div class="tips-box"><span class="tips-label">{g.title}の Travel Tips</span>{typeof g.tips === 'string' ? g.tips : g.tips.join('\n')}</div>)}
             {g.bestSeason && (<div class="info-cards"><div class="info-card"><div class="info-card-label">{g.title}の Best Season</div><div class="info-card-value">{g.bestSeason}</div></div></div>)}
             {g.stay && g.stay.name && (<p class="merged-group-stay">{g.title}のおすすめの宿: {g.stay.name}</p>)}
@@ -2523,24 +2516,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       </div>
     )}
 
-    <!-- モデルコース（2026-12-16・本人の指示: 時刻・順番に出どころが無いため、調べが済むまで近くの旅先の下へ下げた） -->
-    {article?.modelCourse && (
-      <div class="course-section">
-        <h2>モデルコース</h2>
-        {article.modelCourse.daytrip && (
-          <div class="course-card course-daytrip">
-            <span class="course-label">Day Trip</span>
-            {article.modelCourse.daytrip}
-          </div>
-        )}
-        {article.modelCourse.onenight && (
-          <div class="course-card course-onenight">
-            <span class="course-label">1 Night</span>
-            {article.modelCourse.onenight}
-          </div>
-        )}
-      </div>
-    )}
+    {/* モデルコースの段は表示しない（2026-12-16・本人の決定）: 時刻・所要・順番が旅先ページ・データに出どころの無い作りもの（調べ: logs/spots_20261216/モデルコースの調べ.txt）。データ（article.modelCourse）は消していない。 */}
 
     <!-- ハブ都市ページリンク -->
     {hubCity && (
