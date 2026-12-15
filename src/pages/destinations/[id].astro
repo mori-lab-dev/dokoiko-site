@@ -1959,25 +1959,6 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       </div>
     ))}
 
-    <!-- モデルコース -->
-    {article?.modelCourse && (
-      <div class="course-section">
-        <h2>モデルコース</h2>
-        {article.modelCourse.daytrip && (
-          <div class="course-card course-daytrip">
-            <span class="course-label">Day Trip</span>
-            {article.modelCourse.daytrip}
-          </div>
-        )}
-        {article.modelCourse.onenight && (
-          <div class="course-card course-onenight">
-            <span class="course-label">1 Night</span>
-            {article.modelCourse.onenight}
-          </div>
-        )}
-      </div>
-    )}
-
     <!-- 旅のヒント -->
     {article?.tips && (
       <div class="tips-box">
@@ -2537,6 +2518,25 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
               <><a href={`/destinations/${d.id}/`}>{d.name}（{d.prefecture}）</a>{i < sameTagMore.length - 1 ? '、' : ''}</>
             ))}
           </p>
+        )}
+      </div>
+    )}
+
+    <!-- モデルコース（2026-12-16・本人の指示: 時刻・順番に出どころが無いため、調べが済むまで近くの旅先の下へ下げた） -->
+    {article?.modelCourse && (
+      <div class="course-section">
+        <h2>モデルコース</h2>
+        {article.modelCourse.daytrip && (
+          <div class="course-card course-daytrip">
+            <span class="course-label">Day Trip</span>
+            {article.modelCourse.daytrip}
+          </div>
+        )}
+        {article.modelCourse.onenight && (
+          <div class="course-card course-onenight">
+            <span class="course-label">1 Night</span>
+            {article.modelCourse.onenight}
+          </div>
         )}
       </div>
     )}
