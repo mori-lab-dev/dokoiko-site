@@ -29,12 +29,13 @@ export async function prepareShareFonts(text) {
 
 /**
  * g: canvas の 2D コンテキスト。
- * opts: { quizMap, name, prefecture, map: {x,y}|null, departure, stayLabel, parts: {main}|null }
+ * opts: { quizMap, name, prefecture, map: {x,y}|null, departure, stayLabel, parts: {main}|null, spots?: string[] }
+ *   spots（2026-12-16）: 見どころの名前（旅先ページのスポット。src/lib/cardSpots.mjs）。上から最大2つを「見どころ：A・B」の1行に（入らなければ減らす。0なら行を出さない）
  *   parts は travelParts(minutes, rounded) の戻り値（所要時間の本体「2時間10分」）。表示は「<本体>」＋「の目安」で、目安は必ず付く。
  * 戻り値: 描いた文字列の一覧（安全検索・内容の確かめに使う）。
  */
 export function drawShareImage(g, opts) {
-  const { quizMap, name, prefecture, map, departure, stayLabel, parts } = opts;
+  const { quizMap, name, prefecture, map, departure, stayLabel, parts, spots = [] } = opts;
   const W = SHARE_W, H = SHARE_H;
   const texts = [];
   const rawFill = CanvasRenderingContext2D.prototype.fillText;
@@ -89,7 +90,11 @@ export function drawShareImage(g, opts) {
     g.font = `700 30px ${SANS}`; g.fillStyle = SUB; g.fillText(`${departure} 発`, LX + stW + 16, y + 22);
     y += 40 + 18;
 
-    const FOOT = 64, boardY = y, boardH = (H - 40) - FOOT - 18 - boardY;
+    // 見どころの1行（名前の板の下・都道府県の行の上）。幅に入る範囲で最大2つ
+    g.font = `700 24px ${SANS}`;
+    const spotNames = []; for (const n of spots) { const t = `見どころ：${[...spotNames, n].join('・')}`; if (g.measureText(t).width <= LW) spotNames.push(n); if (spotNames.length === 2) break; }
+    const SPOTH = spotNames.length ? 40 : 0;
+    const FOOT = 64, boardY = y, boardH = (H - 40) - FOOT - 18 - boardY - SPOTH;
     g.fillStyle = FRAME; rr(LX, boardY, LW, boardH, 12); g.fill();
     const NPX = 28, NPY = 18;
     const fit = fitShareName(name, (t, px) => { g.font = boldFont(px); return g.measureText(t).width; },
@@ -98,7 +103,8 @@ export function drawShareImage(g, opts) {
     const lh = fit.size * 1.05, top0 = boardY + boardH / 2 - (lh * fit.lines.length) / 2 + lh / 2;
     fit.lines.forEach((l, i) => g.fillText(l, LX + NPX, top0 + i * lh));
 
-    const fy = boardY + boardH + 18 + FOOT / 2 + 6;
+    if (spotNames.length) { g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.font = `700 24px ${SANS}`; g.fillStyle = DIM; g.fillText(`見どころ：${spotNames.join('・')}`, LX, boardY + boardH + 32); }
+    const fy = boardY + boardH + SPOTH + 18 + FOOT / 2 + 6;
     g.textBaseline = 'alphabetic';
     g.font = `700 32px ${SANS}`; g.fillStyle = INK; g.fillText(prefecture || '', LX, fy + 12);
     let fx = LX + g.measureText(prefecture || '').width + 24;

@@ -1260,6 +1260,7 @@ import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } f
 import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
 import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL, formatTime, boardPerLine } from '../scripts/gachaCore.js';
 import { miniMapSvg } from '../scripts/miniMap.js';
+import { cardLine } from '../lib/cardSpots.mjs';
 import { drawShareImage, prepareShareFonts, SHARE_W, SHARE_H } from '../scripts/shareCanvas.js';
 import quizMap from '../data/quizMap.json';
 
@@ -1273,6 +1274,7 @@ const state = {
   pool: [] as any[],
   themeFellBack: false,   // 2026-12-11: テーマが0件で、テーマなしの候補から引いたか
   poolIndex: 0,
+  cardSpots: {} as Record<string, string[]>,   // 2026-12-16: 結果カードの「見どころ」の名前（public/data/cardSpots.json・規則は src/lib/cardSpots.mjs）
   hotelIds: null as Set<string> | null,     // 旅先ページに宿のセクションがある旅先（ビルドが dist/data/hotelSections.json に出す。読めなければ「宿を探す」ボタンは出さない）
 };
 
@@ -1339,6 +1341,7 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
       const hr = await fetch('/data/hotelSections.json');
       if (hr.ok) state.hotelIds = new Set((await hr.json()).withHotelSection || []);
     } catch (_) { /* 読めなければボタンを出さない */ }
+    try { const sr = await fetch('/data/cardSpots.json'); if (sr.ok) state.cardSpots = await sr.json(); } catch (_) { /* 読めなければ見どころの行を出さない */ }
     const res = await fetch('/data/destinations.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.destinations = await res.json();
@@ -1550,7 +1553,7 @@ function showResults(animate = false) {
   const tr = travelOf(city);
   // 2026-12-12（本人の決定）: 泊まり（1泊・2泊）のときだけ、泊まる理由を1行（宿の例：○○／温泉地／島に泊まる）。どれも無ければ出さない。日帰りは出さない
   const stayLine = state.stayType !== 'daytrip' ? stayReason(city) : null;
-  const label = travelLabel(tr.minutes, tr.rounded);
+  const spotsShown = cardLine(state.cardSpots[city.id] || []);   // 2026-12-16: 見どころ（旅先ページのスポット名・上から最大3つ・名前だけ）
   const parts = travelParts(tr.minutes, tr.rounded);
 
   const hubs = JSON.parse(document.getElementById('app')!.dataset.hubs || '{}');
@@ -1582,6 +1585,7 @@ function showResults(animate = false) {
       </div>
     </div>
     ${stayLine ? `<div class="g-stay" data-stay-kind="${esc(stayLine.kind)}">${esc(stayLine.text)}</div>` : ''}
+    ${spotsShown.length ? `<div class="g-stay g-spots">見どころ：${spotsShown.map(esc).join('・')}</div>` : ''}
     <div class="g-actions">
       <a class="g-btn pri" data-cta="page" href="${destHref}"><span>旅先ページを見る</span><span>→</span></a>
       <div class="g-book" aria-label="予約へ">
@@ -1698,7 +1702,7 @@ async function makeShareBlob(city: any): Promise<Blob | null> {
   const cv = document.createElement('canvas');
   cv.width = SHARE_W; cv.height = SHARE_H;
   const g = cv.getContext('2d')!;
-  drawShareImage(g, { quizMap, id: city.id, name, prefecture: city.prefecture || '', map: city.map || null, departure: state.departure, stayLabel: stay, parts });
+  drawShareImage(g, { quizMap, id: city.id, name, prefecture: city.prefecture || '', map: city.map || null, departure: state.departure, stayLabel: stay, parts, spots: (state.cardSpots[city.id] || []).slice(0, 6) });
   return await new Promise((res) => cv.toBlob(res, 'image/png'));
 }
 

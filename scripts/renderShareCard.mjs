@@ -14,6 +14,7 @@ import { chromium } from 'playwright';
 import { buildPool, mulberry32, travelParts, travelLabel, STAY_LABEL } from '../src/scripts/gachaCore.js';
 import { DEPARTURES } from '../src/scripts/dokoikoConstants.js';
 import { project } from './lib/quizFrames.mjs';
+import { spotNamesFor } from '../src/lib/cardSpots.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -36,6 +37,10 @@ const parts = travelParts(c.travelTimeMinutes, !!c.travelTimeRounded);
 const label = travelLabel(c.travelTimeMinutes, !!c.travelTimeRounded);
 const pin = (typeof c.lat === 'number' && typeof c.lng === 'number') ? project(c.lat, c.lng) : null;
 const map = pin ? { x: pin.x, y: pin.y } : null;
+// 見どころ（旅先ページのスポット名・規則は src/lib/cardSpots.mjs。トップの結果カードと同じ）
+const adir = path.join(root, 'src/data/articles'); let art = null;
+if (fs.existsSync(adir)) { const f = fs.readdirSync(adir).find((x) => x.normalize('NFC') === `${id}.json`); if (f) art = JSON.parse(fs.readFileSync(path.join(adir, f), 'utf8')); }
+const spots = spotNamesFor(c, art, 6).names;
 
 const HTML = `<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
@@ -71,7 +76,7 @@ try {
     g.translate((OW - m.SHARE_W * k) / 2, (OH - m.SHARE_H * k) / 2); g.scale(k, k);
     const texts = m.drawShareImage(g, opts);
     return { dataUrl: cv.toDataURL('image/png'), texts, fontOk };
-  }, { OW, OH, opts: { quizMap, name, prefecture: c.prefecture || '', map, departure: from, stayLabel: STAY_LABEL[stay], parts } });
+  }, { OW, OH, opts: { quizMap, name, prefecture: c.prefecture || '', map, departure: from, stayLabel: STAY_LABEL[stay], parts, spots } });
   if (errs.length) fail(`ページの中でエラー: ${errs[0].slice(0, 160)}`);
   fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
   fs.writeFileSync(out, Buffer.from(res.dataUrl.split(',')[1], 'base64'));
