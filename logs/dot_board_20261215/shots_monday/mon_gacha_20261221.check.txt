@@ -1,0 +1,26 @@
+画像: /private/tmp/claude-501/-Users-moririn-MORI-LAB/d398e6cc-b894-40e7-a26a-ceec902d8e65/scratchpad/dot/mon/out/2026-12-21/mon_gacha.png
+代替テキスト（38字）: 旅先ガチャ。旭川から引いたら白老（北海道）が出た。所要時間は目安 約3時間。
+使った素材:
+  - どこ行こ？の旅先データ（projects/dokoiko-site の destinations.json）とサイトの旅先ガチャの処理（日付を乱数の種に使った1件）
+  - カードの描画: サイトの「この旅先をシェア」のシェア画像と同じ部品（dokoiko-site の src/scripts/shareCanvas.js）をブラウザで動かして描いた
+  - 日本地図: サイトの診断で使っている自前の輪郭（src/data/quizMap.json・Natural Earth のパブリックドメイン）に旅先の位置を点で示した。N03・Google の地図ではない
+  - 写真・ロゴ・Google のデータ: なし
+  - フォント DotGothic16（旅先名・所要時間・飾り・SIL OFL）・Noto Sans JP（SIL OFL）。どちらも Google Fonts
+画像内の文字列:
+  - 旅先ガチャ
+  - 次の行き先
+  - NEXT DESTINATION
+  - #旅先ガチャ
+  - どこ行こ？
+  - tabidokoiko.com
+  - 1泊
+  - 旭川 発
+  - 白老
+  - 北海道
+  - 3時間
+  - の目安
+本文と対応させる値: ["白老", "旭川", "3時間"]
+安全検索（勤務先・実名・位置情報・鍵・ID・個人データ・非公開の一覧・N03）: ヒット 0 件
+禁止語の一覧: 禁止語の一覧は使わない設定（本人の判断）
+要確認（止めない）: 0 件
+PNG のチャンク: IHDR・IDAT・IEND（メタデータなし）
