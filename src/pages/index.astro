@@ -1446,6 +1446,16 @@ function retry() {
   document.getElementById('result')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+// 2026-12-16（本人の依頼 D）: 日帰りで引いた結果から、同じ出発地・同じテーマで、泊数を1泊にして引き直す（条件の欄も1泊に変わる）
+function retryOneNight() {
+  const cur = state.pool[state.poolIndex];
+  try { pushGa('event', 'gacha_cta_click', { destination_id: cur?.id || '', cta: 'retry_1night', departure: state.departure, transport_type: 'beacon' }); } catch (_) { /* 計測は結果に影響させない */ }
+  state.stayType = '1night';
+  if (staySel) staySel.value = '1night';
+  refreshThemeOptions();
+  go();
+}
+
 function encodeUrl() {
   const p = new URLSearchParams();
   p.set('from', state.departure);
@@ -1594,6 +1604,7 @@ function showResults(animate = false) {
         ${hasBook ? `<a class="g-btn g-book-btn" id="g-car" data-cta="car" href="${destHref}#rentacar"><span>レンタカー・体験</span></a>` : ''}
       </div>
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
+      ${state.stayType === 'daytrip' ? `<button type="button" id="retry1-btn" class="g-btn"><span>1泊で引き直す</span><span>→</span></button>` : ''}
       ${sendHtml}
       <p class="g-links">${hubLink}<a href="/ouen-wari/">応援割のまとめ</a></p>
     </div>
@@ -1711,6 +1722,7 @@ document.addEventListener('click', (e) => {
 
   if (t.closest('#go-btn')) { go(); return; }
   if (t.closest('#retry-btn')) { retry(); return; }
+  if (t.closest('#retry1-btn')) { retryOneNight(); return; }
   if (t.closest('#g-send') || t.closest('#g-save')) { saveShareImage(); return; }
   if (t.closest('#g-tox')) { openXIntent(); return; }   // share_click（method=x_intent）を送って、X の投稿画面を新しいタブで開く
 });
