@@ -57,6 +57,13 @@ SPOT_FIRST = re.compile(r"(美術館|博物館|施設|醸造場|蒸溜所|牧場
 REGION_FIRST = re.compile(r"(町|村|市|集落|エリア|地区|一帯|産地|拠点|漁村|港町|宿場町|山里|里|リゾート|地域|盆地|平野|峡谷|渓谷|高原|半島|温泉街|温泉郷|町並み)(だ|である|です)。$")
 
 
+# 2026-12-15（本人の判断・2回目）: 登ってその山で1日を過ごせる山（名前が 山・岳・峰 で終わり、名前か説明文に 登山・ハイキング・山頂 などの語がある）は地域。寺社1か所はスポットのまま
+MOUNTAIN_WORDS = re.compile(r"(登山|ハイキング|山頂|縦走|登頂|トレッキング)")
+MOUNTAIN_REGION_IDS = {"oyama-afuri"}   # 本人の例「大山阿夫利神社の大山」（説明文に登山の語は無いが、下山・ケーブルカーで山を上る場所。名前は神社だが、山で1日を過ごす）
+# 迷うだった旅先を地域に戻すとき、スポットにするもの（商店街・通り1本・屋台・街道）
+STREET_SPOT = re.compile(r"(商店街|通り|屋台|街道)$")
+
+
 def side_unit(t):
     t = t.strip()
     if REGION_STRICT.search(t) or REGION_ANY.search(t): return "r"
@@ -68,6 +75,7 @@ def classify(d):
     name = re.sub(r"[（(].*?[）)]", "", d.get("name") or "").strip()
     t = d.get("destType")
     first = (d.get("description") or "").split("。")[0] + "。"
+    if d.get("id") in MOUNTAIN_REGION_IDS: return "地域", "登って1日を過ごせる山（本人の例）"
     if d.get("isIsland") or t == "island": return "地域", "離島"
     if t == "onsen" or name.endswith(("温泉", "温泉郷", "温泉街")):
         if t == "onsen" and name.endswith("漁港"): return "スポット", "名前の語尾が施設（漁港）"
@@ -90,6 +98,8 @@ def classify(d):
     if re.search(r"(町|エリア|一帯|地区|集落)(だ|である)。$", first): return "地域", "説明文の1文目が「〜の町だ」「エリアだ」など"
     if AREA_SUFFIX.search(name): return "地域", "名前の語尾（銀山・山地・高原など）"
     if AREA_FIRST.search(first) and not re.search(STRONG_ONE, name): return "地域", "説明文の1文目が町・エリアなど"
+    if re.search(r"(山|岳|峰|嶽)$", name) and MOUNTAIN_WORDS.search(name + (d.get("description") or "")):
+        return "地域", "登って1日を過ごせる山（名前か説明文に登山・ハイキング・山頂などの語がある）"
     if SPOT_NAME.search(name):
         return ("地域", f"名前の語尾はスポットだが destType={t}") if t in AREA_TYPES else ("スポット", "名前の語尾がスポット")
     # 12/12 の調べで「迷う」だったもの（前は地域扱い）。もう一度、説明文の1文目で分ける
@@ -99,7 +109,9 @@ def classify(d):
     nm0 = re.sub(r"[（(].*?[）)]", "", name)
     if re.search(re.escape(nm0) + r"(市|町|村|区)", first) or re.search(r"(高原|渓谷|峡谷|半島|盆地|地帯|宿場町|町並み|集落)", first):
         return "地域", "（迷う→）説明文の1文目に町・村・高原・渓谷・半島・盆地などと書いてある"
-    return "迷う", "決まらない（迷う）→ ガチャには出さない"
+    # 迷うだったものは、地域に戻す（湖・景勝地・街区はガチャに出す）。ただし商店街・通り1本・屋台・街道はスポット
+    if STREET_SPOT.search(name): return "スポット", "（迷う→）商店街・通り1本・屋台・街道"
+    return "地域", "（迷う→）湖・景勝地・街区などは地域に戻した（本人の判断 12/15）"
 
 
 # ── 陸（県の形の多角形） ──
