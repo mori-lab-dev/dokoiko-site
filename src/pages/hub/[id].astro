@@ -107,19 +107,11 @@ const hubDestObj = (destinations as any[]).find((d: any) => d.id === hub.id);
 const hubPhoto = hubDestObj ? creditedHero(hubDestObj, { unsplash: false }) : null;
 const hubImage = hubPhoto ? `https://tabidokoiko.com${hubPhoto}` : null;
 
-const title = hub.id === 'tokyo'
-  ? `東京から行ける旅先${hubDests.length}か所｜日帰り・宿泊で探す`
-  : `${hub.name}を拠点に旅する｜${hub.prefecture}から行けるおすすめ旅先${hubDests.length}選`;
-// 説明文は100字で機械的に切らず、句点（。）の切れ目で切る（途中で切れて「…マン 宮古島を起点に」とつながるのを防ぐ）
-const hubLead = (() => {
-  const sents = (hub.desc as string).split(/(?<=。)/).map((x: string) => x.trim()).filter(Boolean);
-  let out = '';
-  for (const x of sents) { if ((out + x).length > 100) break; out += x; }
-  return out || sents[0] || '';
-})();
-const description = hub.id === 'tokyo'
-  ? `羽田・成田の2空港と新幹線4路線が集まる東京を起点に、日帰り・宿泊で行ける旅先${hubDests.length}か所を紹介。近郊の鎌倉・箱根・日光・富士山などの日帰り先も載せています。`
-  : `${hubLead} ${hub.name}を起点に日帰り・宿泊で行けるおすすめ旅先${hubDests.length}か所を紹介。`;
+// 2026-12-15（本人の判断・案A）: 検索語の形（「<都市>から 一泊 旅行」「<都市>から行ける観光地」）に合わせた title・description。数字は入れない・「おすすめ」は入れない。h1・本文・並びは変えない
+const prefShort = hub.prefecture === '北海道' ? '北海道' : String(hub.prefecture).replace(/[都府県]$/, '');
+const sameAsPref = hub.name === prefShort || prefShort.includes(hub.name);
+const title = `${hub.name}から一泊旅行｜${sameAsPref ? `${hub.name}から行ける観光地` : `${hub.name}・${prefShort}から行ける観光地`}`;
+const description = `${hub.name}から一泊旅行で行ける旅先を、日帰り・1泊・2泊以上に分けて紹介。${hub.name}から行ける観光地を、所要時間の目安つきで探せます。`;
 
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
