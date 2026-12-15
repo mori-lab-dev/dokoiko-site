@@ -27,6 +27,7 @@ import { rakutenKeywordSearchTarget } from '../../../scripts/rakutenUrl.js';
 import fs from 'fs';
 import path from 'path';
 import { relatedFor } from '../../lib/related';
+import spotDescFix from '../../data/spotDescFix.json';   // 2026-12-16（本人の依頼 B 3d）: 短い見どころの説明を事実だけの1〜2文に直した分（書く担当・照らす担当・機械で照合済み）
 import { spotNamesFor, cardLine } from '../../lib/cardSpots.mjs';
 import { NEARBY, AREA_OF } from '../../lib/destNearby.mjs';   // 2026-12-12: 近くの見どころ（地域 → 15km 以内のスポット）／この辺りの旅先（スポット → 地域）。scripts/buildDestUnit.py で作る
 
@@ -1920,7 +1921,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
         {((dest as any).spots).map((spot: any, i: number) => {
           const name = typeof spot === 'string' ? spot : spot.name;
           const imageUrl = typeof spot === 'object' ? creditedSpotImage(spot) : null;
-          const spotDesc = typeof spot === 'object' ? spot.description : null;
+          const spotDesc = typeof spot === 'object' ? (((spotDescFix as any)[dest.id] || {})[spot.name] || spot.description) : null;
           // spot画像はほとんどが Wikimedia Commons 由来で、CC BY / CC BY-SA は
           // 著作者表示が条件になっている。データには imageCredit が入っていたのに
           // 描画されておらず、表示義務を満たしていなかったのでここで出す。
