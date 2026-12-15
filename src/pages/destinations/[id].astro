@@ -2327,7 +2327,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     {featuredStay && (
       <div class="fs-card">
         <div class="fs-body">
-          <p class="fs-eyebrow">おすすめの宿はこちら</p>
+          <p class="fs-eyebrow">宿を探す</p>
           <h3 class="fs-name">{featuredStay.name}</h3>
           {featuredStay.catchcopy && <p class="fs-catch">{featuredStay.catchcopy}</p>}
           {(fsShuttleText || featuredStay.accessStation) && (
@@ -2357,7 +2357,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     <!-- レンタカー（自然・絶景・秘境系のみ） -->
     {(dest as any).rentalCarRecommended && (
       <div class="hotel-section rentacar-recommended" id="rentacar" style="margin-top:24px;">
-        <h2 class="section-title">{dest.name}はレンタカーがおすすめ</h2>
+        <h2 class="section-title">{dest.name}での移動</h2>
         <p class="hotel-description" style="font-size:13px;color:#888;">現地で自由に動きたいならレンタカーが便利です</p>
         <div class="hotel-cards">
           <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3764408&pid=892559858&vc_url=https%3A%2F%2Fwww.jalan.net%2Frentacar%2F" target="_blank" rel="sponsored noopener" class="hotel-card hotel-card-jalan">
