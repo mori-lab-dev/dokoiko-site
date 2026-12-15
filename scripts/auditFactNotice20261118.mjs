@@ -2,7 +2,7 @@
 /**
  * auditFactNotice20261118.mjs — 旅先ページ全部に、共通の注意書きが「1つだけ」あるかの検査（2026-11-18）。
  *   対象: dist/destinations/<id>/index.html。転送ページ（meta refresh）は対象外。診断（/quiz/）・応援割・hub・一覧は、注意書きが「無い」ことを確かめる。
- *   旅先ページごとに: ① data-fact-notice の要素がちょうど1つ ② 文言が決めたとおり ③ 「◯◯のおすすめスポット」の見出しの直後にある
+ *   旅先ページごとに: ① data-fact-notice の要素がちょうど1つ ② 文言が決めたとおり ③ 「◯◯の見どころ」の見出しの直後にある
  *   出力の最終行: `注意書きの違反: N`（auditAll が読む）。終了コード: 違反があれば 1
  * usage: node scripts/auditFactNotice20261118.mjs [distDir]   試験用に dist を差し替えられる
  */
@@ -20,7 +20,7 @@ for (const id of fs.readdirSync(dir)) {
   if (n !== 1) { bad.push(`${id}: 注意書きが${n}個`); continue; }
   const m = h.match(/<p[^>]*data-fact-notice[^>]*>([^<]*)<\/p>/);
   if (!m || m[1].trim() !== TEXT) bad.push(`${id}: 文言が違う`);
-  if (!/<h2[^>]*class="[^"]*spots-heading[^"]*"[^>]*>[^<]*のおすすめスポット<\/h2>\s*<p[^>]*data-fact-notice/.test(h)) bad.push(`${id}: 「おすすめスポット」の見出しの直下にない`);
+  if (!/<h2[^>]*class="[^"]*spots-heading[^"]*"[^>]*>[^<]*の見どころ<\/h2>\s*<p[^>]*data-fact-notice/.test(h)) bad.push(`${id}: 「見どころ」の見出しの直下にない`);
 }
 // 置いてはいけないページ
 const must0 = ['quiz', 'ouen-wari', 'kagoshima-oen', 'miyazaki-oen', 'index.html', 'hub', 'list'];

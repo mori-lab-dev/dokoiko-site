@@ -1,6 +1,6 @@
 // 注意書きの監査（auditFactNotice20261118.mjs）が違反を検出するかの試験（2026-11-18）。小さな偽の dist を作って流す。
 import fs from 'fs'; import path from 'path'; import { spawnSync } from 'child_process';
-const T = 'おすすめスポット'; const N = '料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。';
+const T = '見どころ'; const N = '料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。';
 const page = (notice, extra = '') => `<html><body><h2 class="spots-heading">Xの${T}</h2>${notice}${extra}</body></html>`;
 const ok = `<p class="fact-notice" data-fact-notice>${N}</p>`;
 const cases = [

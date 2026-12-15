@@ -27,6 +27,7 @@ import { rakutenKeywordSearchTarget } from '../../../scripts/rakutenUrl.js';
 import fs from 'fs';
 import path from 'path';
 import { relatedFor } from '../../lib/related';
+import { spotNamesFor, cardLine } from '../../lib/cardSpots.mjs';
 import { NEARBY, AREA_OF } from '../../lib/destNearby.mjs';   // 2026-12-12: 近くの見どころ（地域 → 15km 以内のスポット）／この辺りの旅先（スポット → 地域）。scripts/buildDestUnit.py で作る
 
 export function getStaticPaths() {
@@ -234,6 +235,11 @@ function safeJalanUrl(rawUrl: string | null | undefined, keyword: string): strin
 // 注目の宿（featured_stay）: 実在・送迎情報をWeb確認済みのキュレーション枠。
 // rakutenUrl/jalanUrl 省略時は宿名での検索リンクにフォールバック（404リスク回避）。
 const featuredStay = (dest as any).featured_stay || null;
+// 2026-12-16（本人の依頼 B 3a）: 説明の下の「この旅先のまとめ」の箱。データにある項目だけ出す
+const kataSpots = cardLine(spotNamesFor(dest, article, 6).names);
+const STAY_JP: Record<string, string> = { daytrip: '日帰り', '1night': '1泊', '2night': '2泊以上', '3night+': '2泊以上' };
+const kataStay = [...new Set(((dest as any).stayAllowed || []).map((x: string) => STAY_JP[x]).filter(Boolean))];
+const kataCar = typeof (dest as any).requiresCar === 'boolean' ? ((dest as any).requiresCar ? '現地の移動に車が必要' : '車なしで行ける') : '';
 // 車なしで行く（試作・長湯／原鶴／黒川）。確認日 '2026年11月4日' を ISO にして枠へ持たせる
 const carFree = (dest as any).carFree || null;
 const carFreeIso = (j: string) => {
@@ -841,6 +847,14 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
      SPOTS
   ═══════════════════════════════════════ */
   .fact-notice { font-size: 13px; line-height: 1.6; color: #666; margin: -6px 0 18px; }
+  .kata-box { margin: 20px 0 28px; padding: 16px 18px; background: #f3f6f4; border: 1px solid #d5e4da; border-radius: 12px; }
+  .kata-title { font-size: 13px; font-weight: 700; color: #2A6049; letter-spacing: 0.06em; margin: 0 0 8px; }
+  .kata-rows { margin: 0; display: grid; gap: 6px; }
+  .kata-rows > div { display: grid; grid-template-columns: 84px 1fr; gap: 8px; font-size: 14px; line-height: 1.7; }
+  .kata-rows dt { color: #5d6b63; }
+  .kata-rows dd { margin: 0; color: #1a1a1a; }
+  .kata-rows [hidden] { display: none; }
+  .kata-note { margin: 8px 0 0; font-size: 12px; color: #7d887f; }
   .spots-heading {
     font-family: 'Noto Serif JP', serif;
     font-size: 20px;
@@ -1719,6 +1733,35 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       )
     )}
 
+    {true && (
+      <div class="kata-box" data-kata-box data-times={JSON.stringify(travelTimes)}>
+        <p class="kata-title">この旅先のまとめ</p>
+        <dl class="kata-rows">
+          <div data-kata-time hidden><dt>出発地から</dt><dd></dd></div>
+          {kataStay.length > 0 && <div><dt>泊数</dt><dd>{kataStay.join('・')}</dd></div>}
+          {kataCar && <div><dt>車</dt><dd>{kataCar}</dd></div>}
+          {kataSpots.length > 0 && <div><dt>見どころ</dt><dd>{kataSpots.join('・')}</dd></div>}
+          {featuredStay?.name && <div><dt>宿の例</dt><dd>{featuredStay.name}</dd></div>}
+        </dl>
+        <p class="kata-note">所要時間は目安です。</p>
+      </div>
+      <script is:inline>
+        (function () {
+          try {
+            var box = document.querySelector('[data-kata-box]'); if (!box) return;
+            var times = JSON.parse(box.getAttribute('data-times') || '[]');
+            var from = new URLSearchParams(location.search).get('from') || localStorage.getItem('departure') || '';
+            var hit = times.filter(function (t) { return t.city === from; })[0];
+            if (!hit) return;
+            var h = Math.floor(hit.min / 60), m = hit.min % 60;
+            var row = box.querySelector('[data-kata-time]');
+            row.querySelector('dd').textContent = from + 'から ' + (h ? h + '時間' : '') + (m ? m + '分' : '') + 'の目安';
+            row.hidden = false;
+          } catch (e) {}
+        })();
+      </script>
+    )}
+
     <!-- 実用情報カード -->
     <div class="info-cards">
       {article?.bestSeason ? (
@@ -1754,7 +1797,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     <!-- スポット (article.sections優先、なければ dest.spots を簡易表示) -->
     {groups && (
       <div>
-        <h2 class="spots-heading">{dest.name}のおすすめスポット</h2>
+        <h2 class="spots-heading">{dest.name}の見どころ</h2>
         <p class="fact-notice" data-fact-notice>料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。</p>
         {(() => { let n = 0; return groups.map((g: any) => (
           <section class="merged-group" id={g.id}>
@@ -1825,7 +1868,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
     )}
     {!groups && article?.sections && article.sections.length > 0 ? (
       <div>
-        <h2 class="spots-heading">{dest.name}のおすすめスポット</h2>
+        <h2 class="spots-heading">{dest.name}の見どころ</h2>
         <p class="fact-notice" data-fact-notice>料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。</p>
         {article.sections.map((section: any, i: number) => {
           const sectionTitle = section.title || section.heading || '';
@@ -1872,7 +1915,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       </div>
     ) : (!groups && ((dest as any).spots && (dest as any).spots.length > 0) && (
       <div>
-        <h2 class="spots-heading">{dest.name}のおすすめスポット</h2>
+        <h2 class="spots-heading">{dest.name}の見どころ</h2>
         <p class="fact-notice" data-fact-notice>料金・営業時間・休館日などは変わることがあります。お出かけ前に、各施設の公式サイトでご確認ください。</p>
         {((dest as any).spots).map((spot: any, i: number) => {
           const name = typeof spot === 'string' ? spot : spot.name;
