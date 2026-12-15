@@ -1275,6 +1275,7 @@ const state = {
   themeFellBack: false,   // 2026-12-11: テーマが0件で、テーマなしの候補から引いたか
   poolIndex: 0,
   cardSpots: {} as Record<string, string[]>,   // 2026-12-16: 結果カードの「見どころ」の名前（public/data/cardSpots.json・規則は src/lib/cardSpots.mjs）
+  activityIds: null as Set<string> | null,   // 旅先ページに体験の枠（#activity）がある旅先
   hotelIds: null as Set<string> | null,     // 旅先ページに宿のセクションがある旅先（ビルドが dist/data/hotelSections.json に出す。読めなければ「宿を探す」ボタンは出さない）
 };
 
@@ -1339,7 +1340,7 @@ if (savedDep && DEPARTURES.includes(savedDep)) {
   try {
     try {
       const hr = await fetch('/data/hotelSections.json');
-      if (hr.ok) state.hotelIds = new Set((await hr.json()).withHotelSection || []);
+      if (hr.ok) { const hj = await hr.json(); state.hotelIds = new Set(hj.withHotelSection || []); state.activityIds = new Set(hj.withActivitySection || []); }
     } catch (_) { /* 読めなければボタンを出さない */ }
     try { const sr = await fetch('/data/cardSpots.json'); if (sr.ok) state.cardSpots = await sr.json(); } catch (_) { /* 読めなければ見どころの行を出さない */ }
     const res = await fetch('/data/destinations.json');
@@ -1580,6 +1581,7 @@ function showResults(animate = false) {
 
   // 旅先ページへは出発地を渡す（?from）。旅先ページはその出発地を選んだ状態で開く（2026-12-08）。共有URL（shareUrl）は変えない
   const destHref = `/destinations/${esc(city.id)}/?from=${encodeURIComponent(state.departure)}`;
+  const hasAct = !!(state.activityIds && state.activityIds.has(city.id));   // 2026-12-16: 体験の枠は、宿の枠が無い旅先にもある
   const hasBook = !!(state.hotelIds && state.hotelIds.has(city.id));   // 宿・レンタカーの枠は同じ条件で出る（旅先ページの #hotel・#rentacar）
   const inner = document.getElementById('result-inner')!;
   inner.innerHTML = `
@@ -1601,7 +1603,7 @@ function showResults(animate = false) {
       <div class="g-book" aria-label="予約へ">
         <a class="g-btn g-book-btn" id="g-access" data-cta="access" href="${destHref}#access"><span>行き方と切符</span></a>
         ${hasBook ? `<a class="g-btn g-book-btn" id="g-hotel" data-cta="hotel" href="${destHref}#hotel"><span>宿</span></a>` : ''}
-        ${hasBook ? `<a class="g-btn g-book-btn" id="g-car" data-cta="car" href="${destHref}#rentacar"><span>レンタカー・体験</span></a>` : ''}
+        ${(hasBook || hasAct) ? `<a class="g-btn g-book-btn" id="g-car" data-cta="car" href="${destHref}#${(state.stayType === 'daytrip' && hasAct) || !hasBook ? 'activity' : 'rentacar'}"><span>レンタカー・体験</span></a>` : ''}
       </div>
       <button type="button" id="retry-btn" class="g-btn"><span>もう一回引く（別の行き先）</span><span>↻</span></button>
       ${state.stayType === 'daytrip' ? `<button type="button" id="retry1-btn" class="g-btn"><span>1泊で引き直す</span><span>→</span></button>` : ''}
@@ -1616,7 +1618,7 @@ function showResults(animate = false) {
   // 結果カードのボタン（旅先ページ・行き方と切符・宿・レンタカー・体験）のクリックを GA4 に送る。ガチャから来た印を sessionStorage に置く（URL は変えない）
   inner.querySelectorAll<HTMLAnchorElement>('a[data-cta]').forEach((a) => {
     const fire = () => {
-      try { sessionStorage.setItem('dk_entry', 'gacha'); } catch (_) { /* 置けなくても進む */ }
+      try { sessionStorage.setItem('dk_entry', 'gacha'); sessionStorage.setItem('dk_stay', state.stayType); } catch (_) { /* 置けなくても進む */ }   // 2026-12-16: affiliate_click の stay（泊数）用
       pushGa('event', 'gacha_cta_click', { destination_id: city.id, cta: a.dataset.cta || '', departure: state.departure, transport_type: 'beacon' });
     };
     a.addEventListener('click', fire);

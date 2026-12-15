@@ -236,6 +236,7 @@ function safeJalanUrl(rawUrl: string | null | undefined, keyword: string): strin
 // 注目の宿（featured_stay）: 実在・送迎情報をWeb確認済みのキュレーション枠。
 // rakutenUrl/jalanUrl 省略時は宿名での検索リンクにフォールバック（404リスク回避）。
 const featuredStay = (dest as any).featured_stay || null;
+const daytripOnly = Array.isArray((dest as any).stayAllowed) && (dest as any).stayAllowed.length > 0 && (dest as any).stayAllowed.every((x: string) => x === 'daytrip');
 // 2026-12-16（本人の依頼 B 3a）: 説明の下の「この旅先のまとめ」の箱。データにある項目だけ出す
 const kataSpots = cardLine(spotNamesFor(dest, article, 6).names);
 const STAY_JP: Record<string, string> = { daytrip: '日帰り', '1night': '1泊', '2night': '2泊以上', '3night+': '2泊以上' };
@@ -2189,6 +2190,27 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
       </div>
     )}
 
+    {/* 2026-12-16（本人の依頼 C）: 泊数が日帰りだけの旅先は、宿より先に体験の枠を置く */}
+    {daytripOnly && (
+      <>
+        <AffiliateNotice />
+        <div class="activity-section" id="activity">
+          <a
+            href={toJalanAffiliate(`https://www.jalan.net/activity/?keyword=${encodeURIComponent(dest.name)}`)}
+            target="_blank"
+            rel="nofollow sponsored noopener"
+            class="hotel-card activity-card"
+          >
+            <div>
+              <p class="hotel-card-name">🎫 体験・アクティビティを探す</p>
+              <p class="hotel-card-desc">{dest.name}周辺の体験プラン・観光チケット</p>
+            </div>
+            <span class="hotel-card-arrow">→</span>
+          </a>
+        </div>
+      </>
+    )}
+
     <!-- 宿泊: 現地泊 / hub泊 / 県庁所在地fallback。離島系 (showDualHotel) はタブ表示 -->
     {showDualHotel ? (
 <AffiliateNotice />
@@ -2385,7 +2407,8 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
           </a>
         </div>
         )}
-        <div class="activity-section">
+        {!daytripOnly && (
+        <div class="activity-section" id="activity">
           <a
             href={toJalanAffiliate(`https://www.jalan.net/activity/?keyword=${encodeURIComponent(dest.name)}`)}
             target="_blank"
@@ -2399,6 +2422,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
             <span class="hotel-card-arrow">→</span>
           </a>
         </div>
+        )}
       </>
     )}
 

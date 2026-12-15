@@ -264,13 +264,15 @@ const ogH = size?.h ?? 675;
           var b = document.body.dataset;
           var scopeEl = kind === 'hotel' ? a.closest('[data-hotel-scope]') : null;
           var entry = 'direct';
-          try { if (sessionStorage.getItem('dk_entry') === 'gacha') entry = 'gacha'; } catch (_) {}
+          var stay = '';
+          try { if (sessionStorage.getItem('dk_entry') === 'gacha') { entry = 'gacha'; var st = sessionStorage.getItem('dk_stay') || ''; stay = st === 'daytrip' ? 'daytrip' : st === '1night' ? '1night' : st === '2night' ? '2night_plus' : ''; } } catch (_) {}
           g('event', 'affiliate_click', {
             partner: partner,
             page_type: b.pageType || '',
             destination_id: b.pageId || '',
             link_kind: kind,
             entry: entry,
+            stay: stay,
             hotel_scope: scopeEl ? scopeEl.getAttribute('data-hotel-scope') : '',
             transport_type: 'beacon'
           });
