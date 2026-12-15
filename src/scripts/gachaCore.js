@@ -37,18 +37,19 @@ export function formatTime(minutes) {
   return m > 0 ? `約${h}時間${m}分` : `約${h}時間`;
 }
 
-/** 結果に出す所要時間。保存された値は「約1時間55分」、丸めた既定値（60/180/360 分など）は「目安 約3時間」。 */
+/** 結果に出す所要時間。保存された値は「約1時間55分」。丸めた既定値（保存値が無く 60/180/360 分などに落ちた値・札幌の直線距離の推定値）は出さない（null）。
+ *  2026-12-15 本人の判断: 決め打ちの値は出さない（700分以上・0分と同じ扱い）。 */
 export function travelLabel(minutes, rounded) {
-  const t = formatTime(minutes);
-  if (!t) return null;
-  return rounded ? `目安 ${t}` : t;
+  if (rounded) return null;
+  return formatTime(minutes);
 }
 
-/** 所要時間を、大きく見せる本体（「2時間10分」）と、丸め値かどうかに分ける。表示できない値は null。 */
+/** 所要時間を、大きく見せる本体（「2時間10分」）に。表示できない値（700分以上・0分）と、丸めた既定値は null（2026-12-15）。表示は必ず「の目安」を付ける。 */
 export function travelParts(minutes, rounded) {
+  if (rounded) return null;
   const t = formatTime(minutes);
   if (!t) return null;
-  return { main: t.replace(/^約/, ''), approx: !!rounded };
+  return { main: t.replace(/^約/, ''), approx: false };
 }
 
 /** 県名の透かし用の短い形（山梨県 → 山梨・東京都 → 東京・京都府 → 京都。北海道はそのまま）。 */
