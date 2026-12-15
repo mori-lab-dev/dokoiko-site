@@ -4,9 +4,9 @@
 // 旅先・所要時間は、サイトのガチャと同じ処理（buildPool）の候補から取る。地図の点は公開用データと同じ投影（scripts/lib/quizFrames.mjs）。
 //
 //   usage: node scripts/renderShareCard.mjs --id <旅先ID> --from <出発地> [--stay 1night] --out <PNG> [--width 1600] [--height 900]
-//   出力: JSON 1行 {ok, id, name, prefecture, minutes, rounded, label, main, stay, stayLabel, from, dotOk, texts, size:[w,h], out}
+//   出力: JSON 1行 {ok, id, name, prefecture, minutes, rounded, label, main, stay, stayLabel, from, fontOk, texts, size:[w,h], out}
 //   出力の大きさが 1200×630 の比と違うときは、同じ地の色で上下（左右）に余白を足して中央に置く（引き伸ばさない）。
-//   外に出る通信は Google Fonts（DotGothic16・Noto Sans JP）だけ。フォントが読めなければ本文の書体で描き、dotOk=false を返す。
+//   外に出る通信は Google Fonts（Noto Sans JP）だけ。太字が読めなければ本文の書体の候補で描き、fontOk=false を返す。
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -38,8 +38,7 @@ const pin = (typeof c.lat === 'number' && typeof c.lng === 'number') ? project(c
 const map = pin ? { x: pin.x, y: pin.y } : null;
 
 const HTML = `<!doctype html><html lang="ja"><head><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
 </head><body></body></html>`;
 const TYPES = { '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json' };
 
@@ -63,21 +62,21 @@ try {
   await page.goto('http://card.local/', { waitUntil: 'load' });
   const res = await page.evaluate(async ({ OW, OH, opts }) => {
     const m = await import('/src/scripts/shareCanvas.js');
-    const { dotOk } = await m.prepareShareFonts(`${opts.name}NEXT DESTINATION${opts.parts?.main ?? ''}${opts.prefecture}${opts.departure}${opts.stayLabel}`);
+    const { fontOk } = await m.prepareShareFonts(`${opts.name}NEXT DESTINATION${opts.parts?.main ?? ''}${opts.prefecture}${opts.departure}${opts.stayLabel}`);
     const cv = document.createElement('canvas');
     cv.width = OW; cv.height = OH;
     const g = cv.getContext('2d');
     g.fillStyle = m.SHARE_BG; g.fillRect(0, 0, OW, OH);
     const k = Math.min(OW / m.SHARE_W, OH / m.SHARE_H);
     g.translate((OW - m.SHARE_W * k) / 2, (OH - m.SHARE_H * k) / 2); g.scale(k, k);
-    const texts = m.drawShareImage(g, { ...opts, dotOk });
-    return { dataUrl: cv.toDataURL('image/png'), texts, dotOk };
-  }, { OW, OH, opts: { quizMap, id, name, prefecture: c.prefecture || '', map, departure: from, stayLabel: STAY_LABEL[stay], parts } });
+    const texts = m.drawShareImage(g, opts);
+    return { dataUrl: cv.toDataURL('image/png'), texts, fontOk };
+  }, { OW, OH, opts: { quizMap, name, prefecture: c.prefecture || '', map, departure: from, stayLabel: STAY_LABEL[stay], parts } });
   if (errs.length) fail(`ページの中でエラー: ${errs[0].slice(0, 160)}`);
   fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
   fs.writeFileSync(out, Buffer.from(res.dataUrl.split(',')[1], 'base64'));
   console.log(JSON.stringify({ ok: true, id, name, prefecture: c.prefecture || '', minutes: c.travelTimeMinutes, rounded: !!c.travelTimeRounded,
-    label, main: parts?.main ?? null, stay, stayLabel: STAY_LABEL[stay], from, dotOk: res.dotOk, texts: res.texts, size: [OW, OH], out }));
+    label, main: parts?.main ?? null, stay, stayLabel: STAY_LABEL[stay], from, fontOk: res.fontOk, texts: res.texts, size: [OW, OH], out }));
 } finally {
   await browser.close();
 }

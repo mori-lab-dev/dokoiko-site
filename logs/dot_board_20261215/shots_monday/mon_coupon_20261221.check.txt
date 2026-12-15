@@ -1,7 +1,7 @@
-画像: /private/tmp/claude-501/-Users-moririn-MORI-LAB/d398e6cc-b894-40e7-a26a-ceec902d8e65/scratchpad/dot/mon/out_coupon/2026-12-21/mon_coupon.png
+画像: /private/tmp/claude-501/-Users-moririn-MORI-LAB/d398e6cc-b894-40e7-a26a-ceec902d8e65/scratchpad/dot/mon/out5c/2026-12-21/mon_coupon.png
 代替テキスト（75字）: 九州7県の応援割の受付の表示を、国内宿とじゃらんパック別にまとめた表。じゃらんの公開ページを12/15 8時に確認。PR表記つき。最新は公式で確認を。
 使った素材:
-  - じゃらん見張りの保存データ（~/.private/jalan_kyushu_watch/ の snapshot.json・fetch_times.json）。取得 2026-12-15 08:00・1.0時間前
+  - じゃらん見張りの保存データ（~/.private/jalan_kyushu_watch/ の snapshot.json・fetch_times.json）。取得 2026-12-15 08:00・1.7時間前
   - 文章は転載せず、県ごとの停止の表示の有無だけを使った
   - フォント NotoSansJP-Black.otf（SIL OFL）
   - 写真・ロゴ・地図: なし

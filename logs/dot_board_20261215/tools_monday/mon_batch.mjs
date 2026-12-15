@@ -42,12 +42,12 @@ for (const [lab, d, from0] of pick) {
   const bad = FORBID.filter((x) => t.includes(x));
   const must = [r.name, r.prefecture, r.from + ' 発', ...(r.main ? ['の目安'] : []), 'NEXT DESTINATION', '#旅先ガチャ', 'tabidokoiko.com'].filter((x) => !r.texts.join('').includes(x.replace(/ /g, '')) && !r.texts.some((y) => y.includes(x)));
   const strip = (x) => x.replace(/\s+/g, ''); const nameDrawn = strip(r.texts.join('')).includes(strip(nm(d)));
-  const good = !bad.length && !must.length && r.size[0] === 1600 && r.size[1] === 900 && r.dotOk && nameDrawn;
+  const good = !bad.length && !must.length && r.size[0] === 1600 && r.size[1] === 900 && r.fontOk && nameDrawn;
   if (!good) ng++;
-  results.push({ lab, id: d.id, name: nm(d), pref: d.prefecture, from: r.from, stay: r.stayLabel, label: r.label, main: r.main, file: used.f, good, bad, must, dotOk: r.dotOk });
+  results.push({ lab, id: d.id, name: nm(d), pref: d.prefecture, from: r.from, stay: r.stayLabel, label: r.label, main: r.main, file: used.f, good, bad, must, dotOk: r.fontOk });
 }
 fs.writeFileSync(`${OUT}/img/list.json`, JSON.stringify(results, null, 1));
-console.log(`月曜のカード ${results.length} 枚（県 ${prefs.length}）・内部の説明文・足りない要素・名前の欠け・DotGothic16 未読込 のあったもの ${results.filter((x) => x.good === false).length}・描けなかった ${results.filter((x) => x.ng).length}`);
+console.log(`月曜のカード ${results.length} 枚（県 ${prefs.length}）・内部の説明文・足りない要素・名前の欠け・太字の書体の読み込み失敗 のあったもの ${results.filter((x) => x.good === false).length}・描けなかった ${results.filter((x) => x.ng).length}`);
 for (const r of results.slice(0, 4)) console.log(`  ${r.lab}: ${r.name}（${r.pref}）${r.from}発・${r.stay}・${r.label}`);
 console.log('NG', ng);
 process.exit(ng ? 1 : 0);

@@ -2,48 +2,45 @@
 // トップページの「この旅先をシェア」「画像を保存」と、月曜の X 自動投稿のカード画像（scripts/renderShareCard.mjs）が、同じこの関数で描く。
 // 描く大きさは 1200×630 の座標。別の大きさの canvas に描くときは、呼ぶ側で g.scale / g.translate をかける（作り直さない）。
 import { fitShareName } from './gachaCore.js';
-import { DOT_FALLBACK_IDS } from '../lib/dotFallback.mjs';
 
 export const SHARE_W = 1200;
 export const SHARE_H = 630;
 const SANS = "'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif";
-const ORANGE = '#FFB21A', GREEN = '#3FB27F', INK = '#F2F2EE', SUB = '#C9C9C2', DIM = '#9A9A92', BG = '#0E0F10';
+// 2026-12-15 本人の判断: ネオン感をやめる。板の地 #1E2A24・名前の枠 #162019・旅先名 #F4F1E8・所要時間の数字 金 #C9A84C（サイトの金の細線と同じ）・泊数の札 #3FB27F
+const GOLD = '#C9A84C', GREEN = '#3FB27F', NAME = '#F4F1E8', INK = '#F4F1E8', SUB = '#E4E2D8', DIM = '#C3CCBF', BG = '#1E2A24', FRAME = '#162019';
 export const SHARE_BG = BG;
 
 /**
- * 描く前に書体の読み込みを待つ（DotGothic16・Noto Sans JP）。3秒で読めなければ、読めた分だけで進む。
- * 戻り値 { dotOk }: DotGothic16 で旅先名を描けるか（描けないときは本文の書体で描く）。
+ * 描く前に書体（本文の Noto Sans JP の 500・700）の読み込みを待つ。3秒で読めなければ、読めた分だけで進む（読めない書体は、続く本文の書体の候補で描く）。
+ * 戻り値 { fontOk }: Noto Sans JP の太字で描けるか。
  */
 export async function prepareShareFonts(text) {
   const t = String(text || '');
   const wait = (p) => Promise.race([p, new Promise((r) => setTimeout(r, 3000))]).catch(() => null);
   await wait(Promise.all([
-    document.fonts.load("190px 'DotGothic16'", t),
     document.fonts.load("700 24px 'Noto Sans JP'", t),
     document.fonts.load("500 24px 'Noto Sans JP'", t),
   ]));
   try { await document.fonts.ready; } catch (_) { /* 無くても描ける */ }
-  let dotOk = false;
-  try { dotOk = document.fonts.check("190px 'DotGothic16'", t); } catch (_) { dotOk = false; }
-  return { dotOk };
+  let fontOk = false;
+  try { fontOk = document.fonts.check("700 24px 'Noto Sans JP'", t); } catch (_) { fontOk = false; }
+  return { fontOk };
 }
 
 /**
  * g: canvas の 2D コンテキスト。
- * opts: { quizMap, id, name, prefecture, map: {x,y}|null, departure, stayLabel, parts: {main}|null, dotOk }
+ * opts: { quizMap, name, prefecture, map: {x,y}|null, departure, stayLabel, parts: {main}|null }
  *   parts は travelParts(minutes, rounded) の戻り値（所要時間の本体「2時間10分」）。表示は「<本体>」＋「の目安」で、目安は必ず付く。
  * 戻り値: 描いた文字列の一覧（安全検索・内容の確かめに使う）。
  */
 export function drawShareImage(g, opts) {
-  const { quizMap, id, name, prefecture, map, departure, stayLabel, parts, dotOk } = opts;
+  const { quizMap, name, prefecture, map, departure, stayLabel, parts } = opts;
   const W = SHARE_W, H = SHARE_H;
   const texts = [];
   const rawFill = CanvasRenderingContext2D.prototype.fillText;
   g.fillText = function (t, ...a) { texts.push(String(t)); return rawFill.call(this, t, ...a); };
   try {
-    const dotName = !!dotOk && !DOT_FALLBACK_IDS.has(id);
-    const dotFont = (px) => dotOk ? `400 ${px}px 'DotGothic16', ${SANS}` : `500 ${px}px ${SANS}`;
-    const nameFont = (px) => dotName ? `400 ${px}px 'DotGothic16', ${SANS}` : `500 ${px}px ${SANS}`;
+    const boldFont = (px) => `700 ${px}px ${SANS}`;
     const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 
     g.fillStyle = BG;
@@ -54,17 +51,16 @@ export function drawShareImage(g, opts) {
     g.textBaseline = 'middle';
     g.font = `700 22px ${SANS}`;
     const tagW = g.measureText('旅先ガチャ').width + 28;
-    g.fillStyle = ORANGE; rr(PX, TOP, tagW, 40, 6); g.fill();
-    g.fillStyle = BG; g.textAlign = 'left'; g.fillText('旅先ガチャ', PX + 14, TOP + 21);
-    g.font = `500 24px ${SANS}`; g.fillStyle = SUB; g.fillText('次の行き先', PX + tagW + 14, TOP + 21);
-    g.font = dotFont(24); g.fillStyle = DIM; g.textAlign = 'right'; g.fillText('NEXT DESTINATION', W - PX, TOP + 21);
-    g.fillStyle = '#2A2C2E'; g.fillRect(PX, TOP + 56, W - PX * 2, 2);
+    g.fillStyle = GOLD; rr(PX, TOP, tagW, 40, 6); g.fill();
+    g.fillStyle = FRAME; g.textAlign = 'left'; g.fillText('旅先ガチャ', PX + 14, TOP + 21);
+    g.font = `700 24px ${SANS}`; g.fillStyle = SUB; g.fillText('次の行き先', PX + tagW + 14, TOP + 21);
+    g.font = boldFont(24); g.fillStyle = DIM; g.textAlign = 'right'; g.fillText('NEXT DESTINATION', W - PX, TOP + 21);
+    g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(PX, TOP + 56, W - PX * 2, 2);
 
     // 右の列（幅 260）: 日本地図の枠と、右下のサイト名
     const RW = 260, RX = W - PX - RW, RY = TOP + 80;
     const BOX = 260;
-    g.fillStyle = '#15171A'; rr(RX, RY, RW, BOX, 12); g.fill();
-    g.strokeStyle = '#2A2C2E'; g.lineWidth = 2; rr(RX, RY, RW, BOX, 12); g.stroke();
+    g.fillStyle = FRAME; rr(RX, RY, RW, BOX, 12); g.fill();
     if (map) {
       const pad = 18, k = Math.min((RW - pad * 2) / quizMap.width, (BOX - pad * 2) / quizMap.height);
       const ox = RX + (RW - quizMap.width * k) / 2, oy = RY + (BOX - quizMap.height * k) / 2;
@@ -74,11 +70,12 @@ export function drawShareImage(g, opts) {
         const pth = new Path2D(f.path); g.fillStyle = 'rgba(255,255,255,0.16)'; g.fill(pth); g.strokeStyle = 'rgba(255,255,255,0.38)'; g.lineWidth = 2.2; g.lineJoin = 'round'; g.stroke(pth);
         if (f.pref) { g.strokeStyle = 'rgba(255,255,255,0.10)'; g.lineWidth = 1.6; g.stroke(new Path2D(f.pref)); }
       }
-      g.beginPath(); g.arc(map.x, map.y, 46, 0, Math.PI * 2); g.strokeStyle = 'rgba(63,178,127,0.6)'; g.lineWidth = 7; g.stroke();
-      g.beginPath(); g.arc(map.x, map.y, 24, 0, Math.PI * 2); g.fillStyle = GREEN; g.fill(); g.strokeStyle = BG; g.lineWidth = 8; g.stroke();
+      // 旅先の点は、前の結果カード・旅先ページの小さな地図（src/scripts/miniMap.js）と同じ: 金の点・白い縁・金の輪
+      g.beginPath(); g.arc(map.x, map.y, 46, 0, Math.PI * 2); g.strokeStyle = 'rgba(201,168,76,0.55)'; g.lineWidth = 6; g.stroke();
+      g.beginPath(); g.arc(map.x, map.y, 22, 0, Math.PI * 2); g.fillStyle = GOLD; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 7; g.stroke();
       g.restore();
     }
-    g.textAlign = 'right'; g.textBaseline = 'alphabetic'; g.font = `500 20px ${SANS}`; g.fillStyle = DIM;
+    g.textAlign = 'right'; g.textBaseline = 'alphabetic'; g.font = `700 20px ${SANS}`; g.fillStyle = DIM;
     ['#旅先ガチャ', 'どこ行こ？', 'tabidokoiko.com'].forEach((t, i) => g.fillText(t, W - PX, H - 40 - (2 - i) * 32));
 
     // 左の列: 泊数の札・「<出発地> 発」→ 黒い板に旅先名 → 都道府県・所要時間「の目安」
@@ -89,16 +86,15 @@ export function drawShareImage(g, opts) {
     const stW = g.measureText(stayLabel).width + 32;
     g.strokeStyle = GREEN; g.lineWidth = 2; rr(LX + 1, y + 1, stW, 40, 6); g.stroke();
     g.fillStyle = GREEN; g.fillText(stayLabel, LX + 17, y + 22);
-    g.font = `500 30px ${SANS}`; g.fillStyle = SUB; g.fillText(`${departure} 発`, LX + stW + 16, y + 22);
+    g.font = `700 30px ${SANS}`; g.fillStyle = SUB; g.fillText(`${departure} 発`, LX + stW + 16, y + 22);
     y += 40 + 18;
 
     const FOOT = 64, boardY = y, boardH = (H - 40) - FOOT - 18 - boardY;
-    g.fillStyle = '#000'; rr(LX, boardY, LW, boardH, 12); g.fill();
-    g.strokeStyle = '#232527'; g.lineWidth = 2; rr(LX, boardY, LW, boardH, 12); g.stroke();
+    g.fillStyle = FRAME; rr(LX, boardY, LW, boardH, 12); g.fill();
     const NPX = 28, NPY = 18;
-    const fit = fitShareName(name, (t, px) => { g.font = nameFont(px); return g.measureText(t).width; },
+    const fit = fitShareName(name, (t, px) => { g.font = boldFont(px); return g.measureText(t).width; },
       { maxW: LW - NPX * 2, maxH: boardH - NPY * 2 });
-    g.font = nameFont(fit.size); g.fillStyle = ORANGE; g.textBaseline = 'middle';
+    g.font = boldFont(fit.size); g.fillStyle = NAME; g.textBaseline = 'middle';
     const lh = fit.size * 1.05, top0 = boardY + boardH / 2 - (lh * fit.lines.length) / 2 + lh / 2;
     fit.lines.forEach((l, i) => g.fillText(l, LX + NPX, top0 + i * lh));
 
@@ -107,9 +103,9 @@ export function drawShareImage(g, opts) {
     g.font = `700 32px ${SANS}`; g.fillStyle = INK; g.fillText(prefecture || '', LX, fy + 12);
     let fx = LX + g.measureText(prefecture || '').width + 24;
     if (parts) {
-      g.font = dotFont(52); g.fillStyle = ORANGE; g.fillText(parts.main, fx, fy + 12);
+      g.font = boldFont(52); g.fillStyle = GOLD; g.fillText(parts.main, fx, fy + 12);
       fx += g.measureText(parts.main).width + 12;
-      g.font = `500 24px ${SANS}`; g.fillStyle = SUB; g.fillText('の目安', fx, fy + 12);
+      g.font = `700 24px ${SANS}`; g.fillStyle = SUB; g.fillText('の目安', fx, fy + 12);
     }
   } finally {
     delete g.fillText;   // 自分で付けた記録用の fillText を外して、元に戻す

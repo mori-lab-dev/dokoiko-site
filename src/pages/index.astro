@@ -88,6 +88,9 @@ try {
 } catch (e) {
   console.warn('[map] TopoJSON fetch failed:', e);
 }
+import quizMapSrv from '../data/quizMap.json';
+import { miniMapSvg as miniMapSrv } from '../scripts/miniMap.js';
+const idleMapSvg = miniMapSrv(quizMapSrv, null, { cls: 'db-map-svg', noPin: true });   // 2026-12-15: 押す前の板の地図（点なし）
 ---
 
 <DestinationLayout
@@ -96,8 +99,8 @@ try {
   image="/images/share_default.jpg"
 >
 <Fragment slot="head-extra">
-  <!-- 2026-12-15: 結果の板とシェア画像の旅先名（駅の行先表示・デザイン案B）。DotGothic16（Google Fonts）。トップだけで読む -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+  <!-- 2026-12-15: 結果の板とシェア画像の太字（Noto Sans JP の 700）。レイアウトが読むのは 300・400・500 なので、トップだけで 700 を足す -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&display=swap">
 </Fragment>
 
 <style>
@@ -1039,9 +1042,10 @@ try {
     <!-- 2026-12-15: 押す前の板（「？？？？」）。引いたら隠して、結果の板（#result）を出す -->
     <div id="idle-board" class="result-wrap">
       <div class="db-board" aria-live="polite">
-        <div class="db-head"><span>次の行き先</span><span class="db-dot">NEXT</span></div>
+        <div class="db-head"><span>次の行き先</span><span>NEXT</span></div>
         <div class="db-meta"><span class="db-stay" id="idle-stay">1泊</span><span class="db-from" id="idle-from">東京 発</span></div>
-        <div class="db-name db-dot" style="--per:4">？？？？</div>
+        <div class="db-name" style="--per:4">？？？？</div>
+        <div class="db-map" set:html={idleMapSvg}></div>
         <div class="db-hint">ボタンを押すと、行き先が表示されます</div>
       </div>
     </div>
@@ -1171,23 +1175,25 @@ try {
   .gc-loc { font-size: 12px; color: #2A6049; background: none; border: 1px solid #c9d8cf; border-radius: 999px; padding: 3px 10px; cursor: pointer; }
   .gacha .gacha-btn { margin-top: 6px; }
   #result .result-wrap, #idle-board { max-width: 440px; margin: 28px auto 0; }
-  /* ── 2026-12-15 結果の板（駅の行先表示・デザイン案B・本人の決定）。地の色 #0E0F10・オレンジ #FFB21A・札の緑 #3FB27F。
-        旅先名と NEXT は DotGothic16、ほかは本文の書体。旅先名の大きさは字数で決める（gachaCore.boardPerLine → --per） ── */
-  .db-board { container-type: inline-size; background: #0E0F10; color: #F2F2EE; border: 2px solid #232527; border-radius: 14px; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.22); }
-  .db-dot { font-family: 'DotGothic16', 'Noto Sans JP', sans-serif; font-weight: 400; }
-  .db-head { display: flex; justify-content: space-between; font-size: 12px; color: #9A9A92; letter-spacing: 0.06em; }
-  .db-meta { display: flex; align-items: center; gap: 10px; }
-  .db-stay { border: 1.5px solid #3FB27F; color: #3FB27F; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-  .db-from { font-size: 13px; color: #C9C9C2; }
-  .db-name { background: #000; border-radius: 10px; padding: 8px 12px; color: #FFB21A; line-height: 1.12; letter-spacing: 0;
-             font-size: min(64px, calc((100cqw - 32px) / (var(--per, 4) * 1.06))); overflow-wrap: anywhere; word-break: break-all; }
-  .db-name.db-plain { font-family: 'Noto Sans JP', sans-serif; font-weight: 500; }
+  /* ── 2026-12-15 結果の板（駅の行先表示・デザイン案B・本人の決定。12/15 にネオン感をやめて色と書体を直した）。
+        板の地 #1E2A24・名前の枠 #162019・旅先名 #F4F1E8・所要時間の数字 金 #C9A84C（サイトの金の細線と同じ）・泊数の札 #3FB27F。書体は本文の Noto Sans JP の太字。
+        右に日本地図（前の結果カードと同じ地図・同じ金の点。押す前は点なし）。旅先名の大きさは字数で決める（gachaCore.boardPerLine → --per） ── */
+  .db-board { container-type: inline-size; background: #1E2A24; color: #F4F1E8; border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 14px 16px 16px;
+              display: grid; grid-template-columns: minmax(0, 1fr) 30%; grid-template-areas: "head head" "meta map" "name map" "foot foot"; column-gap: 12px; row-gap: 8px; box-shadow: 0 10px 30px rgba(20,40,30,0.22); }
+  .db-head { grid-area: head; display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: #C3CCBF; letter-spacing: 0.06em; }
+  .db-meta { grid-area: meta; display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .db-stay { border: 1.5px solid #3FB27F; color: #3FB27F; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px; white-space: nowrap; }
+  .db-from { font-size: 13px; color: #E4E2D8; white-space: nowrap; }
+  .db-name { grid-area: name; display: flex; align-items: center; background: #162019; border-radius: 10px; padding: 8px 10px; color: #F4F1E8; font-weight: 700; line-height: 1.12; letter-spacing: 0;
+             font-size: min(60px, calc((70cqw - 34px) / (var(--per, 4) * 1.04))); overflow-wrap: anywhere; word-break: break-all; min-width: 0; }
   .db-name.spin { white-space: nowrap; overflow: hidden; }
-  .db-hint { font-size: 12px; color: #9A9A92; }
-  .db-foot { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+  .db-map { grid-area: map; align-self: start; background: #162019; border-radius: 10px; padding: 5px; pointer-events: none; }
+  .db-map-svg { display: block; width: 100%; height: auto; }
+  .db-hint { grid-area: foot; font-size: 12px; color: #C3CCBF; }
+  .db-foot { grid-area: foot; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
   .db-pref { font-size: 15px; font-weight: 700; }
-  .db-time { font-size: 30px; color: #FFB21A; line-height: 1.1; }
-  .db-approx { font-size: 13px; color: #C9C9C2; margin-left: -6px; }
+  .db-time { font-size: clamp(20px, 8.6cqw, 28px); font-weight: 700; color: #C9A84C; line-height: 1.1; white-space: nowrap; }
+  .db-approx { font-size: 13px; color: #D5D8CC; margin-left: -6px; }
   #result .g-stay { margin: 8px 2px 0; opacity: 0.78; }
   .g-card { position: relative; border-radius: 20px; overflow: hidden; background: #1d2a24; aspect-ratio: 3 / 4; box-shadow: 0 10px 30px rgba(20,40,30,0.22); }
   .g-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1253,7 +1259,7 @@ import { buildShuffledPool, themedCandidates, stayReason } from '../scripts/sele
 import { DEPARTURES, DEPARTURE_GROUPS, DEPARTURE_CITY_INFO, DEPARTURE_COORDS } from '../scripts/dokoikoConstants.js';
 import { calculateTravelTimeDetail } from '../scripts/distanceCalculator.js';
 import { travelLabel, travelParts, prefShort, shareUrl, hubIdFor, STAY_LABEL, formatTime, boardPerLine } from '../scripts/gachaCore.js';
-import { DOT_FALLBACK_IDS } from '../lib/dotFallback.mjs';
+import { miniMapSvg } from '../scripts/miniMap.js';
 import { drawShareImage, prepareShareFonts, SHARE_W, SHARE_H } from '../scripts/shareCanvas.js';
 import quizMap from '../data/quizMap.json';
 
@@ -1566,12 +1572,13 @@ function showResults(animate = false) {
   inner.innerHTML = `
     <p class="rc-condition">${esc(state.departure)} ／ ${esc(stay)} ／ ${state.themeFellBack ? `（${esc(theme)}の旅先が無いため、条件なし）` : esc(theme)}</p>
     <div class="db-board">
-      <div class="db-head"><span>次の行き先</span><span class="db-dot">NEXT</span></div>
+      <div class="db-head"><span>次の行き先</span><span>NEXT</span></div>
       <div class="db-meta"><span class="db-stay">${esc(stay)}</span><span class="db-from">${esc(state.departure)} 発</span></div>
-      <div class="db-name${DOT_FALLBACK_IDS.has(city.id) ? ' db-plain' : ' db-dot'}" id="g-name" style="--per:${boardPerLine(name)}">${esc(name)}</div>
+      <div class="db-name" id="g-name" style="--per:${boardPerLine(name)}">${esc(name)}</div>
+      <div class="db-map">${miniMapSvg(quizMap, city.map || null, { cls: 'db-map-svg', noPin: true })}</div>
       <div class="db-foot">
         <span class="db-pref">${esc(city.prefecture || '')}</span>
-        ${parts ? `<span class="db-time db-dot">${esc(parts.main)}</span><span class="db-approx">の目安</span>` : ''}
+        ${parts ? `<span class="db-time">${esc(parts.main)}</span><span class="db-approx">の目安</span>` : ''}
       </div>
     </div>
     ${stayLine ? `<div class="g-stay" data-stay-kind="${esc(stayLine.kind)}">${esc(stayLine.text)}</div>` : ''}
@@ -1683,16 +1690,16 @@ async function saveShareImage() {
 
 async function makeShareBlob(city: any): Promise<Blob | null> {
   // 2026-12-15: 駅の行先表示（デザイン案B・本人の決定）。描く部品は src/scripts/shareCanvas.js（月曜の X 自動投稿のカード画像と同じもの）。
-  // 旅先名と NEXT DESTINATION・所要時間は DotGothic16。読み込みが終わってから描く（読めないときは本文の書体で描く）
+  // 書体は本文の Noto Sans JP の太字（12/15 にドット文字をやめた）。読み込みが終わってから描く
   const name = city.displayName || city.name;
   const tr = travelOf(city);
   const parts = travelParts(tr.minutes, tr.rounded);
   const { stay } = condLabels();
-  const { dotOk } = await prepareShareFonts(`${name}NEXT DESTINATION${parts?.main ?? ''}`);
+  await prepareShareFonts(`${name}NEXT DESTINATION${parts?.main ?? ''}`);
   const cv = document.createElement('canvas');
   cv.width = SHARE_W; cv.height = SHARE_H;
   const g = cv.getContext('2d')!;
-  drawShareImage(g, { quizMap, id: city.id, name, prefecture: city.prefecture || '', map: city.map || null, departure: state.departure, stayLabel: stay, parts, dotOk });
+  drawShareImage(g, { quizMap, id: city.id, name, prefecture: city.prefecture || '', map: city.map || null, departure: state.departure, stayLabel: stay, parts });
   return await new Promise((res) => cv.toBlob(res, 'image/png'));
 }
 
