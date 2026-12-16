@@ -1766,7 +1766,7 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
 
     <!-- 実用情報カード -->
     <div class="info-cards">
-      {article?.bestSeason ? (
+      {article && article.bestSeason === '' ? null : article?.bestSeason ? (
         <div class="info-card">
           <div class="info-card-label">Best Season</div>
           <div class="info-card-value">{article.bestSeason}</div>
@@ -1844,9 +1844,9 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                     )}
                     <div class="spot-content">
                       <h3 class="spot-title">{sectionTitle}</h3>
-                      <div class="spot-body">
+                      {String(section.body || '').trim() && (<div class="spot-body">
                         {String(section.body || '').split('\n').map((x: string) => x.trim()).filter(Boolean).map((x: string) => (<p>{x}</p>))}
-                      </div>
+                      </div>)}
                       {shownInfo(dest.id, section.info) && <div class="spot-info">{shownInfo(dest.id, section.info)}</div>}
                       <a href={gmapSpotUrl(section.mapName || sectionTitle)} target="_blank" rel="noopener noreferrer" class="spot-map">地図で見る →</a>
                     </div>
@@ -1895,11 +1895,11 @@ const hubCity = _destHubCity && _destHubCity !== dest.name
                 )}
                 <div class="spot-content">
                   <h3 class="spot-title">{sectionTitle}</h3>
-                  <div class="spot-body">
+                  {String(section.body || '').trim() && (<div class="spot-body">
                     {section.body.split('\n').map((p: string) => p.trim()).filter(Boolean).map((p: string) => (
                       <p>{p}</p>
                     ))}
-                  </div>
+                  </div>)}
                   {shownInfo(dest.id, section.info) && <div class="spot-info">{shownInfo(dest.id, section.info)}</div>}
                   <a href={gmapSpotUrl(sectionTitle)} target="_blank" rel="noopener noreferrer" class="spot-map">地図で見る →</a>
                 </div>

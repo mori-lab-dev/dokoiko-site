@@ -9074,7 +9074,7 @@
       "和歌山"
     ],
     "weight": 1.63,
-    "description": "屋久島は鹿児島県に属する離島で、縄文杉、白谷雲水峡、千尋の滝がある。島内の移動には車が必要だ。縄文杉へは往復22km、約10時間が目安のトレッキングで向かう。白谷雲水峡は渓谷で、千尋の滝は花崗岩の一枚岩を落ちる滝だ。",
+    "description": "屋久島は鹿児島県に属する離島で、縄文杉、白谷雲水峡、千尋の滝がある。島内の移動には車が必要だ。縄文杉へは往復約22km（目安）、約10時間が目安のトレッキングで向かう。白谷雲水峡は渓谷で、千尋の滝は花崗岩の一枚岩を落ちる滝だ。",
     "tags": [
       "離島",
       "自然",
@@ -9086,7 +9086,7 @@
       {
         "name": "縄文杉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Jomonsugi_Cedar_tree_%2852930615907%29.jpg/1280px-The_Jomonsugi_Cedar_tree_%2852930615907%29.jpg",
-        "description": "往復22km、約10時間が目安のトレッキングの先にある巨木。",
+        "description": "往復約22km（目安）、約10時間が目安のトレッキングの先にある巨木。",
         "imageCredit": {
           "author": "Raita Futo from Tokyo, Japan",
           "license": "CC BY 2.0",
@@ -74526,7 +74526,6 @@
     "hasDirectFlight": false,
     "mapPoint": "中津城",
     "subType": "urban",
-    "stayDescription": "中津城を歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
     "hubCity": "東京",
     "stayPriority": "medium",
     "representativeStation": "中津駅",
@@ -122502,7 +122501,7 @@
       },
       {
         "name": "峰の湯",
-        "description": "温泉街の高台に設けられた露天風呂で、白濁した硫黄泉と林を抜ける風が季節の変化を伝える。",
+        "description": "",
         "googleMapsQuery": "峰の湯 三斗小屋温泉",
         "imageUrl": "/images/spots/gen_栃木_三斗小屋温泉/2.jpg",
         "imageCredit": {
