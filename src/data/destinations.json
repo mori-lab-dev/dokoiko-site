@@ -9074,7 +9074,7 @@
       "和歌山"
     ],
     "weight": 1.63,
-    "description": "屋久島は鹿児島県に属する離島で、縄文杉や、苔むした岩と沢が続く渓谷の白谷雲水峡、千尋の滝がある。島内の移動には車が必要だ。見どころの中心は縄文杉で、往復22km・約10時間のトレッキングを経て辿り着く巨木は圧倒的な存在感を持ち、早朝からヘッドライトで歩き始める達成感の大きい道のりだ。白谷雲水峡は苔むした岩と沢が続く渓谷で、照葉樹の深い緑の中をゆっくり歩ける。千尋の滝は花崗岩の巨大な一枚岩を落ちる滝で、展望台から眺めると森の島とは異質の景観を見せる。「1か月に35日雨が降る」ともいわれるだけに、雨具と濡れる前提の装備は必携。緑の奥へ続く道。",
+    "description": "屋久島は鹿児島県に属する離島で、縄文杉、白谷雲水峡、千尋の滝がある。島内の移動には車が必要だ。縄文杉へは往復22km、約10時間が目安のトレッキングで向かう。白谷雲水峡は渓谷で、千尋の滝は花崗岩の一枚岩を落ちる滝だ。",
     "tags": [
       "離島",
       "自然",
@@ -9086,7 +9086,7 @@
       {
         "name": "縄文杉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Jomonsugi_Cedar_tree_%2852930615907%29.jpg/1280px-The_Jomonsugi_Cedar_tree_%2852930615907%29.jpg",
-        "description": "往復22km・約10時間のトレッキングの先で出会う巨木。早朝ヘッドライトで歩き始める、達成感の大きい道のり。",
+        "description": "往復22km、約10時間が目安のトレッキングの先にある巨木。",
         "imageCredit": {
           "author": "Raita Futo from Tokyo, Japan",
           "license": "CC BY 2.0",
@@ -9097,7 +9097,7 @@
       {
         "name": "白谷雲水峡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Shiratani_Unsui_Gorge_18.jpg/1280px-Shiratani_Unsui_Gorge_18.jpg",
-        "description": "苔が岩を覆う渓谷を、照葉樹の深い緑と沢音の中で歩くことができる湿気を帯びた場所だ。",
+        "description": "屋久島町宮之浦にある渓谷。往復約2〜4時間が目安。",
         "imageCredit": {
           "author": "Σ64",
           "license": "CC BY 4.0",
@@ -9108,7 +9108,7 @@
       {
         "name": "千尋の滝",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Senpiro_Fall_Yakushima_01.jpg/500px-Senpiro_Fall_Yakushima_01.jpg",
-        "description": "花崗岩の巨大な一枚岩を落ちる滝。森のイメージが強い屋久島で異質の存在感を放ち、展望台から絶景を望める。",
+        "description": "花崗岩の一枚岩を落ちる滝。屋久島町麦生にある。",
         "imageCredit": {
           "author": "unknown",
           "license": "CC BY-SA 3.0",
@@ -9231,7 +9231,7 @@
       "couple",
       "friends"
     ],
-    "catch": "ここでは、人間がまだ新参者だった。",
+    "catch": "縄文杉のある鹿児島県の離島",
     "primary": [
       "離島",
       "海",
@@ -9245,7 +9245,7 @@
     "hasDirectFlight": true,
     "mapPoint": "縄文杉",
     "subType": "sea",
-    "stayDescription": "昼間の海と夕暮れ、夜の島の静けさを1泊で全部味わう。",
+    "stayDescription": "1泊の旅程が可能で、宿にsankara hotel&spa 屋久島がある。",
     "hubCity": "屋久島",
     "localHub": "鹿児島",
     "stayPriority": "high",
@@ -13319,7 +13319,7 @@
       "京都"
     ],
     "weight": 0.86,
-    "description": "京都府北部、丹後半島の北東に位置する漁村だ。海に直接建つ舟屋が230棟以上並ぶ集落として知られ、一階に船を引き込み二階で人が暮らす独特の構造が、水面に映る木造の壁とともに独自の景観をつくる。鉄道の玄関口は天橋立駅で、伊根港バス停までバスで向かう。大阪から約2時間45分。集落内の道は細く、移動には車が必要だ。舟屋群をまとめて見渡せる道の駅舟屋の里伊根は立ち寄りやすく、江戸時代から続く漁村の生活風景を高台から眺められる。浦島太郎の伝説が残る浦島神社は伊根から車で10分ほど、鳥居をくぐるとすぐ海に出る。宿の奥伊根温泉 油屋別館 和亭は全室露天付きで、天橋立駅から1日1便の送迎がある。生活の続く集落。",
+    "description": "京都府北部、丹後半島の北東に位置する漁村だ。舟屋は1階に船を引き込み、2階で人が暮らす建物だ。鉄道の玄関口は天橋立駅で、大阪から約2時間45分が目安だ。集落内の道は細く、移動には車が必要だ。道の駅舟屋の里伊根は伊根の海を望む場所にある。浦島太郎の伝説が残る浦島神社は、伊根から車で約10分が目安だ。宿の奥伊根温泉 油屋別館 和亭は全室露天付きで、天橋立駅から1日1便の送迎がある。",
     "tags": [
       "街歩き",
       "海",
@@ -13329,7 +13329,7 @@
       {
         "name": "伊根の舟屋",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Funaya_in_Ine_Town%2C_Yosa_District%2C_Kyoto_Prefecture_003.jpg/500px-Funaya_in_Ine_Town%2C_Yosa_District%2C_Kyoto_Prefecture_003.jpg",
-        "description": "一階の波打ち際に船を引き込み、二階で人が暮らす舟屋群。水面に映る木造の壁が独特の時間を刻む集落を歩ける。",
+        "description": "1階に船を引き込み、2階で人が暮らす舟屋群。",
         "imageCredit": {
           "author": "Naokijp",
           "license": "CC BY-SA 4.0",
@@ -13340,7 +13340,7 @@
       {
         "name": "道の駅舟屋の里伊根",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ineura_Ine_Bay_2017-04_ac_%282%29.jpg/1280px-Ineura_Ine_Bay_2017-04_ac_%282%29.jpg",
-        "description": "舟屋が軒を連ねる伊根の海を望む場所。潮風を頬に感じながら、江戸時代から続く漁村の生活風景を眺められる。",
+        "description": "舟屋が並ぶ伊根の海を望む場所。伊根町亀島にある。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -13351,7 +13351,7 @@
       {
         "name": "浦島神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Urashima_Taro_Returning_on_the_Turtle_LACMA_M.84.31.349.jpg/500px-Urashima_Taro_Returning_on_the_Turtle_LACMA_M.84.31.349.jpg",
-        "description": "伊根から車で10分ほど、浦島太郎の伝説が残る神社。鳥居をくぐるとすぐ海が見える、ひっそりとした聖地。",
+        "description": "浦島太郎の伝説が残る神社。伊根から車で約10分が目安。",
         "imageCredit": {
           "author": "unknown",
           "license": "Public domain",
@@ -13448,7 +13448,7 @@
       "couple",
       "friends"
     ],
-    "catch": "軒下まで海が来ている。ここでは、海と暮らしの境目がない。",
+    "catch": "丹後半島北東の漁村、舟屋の集落",
     "primary": [
       "街歩き",
       "海",
@@ -13461,7 +13461,7 @@
     "hasDirectFlight": false,
     "mapPoint": "伊根の舟屋",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
+    "stayDescription": "宿は奥伊根温泉 油屋別館 和亭で、全室露天付きだ。天橋立駅から1日1便の送迎があり、1泊の旅程が可能だ。",
     "hubCity": "伊根",
     "stayPriority": "medium",
     "representativeStation": "伊根港バス停",
@@ -52646,7 +52646,7 @@
       "和歌山"
     ],
     "weight": 1.11,
-    "description": "兵庫県西部、瀬戸内海に面した城下町。忠臣蔵の舞台として知られ、赤穂駅を起点に主な見どころが歩いてまわれる範囲に収まる。姫路から在来線で約40分。入場無料の赤穂城跡は観光客が少なく、地元の人の日常と混じり合いながら石垣の周りをゆったり歩ける。隣接する大石神社では参道の両脇に47体の石像が並び、鳥居をくぐった瞬間から空気が引き締まる。赤穂御崎はバスで約20分の岬で、1時間に1本しか出ないため往復の時刻を先に確認しておきたい。宿の銀波荘は赤穂駅から無料送迎バスが出ていて、瀬戸内に面した露天風呂を備える。石垣と潮風、静かな午後。",
+    "description": "兵庫県西部、瀬戸内海に面した城下町。\n姫路から在来線で約40分が目安。\n主なスポットは赤穂城跡・大石神社・赤穂御崎。\n赤穂御崎へは播州赤穂駅から神姫バスで約20分が目安で、バスは1時間に約1本。\n宿の銀波荘は赤穂駅から無料送迎バスが出ていて、瀬戸内に面した露天風呂を備える。",
     "tags": [
       "歴史",
       "城",
@@ -52657,7 +52657,7 @@
       {
         "name": "赤穂城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg/500px-141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg",
-        "description": "観光客はまばらで、地元の人が犬を散歩させる暮らしの風景に溶け込みながらゆっくり歩ける。",
+        "description": "播州赤穂駅から徒歩約15分が目安の城跡。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -52667,7 +52667,7 @@
       },
       {
         "name": "大石神社",
-        "description": "赤穂城跡に溶け込むように隣接する神社。鳥居をくぐると参道の両脇に47体の石像が並び、その光景に引き込まれる。",
+        "description": "赤穂市上仮屋にある神社。播州赤穂駅から徒歩約20分が目安。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/141206_Oishi-jinja_Ako_Hyogo_pref_Japan13n.jpg/1280px-141206_Oishi-jinja_Ako_Hyogo_pref_Japan13n.jpg",
         "imageCredit": {
           "author": "663highland",
@@ -52679,7 +52679,7 @@
       {
         "name": "赤穂御崎",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ako_Misaki19n4272.jpg/500px-Ako_Misaki19n4272.jpg",
-        "description": "バスで20分ほどの岬で、バスは1時間に1本のため乗車前に時刻表を確認しておきたい。",
+        "description": "播州赤穂駅からバスで約20分が目安の終点。バスは1時間に約1本。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -52773,7 +52773,7 @@
       "couple",
       "friends"
     ],
-    "catch": "塩の街に残る、三百年前の男たちの息遣い。",
+    "catch": "瀬戸内海に面した城下町",
     "primary": [
       "歴史",
       "城",
@@ -52786,7 +52786,7 @@
     "hasDirectFlight": false,
     "mapPoint": "赤穂城跡",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
+    "stayDescription": "宿の銀波荘は赤穂駅から無料送迎バスが出ていて、瀬戸内に面した露天風呂を備える。",
     "hubCity": "赤穂",
     "stayPriority": "medium",
     "representativeStation": "相生駅",
@@ -74414,7 +74414,7 @@
       "別府"
     ],
     "weight": 1.11,
-    "description": "大分県北部に位置する城下町で、JR中津駅を起点に主要スポットへ徒歩で回れる。福岡から約1時間10分。黒田官兵衛が縄張りし細川氏が完成させた中津城は、山国川の水面に天守閣を映し、石垣に400年の重みを刻む。福沢諭吉旧居は少年期を過ごした土壁と板張りの建物で、薄暗い土間に光が差し込む。グルメの目玉は中津唐揚げで、市内に専門店が70軒以上集まる。揚げたては早い時間に売り切れる店が多く、11時台に動くのが得策だ。歴史と食が一日でそろう。",
+    "description": "大分県北部に位置する城下町で、JR中津駅を起点に主要スポットへ徒歩で回れる。\n福岡から約1時間10分が目安。\n中津城は黒田官兵衛が縄張りし、細川氏が完成させた城。\n福沢諭吉旧居は福沢諭吉が少年期を過ごした土壁と板張りの旧居。\n中津唐揚げは市内に専門店が70軒以上集まる。",
     "tags": [
       "歴史",
       "グルメ"
@@ -74423,7 +74423,7 @@
       {
         "name": "中津城",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Nakatsu_Castle_20221023-5.jpg/1280px-Nakatsu_Castle_20221023-5.jpg",
-        "description": "黒田官兵衛が縄張りし細川氏が完成させた城。山国川の水面に天守閣が映り、石垣に400年の重みが残る。",
+        "description": "黒田官兵衛が縄張りし細川氏が完成させた城。JR中津駅から徒歩約15分が目安。",
         "imageCredit": {
           "author": "Suicasmo",
           "license": "CC BY-SA 4.0",
@@ -74434,7 +74434,7 @@
       {
         "name": "福沢諭吉旧居",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Former_Residence_of_Fukuzawa_Yukichi.jpg/500px-Former_Residence_of_Fukuzawa_Yukichi.jpg",
-        "description": "福沢諭吉が少年期を過ごした土壁と板張りの旧居。薄暗い土間に差し込む光の角度が往時を伝える。",
+        "description": "福沢諭吉が少年期を過ごした土壁と板張りの旧居。JR中津駅から徒歩約20分が目安。",
         "imageCredit": {
           "author": "STA3816",
           "license": "CC BY-SA 3.0",
@@ -74444,7 +74444,7 @@
       },
       {
         "name": "中津唐揚げ",
-        "description": "市内に専門店が70軒以上並ぶ、からあげの街の名物。持ち帰りの揚げたてを頬張るのが醍醐味だ。"
+        "description": "市内に専門店が70軒以上集まる、中津の唐揚げ。"
       }
     ],
     "shinkansenAccess": false,
@@ -74516,7 +74516,7 @@
       "couple",
       "friends"
     ],
-    "catch": "唐揚げを一口頬張ると、中津の旅が始まった気がした。",
+    "catch": "城下町、中津城と中津唐揚げ",
     "primary": [
       "歴史",
       "グルメ"
@@ -89192,7 +89192,7 @@
       "串本"
     ],
     "weight": 1.1,
-    "description": "本州最南端の岬・潮岬を擁する和歌山県南部の港町。串本駅まで大阪から特急で約4時間、名古屋からは約4時間30分でたどり着ける。潮岬では「本州最南端」の碑が芝生の広場に立ち、その先は太平洋だけが続く。橋杭岩は国道42号線に沿って海上に40余りの岩柱が列をなす奇観で、潮の満ち引きによって表情が変わる。串本海中公園の半潜水式海中展望船に乗れば、黒潮が育てたテーブルサンゴと熱帯魚の群れを船底から直接見下ろせる。水族館の展示とは根本的に異なる体験だ。夜は港町の食堂へ。岩柱が連なる水平線と深い藍。",
+    "description": "本州最南端の岬・潮岬がある和歌山県南部の港町。串本駅まで大阪から特急で約4時間、名古屋からは約4時間30分が目安。主なスポットは潮岬、橋杭岩、串本海中公園。",
     "tags": [
       "海",
       "自然"
@@ -89201,7 +89201,7 @@
       {
         "name": "潮岬（本州最南端）",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%E6%BD%AE%E5%B2%AC%E5%8D%97%E7%AB%AF%E9%83%A8_%28%E3%82%AF%E3%83%AC%E5%B4%8E%29.jpg/500px-%E6%BD%AE%E5%B2%AC%E5%8D%97%E7%AB%AF%E9%83%A8_%28%E3%82%AF%E3%83%AC%E5%B4%8E%29.jpg",
-        "description": "本州最南端の碑が立つ岬で、芝生の広場の先には海だけが広がり、その開放感を全身で受け止められる。",
+        "description": "本州最南端の岬。住所は和歌山県東牟婁郡串本町潮岬。",
         "imageCredit": {
           "author": "ほっきー",
           "license": "CC BY-SA 4.0",
@@ -89212,7 +89212,7 @@
       {
         "name": "橋杭岩",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Wakayama-Sun_rise_at_Hashiguiiwa-xl.jpg/1280px-Wakayama-Sun_rise_at_Hashiguiiwa-xl.jpg",
-        "description": "国道42号線沿い、海から突き出すように40余りの岩柱が立ち並ぶ奇観。驚くほどの迫力を間近に眺められる。",
+        "description": "串本町鬮野川にある岩。見学は24時間可能。",
         "imageCredit": {
           "author": "Yudai_photography",
           "license": "CC BY 4.0",
@@ -89223,7 +89223,7 @@
       {
         "name": "串本海中公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Coral_reef..._South_end_of_my_area_%2814122856014%29.jpg/1280px-Coral_reef..._South_end_of_my_area_%2814122856014%29.jpg",
-        "description": "半潜水式の海中展望船から、黒潮が育てたテーブルサンゴと熱帯魚の群れを見下ろせる。水族館ではない本物の海だ。",
+        "description": "半潜水式の海中展望船から、黒潮が育てたテーブルサンゴと熱帯魚の群れを見下ろせる。",
         "imageCredit": {
           "author": "harum.koh from Kobe city, Japan",
           "license": "CC BY-SA 2.0",
@@ -89302,7 +89302,7 @@
       "couple",
       "friends"
     ],
-    "catch": "岩柱が立ち並ぶ海岸で、地球の時間を感じた。",
+    "catch": "本州最南端の岬・潮岬を擁する港町",
     "primary": [
       "海",
       "自然"
@@ -89312,7 +89312,7 @@
     "hasDirectFlight": false,
     "mapPoint": "潮岬（本州最南端）",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
+    "stayDescription": "1泊の旅程が可能。宿の例はメルキュール和歌山串本リゾート＆スパ。",
     "hubCity": "大阪",
     "stayPriority": "medium",
     "representativeStation": "串本駅",
@@ -122426,7 +122426,7 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
+    "stayDescription": "2泊以上の旅程が可能。宿の例は三斗小屋温泉 大黒屋。",
     "tags": [
       "温泉",
       "自然",
@@ -122480,7 +122480,7 @@
       {
         "name": "三斗小屋温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Spa_Sandogoya%2C_Nasushiobara%2C_Tochigi.jpg/1280px-Spa_Sandogoya%2C_Nasushiobara%2C_Tochigi.jpg",
-        "description": "登山道を歩いてしか辿り着けない山の秘湯。風の強い稜線歩きの先で湯気に迎えられ、格別の湯の感触を味わえる。",
+        "description": "登山道を歩いてしか辿り着けない山の秘湯。峠の茶屋駐車場から徒歩約2時間が目安。",
         "imageCredit": {
           "author": "黒ゆり",
           "license": "CC BY-SA 3.0",
@@ -122490,7 +122490,7 @@
       },
       {
         "name": "朝日岳",
-        "description": "温泉の北に聳える活火山。山頂から那須連峰や安達太良山の稜線を一望でき、晴天時は秋田駒ヶ岳まで見える。",
+        "description": "温泉の北にある活火山。山頂から那須連峰や安達太良山の稜線を見渡せ、晴天時は秋田駒ヶ岳まで見える。",
         "googleMapsQuery": "朝日岳 那須",
         "imageUrl": "/images/spots/gen_栃木_三斗小屋温泉/1.jpg",
         "imageCredit": {
@@ -122513,8 +122513,8 @@
         }
       }
     ],
-    "description": "那須の山中、登山道を約2時間歩いた先にだけある秘湯だ。道路も車もコンビニもなく、宿が山中にひっそりと建つ。宇都宮駅を起点にバスで山麓へ向かい、峠の茶屋駐車場から歩き始める。宿の大黒屋は江戸時代の創業で、ランプの灯りで夜を過ごす。高台の露天風呂「峰の湯」は白濁した硫黄泉で、体を温めながら山の空気に触れられる。朝日岳に登れば那須連峰の稜線が一望できる。東京からは約2時間38分。宿の予約は電話のみで、6月・10月は半年前から埋まるため早めに押さえたい。携帯電波は圏外。登山装備を忘れずに。湯気だけが、出迎える。",
-    "catch": "三斗小屋温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "那須の山中にあり、登山道を徒歩約2時間が目安で行く秘湯。宇都宮駅を起点にバスで山麓へ向かい、峠の茶屋駐車場から歩き始める。大黒屋は江戸時代の創業で、ランプの灯りで夜を過ごす。東京からは約2時間38分が目安。宿の予約は電話のみで、6月・10月は半年前から埋まる。携帯電波は圏外。",
+    "catch": "那須の山中にあり、登山道を徒歩約2時間が目安で行く秘湯",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -147501,7 +147501,7 @@
       "大阪"
     ],
     "weight": 1,
-    "description": "大阪府柏原市は、大阪唯一のワイン産地として100年以上の歴史を持つまちだ。柏原駅はJRと近鉄の両線が停まり、大阪から約40分でアクセスできる。駅を降りると大和川沿いにぶどう棚が広がり、葉の隙間から差す光の中を歩く散策が気持ちよい。1914年創業のカタシモワイナリーは観光地化されておらず、古い木の扉の奥に樽が並ぶ蔵で試飲や見学ができる。ぶどうの直売所が開くのは8〜9月のみ。丘の上にある玉手山公園からは大阪平野が見渡せる。日帰りで十分に回れる規模だ。ぶどう棚の緑の天井の下、のんびりと昼が過ぎる。",
+    "description": "大阪府柏原市は、大阪唯一のワイン産地として100年以上の歴史を持つまちだ。柏原駅はJRと近鉄の両線が停まり、大阪から約40分が目安だ。1914年創業のカタシモワイナリーがある。ぶどうの直売所が開くのは8〜9月のみ。丘の上にある玉手山公園からは大阪平野が見渡せる。日帰りで回れる。",
     "tags": [
       "グルメ",
       "ワイン",
@@ -147511,7 +147511,7 @@
       {
         "name": "カタシモワイナリー",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E3%82%AB%E3%82%BF%E3%82%B7%E3%83%A2%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC.jpg/500px-%E3%82%AB%E3%82%BF%E3%82%B7%E3%83%A2%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC.jpg",
-        "description": "1914年創業の老舗。古びた木の扉を開けると樽の香りが広がり、観光地化されていない蔵の空気を味わえる。",
+        "description": "1914年創業。大阪府柏原市太平寺にあるワイナリー。",
         "imageCredit": {
           "author": "Popbeans",
           "license": "CC0",
@@ -147521,12 +147521,12 @@
       },
       {
         "name": "大和川沿いのぶどう畑",
-        "description": "川沿いの道の左右に、ぶどう棚の緑の天井が続く。葉の間から差す光と果実の青い香りの中を静かに歩ける。"
+        "description": "柏原市周辺、大和川・石川合流付近のぶどう畑エリア。直売は8月中旬〜9月下旬ごろ。"
       },
       {
         "name": "玉手山公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Monument_for_Goto_Mototsugu_in_Tamateyama_Park.jpg/1280px-Monument_for_Goto_Mototsugu_in_Tamateyama_Park.jpg",
-        "description": "小高い丘の上にある、地元の人が憩う公園。階段を上れば、大阪平野を見渡す眺めが静かに待っている。",
+        "description": "柏原市玉手町の丘の上にある公園。大阪平野が見渡せる。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -147626,7 +147626,7 @@
     "hasDirectFlight": false,
     "mapPoint": "カタシモワイナリー",
     "subType": null,
-    "stayDescription": "ワイナリー巡りとぶどう畑散策の昼下がり。日帰りで大阪に戻れる。",
+    "stayDescription": "ワイナリーとぶどう畑を巡る日帰りの旅先。大阪へは日帰りで戻れる。",
     "hubCity": "大阪",
     "stayPriority": "medium",
     "representativeStation": "柏原駅",
@@ -154010,7 +154010,7 @@
       "北見"
     ],
     "weight": 1.1,
-    "description": "北海道道東にある標高525メートルの美幌峠は、屈斜路湖を見下ろすカルデラ地形が特徴の峠だ。屈斜路湖を見下ろすカルデラ地形が特徴で、秋が見ごろだ。女満別空港からレンタカーで約30分、網走駅を起点にする場合も車で向かう。美幌峠展望台では短い石畳を登りきると屈斜路湖が一気に視界に開け、湖面と空が広い縮尺でぶつかる。秋には山肌が赤と黄に染まり、湖との色の対比が際立つ。峠から車で約20分の湖畔には砂湯があり、砂を掘ると温泉が湧く。10月でも峠の風は本格的に冷え込む。防寒着は必携だ。湖と山肌が重なる、秋の道東の眺め。",
+    "description": "北海道道東にある標高525メートルの美幌峠は、屈斜路湖を見下ろすカルデラ地形が特徴の峠だ。女満別空港からレンタカーで約30分が目安で、網走駅を起点にする場合も車で向かう。峠から車で約20分が目安の湖畔には砂湯があり、砂を掘ると温泉が湧く。秋が見ごろだ。",
     "tags": [
       "絶景",
       "自然",
@@ -154020,7 +154020,7 @@
       {
         "name": "美幌峠展望台",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lake_Kussharoko_Bihoro_pass.jpg/500px-Lake_Kussharoko_Bihoro_pass.jpg",
-        "description": "石畳を登りきると屈斜路湖が視界に入り、遮るもののない風と湖面の銀色の光を全身で受け止められる展望台。",
+        "description": "標高525メートルの美幌峠にある展望台。屈斜路湖を見下ろす。",
         "imageCredit": {
           "author": "切干大根",
           "license": "CC BY-SA 4.0",
@@ -154031,7 +154031,7 @@
       {
         "name": "屈斜路湖",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lake_Kussharoko_Bihoro_pass.jpg/500px-Lake_Kussharoko_Bihoro_pass.jpg",
-        "description": "峠から車で20分ほどの湖畔には、砂を掘ると温泉が湧く砂湯がある。展望台とは違う湖の表情に触れられる。",
+        "description": "峠から車で約20分が目安の湖畔に、砂を掘ると温泉が湧く砂湯がある。",
         "imageCredit": {
           "author": "切干大根",
           "license": "CC BY-SA 4.0",
@@ -154042,7 +154042,7 @@
       {
         "name": "弟子屈",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA_900%E8%8D%89%E5%8E%9F_%286004957966%29.jpg/1280px-%E5%8C%97%E6%B5%B7%E9%81%93%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA_900%E8%8D%89%E5%8E%9F_%286004957966%29.jpg",
-        "description": "硫黄の香りがかすかに漂う空気の中、摩周の山々が低く連なる街。大地の果てに来た実感を静かに味わえる。",
+        "description": "美幌峠から約30km、車で約35分が目安の町。弟子屈温泉・川湯温泉などがある。",
         "imageCredit": {
           "author": "Tzuhsun Hsu",
           "license": "CC BY-SA 2.0",
@@ -154143,7 +154143,7 @@
       "friends",
       "solo"
     ],
-    "catch": "地平線まで続くカルデラの大地に、湖が静かに光る。",
+    "catch": "屈斜路湖を見下ろすカルデラ地形の峠",
     "primary": [
       "絶景",
       "自然"
@@ -154156,7 +154156,7 @@
     "hasDirectFlight": true,
     "mapPoint": "美幌峠展望台",
     "subType": null,
-    "stayDescription": "道東の大自然を展望台で感じ、網走か知床で1泊する。",
+    "stayDescription": "1泊の旅先。アクセスの駅は網走駅。",
     "hubCity": "網走",
     "stayPriority": "medium",
     "representativeStation": "女満別空港",
