@@ -1,6 +1,7 @@
 ---
 import DestinationLayout from '../../layouts/DestinationLayout.astro';
 import destinations from '../../data/destinations.json';
+import { BRAND_SHARE_PATH } from '../../lib/brandShare.mjs';
 
 // 47都道府県（北→南の地理順）
 const PREF_ORDER: string[] = [
@@ -48,7 +49,7 @@ import { visibleChips } from '../../lib/chipPolicy.mjs';
 <DestinationLayout
   title="全国の旅先一覧 | どこ行こ？"
   description={`日本全国${total}か所の旅先を都道府県別に一覧。気になる街を見つけて、次の旅先を決めよう。`}
-  image="/images/share_default.jpg"
+  image={BRAND_SHARE_PATH}
 >
 <style>
   .list-hero {

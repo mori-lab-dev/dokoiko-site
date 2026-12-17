@@ -6,6 +6,7 @@ import { creditedHero } from '../lib/imagePolicy.mjs';
 import { DEPARTURES as DEPARTURES_ALL } from '../scripts/dokoikoConstants.js';   // 出発地の候補の数（「全国○都市から選べます」）
 import hubCities from '../data/hubCities.json';
 import { SCHEMES } from '../data/ouenWari';
+import { BRAND_SHARE_PATH } from '../lib/brandShare.mjs';
 // 旅先ガチャの「出発地のハブへ」リンク用（名前 → ハブページの ID）。長い説明文は持ち込まない
 const hubIdByName = Object.fromEntries((hubCities as any[]).map((h: any) => [h.name, h.id]));
 import fs from 'fs';
@@ -96,7 +97,7 @@ const idleMapSvg = miniMapSrv(quizMapSrv, null, { cls: 'db-map-svg', noPin: true
 <DestinationLayout
   title="どこ行こ？ — まだ知らない街と、出会おう。"
   description={`出発地と日数を選ぶだけで旅先が決まる。日本全国${destCount}か所から、あなたにぴったりの旅先をご提案します。`}
-  image="/images/share_default.jpg"
+  image={BRAND_SHARE_PATH}
 >
 <Fragment slot="head-extra">
   <!-- 2026-12-15: 結果の板とシェア画像の太字（Noto Sans JP の 700）。レイアウトが読むのは 300・400・500 なので、トップだけで 700 を足す -->
