@@ -25,7 +25,8 @@ const SITE = 'https://tabidokoiko.com';
 // 既定のシェア画像。写真を主役にした share_default.jpg が正（旧 brand_share.jpg は
 // 緑を opacity 0.72 でかぶせていて写真がほとんど見えなかった）。
 // ファイル名を変えることで、Xが持っている古いカードのキャッシュも避けられる。
-const BRAND = '/images/share_default.jpg';
+import { BRAND_SHARE_PATH } from '../lib/brandShare.mjs';
+const BRAND = BRAND_SHARE_PATH;   // 画像の「全国 N か所」は旅先ページの数に合わせる（src/lib/brandShare.mjs）
 
 const toAbs = (u: string): string => (/^https?:\/\//.test(u) ? u : SITE + (u.startsWith('/') ? u : '/' + u));
 const ogImage: string = toAbs(typeof image === 'string' && image ? image : BRAND);

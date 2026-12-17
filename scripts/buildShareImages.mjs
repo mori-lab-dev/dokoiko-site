@@ -20,12 +20,13 @@ import sharp from 'sharp';
 import fs from 'node:fs';
 
 const dests = JSON.parse(fs.readFileSync('src/data/destinations.json', 'utf8'));
-const count = dests.length.toLocaleString();
+const countRaw = dests.length;   // 実際に開ける旅先ページの数（destinations.json の件数＝1ページ1件）
+const count = countRaw.toLocaleString();
 
 const SHEETS = {
   // サイト全体のシェア画像
   default: {
-    out: 'public/images/share_default.jpg',
+    out: `public/images/share_default_${countRaw}.jpg`,   // 数を名前に入れる＝数が変わると URL も変わる（X の古いカードのキャッシュも避けられる）。レイアウトは同じ名前を読み、無ければ build が落ちる
     destId: 'kamikochi',
     place: '上高地（長野県）',
     lead: `全国 ${count} か所から、次の旅先が決まる。`,
@@ -42,7 +43,7 @@ const SHEETS = {
 
 const keys = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(SHEETS);
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.PW_EXE ? { executablePath: process.env.PW_EXE } : {});   // 既定の Chromium が無い Mac では PW_EXE で実行ファイルを指定する
 for (const key of keys) {
   const s = SHEETS[key];
   if (!s) { console.error(`❌ 未知のキー: ${key}`); process.exitCode = 1; continue; }
@@ -56,7 +57,6 @@ for (const key of keys) {
   const b64 = fs.readFileSync(photo).toString('base64');
 
   const html = `<!doctype html><html lang="ja"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { width:1200px; height:675px; overflow:hidden; }
@@ -72,28 +72,28 @@ for (const key of keys) {
     background:linear-gradient(to bottom, rgba(8,22,17,0.34) 0%, rgba(8,22,17,0) 100%); }
 
   .place { position:absolute; top:34px; left:54px;
-    font-family:'Noto Sans JP',sans-serif; font-size:15px; letter-spacing:0.16em;
+    font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-size:15px; letter-spacing:0.16em;
     color:rgba(255,255,255,0.86); text-shadow:0 1px 10px rgba(0,0,0,0.5); }
   .eyebrow { position:absolute; top:34px; right:54px;
-    font-family:'Noto Sans JP',sans-serif; font-size:13px; letter-spacing:0.18em;
+    font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-size:13px; letter-spacing:0.18em;
     color:#0d1f18; background:#C9A84C; padding:7px 14px; border-radius:3px; font-weight:500; }
 
   .foot { position:absolute; left:54px; right:54px; bottom:46px; }
-  .logo { font-family:'Noto Serif JP',serif; font-weight:400; font-size:62px;
+  .logo { font-family:'Hiragino Mincho ProN','Noto Serif JP',serif; font-weight:400; font-size:62px;
     letter-spacing:0.08em; text-indent:0.08em; line-height:1.15; color:#fff;
     text-shadow:0 2px 20px rgba(0,0,0,0.55); }
-  .logo-en { font-family:'Noto Sans JP',sans-serif; font-weight:300; font-size:12px;
+  .logo-en { font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-weight:300; font-size:12px;
     letter-spacing:0.46em; text-indent:0.46em; color:rgba(255,255,255,0.62); margin-top:9px; }
   .rule { width:54px; height:2px; background:#C9A84C; margin:20px 0 16px; }
-  .lead { font-family:'Noto Sans JP',sans-serif; font-weight:300; font-size:22px;
+  .lead { font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-weight:300; font-size:22px;
     letter-spacing:0.06em; color:rgba(255,255,255,0.95);
     text-shadow:0 2px 14px rgba(0,0,0,0.5); }
   .domain { position:absolute; right:54px; bottom:52px;
-    font-family:'Noto Sans JP',sans-serif; font-size:16px; letter-spacing:0.16em;
+    font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-size:16px; letter-spacing:0.16em;
     color:rgba(255,255,255,0.84); text-shadow:0 1px 10px rgba(0,0,0,0.5); }
   .credit { position:absolute; left:54px; bottom:18px;
-    font-family:'Noto Sans JP',sans-serif; font-size:10px; letter-spacing:0.04em;
-    color:rgba(255,255,255,0.44); }
+    font-family:'Hiragino Sans','Noto Sans JP',sans-serif; font-size:12px; letter-spacing:0.04em;
+    color:rgba(255,255,255,0.78); }
 </style></head><body>
 <div class="card">
   <img class="bg" src="data:image/jpeg;base64,${b64}">
