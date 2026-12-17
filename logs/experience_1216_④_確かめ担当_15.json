@@ -1,0 +1,176 @@
+{
+ "ng": [
+  {
+   "id": "sawara",
+   "place": "小野川の見出し",
+   "sentence": "小野川｜水郷遊覧の定期船（所要約30分）",
+   "type": "目安なし",
+   "reason": "所要時間の約30分に「目安」が付いていない（本文は「約30分が目安」）。"
+  },
+  {
+   "id": "sawara",
+   "place": "dest.description",
+   "sentence": "東京から約1時間30分、JR佐原駅が玄関口だ。",
+   "type": "目安なし",
+   "reason": "東京からの所要時間に「目安」が無い（travelTime tokyo=90 由来なら「約1時間30分が目安」にする）。"
+  },
+  {
+   "id": "sawara",
+   "place": "dest.stayDescription",
+   "sentence": "宿の佐原商家町ホテルNIPPONIAは、JR佐原駅から徒歩約10分。",
+   "type": "目安なし",
+   "reason": "徒歩約10分に「目安」が無い。"
+  },
+  {
+   "id": "nokogiriyama",
+   "place": "節1 鋸山ロープウェー",
+   "sentence": "乗車は約4分で、標高329mの山頂近くへ上がる。",
+   "type": "目安なし",
+   "reason": "乗り物の所要時間「約4分」に目安が無い。"
+  },
+  {
+   "id": "nokogiriyama",
+   "place": "dest.description",
+   "sentence": "鋸山ロープウェーは乗車約4分で標高329mの山頂近くへ上がる。",
+   "type": "目安なし",
+   "reason": "乗車約4分に目安が無い（同じ文の登山道は「が目安」付き）。"
+  },
+  {
+   "id": "nokogiriyama",
+   "place": "spot:鋸山ロープウェー",
+   "sentence": "乗車約4分で標高329mの山頂近くへ。",
+   "type": "目安なし",
+   "reason": "乗車約4分に目安が無い。"
+  },
+  {
+   "id": "katsuura-chiba",
+   "place": "勝浦朝市の見出し",
+   "sentence": "勝浦朝市｜JR勝浦駅から徒歩5分、水曜・日曜を除く毎日",
+   "type": "目安なし",
+   "reason": "徒歩5分に「目安」が無い（本文は「が目安」）。"
+  },
+  {
+   "id": "katsuura-chiba",
+   "place": "遠見岬神社の見出し",
+   "sentence": "遠見岬神社｜JR勝浦駅から徒歩8分、石段は60段",
+   "type": "目安なし",
+   "reason": "徒歩8分に「目安」が無い（本文は「が目安」）。"
+  },
+  {
+   "id": "nakatsugawa",
+   "place": "節2 苗木城跡",
+   "sentence": "JR中津川駅からバス約10分の「苗木」で下車し、徒歩約20分が目安。",
+   "type": "目安なし",
+   "reason": "バス約10分に目安が掛かっていない（徒歩約20分のみ目安付き）。"
+  },
+  {
+   "id": "nakatsugawa",
+   "place": "節3 馬籠宿",
+   "sentence": "JR中津川駅からバス約30分の「馬籠」下車すぐ。",
+   "type": "目安なし",
+   "reason": "バス約30分に目安が無い。"
+  },
+  {
+   "id": "nakatsugawa",
+   "place": "dest.description",
+   "sentence": "馬籠宿へは車で約20分、電線が地中化された坂道に古い宿場の町並みが続く。",
+   "type": "目安なし",
+   "reason": "車で約20分に目安が無い。"
+  },
+  {
+   "id": "yaizu",
+   "place": "大崩海岸の見出し",
+   "sentence": "大崩海岸｜用宗駅・焼津駅から車で約15〜20分",
+   "type": "目安なし",
+   "reason": "車で約15〜20分に目安が無い（本文は「が目安」）。"
+  },
+  {
+   "id": "yaizu",
+   "place": "焼津神社の見出し",
+   "sentence": "焼津神社｜JR焼津駅から徒歩約15分の神社",
+   "type": "目安なし",
+   "reason": "徒歩約15分に目安が無い（本文は「が目安」）。"
+  },
+  {
+   "id": "toyota-city",
+   "place": "足助城の見出し",
+   "sentence": "足助城｜香嵐渓から山道を徒歩約15分",
+   "type": "目安なし",
+   "reason": "徒歩約15分に目安が無い（本文は「が目安」）。"
+  },
+  {
+   "id": "otsu-shiga",
+   "place": "石山寺の見出し",
+   "sentence": "石山寺｜京阪石山寺駅から徒歩約10分",
+   "type": "目安なし",
+   "reason": "徒歩約10分に目安が無い（本文は「が目安」）。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "yaizu",
+   "place": "節1 焼津さかなセンター",
+   "sentence": "マグロやカツオをその場で選んで食べられる。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは「活気のある場所だ」を含む混ざった文（dest_description）のみ。事実だけの文・info に無い。"
+  },
+  {
+   "id": "yaizu",
+   "place": "dest.description",
+   "sentence": "焼津神社は日本武尊にゆかりのある古社。",
+   "type": "足した事実",
+   "reason": "材料は「日本武尊の東征伝説を刻む」。「ゆかりのある」への言い換えで意味が広がっていないか。"
+  },
+  {
+   "id": "kagawa-takamatsu",
+   "place": "節1 栗林公園",
+   "sentence": "開園時間は季節ごとに変わる。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは助言（事前確認が要る）を含む dest_description の1文のみ。"
+  },
+  {
+   "id": "owase",
+   "place": "節1 尾鷲港",
+   "sentence": "三重を代表する漁港とされる。",
+   "type": "評価",
+   "reason": "「代表する」は評価寄りの語。材料側にも同じ言い方があるが、評価語として扱うか確認。「とされる」も材料に無い付加。"
+  },
+  {
+   "id": "owase",
+   "place": "dest.description",
+   "sentence": "三重県尾鷲市の港町で、三重を代表する漁港がある。",
+   "type": "評価",
+   "reason": "同上（「代表する」）。"
+  },
+  {
+   "id": "owase",
+   "place": "spot:尾鷲港",
+   "sentence": "三重を代表する漁港。",
+   "type": "評価",
+   "reason": "同上（「代表する」）。"
+  },
+  {
+   "id": "toyota-city",
+   "place": "dest.description",
+   "sentence": "愛知県豊田市を代表する紅葉地、香嵐渓。",
+   "type": "評価",
+   "reason": "「代表する」は評価寄りの語。"
+  },
+  {
+   "id": "mine-yamaguchi",
+   "place": "節1 秋芳洞",
+   "sentence": "洞内には石柱と池がある。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは体験・描写を含む混ざった文（dest_description・spot）のみ。事実だけの文に無い。"
+  },
+  {
+   "id": "mine-yamaguchi",
+   "place": "節2 秋吉台",
+   "sentence": "草原に白い岩が点在する。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは描写を含む混ざった文（dest_description・spot）のみ。"
+  }
+ ],
+ "ok_count": 424,
+ "total_sentences": 448
+}

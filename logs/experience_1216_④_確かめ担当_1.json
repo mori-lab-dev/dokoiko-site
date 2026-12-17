@@ -1,0 +1,134 @@
+{
+ "ng": [
+  {
+   "id": "naoshima",
+   "place": "見出し「地中美術館｜予約必須の美術館」",
+   "sentence": "予約必須の美術館",
+   "type": "食い違い",
+   "reason": "info は「事前予約推奨」、dest/spot は「予約必須」で食い違うのに断定"
+  },
+  {
+   "id": "naoshima",
+   "place": "地中美術館 本文",
+   "sentence": "予約必須の美術館だ。",
+   "type": "食い違い",
+   "reason": "同上"
+  },
+  {
+   "id": "naoshima",
+   "place": "spot:地中美術館",
+   "sentence": "予約必須の美術館。チケットは1時間前から…",
+   "type": "食い違い",
+   "reason": "同上"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "kinosaki-onsen",
+   "place": "さとの湯 見出し・本文・spot",
+   "sentence": "JR城崎温泉駅から徒歩1分が目安",
+   "type": "食い違い",
+   "reason": "info は徒歩1分、dest/spot/本文は徒歩30秒で食い違う"
+  },
+  {
+   "id": "kinosaki-onsen",
+   "place": "余部橋梁 見出し・本文・spot",
+   "sentence": "1912年完成、高さ41m・長さ310m",
+   "type": "出どころの無い数字",
+   "reason": "spot と本文の2か所のみ（info・事実だけの文に無い）。3か所に満たない"
+  },
+  {
+   "id": "kinosaki-onsen",
+   "place": "tips",
+   "sentence": "浴衣と下駄は宿で借りられる。",
+   "type": "足した事実",
+   "reason": "tips 1文のみで出どころが1か所。どの宿でも、と読める"
+  },
+  {
+   "id": "kinosaki-onsen",
+   "place": "bestSeason",
+   "sentence": "城崎温泉のカニ解禁は11月〜3月。",
+   "type": "出どころの無い数字",
+   "reason": "bestSeason の1文のみ。他に一致する欄が無い"
+  },
+  {
+   "id": "kurashiki-o",
+   "place": "dest.description / stayDescription",
+   "sentence": "旅館くらしきは江戸期の砂糖問屋を改装した8室の料理旅館",
+   "type": "出どころの無い数字",
+   "reason": "dest_description の1か所のみ（8室）"
+  },
+  {
+   "id": "shirahama-o",
+   "place": "dest.description",
+   "sentence": "白浜駅からバスや徒歩で主な見どころへアクセスでき",
+   "type": "足した事実",
+   "reason": "バス・徒歩の出どころは評価が混ざった dest 文のみ。structured の access は鉄道のみ"
+  },
+  {
+   "id": "takayama-o",
+   "place": "古い町並 本文",
+   "sentence": "古い町並は三町伝統的建造物群保存地区の通称で",
+   "type": "足した事実",
+   "reason": "「通称」は材料に無い。info は同地区の名称を挙げるだけで同一とは書いていない"
+  },
+  {
+   "id": "toba",
+   "place": "spot:伊良湖岬",
+   "sentence": "鳥羽から車で1時間ほどが目安",
+   "type": "食い違い",
+   "reason": "info は鳥羽港からフェリー約55分で、車1時間は spot の1か所のみ。愛知県側で車なら実際は遠い"
+  },
+  {
+   "id": "kurokawa-k",
+   "place": "山河 見出し",
+   "sentence": "入湯手形で日帰り入浴ができる宿",
+   "type": "足した事実",
+   "reason": "info は「入湯手形利用可（要事前確認）」で、見出しが要事前確認を落として断定"
+  },
+  {
+   "id": "hiraizumi",
+   "place": "毛越寺 本文・spot",
+   "sentence": "池畔には、900年の風雨を経た立石が残る。",
+   "type": "出どころの無い数字",
+   "reason": "900年は dest と spot の2か所（本文に無い）。3か所に満たない"
+  },
+  {
+   "id": "toyako",
+   "place": "spot:洞爺湖",
+   "sentence": "車で一周約1時間が目安",
+   "type": "出どころの無い数字",
+   "reason": "spot と本文の2か所のみ"
+  },
+  {
+   "id": "shiretoko",
+   "place": "bestSeason",
+   "sentence": "カムイワッカの滝と羅臼岳のシーズンは7月〜9月。",
+   "type": "足した事実",
+   "reason": "滝は「シャトルバス運行期間」が7〜9月で、シーズンとは書かれていない"
+  },
+  {
+   "id": "kaga-onsen",
+   "place": "山中温泉 本文・spot・description",
+   "sentence": "こおろぎ橋から芭蕉堂まで約1.3キロ",
+   "type": "食い違い",
+   "reason": "info は鶴仙渓遊歩道の範囲を「こおろぎ橋〜黒谷橋」とし、終点が違う"
+  },
+  {
+   "id": "kaga-onsen",
+   "place": "dest.description / 山中温泉 本文",
+   "sentence": "松尾芭蕉が9泊した渓谷だ。",
+   "type": "出どころの無い数字",
+   "reason": "9泊は dest と spot の2か所のみ"
+  },
+  {
+   "id": "kaga-onsen",
+   "place": "bestSeason",
+   "sentence": "冬",
+   "type": "助言",
+   "reason": "元は「冬が一番おすすめ」。事実の根拠が無く、おすすめを残した形"
+  }
+ ],
+ "ok_count": 501,
+ "total_sentences": 519
+}

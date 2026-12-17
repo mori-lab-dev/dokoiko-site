@@ -1,0 +1,155 @@
+{
+ "ng": [
+  {
+   "id": "motobu",
+   "place": "沖縄美ら海水族館 見出し",
+   "sentence": "那覇空港から車で約2時間が目安",
+   "type": "食い違い",
+   "reason": "info は車で約2時間だが、dest_description は「レンタカーまたは高速バスで約1時間30分」、travelTime(naha)も90分で食い違う。食い違う数字は使わない決め"
+  },
+  {
+   "id": "motobu",
+   "place": "沖縄美ら海水族館 本文3文目",
+   "sentence": "住所は沖縄県国頭郡本部町字石川424で、那覇空港から車で約2時間が目安だ。",
+   "type": "食い違い",
+   "reason": "同上（info 約2時間 と description 約1時間30分・travelTime 90分が不一致）"
+  },
+  {
+   "id": "motobu",
+   "place": "dest.description 2文目",
+   "sentence": "那覇空港から車で約2時間が目安で、車が必要だ。",
+   "type": "食い違い",
+   "reason": "同上。description 原文は約1時間30分"
+  },
+  {
+   "id": "tanegashima",
+   "place": "dest.description",
+   "sentence": "千座の岩屋は海蝕洞窟で、千人が座れると言われ、駐車場から砂浜を約5分歩くと岩の壁がある。",
+   "type": "目安なし",
+   "reason": "歩く時間「約5分」に目安が付いていない"
+  },
+  {
+   "id": "tanegashima",
+   "place": "spot:千座の岩屋",
+   "sentence": "千人が座れると言われる海蝕洞窟。駐車場から砂浜を約5分歩くと岩の壁がある。",
+   "type": "目安なし",
+   "reason": "歩く時間「約5分」に目安が付いていない"
+  },
+  {
+   "id": "iiyama",
+   "place": "北竜湖 見出し",
+   "sentence": "北竜湖｜飯山駅から車で約15分",
+   "type": "目安なし",
+   "reason": "車の所要時間に目安が付いていない"
+  },
+  {
+   "id": "iiyama",
+   "place": "spot:菜の花公園",
+   "sentence": "飯山駅から車で約10分。見頃は4月中旬〜5月上旬。",
+   "type": "目安なし",
+   "reason": "車の所要時間に目安が付いていない"
+  },
+  {
+   "id": "iiyama",
+   "place": "spot:北竜湖",
+   "sentence": "飯山駅から車で約15分の湖。",
+   "type": "目安なし",
+   "reason": "車の所要時間に目安が付いていない"
+  },
+  {
+   "id": "tsurugi-san",
+   "place": "剣山リフト 本文1文目",
+   "sentence": "リフトは見ノ越の駐車場から徒歩約5分の乗り場から乗る、一人乗りだ。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に目安が付いていない"
+  },
+  {
+   "id": "tsurugi-san",
+   "place": "dest.description 2文目",
+   "sentence": "見ノ越の駐車場から徒歩約5分の乗り場から、一人乗りのリフトで西島駅まで上がれる。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に目安が付いていない"
+  },
+  {
+   "id": "tsurugi-san",
+   "place": "spot:剣山リフト",
+   "sentence": "見ノ越の駐車場から徒歩約5分の乗り場から乗る一人乗りリフト。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に目安が付いていない"
+  },
+  {
+   "id": "nobeoka",
+   "place": "dest.description 2文目",
+   "sentence": "延岡駅を起点に、徒歩圏の延岡城跡と市街から車で約40分の北川渓谷が主な見どころとなる。",
+   "type": "目安なし",
+   "reason": "車で約40分に目安が付いていない（同ページの見出し・本文は「目安」付き）"
+  },
+  {
+   "id": "nobeoka",
+   "place": "spot:北川渓谷",
+   "sentence": "市街から車で約40分。",
+   "type": "目安なし",
+   "reason": "車の所要時間に目安が付いていない"
+  },
+  {
+   "id": "kuji",
+   "place": "spot:小袖海岸",
+   "sentence": "久慈駅から車で約30分、海女さんの里として知られる海岸。朝ドラ「あまちゃん」の撮影地。",
+   "type": "目安なし",
+   "reason": "車で約30分に目安が付いていない"
+  },
+  {
+   "id": "wakkanai",
+   "place": "spot:宗谷岬",
+   "sentence": "稚内市街から車で約30分。日本最北端の地の碑が立つ岬。",
+   "type": "目安なし",
+   "reason": "車で約30分に目安が付いていない"
+  },
+  {
+   "id": "wakkanai",
+   "place": "spot:ノシャップ岬",
+   "sentence": "稚内駅から車で約10分にある岬。",
+   "type": "目安なし",
+   "reason": "車で約10分に目安が付いていない"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "ie-island",
+   "place": "城山 見出し",
+   "sentence": "標高172m・登山約15〜20分が目安",
+   "type": "食い違い",
+   "reason": "info は約15〜20分、description・spot は「登山口から頂上まで約15分」で同ページ内で数字が揃わない"
+  },
+  {
+   "id": "ie-island",
+   "place": "城山 本文2文",
+   "sentence": "標高172mで、登山時間は約15〜20分が目安。",
+   "type": "食い違い",
+   "reason": "同上"
+  },
+  {
+   "id": "ie-island",
+   "place": "spot:城山（タッチュー）",
+   "sentence": "標高172m、登山口から頂上まで約15分が目安。",
+   "type": "食い違い",
+   "reason": "info の約15〜20分と不一致（案の中でも見出し・本文は15〜20分）"
+  },
+  {
+   "id": "kohama-island",
+   "place": "dest.description 1文目",
+   "sentence": "沖縄県の離島。石垣島からフェリーで約30分が目安。",
+   "type": "食い違い",
+   "reason": "description 原文は約30分だが travelTime(ishigaki)は45分。移動の範囲が違う可能性"
+  },
+  {
+   "id": "matsushiro",
+   "place": "松代城跡 本文3文目",
+   "sentence": "アクセスは長野電鉄屋代線・松代駅から徒歩約10分が目安。",
+   "type": "出どころの確認",
+   "reason": "info 由来で出どころは有るが、structured の accessStation は長野駅・requiresCar true。屋代線の駅が現存するか疑わしい"
+  }
+ ],
+ "ok_count": 392,
+ "total_sentences": 413
+}

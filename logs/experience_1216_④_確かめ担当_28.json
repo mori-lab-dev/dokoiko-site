@@ -1,0 +1,204 @@
+{
+ "ng": [
+  {
+   "id": "gokase",
+   "place": "見出し1",
+   "sentence": "五ヶ瀬ハイランドスキー場｜延岡ICから車で約90分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "gokase",
+   "place": "見出し2",
+   "sentence": "五ヶ瀬川渓谷｜スキー場から車で約10分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "gokase",
+   "place": "見出し3",
+   "sentence": "五ヶ瀬の棚田｜高千穂から車で約30分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "chinen-misaki",
+   "place": "見出し3",
+   "sentence": "斎場御嶽｜知念岬から車で約5分の世界遺産",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "chinen-misaki",
+   "place": "斎場御嶽の本文1文目",
+   "sentence": "知念岬から車で約5分の世界遺産だ。",
+   "type": "目安なし",
+   "reason": "車で約5分に「目安」が無い"
+  },
+  {
+   "id": "chinen-misaki",
+   "place": "dest.description",
+   "sentence": "車で約5分の場所に世界遺産の斎場御嶽がある。",
+   "type": "目安なし",
+   "reason": "車で約5分に「目安」が無い"
+  },
+  {
+   "id": "bise",
+   "place": "見出し3",
+   "sentence": "美ら海水族館｜備瀬から車で約10分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "sefa-utaki",
+   "place": "大庫理の本文4文目",
+   "sentence": "入場チケットは「南城市地域物産館」で購入し、同館は斎場御嶽のゲート前ではなく、徒歩約5分の距離にある。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "sefa-utaki",
+   "place": "tips",
+   "sentence": "チケット売り場は斎場御嶽から徒歩約5分の「南城市地域物産館」にある。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "sefa-utaki",
+   "place": "dest.description",
+   "sentence": "チケットは徒歩約5分の南城市地域物産館で購入する。",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "hiburi",
+   "place": "見出し1",
+   "sentence": "日振島港｜宇和島港からフェリーで約55分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "hiburi",
+   "place": "見出し3",
+   "sentence": "漁村集落｜港から徒歩約10分の島唯一の集落",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "ukujima",
+   "place": "見出し1",
+   "sentence": "宇久平港｜柏島港から定期船で約25分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "nushima",
+   "place": "見出し1",
+   "sentence": "沼島港｜土生港からフェリー約11分",
+   "type": "目安なし",
+   "reason": "所要時間（乗る・歩く・かかる時間）の「目安」が付いていない（in の info には元から「約◯分」とあるが、案では「目安」を付ける決め）"
+  },
+  {
+   "id": "nushima",
+   "place": "見出し2",
+   "sentence": "沼島八幡神社｜参拝自由・所要約30分",
+   "type": "目安なし",
+   "reason": "所要約30分に「目安」が無い"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "chinen-misaki",
+   "place": "dest.description",
+   "sentence": "玄関は那覇空港で、周遊には車が必要。",
+   "type": "比喩",
+   "reason": "「玄関」は比喩的。structured は accessStation=那覇空港のみ。「那覇空港が最寄り」等の事実の言い方か確認"
+  },
+  {
+   "id": "kudakajima",
+   "place": "フボー御嶽の本文2文目",
+   "sentence": "琉球でも最高位の聖域で、結界から先には立ち入れない。",
+   "type": "評価",
+   "reason": "「最高位」が評価語に当たらないか。description の事実文にはあるが評価の色がある"
+  },
+  {
+   "id": "kudakajima",
+   "place": "dest.description",
+   "sentence": "フボー御嶽は琉球でも最高位の聖域で、結界から先には立ち入れない。",
+   "type": "評価",
+   "reason": "同上"
+  },
+  {
+   "id": "hiburi",
+   "place": "日振島港の本文1文目",
+   "sentence": "日振島港は、フェリーが発着する島の玄関口だ。",
+   "type": "比喩",
+   "reason": "「玄関口」は比喩的（spot の混在文が出どころ）"
+  },
+  {
+   "id": "hiburi",
+   "place": "spot:日振島港",
+   "sentence": "フェリーが発着する島の玄関口。",
+   "type": "比喩",
+   "reason": "同上"
+  },
+  {
+   "id": "tonaki",
+   "place": "tips",
+   "sentence": "島内に飲食店はほぼない。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは tips の「飲食店はほぼないので、食事は民宿の食事付きプランが現実的」という助言混在の文のみ（info・structured に無い）"
+  },
+  {
+   "id": "kitadaitojima",
+   "place": "北大東空港の本文3文目",
+   "sentence": "那覇から飛行機で約1時間が目安だ。",
+   "type": "食い違い",
+   "reason": "元の本文は「約55分」、description・stayDescription は「約1時間」。南大東島の info は約55分。食い違う数字は使わない決めに反しないか"
+  },
+  {
+   "id": "kitadaitojima",
+   "place": "dest.description",
+   "sentence": "拠点は那覇で、飛行機で約1時間が目安。",
+   "type": "食い違い",
+   "reason": "同上"
+  },
+  {
+   "id": "kitadaitojima",
+   "place": "dest.stayDescription",
+   "sentence": "那覇から飛行機で約1時間が目安。",
+   "type": "食い違い",
+   "reason": "同上"
+  },
+  {
+   "id": "sakushima",
+   "place": "大浦港の本文1文目",
+   "sentence": "西浦港（愛知県西尾市）からフェリーで約30分が目安。",
+   "type": "食い違い",
+   "reason": "info は西浦港から約30分、description・stayDescription・accessStation は師崎港から約20分。出発港が違うが並べて使っており、どちらが正かを要確認"
+  },
+  {
+   "id": "himakajima",
+   "place": "tips",
+   "sentence": "タコ・フグ料理は要予約で、直前の予約は断られることが多い。",
+   "type": "食い違い",
+   "reason": "info はタコ料理が「繁忙期は予約推奨」、フグ料理が「要予約」。タコまで「要予約」と断定しているのは tips（助言混在）由来で食い違い"
+  },
+  {
+   "id": "ukujima",
+   "place": "spot:宇久平港",
+   "sentence": "鵜来島の玄関口となる港。柏島港から定期船で約25分が目安。",
+   "type": "比喩",
+   "reason": "「玄関口」は比喩的（spot の混在文が出どころ）"
+  },
+  {
+   "id": "nushima",
+   "place": "tips",
+   "sentence": "島内の飲食店は数軒のみ。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは tips の「飲食店は数軒のみ、昼は早めに確保したい」という助言混在の文のみ（info・structured に無い）"
+  }
+ ],
+ "ok_count": 465,
+ "total_sentences": 493
+}

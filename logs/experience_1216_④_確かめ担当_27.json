@@ -1,0 +1,127 @@
+{
+ "ng": [
+  {
+   "id": "tsumari",
+   "place": "星峠の棚田 本文",
+   "sentence": "夜明け前から写真愛好家が集まる棚田の名所だ。",
+   "type": "評価",
+   "reason": "「名所」は評価語（決まり4）。材料側の文にあっても案に残さない"
+  },
+  {
+   "id": "tsumari",
+   "place": "dest.description",
+   "sentence": "星峠の棚田は夜明け前から写真愛好家が集まる名所。",
+   "type": "評価",
+   "reason": "「名所」は評価語"
+  },
+  {
+   "id": "tsumari",
+   "place": "spot:星峠の棚田",
+   "sentence": "夜明け前から写真愛好家が集まる棚田の名所。",
+   "type": "評価",
+   "reason": "「名所」は評価語"
+  },
+  {
+   "id": "ontake",
+   "place": "御嶽ロープウェイ 見出し",
+   "sentence": "御嶽ロープウェイ｜飯森高原駅から山頂駅まで約7分",
+   "type": "目安なし",
+   "reason": "乗る時間「約7分」に「目安」が付いていない（本文には付いている）"
+  },
+  {
+   "id": "ontake",
+   "place": "剣ヶ峰 見出し",
+   "sentence": "剣ヶ峰｜標高3,067メートル、田の原から登り約3時間",
+   "type": "目安なし",
+   "reason": "登る時間「約3時間」に「目安」が付いていない（本文には付いている）"
+  },
+  {
+   "id": "ontake",
+   "place": "dest.description",
+   "sentence": "御嶽ロープウェイは飯森高原駅から山頂駅まで約7分、標高差493メートル。",
+   "type": "目安なし",
+   "reason": "乗る時間「約7分」に目安なし"
+  },
+  {
+   "id": "ontake",
+   "place": "spot:御嶽ロープウェイ",
+   "sentence": "飯森高原駅から山頂駅まで約7分、標高差493メートル。",
+   "type": "目安なし",
+   "reason": "乗る時間「約7分」に目安なし"
+  },
+  {
+   "id": "mitsuke-jima",
+   "place": "縁結びの鐘 見出し",
+   "sentence": "縁結びの鐘｜見附島の駐車場から徒歩30秒ほど",
+   "type": "目安なし",
+   "reason": "徒歩30秒ほど（歩く時間）に「目安」が付いていない（本文には付いている）"
+  },
+  {
+   "id": "metasequoia",
+   "place": "海津大崎 見出し",
+   "sentence": "海津大崎｜JRマキノ駅から車で約15分",
+   "type": "目安なし",
+   "reason": "車で約15分に「目安」が付いていない（本文には付いている）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "yogo",
+   "place": "余呉駅 本文",
+   "sentence": "JR長浜駅から湖北線で約15分が目安で、大阪駅からは約1時間45分が目安。",
+   "type": "食い違い",
+   "reason": "長浜駅から約15分（info）だが、description は「長浜駅から電車で20分」。大阪からの所要も info は1時間45分、structured の osaka は80分で食い違う。どれも案には他で使っていないが、この文は断定している"
+  },
+  {
+   "id": "hiraodai",
+   "place": "tips",
+   "sentence": "千仏鍾乳洞は夏でも16度。",
+   "type": "食い違い",
+   "reason": "同じページに「14度の地下水」があり、16度が気温か水温か主語から読めない（元の本文では洞内の気温）。tips の1文だけが出どころ"
+  },
+  {
+   "id": "kussharo-ko",
+   "place": "和琴半島 本文/見出し",
+   "sentence": "一周約2.5kmで、所要時間は約1時間が目安。",
+   "type": "食い違い",
+   "reason": "info は「一周約1時間」、description・spot は「1時間弱」。案の中で約1時間と1時間弱が混在している"
+  },
+  {
+   "id": "sozogi",
+   "place": "千畳敷 本文",
+   "sentence": "干潮時刻は事前の確認が推奨されている。",
+   "type": "助言",
+   "reason": "info の※「干潮時刻は事前に確認推奨」の言い換え。助言に当たるおそれ（出どころは info）"
+  },
+  {
+   "id": "sozogi",
+   "place": "tips",
+   "sentence": "干潮時刻は事前の確認が推奨されている。",
+   "type": "助言",
+   "reason": "同上"
+  },
+  {
+   "id": "tojinbo",
+   "place": "芦原温泉 本文",
+   "sentence": "えちぜん鉄道あわら湯のまち駅から徒歩すぐ。",
+   "type": "目安なし",
+   "reason": "info の「徒歩すぐ」をそのまま使用。歩く時間に当たるなら「目安」が要る"
+  },
+  {
+   "id": "metasequoia",
+   "place": "bestSeason",
+   "sentence": "紅葉は11月中旬〜下旬、雪景色は12月〜2月。",
+   "type": "食い違い",
+   "reason": "info は雪景色12月〜2月、bestSeason の元文は「12月下旬〜2月」。案は info を採用しているが材料同士が食い違う"
+  },
+  {
+   "id": "kuju-kogen",
+   "place": "dest.description",
+   "sentence": "拠点は豊後竹田駅で、移動には車が必要だ。",
+   "type": "食い違い",
+   "reason": "description 元文は「拠点は福岡や大分空港」、structured は accessStation 豊後竹田駅。案は後者を「拠点」と言い換えている"
+  }
+ ],
+ "ok_count": 476,
+ "total_sentences": 493
+}
