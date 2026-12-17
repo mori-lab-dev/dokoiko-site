@@ -1,0 +1,122 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "yakushima",
+   "place": "縄文杉 本文/見出し/description/見どころ",
+   "sentence": "距離は往復22kmのトレッキングになる。（見出し・description案「往復22km、約10時間が目安」・見どころ案も同じ22km）",
+   "type": "出どころの無い数字",
+   "reason": "22kmは dest_description[2]（達成感・圧倒的を含む混在文）と spots[0].description[0]（「出会う巨木」を含む）にしか無い。info・structured・事実だけの文に22kmが無い。事実だけの別の出どころが無いので、決まり2に合うか要確認。"
+  },
+  {
+   "id": "yakushima",
+   "place": "tips案",
+   "sentence": "雨が多く、「1ヶ月に35日雨が降る」と言われる。",
+   "type": "要確認（比喩的な言い回し）",
+   "reason": "35日は誇張の言い回しで事実の数字ではない。出どころは tips[5] と dest_description[5]（必携の助言を含む混在文）。引用として残すのが決まり1・2に合うか判断が要る。"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "stayDescription案",
+   "sentence": "2泊以上の旅程が可能。宿の例は三斗小屋温泉 大黒屋。",
+   "type": "足した事実",
+   "reason": "structured.stayAllowed は「2night」のみ。「以上」は材料に無い。他ページは「1night」→「1泊の旅程が可能」としており、2night の読み方（2泊のみか2泊以上か）が材料から決まらない。"
+  },
+  {
+   "id": "bihoro-pass",
+   "place": "stayDescription案",
+   "sentence": "1泊の旅先。最寄り駅は網走駅。",
+   "type": "足した事実",
+   "reason": "structured.accessStation=網走駅。「最寄り駅」とは材料に書かれていない（玄関口の意味かもしれず、美幌峠から網走駅までは約60kmの可能性があり最寄りと読めない）。"
+  },
+  {
+   "id": "kushimoto",
+   "place": "見出し・見どころ（橋杭岩）",
+   "sentence": "串本町鬮野川にある海岸の岩",
+   "type": "足した事実",
+   "reason": "材料では「海上に40余りの岩柱」「海から突き出す」。「海岸」とは書かれていない（catch元の「岩柱が立ち並ぶ海岸」は感想混在文）。言い換えで意味がずれていないか要確認。"
+  }
+ ],
+ "unchanged_left": [
+  {
+   "id": "ako",
+   "place": "bestSeason",
+   "sentence": "春（3〜4月）は桜と城跡の組み合わせが最高。",
+   "problem": "評価"
+  },
+  {
+   "id": "ako",
+   "place": "bestSeason",
+   "sentence": "秋（10〜12月）は忠臣蔵ゆかりのイベントが多く、街が少し活気づく。",
+   "problem": "感想/情景"
+  },
+  {
+   "id": "ako",
+   "place": "bestSeason",
+   "sentence": "夏の御崎は海が映える。",
+   "problem": "感想/評価"
+  },
+  {
+   "id": "nakatsu",
+   "place": "stayDescription",
+   "sentence": "中津城を歩いて、夜は古い街の宿にこもる。",
+   "problem": "情景/体験"
+  },
+  {
+   "id": "nakatsu",
+   "place": "stayDescription",
+   "sentence": "歴史が体に入ってくる旅。",
+   "problem": "比喩/感想（featured_stay_nameもNone）"
+  },
+  {
+   "id": "kushimoto",
+   "place": "bestSeason",
+   "sentence": "3〜5月の春が一番いい。",
+   "problem": "評価"
+  },
+  {
+   "id": "kushimoto",
+   "place": "bestSeason",
+   "sentence": "空気が澄んでいて海の透明度が高く、混雑もない。",
+   "problem": "感想（強:空気が澄）・出どころの無い断定"
+  },
+  {
+   "id": "kushimoto",
+   "place": "bestSeason",
+   "sentence": "桜とエメラルドの海が同時に見られる日もある。",
+   "problem": "情景/比喩"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "bestSeason",
+   "sentence": "10月上旬〜中旬の紅葉シーズンが圧巻。",
+   "problem": "評価"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "bestSeason",
+   "sentence": "稜線の赤と黄色が目に焼きつく。",
+   "problem": "感想/情景"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "bestSeason",
+   "sentence": "6月の新緑もいい。",
+   "problem": "評価"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "bestSeason",
+   "sentence": "冬季（11月中旬〜4月下旬）は宿が閉まるため注意。",
+   "problem": "助言（宿が閉まる事実は材料にあるが「注意」が残る）"
+  },
+  {
+   "id": "gen_栃木_三斗小屋温泉",
+   "place": "見どころ 峰の湯",
+   "sentence": "温泉街の高台に設けられた露天風呂で、白濁した硫黄泉と林を抜ける風が季節の変化を伝える。",
+   "problem": "情景/比喩（「季節の変化を伝える」）"
+  }
+ ],
+ "ok_count": 210,
+ "total_sentences": 228
+}
