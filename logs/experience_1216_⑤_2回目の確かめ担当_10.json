@@ -1,0 +1,21 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "yunomine",
+   "place": "dest.description",
+   "sentence": "泉質は含硫黄の炭酸水素塩泉で、源泉は92.5度。",
+   "type": "食い違い",
+   "reason": "湯筒のspot元は「九十二度」、descriptionは「九十二・五度」。四捨五入の違いの可能性が高いが、材料同士で数字がそろっていない（案のspotは数字を落としている）。"
+  },
+  {
+   "id": "shomyodaki",
+   "place": "dest.description",
+   "sentence": "立山駅から称名滝探勝バスで向かう。",
+   "type": "食い違い",
+   "reason": "structured は requiresCar=true。材料に「バスで向かう」と書かれた文はあるが、車必須の欄と食い違うため断定してよいか要確認。"
+  }
+ ],
+ "ok_count": 105,
+ "total_sentences": 107
+}

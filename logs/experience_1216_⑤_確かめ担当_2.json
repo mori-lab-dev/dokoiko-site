@@ -1,0 +1,21 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "echigo-tsumari",
+   "place": "dest.description",
+   "sentence": "起点は十日町駅で、東京から約2時間50分が目安。",
+   "type": "足した事実",
+   "reason": "材料は「拠点は十日町駅」。材料に「最寄り」の語は無く、拠点を起点に言い換えている（意味が少し変わる）。"
+  },
+  {
+   "id": "kobe-port",
+   "place": "dest.description",
+   "sentence": "兵庫県神戸市の臨海エリア。",
+   "type": "足した事実",
+   "reason": "材料は「神戸の臨海エリア」。「神戸市」とは書かれておらず、structured の city も null。県名は prefecture から可。"
+  }
+ ],
+ "ok_count": 111,
+ "total_sentences": 113
+}

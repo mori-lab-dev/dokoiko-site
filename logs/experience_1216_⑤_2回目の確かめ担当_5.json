@@ -1,0 +1,28 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "akita-yokote",
+   "place": "spot:横手かまくら",
+   "sentence": "雪で作った半球形の小屋で炭火を囲み、焼きみそを食べる行事。",
+   "type": "材料にできない文を材料にした",
+   "reason": "半球形は混ざった文（description）にしか無く、炭火・焼きみそも体験調の文にしか出ない（2か所）。3か所一致の条件を満たさない可能性"
+  },
+  {
+   "id": "hakuto-tottori",
+   "place": "spot:道の駅白兎",
+   "sentence": "白兎神社脇の小さな道の駅。",
+   "type": "足した事実",
+   "reason": "「小さな」は spot の元文にしか無く、descriptionや structured に裏づけが無い（規模の評価に近い）"
+  },
+  {
+   "id": "okinawa-chinen",
+   "place": "spot:斎場御嶽",
+   "sentence": "断崖の先に太平洋を望める。",
+   "type": "出どころの無い事実",
+   "reason": "断崖・太平洋は spot の元文1か所のみ。description・structured に同じ事実が無い"
+  }
+ ],
+ "ok_count": 161,
+ "total_sentences": 164
+}

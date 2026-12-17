@@ -1,0 +1,21 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "echizen-cliff",
+   "place": "dest.description",
+   "sentence": "起点は福井駅。",
+   "type": "足した事実/言い換え",
+   "reason": "材料は「拠点は福井駅」。「起点」は「拠点」と意味が違う（出発の地点と読める）。"
+  },
+  {
+   "id": "kurobe-gorge",
+   "place": "dest.description",
+   "sentence": "富山県の北アルプスにある黒部峡谷。",
+   "type": "言い換えで意味が変わった可能性",
+   "reason": "材料は「北アルプスを深く刻む黒部峡谷」。「にある」への言い換えは、位置の主張に変わる。軽微。"
+  }
+ ],
+ "ok_count": 134,
+ "total_sentences": 136
+}

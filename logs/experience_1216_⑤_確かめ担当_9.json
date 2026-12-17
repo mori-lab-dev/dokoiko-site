@@ -1,0 +1,14 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "nagatoyumoto",
+   "place": "dest.description",
+   "sentence": "福岡から長門湯本駅まで約2時間10分が目安。",
+   "type": "言い換えで意味が変わった可能性",
+   "reason": "元は「最寄りはJR長門湯本駅で、福岡からは約2時間10分」で、所要は福岡から目的地までの時間。案は「駅まで」と限定しており、出どころ（travelTime 130分）は駅までとは言えない。"
+  }
+ ],
+ "ok_count": 167,
+ "total_sentences": 168
+}

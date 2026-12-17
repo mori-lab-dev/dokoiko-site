@@ -1,0 +1,21 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "ubayu-onsen",
+   "place": "spot:岩壁の野天風呂",
+   "sentence": "岩壁に面した野天風呂。乳白色の湯。",
+   "type": "足した事実/言い換えで意味が変わる",
+   "reason": "材料は「岩壁を仰ぎながら浸かる」。「面した」への言い換えで意味が少し変わる。「乳白色」は spot と stayDescription（体験文と混在）にあり、事実だけの文には「白濁湯」とある。同一の語とみなしてよいか要確認"
+  },
+  {
+   "id": "kasamori-kannon",
+   "place": "dest.description",
+   "sentence": "千葉県にある天台宗の寺で、茂原駅から車で移動する。",
+   "type": "言い換えで意味が変わる",
+   "reason": "材料は「最寄りは茂原駅だが本数が少なく、車での訪問が確実だ」。茂原駅から車で行く、という移動の起点にした書き方は材料に無い（requiresCar と accessStation からの推測）"
+  }
+ ],
+ "ok_count": 202,
+ "total_sentences": 204
+}

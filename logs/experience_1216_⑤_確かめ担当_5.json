@@ -1,0 +1,84 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "sakurajima-onsen",
+   "place": "dest.description",
+   "sentence": "桜島シーサイドホテルは桜島港から車で約10分が目安の位置にある。",
+   "type": "出どころの無い数字",
+   "reason": "「車で10分」は「海を目の前にした露天風呂が特徴だ」と混ざった文にしか無く、他の欄に同じ数字が無い。混ざった文とみなすか要判断。"
+  },
+  {
+   "id": "okinawa-chinen",
+   "place": "spot:斎場御嶽",
+   "sentence": "琉球信仰の御嶽。現在も祭祀の場として機能している。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「現在も祭祀の場として機能」は「陽光がこぼれる」を含む混ざった文（強）にしか無く、別の欄に同じ事実が無い。"
+  },
+  {
+   "id": "okinawa-cape-hedo",
+   "place": "dest.description",
+   "sentence": "沖縄県にある、沖縄本島最北端に位置する岬。東シナ海と太平洋を同時に望む。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「東西の海が同時に」は「眼下に広がる」の混ざった文（弱）にしか無い。"
+  },
+  {
+   "id": "okinawa-cape-hedo",
+   "place": "dest.description",
+   "sentence": "近くの大石林山は石灰岩が連なる、やんばる固有の地形と生態系を持つ。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「石灰岩が連なる」は「実感できるスポット」の混ざった文（強）と、spot大石林山の描写文（弱）にしか無い。"
+  },
+  {
+   "id": "hakuto-tottori",
+   "place": "dest.description",
+   "sentence": "隣接する白兎海岸は砂丘が続く浜で、…",
+   "type": "材料にできない文を材料にした",
+   "reason": "「砂丘が続く」は「景観が印象的だ」の混ざった文と、spot白兎海岸の「潮の香り」の混ざった文にしか無い。"
+  },
+  {
+   "id": "hakuto-tottori",
+   "place": "spot:白兎海岸",
+   "sentence": "白兎神社そばにある鳥取の浜。砂丘が続く。",
+   "type": "材料にできない文を材料にした",
+   "reason": "同上。「砂丘が続く」の出どころが混ざった文のみ。"
+  },
+  {
+   "id": "biwako-valley",
+   "place": "dest.description",
+   "sentence": "びわ湖テラスはガラス張りのデッキで、…",
+   "type": "材料にできない文を材料にした",
+   "reason": "「ガラス張りのデッキ」は「湖の上に浮かんでいるような立ち方」を含む文と、spotテラスの「湖に浮かぶ感覚」の文にしか無い。"
+  },
+  {
+   "id": "biwako-valley",
+   "place": "spot:テラス",
+   "sentence": "ガラス張りのデッキのテラス。",
+   "type": "材料にできない文を材料にした",
+   "reason": "同上。"
+  },
+  {
+   "id": "akita-nyuto",
+   "place": "dest.description",
+   "sentence": "起点はJR田沢湖駅。",
+   "type": "足した事実",
+   "reason": "材料は「拠点はJR田沢湖駅」。拠点を起点に言い換えており、意味が変わっていないか要判断（structured の accessStation は null）。"
+  },
+  {
+   "id": "tokyo",
+   "place": "dest.description",
+   "sentence": "起点は東京駅で、大阪から約2時間30分が目安。",
+   "type": "足した事実",
+   "reason": "材料は「玄関口は東京駅」。玄関口を起点に言い換えており、意味が変わっていないか要判断。"
+  },
+  {
+   "id": "osaka",
+   "place": "spot:道頓堀",
+   "sentence": "1935年からのグリコサインが戎橋周辺にある。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「戎橋周辺」の位置はspotの「照らし、…昭和の面影が残る」の混ざった文にしか無い。D側は「戎橋の上は人が多い」で別の事実。"
+  }
+ ],
+ "ok_count": 159,
+ "total_sentences": 170
+}

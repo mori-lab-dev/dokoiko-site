@@ -1,0 +1,105 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "hamamatsu",
+   "place": "spot:浜名湖",
+   "sentence": "汽水湖で、湖畔にうなぎ料理を供する店が並ぶ。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「うなぎ料理を供う店が並び」は「昼から夜まで食べ歩きが続く」と同じ文に混ざる。spot の元は「うなぎ問屋」で言い方も違う"
+  },
+  {
+   "id": "sagae",
+   "place": "spot:慈恩寺",
+   "sentence": "奈良時代に建てられたと伝わる寺。高い杉並木の参道が続く。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「高い杉並木の参道が続く」は、description・spot とも「朝一番は格別」などと同じ文に混ざる。事実だけの文に無い"
+  },
+  {
+   "id": "sagae",
+   "place": "spot:寒河江ダム",
+   "sentence": "月山湖とも呼ばれるダム。夏限定の放水が見られる。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「夏限定の放水」は、description では「湖の眺めとあわせて楽しめる」、spot では「迫力があり」と混ざった文にしか無い"
+  },
+  {
+   "id": "kinkasan",
+   "place": "dest.description",
+   "sentence": "黄金山神社の参道には樹齢数百年の杉が並び、200段以上の石段が続く。",
+   "type": "出どころの無い数字",
+   "reason": "「樹齢数百年」「200段以上」は「上りきると社殿が迎える」と混ざった1文にしか無く、3か所の一致も無い。「続く」は「上りきる」の言い換えで意味が少し変わる"
+  },
+  {
+   "id": "kinkasan",
+   "place": "spot:黄金山神社",
+   "sentence": "島全体が社領という神社。参道に200段以上の石段がある。",
+   "type": "出どころの無い数字",
+   "reason": "200段以上は description の混ざった1文にしか無い（spot の元には数字なし）"
+  },
+  {
+   "id": "jogashima",
+   "place": "spot:城ヶ島灯台",
+   "sentence": "1886年に初点灯した灯台。",
+   "type": "出どころの無い数字",
+   "reason": "1886年は description と spot の2か所のみ（どちらも「白亜」「守ってきた」などが混ざる）。3か所に満たない"
+  },
+  {
+   "id": "notojima",
+   "place": "dest.description",
+   "sentence": "のとじま水族館には、海洋深層水を使った大水槽と触覚プールがある。",
+   "type": "材料にできない文を材料にした",
+   "reason": "元は「クラゲが静かに漂い」「イルカに直に触れられます」と混ざった文。触覚プールは混ざった文にしか無い"
+  },
+  {
+   "id": "notojima",
+   "place": "spot:のとじま水族館",
+   "sentence": "海洋深層水の大水槽がある、能登島唯一の水族館。",
+   "type": "足した事実",
+   "reason": "「唯一」は「北陸の冷たい海が再現される」と混ざった文にしか無く、事実だけの文で裏づけられない"
+  },
+  {
+   "id": "hakatajima",
+   "place": "dest.description",
+   "sentence": "伯方ビーチ、能島水軍跡などがある。",
+   "type": "食い違い",
+   "reason": "能島水軍跡は元で「島の近くの海域」。「（伯方島に）ある」と言い換えると意味が変わる"
+  },
+  {
+   "id": "hirado-island",
+   "place": "dest.description",
+   "sentence": "長崎県北部にある平戸島は、橋で本土と結ばれた離島だ。",
+   "type": "食い違い",
+   "reason": "structured の access は 長崎空港→フェリーで平戸島。橋で結ばれるという元の文と食い違うのに断定している"
+  },
+  {
+   "id": "ikitsukijima",
+   "place": "dest.description",
+   "sentence": "長崎県北部に位置する離島で、生月大橋を渡ってアクセスできる。",
+   "type": "食い違い",
+   "reason": "structured の access は 長崎空港→フェリーで生月島。橋でのアクセスと食い違うのに断定している"
+  },
+  {
+   "id": "ikitsukijima",
+   "place": "dest.description",
+   "sentence": "島西岸に塩俵の断崖があり、高さ約20メートルの海食崖が連なる。",
+   "type": "出どころの無い数字",
+   "reason": "「約20メートル」は description・spot とも「積み上げたような」「塩俵のように」という比喩と同じ文にあり、2か所のみ"
+  },
+  {
+   "id": "ikitsukijima",
+   "place": "spot:塩俵の断崖",
+   "sentence": "高さ約20メートルの海食崖が連なる地層。",
+   "type": "出どころの無い数字",
+   "reason": "同上（比喩と混ざった文にしか無い数字。「連なる」も比喩の言い換え）"
+  },
+  {
+   "id": "kuroshima-yaeyama",
+   "place": "spot:ハート型の島",
+   "sentence": "沖合から見るとハート形に見える。",
+   "type": "食い違い",
+   "reason": "description は「上空から見ると」、spot の元は「沖合から見える」で食い違う。どちらかを断定している"
+  }
+ ],
+ "ok_count": 141,
+ "total_sentences": 155
+}

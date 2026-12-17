@@ -1,0 +1,64 @@
+{
+ "ng": [
+  {
+   "id": "shirakami-sanchi",
+   "place": "spot:マザーツリー",
+   "sentence": "幹周り8メートルのブナ。",
+   "type": "出どころの無い数字",
+   "reason": "8メートルは dest 文（「巨大ブナで、深い森の奥に立つ」）と spot 文（「存在感は触れる手を包み込むほど」）の2か所にしか無く、どちらも評価・情景が混ざった文。事実だけの文・info・structured に無く、3か所の一致にも届かない"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "ikema-island",
+   "place": "dest.description",
+   "sentence": "沖縄県の宮古島の北端に位置する離島で、池間大橋で宮古島と結ばれている。",
+   "type": "言い換えで意味が変わっていないか",
+   "reason": "元は「本島と結ばれている」。「本島」を宮古島に置き換えている（先頭文で宮古島の北端とあるので読めるが、材料に明示は無い）"
+  },
+  {
+   "id": "ikema-island",
+   "place": "dest.description",
+   "sentence": "那覇空港から宮古島まで約1時間50分が目安。",
+   "type": "食い違い／言い換え",
+   "reason": "110分は structured の travelTime naha（池間島までの所要分）。案は「宮古島まで」と終点を宮古島にしており、数字の対象が違う可能性。structured の access は 那覇空港→フェリー→池間島 で、元の文とも合わない"
+  },
+  {
+   "id": "kouri-island",
+   "place": "dest.description",
+   "sentence": "那覇空港から車で約1時間45分が目安。",
+   "type": "材料にできない文を材料にした",
+   "reason": "分数105は travelTime naha と一致するが、「車で」という手段は評価・助言が混ざった元の文（「日帰りの行程にも組み込みやすい」）にしか無い。structured の access は 飛行機→フェリー"
+  },
+  {
+   "id": "shirakami-sanchi",
+   "place": "spot:青池",
+   "sentence": "コバルトブルーの水面の池。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「コバルトブルー」は「印象的」が付いた文にしか無い。spot の元の文は「深いブルー」で、色の言い方が別"
+  },
+  {
+   "id": "izumo-taisha",
+   "place": "spot:本殿",
+   "sentence": "大国主命を祀る社殿。",
+   "type": "言い換えで意味が変わっていないか",
+   "reason": "spot の元の文は「縁結びの神を祀る」。「大国主命」は dest の出雲大社全体の文の語で、本殿の祭神として置き換えている"
+  },
+  {
+   "id": "osaka-bay",
+   "place": "spot:海遊館",
+   "sentence": "大阪湾に面した大型水族館。太平洋やインド洋など複数の大洋を再現した水槽がある。",
+   "type": "言い換えで意味が変わっていないか",
+   "reason": "spot の元は「大阪湾を望む」。「面した」はエリア全体の文の語で、海遊館への置き換え"
+  },
+  {
+   "id": "inawashiro",
+   "place": "spot:磐梯山",
+   "sentence": "猪苗代湖の南に立つ火山。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「南」「火山」は「雄大な」が付いた spot の1文にしか無い（dest は「背後にそびえる」）。事実だけの文に無い"
+  }
+ ],
+ "ok_count": 133,
+ "total_sentences": 141
+}
