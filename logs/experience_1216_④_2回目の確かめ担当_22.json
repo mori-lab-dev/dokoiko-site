@@ -1,0 +1,57 @@
+{
+ "ng": [
+  {
+   "id": "gen_栃木_川俣温泉",
+   "place": "dest.description",
+   "sentence": "最寄り駅は宇都宮駅で、東京から約2時間22分が目安。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "材料は structured.accessStation=宇都宮駅 と dest_description「宇都宮駅からバスで向かうのが基本」で、起点・拠点であって最寄りとは書いていない。info に最寄り駅の記載なし。川俣温泉は山中で宇都宮駅から離れており、「最寄り」と言い換えると意味が変わる（元の文は「基本の起点」）。「拠点は／起点は宇都宮駅」とすべき"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "gen_栃木_日光湯元温泉",
+   "place": "dest.description / spot:日光湯元温泉",
+   "sentence": "泉質は硫黄泉",
+   "type": "出どころ弱い",
+   "reason": "「硫黄泉」は材料では dest_description の混ざった1文（体験を含む）にしか無い。他欄・本文は「硫黄の白濁湯」「硫黄の香り」で、泉質の記載ではない。案の3か所（description・spot・catch）は同じ出どころ1か所に依存"
+  },
+  {
+   "id": "gen_栃木_那須高原",
+   "place": "bestSeason",
+   "sentence": "7〜8月は涼しく、東京より10度近く低い日もある。",
+   "type": "出どころの無い数字",
+   "reason": "「10度近く」は bestSeason の1文のみ（他欄に無い）。事実文として可の可能性もあるが3か所一致は無い"
+  },
+  {
+   "id": "gen_茨城_水戸八幡宮",
+   "place": "dest.catch / dest.description / spot:水戸八幡宮",
+   "sentence": "古社",
+   "type": "材料にできない文を材料にした",
+   "reason": "「古社」は dest_description の混ざった1文（「杜の深い古社だ」）と spot の混ざった1文にだけ有り、事実だけの文に無い"
+  },
+  {
+   "id": "gen_茨城_水戸八幡宮",
+   "place": "見出し「水戸八幡宮」本文1節",
+   "sentence": "JR水戸駅北口からバスで約10分、徒歩なら約20分が目安。",
+   "type": "目安なし",
+   "reason": "「バスで約10分」に直接の「目安」が付かず、文末の「が目安」が徒歩だけに掛かると読める"
+  },
+  {
+   "id": "gen_栃木_殺生石",
+   "place": "spot:那須湯本温泉街",
+   "sentence": "殺生石の南約2kmにある、那須最古の温泉地。",
+   "type": "食い違い",
+   "reason": "spot の「南約2km」と dest_description の「歩いてすぐ南に」が食い違う（後者は体験を含む文だが、距離の感覚が一致しない）。案は2kmのみ使用"
+  },
+  {
+   "id": "gen_群馬_鹿沢温泉",
+   "place": "見出し「紅葉館」本文/dest.description",
+   "sentence": "明治2年創業の一軒宿で、加水も加温もしない源泉かけ流し。",
+   "type": "食い違い",
+   "reason": "dest_description は「明治2年創業」。本文には「創業は江戸時代末期」（本文は材料外）があり、材料外ながらデータ内で食い違う。明治2年は fact-only の dest_description 由来なので原則可だが、断定してよいか確認"
+  }
+ ],
+ "ok_count": 513,
+ "total_sentences": 520
+}

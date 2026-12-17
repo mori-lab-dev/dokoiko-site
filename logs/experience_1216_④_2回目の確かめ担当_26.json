@@ -1,0 +1,127 @@
+{
+ "ng": [
+  {
+   "id": "tobe",
+   "place": "dest.description",
+   "sentence": "最寄り駅は松山駅で、日帰りの旅先だ。",
+   "type": "「最寄り」の言い換え",
+   "reason": "材料に最寄りの記載が無く、松山駅は structured の accessStation（起点）。砥部町は松山駅から離れており、最寄りと断定する根拠が無い"
+  },
+  {
+   "id": "sanagijima",
+   "place": "dest.description / spot:飛び猫スポット",
+   "sentence": "飛び猫スポットは港から数分の石垣の前にある。／港から数分の、石垣の上から猫が跳ぶ場所。",
+   "type": "目安なし",
+   "reason": "歩く時間「数分」に目安が付いていない（見出しの「徒歩約5分が目安」とは別の2か所）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "hakuto",
+   "place": "dest.description",
+   "sentence": "最寄り駅は白兎駅。",
+   "type": "「最寄り」の言い換え",
+   "reason": "材料は structured の accessStation のみで、最寄りの記載が無い"
+  },
+  {
+   "id": "katsunuma",
+   "place": "dest.description",
+   "sentence": "最寄りは勝沼ぶどう郷駅で、ワイナリーを回るには車が必要になる。",
+   "type": "「最寄り」の言い換え",
+   "reason": "accessStation（起点）から言い換えた可能性。最寄りの記載が材料に無い"
+  },
+  {
+   "id": "ikeda-osaka",
+   "place": "dest.description",
+   "sentence": "最寄りは阪急宝塚線の池田駅。",
+   "type": "「最寄り」の言い換え",
+   "reason": "description は「池田駅を降りれば」、accessStation は起点。最寄りの記載が無い"
+  },
+  {
+   "id": "katsunuma",
+   "place": "見出し ぶどう狩り（大善寺周辺農園）",
+   "sentence": "ぶどう狩り（大善寺周辺農園）｜時期は8月下旬〜10月上旬",
+   "type": "食い違い",
+   "reason": "info の名前は「ぶどう狩り（勝沼周辺農園）」。大善寺は材料に無い（元の見出しの名前部分を残した可能性）"
+  },
+  {
+   "id": "katsunuma",
+   "place": "spot/info:大滝湧水",
+   "sentence": "備考は飲用可で、ペットボトル持参推奨とされている。",
+   "type": "助言",
+   "reason": "info の備考をそのまま写したが「推奨」は助言"
+  },
+  {
+   "id": "katsunuma",
+   "place": "bestSeason",
+   "sentence": "9月〜10月がピークで、ぶどうの品種が最も揃う。",
+   "type": "材料にできない文を材料にした",
+   "reason": "「ピーク」「最も揃う」は評価寄りで、9〜10月は bestSeason のみ（info は8月下旬〜10月上旬）"
+  },
+  {
+   "id": "ikeda-osaka",
+   "place": "見出し 呉春",
+   "sentence": "見学は事前問い合わせが推奨されている。",
+   "type": "助言",
+   "reason": "info の「推奨」を写したもの"
+  },
+  {
+   "id": "mitsuminejinja",
+   "place": "興雲閣",
+   "sentence": "チェックインは15:00、チェックアウトは10:00。",
+   "type": "時刻",
+   "reason": "info の行だが営業・運行時刻ではなく宿のチェックイン時刻"
+  },
+  {
+   "id": "taro",
+   "place": "グリーンピア三陸みやこ",
+   "sentence": "チェックインは15:00、チェックアウトは10:00だ。／詳細は公式サイトで要確認だ。",
+   "type": "時刻/助言",
+   "reason": "チェックイン時刻は営業・運行の行ではない。「要確認」は助言"
+  },
+  {
+   "id": "taro",
+   "place": "田老観光ホテル跡",
+   "sentence": "ガイドツアーがあり、事前予約が推奨されている。",
+   "type": "助言",
+   "reason": "info の「推奨」を写したもの"
+  },
+  {
+   "id": "sanagijima",
+   "place": "長崎の鼻 / spot",
+   "sentence": "集落から往復約1時間30分が目安。／徒歩約30分が目安。",
+   "type": "食い違い",
+   "reason": "info は往復1時間30分、description・spot は山道を30分ほど歩く（片道）。片道45分と30分でずれて見える"
+  },
+  {
+   "id": "sanagijima",
+   "place": "両墓制の墓地",
+   "sentence": "現役の霊場のため静粛にし、写真撮影には配慮が必要。",
+   "type": "助言",
+   "reason": "info の注意を写したが、静粛に・配慮が必要は助言"
+  },
+  {
+   "id": "tobe",
+   "place": "dest.stayDescription",
+   "sentence": "日帰りで砥部焼の絵付けと窯元巡りができる。",
+   "type": "材料にできない文を材料にした",
+   "reason": "絵付け体験は tips（「予約しておくと安心」混在）と元の stayDescription にしか無い"
+  },
+  {
+   "id": "tobe",
+   "place": "見出し 砥部の街歩き",
+   "sentence": "見学は各窯元ごとに要確認だ。",
+   "type": "助言",
+   "reason": "info の括弧書きを写したが「要確認」は助言寄り"
+  },
+  {
+   "id": "ikuno",
+   "place": "bestSeason",
+   "sentence": "冬は積雪で道路が閉鎖されることもある。",
+   "type": "材料にできない文を材料にした",
+   "reason": "元は「〜ため要確認」と助言が混ざった文にしか無い事実"
+  }
+ ],
+ "ok_count": 472,
+ "total_sentences": 489
+}

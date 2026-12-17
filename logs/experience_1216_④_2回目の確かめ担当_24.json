@@ -1,0 +1,57 @@
+{
+ "ng": [
+  {
+   "id": "gen_青森_稲垣温泉",
+   "place": "見出し1の本文",
+   "sentence": "最寄りの起点は新青森駅で、バスでアクセスできる。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「新青森駅を起点にバスでアクセス」（structured accessStation）。起点を「最寄り」と言い換えている"
+  },
+  {
+   "id": "gen_青森_馬門温泉",
+   "place": "dest.description",
+   "sentence": "最寄りは新青森駅で、東京からは約6時間53分が目安。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「新青森駅からバスで向かうことができ」（起点）。「最寄り」は材料に無い。東京413分=6時間53分は可"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "gen_青森_嶽温泉",
+   "place": "dest.description",
+   "sentence": "源泉温度約60℃、pH約2の強酸性の湯で、白く濁っている。",
+   "type": "要確認",
+   "reason": "「白く濁った」は混ざった文と imageAlt に出るのみ。事実だけの文での出どころが弱く、3か所一致か判断できない"
+  },
+  {
+   "id": "matsunoyama-onsen",
+   "place": "bestSeason",
+   "sentence": "最適な季節は冬。",
+   "type": "要確認",
+   "reason": "「最適」が評価語にあたる可能性。dest_descriptionの「ベストシーズンは…冬だ」が出どころだが評価語を含む"
+  },
+  {
+   "id": "takayu-onsen",
+   "place": "dest.description",
+   "sentence": "冬の移動にはスタッドレスタイヤが必須。",
+   "type": "要確認",
+   "reason": "「必須」は助言にあたる可能性。出どころ文も同じ表現で、事実か助言か判断が分かれる"
+  },
+  {
+   "id": "shirahone-onsen",
+   "place": "dest.description",
+   "sentence": "冬は路面が凍結するので、車ならスタッドレスが要る。",
+   "type": "要確認",
+   "reason": "「要る」は助言にあたる可能性（材料は「冬は路面が凍るので…要る」）"
+  },
+  {
+   "id": "uji",
+   "place": "dest.description",
+   "sentence": "日帰り観光に向く。",
+   "type": "要確認",
+   "reason": "「向く」は評価・助言にあたる可能性。structured の stayAllowed に daytrip はあるが断定の言い方が材料に無い"
+  }
+ ],
+ "ok_count": 429,
+ "total_sentences": 436
+}

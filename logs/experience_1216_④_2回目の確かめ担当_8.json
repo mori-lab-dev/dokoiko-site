@@ -1,0 +1,64 @@
+{
+ "ng": [
+  {
+   "id": "kuji",
+   "place": "琥珀博物館 本文",
+   "sentence": "入館料は大人500円。",
+   "type": "出どころの無い数字",
+   "reason": "500円は dest_description の混ざった文（採掘体験は事前予約が確実だ）にしか無く、info・structured・他の欄に無い。3か所一致を満たさない"
+  },
+  {
+   "id": "kuji",
+   "place": "dest.description",
+   "sentence": "久慈琥珀博物館の入館料は大人500円。",
+   "type": "出どころの無い数字",
+   "reason": "同上。500円の出どころは混ざった1文のみ"
+  },
+  {
+   "id": "kesennuma",
+   "place": "dest.description",
+   "sentence": "最寄り駅は気仙沼駅で、東京からは約4時間が目安。",
+   "type": "足した事実",
+   "reason": "元は「気仙沼駅が玄関口」。材料（accessStation・玄関口）は起点・拠点で、「最寄り」への言い換えは意味が変わる"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "hanamaki",
+   "place": "dest.description",
+   "sentence": "車が必要な旅先で、最寄りは新花巻駅。",
+   "type": "足した事実",
+   "reason": "材料は accessStation／gateways の新花巻駅（アクセス駅）で「最寄り」とは書かれていない。元の文にも無い言い換え"
+  },
+  {
+   "id": "shima",
+   "place": "dest.description",
+   "sentence": "近鉄志摩線の終点・賢島駅まで、名古屋から約2時間20分、大阪から約2時間が目安。",
+   "type": "食い違い",
+   "reason": "structured（140分・120分）と description は一致するが、tips には「名古屋から約1時間40分、大阪難波から約2時間10分」があり、材料同士が食い違う。tips 側は使っていないが断定してよいか確認"
+  },
+  {
+   "id": "gujo-hachiman",
+   "place": "郡上踊り 本文",
+   "sentence": "郡上踊りは7月中旬〜9月上旬に開催される。／体験踊りの開催期間は4月下旬〜10月（毎週土曜日など）で、年により変動する。",
+   "type": "食い違い",
+   "reason": "info の「郡上踊り（体験踊り）」開催期間は4月下旬〜10月、description・spot・本文は7月中旬〜9月上旬。案は体験踊りと別物として並べたが、材料にその区別は書かれていない"
+  },
+  {
+   "id": "itoigawa",
+   "place": "dest.description",
+   "sentence": "…フォッサマグナが地表に現れる地質学の要衝だ。",
+   "type": "評価",
+   "reason": "「要衝」は重要さの評価語にも読める。元の description にある語句"
+  },
+  {
+   "id": "rausu",
+   "place": "ホエールウォッチング 本文",
+   "sentence": "北海道目梨郡羅臼町本町361（知床ネイチャークルーズ等）で乗船する。",
+   "type": "足した事実",
+   "reason": "info の住所は活動の住所で、乗船場所とは書かれていない。「乗船する」は本文（材料でない）由来の補足"
+  }
+ ],
+ "ok_count": 393,
+ "total_sentences": 401
+}

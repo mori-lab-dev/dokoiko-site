@@ -1,0 +1,64 @@
+{
+ "ng": [
+  {
+   "id": "fujikawaguchiko",
+   "place": "本文 河口湖｜節",
+   "sentence": "最寄り駅は河口湖駅で、現地を回るには車が必要になる。",
+   "type": "「最寄り」の言い換え（足した事実）",
+   "reason": "河口湖駅は structured の accessStation（玄関口・拠点）で、河口湖の最寄り駅だと言える出どころが無い。「玄関口」「河口湖駅から」等にする"
+  },
+  {
+   "id": "mihonoseki",
+   "place": "dest.description",
+   "sentence": "最寄りは境港駅で、美保関へは車で向かう。",
+   "type": "「最寄り」の言い換え（足した事実）",
+   "reason": "境港駅は accessStation（拠点）。元の文は「最寄りの境港駅…松江を拠点にするルートがとりやすい」と助言が混ざっており、最寄りの根拠にできない。一方で美保神社の info は松江駅からバス約50分で、材料同士が食い違う"
+  },
+  {
+   "id": "kumejima",
+   "place": "dest.description",
+   "sentence": "最寄りは久米島空港。",
+   "type": "「最寄り」の言い換え（足した事実）",
+   "reason": "久米島空港は accessStation（拠点）。「最寄り」と言える出どころが無い。「玄関口は久米島空港」等にする"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "ryujin-onsen",
+   "place": "本文 高野龍神スカイライン／tips／dest.description",
+   "sentence": "冬季はスタッドレスタイヤが必須。／冬はスタッドレスタイヤが必要で…／冬はスタッドレスタイヤが必要だ。",
+   "type": "助言（疑い）",
+   "reason": "出どころは info の「注意：冬季はスタッドレスタイヤ必須」。info の行そのままに近いが、「必須」「必要」は助言と読める。許容かの判断を求む"
+  },
+  {
+   "id": "beppu",
+   "place": "本文 鉄輪温泉／spot:鉄輪温泉／dest.description",
+   "sentence": "地獄蒸し料理を楽しめる。",
+   "type": "体験（疑い）",
+   "reason": "「楽しめる」は体験・評価寄り。出どころは description の「楽しめる」だが、可能・提供の事実として許容かを確認"
+  },
+  {
+   "id": "beppu",
+   "place": "dest.catch／dest.description",
+   "sentence": "源泉数・湧出量が国内有数の温泉地",
+   "type": "評価語（疑い）",
+   "reason": "「国内有数」は順位・評価の主張。出どころは元の description の1文のみで、数値の裏付け（structured/info）が無い"
+  },
+  {
+   "id": "izu-oshima",
+   "place": "spot:波浮港",
+   "sentence": "島の南端にある港の集落。",
+   "type": "足した事実（疑い）",
+   "reason": "材料は「漁師町」（混ざった文）と「波浮港」。「集落」は材料に無い言い換え"
+  },
+  {
+   "id": "shodoshima",
+   "place": "本文 エンジェルロード",
+   "sentence": "干潮の前後約2時間が目安のみ砂州の道が現れる。",
+   "type": "目安の誤用・文意（疑い）",
+   "reason": "info は「干潮前後約2時間のみ砂州が現れる」（開放時間で目安不要）。「目安のみ」は文として不自然で、時間を弱めている"
+  }
+ ],
+ "ok_count": 485,
+ "total_sentences": 493
+}

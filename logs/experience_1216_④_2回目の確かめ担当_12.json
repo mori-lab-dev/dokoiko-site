@@ -1,0 +1,78 @@
+{
+ "ng": [
+  {
+   "id": "higashine",
+   "place": "東根温泉 本文",
+   "sentence": "最寄り駅はさくらんぼ東根駅だ。",
+   "type": "足した事実（言い換え）",
+   "reason": "材料は accessStation「さくらんぼ東根駅」と「玄関口はさくらんぼ東根駅」。「最寄り」と書いた材料が無い（起点・玄関口の言い換え）"
+  },
+  {
+   "id": "yokosuka",
+   "place": "dest.description",
+   "sentence": "東京から約1時間が目安で、最寄りは横須賀駅。",
+   "type": "足した事実（言い換え）",
+   "reason": "材料は accessStation「横須賀駅」と「横須賀駅に降り立ち」のみ。「最寄り」の記載が材料に無い（grepで0件）"
+  },
+  {
+   "id": "toyohashi",
+   "place": "dest.description",
+   "sentence": "愛知県豊橋市にある旅先で、最寄り駅は豊橋駅だ。",
+   "type": "足した事実（言い換え）",
+   "reason": "材料は「豊橋駅を起点に」と accessStation「豊橋駅」。起点を「最寄り」に言い換えている"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "akakura-onsen",
+   "place": "赤倉温泉スキー場 本文",
+   "sentence": "最寄り駅は関山駅で、現地の移動には車が必要だ。",
+   "type": "足した事実（言い換え）",
+   "reason": "「最寄りは関山駅」は助言（雪道の装備をした車で行くほうが現実的）と混ざった文にしか無い。structured は accessStation「関山駅」のみ"
+  },
+  {
+   "id": "akakura-onsen",
+   "place": "dest.description",
+   "sentence": "苗名滝は高さ55mで、最寄り駅は関山駅だ。",
+   "type": "足した事実（言い換え）",
+   "reason": "同上。「最寄り」は混ざった文だけが出どころ。55m は info外の欄3か所（落差55メートル本文・description・spot）で一致"
+  },
+  {
+   "id": "hachijojima",
+   "place": "dest.description",
+   "sentence": "底土海水浴場・黄八丈染物・洞輪沢温泉が主な見どころ。",
+   "type": "評価/足した文",
+   "reason": "「主な見どころ」は材料に無い言い方（材料は「海と工芸と湯、3つが小さな島に揃っている」）。見どころ＝評価語の疑い"
+  },
+  {
+   "id": "mishima",
+   "place": "三嶋大社 見出し・spot",
+   "sentence": "三島市大宮町の神社 / 三島市大宮町にある神社。",
+   "type": "足した事実",
+   "reason": "「神社」は名称からの補い。材料の事実だけの文に無い（spot元は「古社」で評価と混在）"
+  },
+  {
+   "id": "togakushi",
+   "place": "dest.description",
+   "sentence": "宿坊 極意は戸隠神社中社の隣に立つ茅葺屋根の宿坊。",
+   "type": "出どころ不足",
+   "reason": "「中社の隣」「茅葺屋根」は description の混ざった文（名物・文化財の記述）と本文にしか無い。事実だけの文・info・structured に無く、3か所一致も満たさない"
+  },
+  {
+   "id": "togakushi",
+   "place": "戸隠そばの里 spot",
+   "sentence": "戸隠そばを扱う、戸隠中社・奥社周辺のエリア。",
+   "type": "足した事実",
+   "reason": "「戸隠そばを扱う」は材料に無い（名称からの推測。spot元は「打ちたてのそば」の感想文）"
+  },
+  {
+   "id": "yugawara-onsen",
+   "place": "dest.description",
+   "sentence": "宿の伊藤屋は明治21年創業で国登録有形文化財に指定されている。",
+   "type": "出どころ不足",
+   "reason": "「明治21年創業」「国登録有形文化財」は description の1文（「島崎藤村ゆかりの宿としても知られる」と混在）にしか無く、別欄で一致していない（本文・spot・info に無い）"
+  }
+ ],
+ "ok_count": 401,
+ "total_sentences": 411
+}

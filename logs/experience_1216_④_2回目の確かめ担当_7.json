@@ -1,0 +1,78 @@
+{
+ "ng": [
+  {
+   "id": "taketa",
+   "place": "岡城跡の節",
+   "sentence": "最寄り駅は豊後竹田駅。",
+   "type": "最寄りの言い換え",
+   "reason": "accessStation（起点）を「最寄り」に言い換えている"
+  },
+  {
+   "id": "hasami",
+   "place": "tips",
+   "sentence": "車が必要。最寄り駅は川棚温泉駅で、…",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（起点・拠点・玄関口）で、最寄りとは書かれていない。言い換えで意味が変わる"
+  },
+  {
+   "id": "hasami",
+   "place": "dest.description",
+   "sentence": "車が必要で、最寄り駅は川棚温泉駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（起点・拠点・玄関口）で、最寄りとは書かれていない。言い換えで意味が変わる"
+  },
+  {
+   "id": "takeo-onsen",
+   "place": "武雄温泉楼門の節",
+   "sentence": "最寄り駅は武雄温泉駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（起点・拠点・玄関口）で、最寄りとは書かれていない。言い換えで意味が変わる"
+  },
+  {
+   "id": "takeo-onsen",
+   "place": "dest.description",
+   "sentence": "佐賀県西部の温泉地で、最寄りは武雄温泉駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（起点・拠点・玄関口）で、最寄りとは書かれていない。言い換えで意味が変わる"
+  },
+  {
+   "id": "yakake",
+   "place": "dest.description",
+   "sentence": "井原鉄道の矢掛駅が最寄りで、倉敷から約25分が目安。",
+   "type": "最寄りの言い換え",
+   "reason": "元は「玄関口」。最寄りに言い換えている"
+  },
+  {
+   "id": "tsuyama",
+   "place": "dest.description",
+   "sentence": "最寄り駅は津山駅で、電車と徒歩で主要スポットを回れる。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（起点・拠点・玄関口）で、最寄りとは書かれていない。言い換えで意味が変わる"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "kikuchi",
+   "place": "dest.description",
+   "sentence": "武蔵塚公園駅からバスで約40分が目安で、現地は車が必要だ。",
+   "type": "食い違い",
+   "reason": "structured の accessStation は熊本駅・access も熊本駅からレンタカー。起点の駅が材料同士で食い違う可能性"
+  },
+  {
+   "id": "nobeoka",
+   "place": "延岡城跡の節",
+   "sentence": "延岡の主なスポットとされる。",
+   "type": "足した事実/言い回し",
+   "reason": "「とされる」の主語・出どころが曖昧（材料は「主な見どころとなる」）"
+  },
+  {
+   "id": "kitsuki",
+   "place": "dest.description / stayDescription",
+   "sentence": "杵築駅が最寄りで…",
+   "type": "最寄りの言い換え",
+   "reason": "日向屋の元文に「最寄り」とあるため出どころはあるが、structured は accessStation（起点）。念のため"
+  }
+ ],
+ "ok_count": 399,
+ "total_sentences": 409
+}

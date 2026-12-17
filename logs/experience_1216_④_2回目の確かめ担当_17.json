@@ -1,0 +1,148 @@
+{
+ "ng": [
+  {
+   "id": "togatta-onsen",
+   "place": "dest.description",
+   "sentence": "車が必要で、最寄り駅は白石蔵王駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は accessStation（白石蔵王駅）という起点・拠点で、元の description も「白石蔵王駅からレンタカーで」としか書かず「最寄り」とは言っていない。最寄りと断定できる出どころが無い"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "miyanoshita",
+   "place": "案の見出し外・節1",
+   "sentence": "宮ノ下駅から徒歩約7分が目安。",
+   "type": "出どころの無い数字",
+   "reason": "7分は dest_description の1文にしかなく、info・structured に無い。3か所一致を満たさない（dest.description の同文も同じ）"
+  },
+  {
+   "id": "miyanoshita",
+   "place": "節1／dest.description／spot:富士屋ホテル",
+   "sentence": "1878年創業の登録有形文化財だ。",
+   "type": "材料が単独",
+   "reason": "1878年は3か所一致だが、登録有形文化財は dest_description の1文にしか出てこない"
+  },
+  {
+   "id": "shibu-onsen",
+   "place": "dest.description",
+   "sentence": "最寄りの湯田中駅から温泉街へアクセスでき、東京からは約2時間50分が目安。",
+   "type": "最寄りの言い換え",
+   "reason": "最寄りは元の description にのみあり、structured は accessStation（起点・拠点）。単独の出どころ"
+  },
+  {
+   "id": "togatta-onsen",
+   "place": "節2／dest.description／spot:みやぎ蔵王こけし館",
+   "sentence": "数千体のこけしが並び、一体ごとに表情が違う。",
+   "type": "出どころの無い数字",
+   "reason": "数千体は dest_description と spot の混ざった文にしか無く（本文は一体一体の表情のみ）、別々の欄3か所に届かない"
+  },
+  {
+   "id": "ono-fukui",
+   "place": "dest.description",
+   "sentence": "越前大野駅から観光の中心へは徒歩圏内。",
+   "type": "足した事実",
+   "reason": "徒歩圏内は元の description の混ざった文にしか出てこず、info・structured に根拠が無い"
+  },
+  {
+   "id": "ono-fukui",
+   "place": "dest.description",
+   "sentence": "福井県の山あいに位置する城下町で、越前大野城を中核に歴史的な町並みを残す。",
+   "type": "評価",
+   "reason": "「歴史的な町並み」「中核」は評価寄りの言い方。出どころは元の description のみ"
+  },
+  {
+   "id": "hioki",
+   "place": "tips／dest.description",
+   "sentence": "最寄り駅は伊集院駅で、移動は車が前提となる。／最寄りは伊集院駅で、移動は車が前提となる。",
+   "type": "最寄りの言い換え",
+   "reason": "最寄りは元の description のみ。structured は accessStation（起点・拠点）"
+  },
+  {
+   "id": "shimokitazawa-nyuto",
+   "place": "節1／dest.description",
+   "sentence": "乳頭温泉郷に点在する7つの温泉の一つ／秋田県仙北市の乳頭温泉郷は、田沢湖の奥に7つの温泉が点在する。",
+   "type": "出どころの無い数字",
+   "reason": "7つは dest_catch と dest_description の2か所のみ。info・structured に無く、3か所に届かない"
+  },
+  {
+   "id": "shimokitazawa-nyuto",
+   "place": "節3見出し／本文／dest.description／spot:妙乃湯",
+   "sentence": "「金の湯・銀の湯」2つの源泉を持つ和モダンの宿",
+   "type": "足した事実",
+   "reason": "金の湯・銀の湯・2つの源泉・和モダンは元の description の1文にのみ出ており、info・structured・本文に無い"
+  },
+  {
+   "id": "kurikoma",
+   "place": "dest.description",
+   "sentence": "最寄りはくりこま高原駅で、現地では車が必要。",
+   "type": "最寄りの言い換え",
+   "reason": "最寄りは元の description のみ。structured は accessStation（起点・拠点）"
+  },
+  {
+   "id": "towada-lake",
+   "place": "tips／bestSeason",
+   "sentence": "遊覧船は10月下旬が紅葉のピーク。／紅葉は10月下旬がピーク。",
+   "type": "食い違い",
+   "reason": "材料の bestSeason は「10月中旬〜下旬が最高」、tips と本文は「10月下旬がピーク」で食い違い気味。断定してよいか確認"
+  },
+  {
+   "id": "towada-lake",
+   "place": "dest.description",
+   "sentence": "子ノ口から続く奥入瀬渓流が近い。",
+   "type": "足した事実",
+   "reason": "「近い」は元の「同じ日に歩け」からの言い換え。距離・時間の出どころが無い"
+  },
+  {
+   "id": "rikuchu-coast",
+   "place": "dest.description",
+   "sentence": "最寄りは大槌駅で、東京からは約4時間10分が目安。",
+   "type": "最寄りの言い換え",
+   "reason": "最寄りは元の description のみ。structured は accessStation（起点・拠点）"
+  },
+  {
+   "id": "ichinoseki-hiraizumi2",
+   "place": "dest.description",
+   "sentence": "岩手県南部、平泉駅を起点に歩ける歴史都市だ。",
+   "type": "足した事実",
+   "reason": "「歩ける」は元の description のみで、根拠となる info・structured が無い"
+  },
+  {
+   "id": "ichinoseki-hiraizumi2",
+   "place": "dest.description",
+   "sentence": "12世紀に奥州藤原氏が築いた黄金文化の地で、2011年にユネスコ世界遺産へ登録された。",
+   "type": "出どころの無い数字",
+   "reason": "2011年・奥州藤原氏は dest_description のみ。12世紀は毛越寺の本文にもあるが、黄金文化の地は評価寄り"
+  },
+  {
+   "id": "kujukuri-icho",
+   "place": "節1／dest.description／spot:玉前神社",
+   "sentence": "上総国一宮の格式を持つ古社だ。",
+   "type": "評価",
+   "reason": "「格式を持つ」は評価寄りの言い方の可能性。出どころは本文・description・spot（元の混ざった文）"
+  },
+  {
+   "id": "miyota",
+   "place": "dest.description",
+   "sentence": "駅周辺は徒歩で回れる。",
+   "type": "足した事実",
+   "reason": "「徒歩で回れる」は元の description のみで、info・structured に根拠が無い"
+  },
+  {
+   "id": "saijo-hiroshima",
+   "place": "dest.catch／dest.description",
+   "sentence": "日本三大酒どころのひとつ（西条）",
+   "type": "評価",
+   "reason": "「日本三大」は順位づけの評価語に近い。固有名の一部とまでは言えず、出どころは元の catch と description のみ"
+  },
+  {
+   "id": "isesaki",
+   "place": "節1",
+   "sentence": "春の桜で知られる市民の憩いの場。",
+   "type": "評価",
+   "reason": "「憩いの場」は評価・情景寄り。出どころは元の description と spot の混ざった文"
+  }
+ ],
+ "ok_count": 400,
+ "total_sentences": 420
+}

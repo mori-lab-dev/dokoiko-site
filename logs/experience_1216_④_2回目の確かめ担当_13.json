@@ -1,0 +1,50 @@
+{
+ "ng": [
+  {
+   "id": "hofu",
+   "place": "dest.description",
+   "sentence": "山口県防府市にある旅先で、最寄りは防府駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「JR防府駅を起点に」（起点・拠点）。「最寄り」に言い換えると材料に無い事実になる"
+  },
+  {
+   "id": "muroran",
+   "place": "tips",
+   "sentence": "最寄り駅は東室蘭駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「拠点は東室蘭駅」。「最寄り駅」は材料に無い言い換え"
+  },
+  {
+   "id": "muroran",
+   "place": "dest.description",
+   "sentence": "最寄り駅は東室蘭駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「拠点は東室蘭駅」。「最寄り駅」は材料に無い言い換え"
+  },
+  {
+   "id": "mizusawa",
+   "place": "dest.description",
+   "sentence": "最寄りは水沢江刺駅。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「拠点は水沢江刺駅」。「最寄り」は材料に無い言い換え"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "innoshima",
+   "place": "dest.description",
+   "sentence": "福山駅からはバスを乗り継いで約50分、大阪からは約2時間が目安だ。",
+   "type": "目安なし",
+   "reason": "「約50分」に目安が直接付いていない（文末の目安が両方に掛かるか曖昧）。数字自体は description と travelTime(fukuyama=50)で一致"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "dest.description",
+   "sentence": "最寄り駅は猊鼻渓駅だ。",
+   "type": "最寄りの言い換え",
+   "reason": "材料は「猊鼻渓駅から徒歩圏内」「accessStation」。起点・拠点の語ではないが、「最寄り」は材料に無い言い換えの疑い"
+  }
+ ],
+ "ok_count": 443,
+ "total_sentences": 449
+}

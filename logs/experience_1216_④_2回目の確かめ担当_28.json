@@ -1,0 +1,86 @@
+{
+ "ng": [
+  {
+   "id": "ontake",
+   "place": "dest.description",
+   "sentence": "木曽福島駅が最寄り駅で、名古屋からは約1時間30分が目安。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は「木曽福島駅を起点に」（desc）と accessStation のみで、「最寄り」とは書かれていない。起点を最寄りに言い換えている。"
+  },
+  {
+   "id": "keta-taisha",
+   "place": "dest.description",
+   "sentence": "最寄りは羽咋駅で、金沢駅から七尾線で向かう。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は accessStation=羽咋駅 と access.steps（金沢駅→羽咋駅 七尾線）だけで、「最寄り」とする記述は無い。アクセス拠点を最寄りに言い換えている。"
+  },
+  {
+   "id": "hakkoda",
+   "place": "dest.description",
+   "sentence": "最寄り駅は新青森駅で、車が必要。東京からは約4時間10分が目安。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は accessStation=新青森駅 と gateways.rail のみ。「最寄り駅」とは書かれておらず、拠点・起点の言い換え。"
+  },
+  {
+   "id": "tango-matsushima",
+   "place": "dest.description",
+   "sentence": "天橋立駅から徒歩圏内で、大阪からは約2時間10分が目安。",
+   "type": "食い違い",
+   "reason": "文の主語は展望地（丹後松島）だが、丹後松島の info は「木津温泉駅から車で約15分」（住所は京丹後市網野町）。天橋立駅から徒歩圏内なのは天橋立・智恩寺（徒歩約3分）で、主語とずれて断定している。「徒歩圏内」は目安付きの所要でもない。"
+  },
+  {
+   "id": "tojinbo",
+   "place": "dest.description",
+   "sentence": "東尋坊周辺で1泊するなら、芦原温泉に旅館が約30軒ある。",
+   "type": "食い違い",
+   "reason": "structured の stayAllowed は [\"2night\"] のみで、1泊は許可外（矛盾）。desc 原文に「1泊」があっても、structured と食い違う泊数は使えない。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "ontake",
+   "place": "dest.catch / dest.description",
+   "sentence": "長野県と岐阜県にまたがる信仰の霊峰（description にも「信仰の霊峰」）",
+   "type": "評価",
+   "reason": "「霊峰」は評価・修飾語の疑い。本文の事実は「信仰の山」程度で、霊峰の出どころは混ざった文のみ。"
+  },
+  {
+   "id": "nyukasa",
+   "place": "3節とも「住所は長野県富士見町富士見」",
+   "sentence": "住所は長野県富士見町富士見。 ほか",
+   "type": "食い違い",
+   "reason": "info の住所は富士見町だが structured.city は「長野県伊那市」。地名が材料間で食い違う。info の住所なので使ってよい可能性が高いが、断定の根拠を確認したい。"
+  },
+  {
+   "id": "metasequoia",
+   "place": "メタセコイア並木の節・bestSeason",
+   "sentence": "見頃は11月中旬〜下旬（紅葉）と12月〜2月（雪景色）。／紅葉は11月中旬〜下旬、雪景色は12月〜2月。",
+   "type": "食い違い",
+   "reason": "info は「12月〜2月（雪景色）」だが、bestSeason 原文は「雪景色は12月下旬〜2月」。材料同士が食い違う数字を、info 側で断定している。"
+  },
+  {
+   "id": "kuju-kogen",
+   "place": "九重夢大吊橋の節・desc・spot",
+   "sentence": "長さ173m、高さ173mの歩行者専用の吊橋だ。",
+   "type": "食い違い",
+   "reason": "材料（本文・desc・spot）は長さも高さも173mで3か所一致している。ただ長さと高さが同値なのは不自然で、実際の長さは別の値の可能性がある。材料側の確認を推奨。"
+  },
+  {
+   "id": "gokase",
+   "place": "dest.description",
+   "sentence": "棚田と渓谷、スキー場が共存する標高1,000m超の山岳集落だ。",
+   "type": "出どころの無い数字",
+   "reason": "「1,000m超」は desc の1文にしか無い。別欄にあるのはスキー場の標高1,464m（本文）で数字が異なり、3か所一致も満たさない。"
+  },
+  {
+   "id": "chinen-misaki",
+   "place": "dest.stayDescription",
+   "sentence": "知念岬と斎場御嶽をめぐり、那覇で泊まる。",
+   "type": "食い違い",
+   "reason": "「那覇で泊まる」は混ざった stayDescription 原文にしか無い。structured の featured_stay_name は南城市の「百名伽藍」で、材料と合わない。"
+  }
+ ],
+ "ok_count": 407,
+ "total_sentences": 418,
+ "note": "total=案の文358+見出し60（「（出さない）」を除く、行数で計数）"
+}

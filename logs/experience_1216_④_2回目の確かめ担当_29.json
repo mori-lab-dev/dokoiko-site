@@ -1,0 +1,42 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "shinojima",
+   "place": "篠島港 本文",
+   "sentence": "所要時間は約20〜30分が目安で、季節や便によって異なる。",
+   "type": "食い違い",
+   "reason": "info は約20〜30分だが、dest_description系の本文以外の文（dest_stayDescription）は師崎港からフェリー約15分。材料同士が食い違う数字を断定していないか"
+  },
+  {
+   "id": "shinojima",
+   "place": "篠島神社 本文",
+   "sentence": "篠島神社の正式名称は篠島八劔神社で、",
+   "type": "足した事実",
+   "reason": "info は「篠島八劔神社（篠島神社）」と併記のみで、「正式名称」と言える出どころは材料に無い"
+  },
+  {
+   "id": "himakajima",
+   "place": "日間賀島港 本文・見出し",
+   "sentence": "河和港または師崎港からフェリーで約20分が目安だ。",
+   "type": "食い違い",
+   "reason": "info は約20分だが、dest_description・dest_stayDescription は師崎港からフェリー約15分。材料同士が食い違う数字を使っている"
+  },
+  {
+   "id": "okinoshima-kochi",
+   "place": "沖ノ島港 見出し・本文・desc・spot",
+   "sentence": "片島港から沖ノ島港まで、定期船の所要は約70分が目安だ。",
+   "type": "食い違い",
+   "reason": "info は約70分だが、dest_description と spots は約1時間。70分と1時間で材料が食い違う"
+  },
+  {
+   "id": "nushima",
+   "place": "沼島港 本文・desc・stay・spot",
+   "sentence": "土生港からフェリーで約11分が目安。",
+   "type": "食い違い",
+   "reason": "info は約11分、dest_stayDescription は約10分。軽微だが数字が一致しない"
+  }
+ ],
+ "ok_count": 346,
+ "total_sentences": 351
+}

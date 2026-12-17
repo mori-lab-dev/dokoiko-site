@@ -1,0 +1,85 @@
+{
+ "ng": [
+  {
+   "id": "osorezan",
+   "place": "カルデラの大地 本文",
+   "sentence": "湯小屋は4棟で、薬師の湯・古滝の湯・冷抜の湯・花染の湯。",
+   "type": "食い違い",
+   "reason": "info は「冷抜の湯」、dest_description は「冷えの湯」と湯の名が食い違う。食い違う名称は使わない決めだが、案は info 側で断定している"
+  },
+  {
+   "id": "miura",
+   "place": "dest.description",
+   "sentence": "神奈川県三浦市にある旅先で、最寄り駅は三崎口駅だ。",
+   "type": "足した事実",
+   "reason": "材料の dest_description は「三崎口駅がアクセスの拠点」。拠点を「最寄り駅」に言い換えている（補足(2)の最寄り言い換え）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "osorezan",
+   "place": "dest.description / 恐山菩提寺ほか",
+   "sentence": "千年以上の歴史を持つ霊場だ。",
+   "type": "出どころの無い数字",
+   "reason": "千年以上は dest_description と spot の文のみで info・structured・本文に無い（dest_description の文は事実のみに見えるため要確認）"
+  },
+  {
+   "id": "tokoname",
+   "place": "INAXライブミュージアム 本文 / dest ではなく spot:INAX",
+   "sentence": "焼き物工場跡を活用した施設で、タイルや土管の歴史を実物とともに辿れる。／焼き物工場跡で、タイルや土管の歴史を辿れる。",
+   "type": "食い違い",
+   "reason": "dest_description は「タイルや土管の歴史」、spot は「タイルやトイレの歴史」と食い違う。案は土管側で断定"
+  },
+  {
+   "id": "kinugawa-onsen",
+   "place": "dest.description",
+   "sentence": "最寄りは鬼怒川温泉駅で、東京から特急で約2時間が目安。",
+   "type": "足した事実",
+   "reason": "材料に「最寄り」の語は無く、accessStation / gateways（駅）からの言い換えの可能性。miura と同型"
+  },
+  {
+   "id": "echigo-yuzawa",
+   "place": "dest.description",
+   "sentence": "新潟県湯沢町の越後湯沢にある旅先で、最寄りは越後湯沢駅。",
+   "type": "足した事実",
+   "reason": "材料に「最寄り」の語は無く accessStation / gateways からの言い換えの可能性"
+  },
+  {
+   "id": "echigo-yuzawa",
+   "place": "tips",
+   "sentence": "土曜日の午後は混む。日曜午前中が帰り渋滞のピーク。",
+   "type": "時刻",
+   "reason": "時間帯の混雑の断定。営業・運行の行ではなく、時刻（午後・午前中）と混雑の評価に当たるおそれ"
+  },
+  {
+   "id": "echigo-yuzawa",
+   "place": "tips",
+   "sentence": "スキー板のレンタルはゲレンデ内よりも駅前の方が安い場合が多い。",
+   "type": "材料にできない文を材料にした",
+   "reason": "tips の比較・助言寄りの文で、info・structured に裏付けが無い"
+  },
+  {
+   "id": "jigokudani",
+   "place": "dest.description / 案の見出し外",
+   "sentence": "長野県の雪深い渓谷に位置する地獄谷野猿公苑は、野生のニホンザルが温泉に浸かる光景で知られる施設だ。",
+   "type": "情景",
+   "reason": "「雪深い」が情景・描写に当たるおそれ（出どころは dest_description のみ）"
+  },
+  {
+   "id": "kujukuri",
+   "place": "九十九里浜 見出し・本文・catch・description・spot",
+   "sentence": "全長約66kmの日本最大級の砂浜だ。",
+   "type": "評価",
+   "reason": "「日本最大級」が評価語に当たるおそれ（数字66kmは3か所一致）"
+  },
+  {
+   "id": "kasama",
+   "place": "dest.description",
+   "sentence": "茨城県笠間市は、陶芸の産地として知られる関東の小都市だ。",
+   "type": "評価",
+   "reason": "「として知られる」が評判の評価語に当たるおそれ"
+  }
+ ],
+ "ok_count": 466,
+ "total_sentences": 477
+}
