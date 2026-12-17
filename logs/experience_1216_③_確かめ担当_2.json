@@ -1,0 +1,36 @@
+{
+ "ng": [
+  {
+   "id": "tazawako",
+   "place": "乳頭温泉郷 見出し",
+   "sentence": "乳頭温泉郷｜鶴の湯温泉、田沢湖駅からバスで約50分が目安",
+   "type": "食い違い",
+   "reason": "info「JR田沢湖駅からバスで約50分」だが、dest_description・spots・元本文は「田沢湖からバスで約40分」で食い違う（40分が3か所）。食い違う数字は使わない決め。"
+  },
+  {
+   "id": "tazawako",
+   "place": "乳頭温泉郷 本文2文目",
+   "sentence": "JR田沢湖駅からバスで約50分が目安で、「アルパこまくさ」で下車する。",
+   "type": "食い違い",
+   "reason": "info「JR田沢湖駅からバスで約50分」だが、dest_description・spots・元本文は「田沢湖からバスで約40分」で食い違う（40分が3か所）。食い違う数字は使わない決め。"
+  },
+  {
+   "id": "tazawako",
+   "place": "description 3文目",
+   "sentence": "乳頭温泉郷（鶴の湯温泉）へは田沢湖駅からバスで約50分が目安で、7つの宿が点在する。",
+   "type": "食い違い",
+   "reason": "info「JR田沢湖駅からバスで約50分」だが、dest_description・spots・元本文は「田沢湖からバスで約40分」で食い違う（40分が3か所）。食い違う数字は使わない決め。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "nagaoka",
+   "place": "bestSeason",
+   "sentence": "長岡花火は毎年8月2日・3日。チューリップは4月下旬〜5月上旬が見頃。",
+   "type": "出どころ要確認",
+   "reason": "チューリップの時期は bestSeason の1文にしか無い（事実だけの文だが「見頃」を含む。場所の記載なし）。出どころが bestSeason 単独で足りるかの判断を要確認。"
+  }
+ ],
+ "ok_count": 201,
+ "total_sentences": 205
+}

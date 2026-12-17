@@ -749,7 +749,7 @@
       "甲府"
     ],
     "weight": 1.32,
-    "description": "長野県の高原に位置する避暑地。軽井沢駅まで東京から新幹線で約1時間45分、広い範囲を回るなら車があると便利だ。旧軽井沢銀座は明治期から続く石畳の通りで、焼きたてパンの店が連なる。雲場池は駅から徒歩約20分、木立に囲まれた水辺は秋の紅葉で色づく。白糸の滝では浅間山の伏流水が幅70mの岩盤を幕状に流れ落ち、涼気とともに迫力ある景観を見せる。雲場池から白糸の滝へはレンタサイクルが手頃な移動手段だ。万平ホテルは1894年創業、軽井沢駅から宿泊者向けの送迎バスもある（要予約）。紅葉に染まる高原の秋。",
+    "description": "長野県の高原に位置する避暑地。東京から軽井沢駅まで約1時間45分が目安だ。\n旧軽井沢銀座は明治期から続く石畳の通りで、焼きたてパンの店が連なる。雲場池は軽井沢駅から徒歩約20分が目安だ。\n万平ホテルは1894年創業で、軽井沢駅から宿泊者向けの送迎バスがある（要予約）。",
     "tags": [
       "山",
       "自然",
@@ -760,7 +760,7 @@
       {
         "name": "旧軽井沢銀座",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/070922_Old_Karuizawa_rotary_Karuizawa_Nagano_pref_Japan06s3.jpg/1280px-070922_Old_Karuizawa_rotary_Karuizawa_Nagano_pref_Japan06s3.jpg",
-        "description": "明治期から続く石畳の通りで、焼きたてパンやコーヒーを売る店が並び、避暑地の朝の散歩を楽しめる。",
+        "description": "明治期から続く石畳の通りで、焼きたてパンの店が連なる。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -771,7 +771,7 @@
       {
         "name": "雲場池",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/160729_Kumoba-ike_Karuizawa_Japan05s3.jpg/500px-160729_Kumoba-ike_Karuizawa_Japan05s3.jpg",
-        "description": "駅から歩いて20分ほど。住宅街を抜ける道のりも心地よく、木々に囲まれた静かな水辺にたどり着く。",
+        "description": "軽井沢駅から徒歩約20分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -781,7 +781,7 @@
       },
       {
         "name": "白糸の滝",
-        "description": "浅間山の伏流水が幅70mの岩盤を幕のように流れ落ち、絹糸を束ねたような水音と冷気が漂う。"
+        "description": "軽井沢駅からバスで約25分が目安。"
       }
     ],
     "shinkansenAccess": true,
@@ -873,7 +873,7 @@
       "couple",
       "friends"
     ],
-    "catch": "喧騒を脱いで、森の匂いに還る秋。",
+    "catch": "長野県の高原にある避暑地",
     "primary": [
       "山",
       "自然",
@@ -887,7 +887,7 @@
     "hasDirectFlight": false,
     "mapPoint": "旧軽井沢銀座",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "宿は万平ホテル（1894年創業）。軽井沢駅南口から無料送迎バスがあり、予約制だ。",
     "hubCity": "軽井沢",
     "stayPriority": "medium",
     "representativeStation": "軽井沢駅",
@@ -5764,7 +5764,7 @@
       "高崎"
     ],
     "weight": 1.53,
-    "description": "標高1,200mの湯の街・草津温泉は群馬県にあり、中心に湯畑、熱の湯には湯もみショーがある。中心にあるのが湯畑で、夜はライトアップされる。熱の湯では6枚の板で湯をかき混ぜる湯もみショーがある。西の河原は入口から奥まで歩いて15分ほど。途中で引き返さず端まで行きたい。奈良屋は明治10年の創業で、白旗源泉を引き、湯畑まで徒歩1分に立つ。鉄道は長野原草津口駅からバスで約25分、着く先は草津温泉バスターミナルだ。冬の防寒は本気で。",
+    "description": "標高1,200mの湯の街・草津温泉は群馬県にあり、中心に湯畑がある。夜は湯畑がライトアップされる。\n熱の湯では6枚の板で湯をかき混ぜる湯もみショーがある。西の河原は入口から奥まで歩いて約15分が目安だ。\n奈良屋は明治10年の創業で、白旗源泉を引き、湯畑まで徒歩1分が目安の位置にある。",
     "tags": [
       "温泉",
       "山",
@@ -5774,7 +5774,7 @@
       {
         "name": "湯畑",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%E3%81%AE%E6%B9%AF%E7%95%9103.jpg/1280px-%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%E3%81%AE%E6%B9%AF%E7%95%9103.jpg",
-        "description": "昼は賑わい、夜はライトアップで空気ごと変わる草津の中心。立ち上る蒸気と灯りの共演が幻想的だ。",
+        "description": "草津の中心にあり、夜はライトアップされる。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY-SA 4.0",
@@ -5784,7 +5784,7 @@
       },
       {
         "name": "西の河原",
-        "description": "入口から奥まで歩いて15分ほどの広さ。途中で引き返さず、端まで歩いてこそ真価がわかる場所だ。",
+        "description": "入口から奥まで歩いて約15分が目安の広さ。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/251128_Sainokawara_Park_06.jpg/1280px-251128_Sainokawara_Park_06.jpg",
         "imageCredit": {
           "author": "Aspere",
@@ -5795,7 +5795,7 @@
       },
       {
         "name": "熱の湯",
-        "description": "6枚の板が一斉に湯をかき混ぜる湯もみショーが名物。音と湯けむりの迫力は想像をはるかに超える。",
+        "description": "6枚の板で湯をかき混ぜる湯もみショーがある。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kusatsu_Yumomi%2C_Gunma_03.jpg/1280px-Kusatsu_Yumomi%2C_Gunma_03.jpg",
         "imageCredit": {
           "author": "Σ64",
@@ -5893,7 +5893,7 @@
       "couple",
       "friends"
     ],
-    "catch": "湯煙の向こうに、何もかも忘れられる夜。",
+    "catch": "標高1,200mの湯畑のある温泉街",
     "primary": [
       "温泉",
       "山"
@@ -5906,7 +5906,7 @@
     "hasDirectFlight": false,
     "mapPoint": "湯畑",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "宿は奈良屋（明治10年創業）。白旗源泉を引き、湯畑まで徒歩1分が目安の位置にある。",
     "hubCity": "草津町",
     "stayPriority": "high",
     "representativeStation": "草津温泉バスターミナル",
@@ -8804,7 +8804,7 @@
       "熊本"
     ],
     "weight": 1.32,
-    "description": "熊本県阿蘇は、世界最大級のカルデラを持つ活火山地帯だ。阿蘇駅が起点で、移動にはレンタカーが便利。福岡からは約1時間35分でアクセスでき、車を走らせながら外輪山の景色が次第に迫ってくる。草千里は緑の丘の中心に池が光る代表的な風景で、馬が草を食む光景を間近に見られる。中岳火口では活動する火山を肉眼で確認できるが、火山活動の状況次第で突然閉鎖されるため、当日朝の公式サイト確認は欠かせない。大観峰は阿蘇五岳を外側から一望する展望台で、草千里や火口とは異なるスケールを持つ。宿の阿蘇内牧温泉 蘇山郷は与謝野晶子・鉄幹ゆかりの杉の間が残る老舗和風旅館。夏でも上着は必須だ。カルデラの底に立つ時間。",
+    "description": "熊本県阿蘇は、世界最大級のカルデラを持つ活火山地帯だ。\n最寄りは阿蘇駅で、駅からの移動はレンタカーを使う。福岡からは約1時間35分が目安だ。\n中岳火口は火山活動の状況により閉鎖されることがある。大観峰は阿蘇五岳を外側から一望する展望台だ。\n宿の阿蘇内牧温泉 蘇山郷は、与謝野晶子・鉄幹ゆかりの杉の間が残る和風旅館だ。",
     "tags": [
       "秘境",
       "自然",
@@ -8815,7 +8815,7 @@
       {
         "name": "草千里",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kusasenrigahama_in_Aso_City_2007_0811_03.jpg/500px-Kusasenrigahama_in_Aso_City_2007_0811_03.jpg",
-        "description": "どこまでも続く緑の丘の真ん中に池があり、馬が草を食む。バスを降りた瞬間に視界がひらける阿蘇の代表風景。",
+        "description": "阿蘇山上バス停から徒歩すぐ。",
         "imageCredit": {
           "author": "Project Kei",
           "license": "CC BY-SA 4.0",
@@ -8826,7 +8826,7 @@
       {
         "name": "中岳火口",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Mount-Aso-Naka-dake.jpg/1280px-Mount-Aso-Naka-dake.jpg",
-        "description": "活動中の火山の火口を間近に見られる場所。火山活動次第で突然閉鎖されるため、当日の状況確認が欠かせない。",
+        "description": "活動中の火山の火口。火山活動の状況により閉鎖されることがある。",
         "imageCredit": {
           "author": "Igorberger",
           "license": "CC BY-SA 3.0",
@@ -8837,7 +8837,7 @@
       {
         "name": "大観峰",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Aso_kabuto-iwa_viewpoint.JPG/500px-Mount_Aso_kabuto-iwa_viewpoint.JPG",
-        "description": "阿蘇を「外から」眺める展望台。阿蘇五岳を一望でき、中から見る草千里や火口とは違う迫力に出会える。",
+        "description": "阿蘇を外側から眺める展望台。阿蘇市内から車で約25分が目安。",
         "imageCredit": {
           "author": "Yaseminkurr",
           "license": "CC BY-SA 4.0",
@@ -8847,7 +8847,7 @@
       },
       {
         "name": "阿蘇山",
-        "description": "火口縁に立てば硫黄の香りが立ち込め、深い火口底から白煙が湧く。地球の息吹を肌で受けられる秘境の体験。",
+        "description": "",
         "imageUrl": "/images/spots/aso/3.jpg",
         "imageCredit": {
           "author": "stormsewer",
@@ -8858,7 +8858,7 @@
       },
       {
         "name": "米塚",
-        "description": "草原に立つ円錐形の山で、山頂からは外輪山と内輪山を360度見渡すことができ、草原の風を受けながら歩ける。",
+        "description": "",
         "imageUrl": "/images/spots/aso/4.jpg",
         "imageCredit": {
           "author": "ume-y",
@@ -8957,7 +8957,7 @@
       "couple",
       "friends"
     ],
-    "catch": "煙の向こうに、地球の息づかい。",
+    "catch": "カルデラを持つ活火山地帯",
     "primary": [
       "山",
       "自然"
@@ -8967,7 +8967,7 @@
     "hasDirectFlight": false,
     "mapPoint": "草千里",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "宿は阿蘇内牧温泉 蘇山郷。与謝野晶子・鉄幹ゆかりの杉の間が残る和風旅館だ。",
     "hubCity": "阿蘇",
     "stayPriority": "medium",
     "representativeStation": "阿蘇駅",
@@ -10031,7 +10031,7 @@
       "八戸"
     ],
     "weight": 1.8,
-    "description": "福島県の城下町で、幕末の記憶が各地に刻まれている。会津若松駅を起点に、周遊バスで主要な見どころを回れる。鶴ヶ城は冬に雪をかぶった天守閣が際立ち、観光客の少ない早朝が特によい。向瀧は国の登録有形文化財第1号に指定された木造宿で、会津藩指定保養所の流れをくむ。会津若松駅から周遊バスで約15分、「東山温泉駅」で下車する。市街地から車で約25分の芦ノ牧温泉は渓谷沿いに湯が湧く山間の温泉地で、冬の湯ごもりに向く。車で約1時間の大内宿には茅葺き屋根の集落が残り、週末は午前10時以降に駐車場が満車になりやすい。東京からは約3時間50分。雪の天守と、渓谷の湯。",
+    "description": "福島県会津若松市にある旅先で、最寄り駅は会津若松駅。東京からは約3時間50分が目安だ。\n鶴ヶ城は会津若松駅からバスで約15分が目安。\n向瀧は国の登録有形文化財第1号に指定された木造宿で、会津藩指定保養所の流れをくむ。",
     "tags": [
       "温泉",
       "城",
@@ -10042,7 +10042,7 @@
     "spots": [
       {
         "name": "鶴ヶ城",
-        "description": "雪をかぶった天守閣が静かに立つ城。観光客の少ない冬の朝に訪れると、その白さがいっそう際立って見える。",
+        "description": "会津若松城の名でも知られる城。JR会津若松駅からバス約15分が目安。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Aizuwakamatsu_Castle_ac_%281%29.jpg/1280px-Aizuwakamatsu_Castle_ac_%281%29.jpg",
         "imageCredit": {
           "author": "Asturio Cantabrio",
@@ -10054,7 +10054,7 @@
       {
         "name": "芦ノ牧温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Ashinomaki_Onsen_02.jpg/500px-Ashinomaki_Onsen_02.jpg",
-        "description": "市街地から車で約25分、山間の渓谷沿いにひっそりと湯煙が上がる温泉地。静かな冬の湯ごもりに向いている。",
+        "description": "会津若松の市街地から車で約25分が目安の温泉地。",
         "imageCredit": {
           "author": "Σ64",
           "license": "CC BY 3.0",
@@ -10065,7 +10065,7 @@
       {
         "name": "大内宿",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/%E5%A4%A7%E5%86%85%E5%AE%BF_-_panoramio_%286%29.jpg/1280px-%E5%A4%A7%E5%86%85%E5%AE%BF_-_panoramio_%286%29.jpg",
-        "description": "会津若松から車で約1時間。茅葺き屋根の集落が突然現れ、コンビニもアスファルトもない風景に声を失う。",
+        "description": "会津若松から車で約1時間が目安。茅葺き屋根の集落が残る。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY 3.0",
@@ -10075,12 +10075,12 @@
       },
       {
         "name": "五色沼",
-        "description": "毘沙門沼の水面は青でも緑でもない、コバルトとターコイズの間の色。思わず足が止まる色彩に出会える。"
+        "description": "探勝路は約4km、約90分が目安の湖沼群。"
       },
       {
         "name": "塔のへつり",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%E5%A1%94%E3%81%AE%E3%81%B8%E3%81%A4%E3%82%8A.JPG/500px-%E5%A1%94%E3%81%AE%E3%81%B8%E3%81%A4%E3%82%8A.JPG",
-        "description": "凝灰岩が100万年かけて彫り上げた塔状の岩壁が連なる。吊り橋を渡れば、足元に川の轟きが突き上げてくる。",
+        "description": "塔のへつり駅から徒歩3分が目安。",
         "imageCredit": {
           "author": "Qwert1234",
           "license": "CC BY-SA 4.0",
@@ -10171,7 +10171,7 @@
       "couple",
       "friends"
     ],
-    "catch": "鶴ヶ城の白さが、消えない記憶に重なる冬。",
+    "catch": "鶴ヶ城のある福島県会津若松市",
     "primary": [
       "温泉",
       "城",
@@ -10186,7 +10186,7 @@
     "hasDirectFlight": false,
     "mapPoint": "鶴ヶ城",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "宿は向瀧。国の登録有形文化財第1号に指定された木造宿で、会津藩指定保養所の流れをくむ。",
     "hubCity": "会津若松",
     "stayPriority": "high",
     "representativeStation": "会津若松駅",
@@ -10280,7 +10280,7 @@
       "八戸"
     ],
     "weight": 1.65,
-    "description": "宮城県の蔵王は、温泉と山岳景観を持つ東北の山だ。最寄りは蔵王駅で、山麓の移動には車が必要。東京からは約2時間25分。主な見どころはお釜で、エコーラインを上がり駐車場から徒歩10分ほど歩くと稜線に出て、エメラルドグリーンの火口湖が眼下に現れる。天候が変わりやすく、午前中に訪れると晴れていることが多い。蔵王温泉はpH1.2〜1.8という強酸性の源泉で、共同浴場では乳白色の湯に浸かれる。冬には零下20度の夜気がアオモリトドマツを包み、純白の樹氷がゴンドラの先に並ぶ。稜線に立って初めてわかる色。",
+    "description": "宮城県の蔵王は、温泉と山岳景観を持つ東北の山だ。最寄りは蔵王駅で、山麓の移動には車が必要。東京からは約2時間25分が目安だ。\nお釜は遠刈田温泉から車で約30分が目安で、駐車場から徒歩約10分が目安で稜線に出る。蔵王温泉はpH1.2〜1.8の強酸性の源泉で、共同浴場では乳白色の湯に浸かれる。\n樹氷シーズンは例年1月下旬〜3月上旬だ。",
     "tags": [
       "温泉",
       "自然",
@@ -10291,7 +10291,7 @@
     "spots": [
       {
         "name": "お釜",
-        "description": "エコーラインを上がり、駐車場から徒歩10分ほどで稜線へ。眼下に現れるエメラルドグリーンの火口湖に息をのむ。",
+        "description": "エコーラインを上がり、駐車場から徒歩約10分が目安で稜線に出る。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Zao_L.Okama.JPG/1280px-Zao_L.Okama.JPG",
         "imageCredit": {
           "author": "Qwert1234",
@@ -10303,7 +10303,7 @@
       {
         "name": "蔵王温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Zao_onsen_ski_area_%2851843582704%29.jpg/1280px-Zao_onsen_ski_area_%2851843582704%29.jpg",
-        "description": "pH1.2〜1.8、トップクラスの強酸性の源泉。共同浴場で乳白色の湯に浸かれば、肌が変わる感覚を味わえる。",
+        "description": "源泉はpH1.2〜1.8の強酸性。共同浴場で乳白色の湯に浸かれる。",
         "imageCredit": {
           "author": "Raita Futo from Tokyo, Japan",
           "license": "CC BY 2.0",
@@ -10313,7 +10313,7 @@
       },
       {
         "name": "樹氷",
-        "description": "零下20度の夜気がアオモリトドマツを包み、純白の巨像が斜面に並ぶ。ゴンドラで冬だけの造形に会いに行ける。",
+        "description": "蔵王ロープウェイで行く樹氷観察。シーズンは例年1月下旬〜3月上旬。",
         "imageUrl": "/images/spots/zaosan/2.jpg",
         "imageCredit": {
           "author": "作者不明",
@@ -10400,7 +10400,7 @@
       "couple",
       "friends"
     ],
-    "catch": "お釜の緑が、胸の奥まで沁みてくる場所。",
+    "catch": "お釜・樹氷・温泉のある東北の山",
     "primary": [
       "温泉",
       "自然",
@@ -10414,7 +10414,6 @@
     "hasDirectFlight": false,
     "mapPoint": "お釜",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
     "hubCity": "蔵王",
     "stayPriority": "high",
     "representativeStation": "蔵王駅",
@@ -12402,7 +12401,7 @@
       "福井"
     ],
     "weight": 0.98,
-    "description": "石川県能登半島北部に位置する港町で、朝市と輪島塗が名を知られる。玄関口は輪島バスターミナルで、金沢駅からバスを乗り継ぐ。現地の移動には車が必要だ。朝市通りは360メートルほどの通りに干物・野菜・輪島塗のアクセサリーの露店が並び、朝6時には始まっている。午前中で終わるため前日入りが現実的で、現金しか使えない露店も多い。徒歩5分足らずの重蔵神社は創建が奈良時代とも伝わる輪島の古社。車で約20分の白米千枚田では、狭い棚田が斜面に連なる。朝の売り声が鳴り響く、輪島の市。",
+    "description": "石川県能登半島北部に位置する港町で、朝市と輪島塗で知られる。\n最寄りは輪島バスターミナル。\n主なスポットは朝市通り・重蔵神社・白米千枚田。\n朝市通りから重蔵神社までは徒歩約5分が目安、輪島市街から白米千枚田までは車で約20分が目安。",
     "tags": [
       "歴史",
       "海",
@@ -12412,7 +12411,7 @@
       {
         "name": "朝市通り",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kathmandu_morning_market_684.jpg/500px-Kathmandu_morning_market_684.jpg",
-        "description": "360メートルほどの通りに干物や野菜、輪島塗のアクセサリーの露店が並ぶ。朝6時にはもう始まっている。",
+        "description": "360メートルほどの通りに干物や野菜、輪島塗のアクセサリーの露店が並ぶ。",
         "imageCredit": {
           "author": "夢の散歩",
           "license": "CC BY-SA 3.0",
@@ -12423,7 +12422,7 @@
       {
         "name": "重蔵神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Juzo_Shrine%2C_Wajima.jpg/500px-Juzo_Shrine%2C_Wajima.jpg",
-        "description": "朝市通りから徒歩5分足らずの場所にある、創建は奈良時代とも伝わる輪島の古社。鳥居をくぐると境内に入ることができる。",
+        "description": "朝市通りから徒歩約5分が目安。創建は奈良時代とも伝わる。",
         "imageCredit": {
           "author": "Miyuki Meinaka",
           "license": "CC BY-SA 3.0",
@@ -12434,7 +12433,7 @@
       {
         "name": "白米千枚田",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Shiroyone_Senmaida_200906.jpg/500px-Shiroyone_Senmaida_200906.jpg",
-        "description": "輪島市街から車で約20分。狭い棚田が連なる風景は、写真で知っていても実物の前では言葉が出ない。",
+        "description": "輪島市街から車で約20分が目安。狭い棚田が斜面に連なる。",
         "imageCredit": {
           "author": "Totti",
           "license": "CC BY-SA 4.0",
@@ -12532,7 +12531,7 @@
       "couple",
       "friends"
     ],
-    "catch": "朝の波音と、漆の黒。能登が残した、本物の静けさ。",
+    "catch": "朝市と輪島塗で知られる港町",
     "primary": [
       "歴史",
       "海"
@@ -12545,7 +12544,6 @@
     "hasDirectFlight": false,
     "mapPoint": "朝市通り",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
     "hubCity": "金沢",
     "stayPriority": "medium",
     "representativeStation": "輪島バスターミナル",
@@ -13782,7 +13780,7 @@
       "福岡"
     ],
     "weight": 1.11,
-    "description": "長崎県北部に位置する港町で、佐世保駅を起点に海・歴史・グルメが集まる。福岡から約1時間30分。市内から車で足を延ばすと各スポットへ行ける。九十九島は大小の島影が幾重にも重なる多島美の海で、展望台からの眺めは圧巻だ。旧海軍鎮守府跡の赤れんが棟では軍港都市としての歴史を実感できる。佐世保バーガーは注文後にパティを焼き上げるスタイルで、店ごとに異なる味わいがある。ハウステンボスは運河沿いにオランダの街並みを再現した大型テーマパークで、数百万のイルミネーションが夜を彩る。島影が幾重にも連なる水平線。",
+    "description": "長崎県北部に位置する港町で、佐世保駅を起点に海・歴史・グルメのスポットが集まる。\n福岡から約1時間30分が目安。\n主なスポットは九十九島・旧海軍鎮守府跡・佐世保バーガー・ハウステンボス。",
     "tags": [
       "海",
       "歴史",
@@ -13792,7 +13790,7 @@
     "spots": [
       {
         "name": "九十九島",
-        "description": "展望台から九十九島を見渡すと、数え切れないほどの島影が重なり合う海を一望できる。",
+        "description": "展海峰展望台とクルーズ乗り場がある。佐世保駅からバスで約25分が目安。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Kujukushima_islands_%2849657979023%29.jpg/1280px-Kujukushima_islands_%2849657979023%29.jpg",
         "imageCredit": {
           "author": "Raita Futo from Tokyo, Japan",
@@ -13804,7 +13802,7 @@
       {
         "name": "旧海軍鎮守府跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sasebo_Naval_District_Headquarters.JPG/500px-Sasebo_Naval_District_Headquarters.JPG",
-        "description": "軍港の街・佐世保の歴史を体感できる赤れんが棟。入った瞬間、知識ではなく実感として重みが迫ってくる。",
+        "description": "旧佐世保鎮守府赤れんが棟。佐世保駅から徒歩約15分が目安。",
         "imageCredit": {
           "author": "Unknown authorUnknown author",
           "license": "Public domain",
@@ -13815,7 +13813,7 @@
       {
         "name": "佐世保バーガー",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/The_Sasebo_burger_made_at_The_Logkit.JPG/1280px-The_Sasebo_burger_made_at_The_Logkit.JPG",
-        "description": "注文を受けてから焼き上げるパティの肉汁が口に広がる。米海軍ゆかりの港町生まれで、店ごとに違う顔を楽しめる。",
+        "description": "ログキットは佐世保駅から徒歩約5分が目安。",
         "imageCredit": {
           "author": "South simabara",
           "license": "CC BY 3.0",
@@ -13825,7 +13823,7 @@
       },
       {
         "name": "ハウステンボス",
-        "description": "運河沿いに色とりどりの建物が並ぶオランダの街並み。季節の花の香りと、数百万のイルミネーションが夜を彩る。",
+        "description": "",
         "imageUrl": "/images/spots/sasebo/3.jpg",
         "imageCredit": {
           "author": "JKT-c",
@@ -13917,7 +13915,7 @@
       "couple",
       "friends"
     ],
-    "catch": "九十九の島に、言葉を失う夕暮れ。",
+    "catch": "九十九島のある長崎県北部の港町",
     "primary": [
       "海",
       "歴史"
@@ -13927,7 +13925,7 @@
     "hasDirectFlight": false,
     "mapPoint": "九十九島",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
+    "stayDescription": "宿泊先の例は、ホテルヨーロッパ（ハウステンボス）。",
     "hubCity": "佐世保",
     "stayPriority": "medium",
     "representativeStation": "佐世保駅",
@@ -14235,7 +14233,7 @@
       "鳥取"
     ],
     "weight": 1.1,
-    "description": "鳥取駅を起点に、砂丘と海岸を回れる。大阪から約3時間。鳥取砂丘は「馬の背」と呼ばれる丘への登りが核心で、砂に足を取られながら頂に立つと、日本海の青が目の前に迫る。日中を避け、早朝か夕方に歩くと人が少ない。砂丘から徒歩5分足らずの砂の美術館は入館料800円で、毎年テーマが変わる砂像を展示する。浦富海岸は砂丘から車で約20分東に位置するリアス海岸で、岩が連なる地形は砂丘とまったく異なる顔を持つ。砂に刻まれた風紋。",
+    "description": "鳥取駅を起点に、鳥取砂丘と浦富海岸を回れる。\n大阪から約3時間が目安。\n鳥取砂丘から徒歩5分足らずが目安の砂の美術館は入館料800円で、毎年テーマが変わる砂像を展示する。\n浦富海岸は砂丘から車で約20分が目安の東に位置するリアス海岸。",
     "tags": [
       "自然",
       "海"
@@ -14244,7 +14242,7 @@
       {
         "name": "鳥取砂丘",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Tottori-Sakyu_Tottori_Japan.JPG/500px-Tottori-Sakyu_Tottori_Japan.JPG",
-        "description": "馬の背と呼ばれる丘まで、砂に足を取られながら登る。一歩進んで半歩戻る感覚の先に、海の青が待っている。",
+        "description": "鳥取駅からバスで約20分が目安。見学自由で、夜間も入れる。",
         "imageCredit": {
           "author": "Hashi photo",
           "license": "CC BY-SA 3.0",
@@ -14255,7 +14253,7 @@
       {
         "name": "砂の美術館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Tottori_Sand_Museum-2.jpg/1280px-Tottori_Sand_Museum-2.jpg",
-        "description": "毎年テーマが変わり砂像が入れ替わるため、何度でも楽しめる。",
+        "description": "砂丘から徒歩5分足らずが目安。毎年テーマが変わる砂像を展示する。",
         "imageCredit": {
           "author": "Drivephotographer",
           "license": "CC0",
@@ -14266,7 +14264,7 @@
       {
         "name": "浦富海岸",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1280px-Uradome_Coast_Sengan-Matsushima.JPG",
-        "description": "砂丘から車で20分ほど東、岩がごつごつと連なるリアス海岸。砂丘とはがらりと違う海の景色に出会える。",
+        "description": "砂丘から車で約20分が目安の東にあるリアス海岸。",
         "imageCredit": {
           "author": "Hashi photo",
           "license": "CC BY 3.0",
@@ -14353,7 +14351,7 @@
       "couple",
       "friends"
     ],
-    "catch": "砂を踏むたびに、どこか遠い場所へ来た気がした。",
+    "catch": "鳥取砂丘と浦富海岸",
     "primary": [
       "自然",
       "海"
@@ -14363,7 +14361,6 @@
     "hasDirectFlight": false,
     "mapPoint": "鳥取砂丘",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
     "hubCity": "鳥取",
     "stayPriority": "medium",
     "representativeStation": "鳥取駅",
@@ -17795,7 +17792,7 @@
       "高松"
     ],
     "weight": 1.32,
-    "description": "徳島県西部、吉野川が削り出した峡谷地帯が大歩危だ。最寄りはJR大歩危駅で、大阪から約3時間20分。バスの本数は極端に少なく、レンタカーが実質必須のエリアになる。見どころの中心は大歩危峡で、遊覧船に乗ると約30分・大人1,800円で岩壁の間を水面の高さから巡れる。シラクチカズラで編まれた長さ45mの祖谷のかずら橋は、渡るたびに足元が揺れる。茅葺き屋根の平家屋敷も同じ日に車で回れる。和の宿ホテル祖谷温泉はJR大歩危駅から送迎あり（1日1便・前日までに要予約）。秋の岩壁に映る橋の影。",
+    "description": "徳島県西部、吉野川が削り出した峡谷地帯が大歩危だ。\n最寄りはJR大歩危駅で、大阪から約3時間20分が目安。\nバスの本数は極端に少なく、レンタカーが実質必須のエリアになる。\n主なスポットは、乗船約30分が目安・大人1,800円の大歩危峡の遊覧船、長さ45mの祖谷のかずら橋、茅葺き屋根の平家屋敷。",
     "tags": [
       "渓谷",
       "秘境",
@@ -17805,7 +17802,7 @@
       {
         "name": "大歩危峡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/%C5%8Cboke_Valleys_001.jpg/1280px-%C5%8Cboke_Valleys_001.jpg",
-        "description": "吉野川が削った岩壁の間を、水面の高さから見上げて味わえる。",
+        "description": "吉野川が削った岩壁の間を巡る遊覧船。乗船約30分が目安で、大人1,800円。",
         "imageCredit": {
           "author": "Naokijp",
           "license": "CC BY-SA 4.0",
@@ -17816,7 +17813,7 @@
       {
         "name": "祖谷のかずら橋",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Iya_Valley_a.jpeg/500px-Iya_Valley_a.jpeg",
-        "description": "シラクチカズラで編まれた長さ45mの吊り橋。足がすくむ揺れとともに、水面の上を一歩ずつ渡るスリルを体験できる。",
+        "description": "シラクチカズラで編まれた長さ45mの吊り橋。",
         "imageCredit": {
           "author": "Yamato",
           "license": "CC BY-SA 3.0",
@@ -17826,7 +17823,7 @@
       },
       {
         "name": "平家屋敷",
-        "description": "平家落人が息を潜めたと伝わる茅葺きの屋敷。杉木立から差す光が古い梁の黒を浮かび上がらせる空間を見学できる。",
+        "description": "茅葺き屋根の屋敷で、平家屋敷民俗資料館になっている。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/150503_The_Folklore_Museum_of_the_Heike_Estate_Miyoshi_Tokushima_pref_Japan01s3.jpg/1280px-150503_The_Folklore_Museum_of_the_Heike_Estate_Miyoshi_Tokushima_pref_Japan01s3.jpg",
         "imageCredit": {
           "author": "663highland",
@@ -17926,7 +17923,7 @@
       "couple",
       "friends"
     ],
-    "catch": "揺れる橋の先に、忘れていた静けさが待っていた。",
+    "catch": "吉野川の峡谷と祖谷のかずら橋",
     "primary": [
       "秘境",
       "自然",
@@ -17937,7 +17934,7 @@
     "hasDirectFlight": false,
     "mapPoint": "大歩危峡",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
+    "stayDescription": "和の宿 ホテル祖谷温泉は、JR大歩危駅から送迎あり（1日1便・要予約）。",
     "hubCity": "高松",
     "stayPriority": "low",
     "representativeStation": "大歩危駅",
@@ -19188,7 +19185,7 @@
       "金沢"
     ],
     "weight": 1.8,
-    "description": "富山湾に面した漁師町で、冬の寒ブリ漁で知られる。氷見駅が起点。東京からは約3時間20分でアクセスできる。朝市は氷見漁港で開かれ、寒ブリ・白エビ・ホタルイカが氷の上に並ぶ。現金のみの店が多いため、小銭を用意しておきたい。ひみ番屋街は漁師小屋を模した複合施設で、海の幸をその場で味わえる。駐車場からは富山湾越しに立山連峰が望め、雪をまとった白い稜線が海の水平線の向こうに広がる景観は圧巻だ。冬の朝、港の活気。",
+    "description": "富山湾に面した漁師町で、冬の寒ブリ漁で知られる。\n氷見駅が起点で、東京から約3時間20分が目安。\n朝市は氷見漁港で開かれ、寒ブリ・白エビ・ホタルイカが氷の上に並ぶ。\nひみ番屋街は漁師小屋を模した複合施設で、付近に立山連峰の展望スポットがある。",
     "tags": [
       "温泉",
       "海",
@@ -19201,7 +19198,7 @@
       {
         "name": "氷見漁港朝市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Notochuobus_427.JPG/500px-Notochuobus_427.JPG",
-        "description": "寒ブリ、白エビ、ホタルイカが氷の上に並ぶ漁港の朝市。地元客に交じって、夜明け前からの港の活気を体感できる。",
+        "description": "寒ブリ、白エビ、ホタルイカが氷の上に並ぶ漁港の朝市。",
         "imageCredit": {
           "author": "Tokatsu Kokubu",
           "license": "CC BY-SA 3.0",
@@ -19212,7 +19209,7 @@
       {
         "name": "ひみ番屋街",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%9720240211-P1038829.jpg/1280px-%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%9720240211-P1038829.jpg",
-        "description": "漁師小屋を模した建物が並ぶ複合施設。道の駅の枠に収まらない雰囲気の中で、氷見の海の幸に出会える。",
+        "description": "漁師小屋を模した建物が並ぶ複合施設。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY 4.0",
@@ -19223,7 +19220,7 @@
       {
         "name": "立山連峰展望",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Mount_Tate_viewed_from_Midorigaike.jpg/500px-Mount_Tate_viewed_from_Midorigaike.jpg",
-        "description": "ひみ番屋街の駐車場からも望める、海の向こうの白い壁。雲と見紛う立山連峰が富山湾越しに浮かぶ驚きの景観だ。",
+        "description": "ひみ番屋街付近にある立山連峰の展望スポット。見頃は11月〜2月の晴れた日。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -19314,7 +19311,7 @@
       "couple",
       "friends"
     ],
-    "catch": "日本海の冷たさと、ぶりの温かさ。氷見の冬は、やさしかった。",
+    "catch": "寒ブリで知られる富山湾の漁師町",
     "primary": [
       "温泉",
       "海",
@@ -19330,7 +19327,7 @@
     "hasDirectFlight": false,
     "mapPoint": "氷見漁港朝市",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "宿泊先の例は氷見温泉郷 くつろぎの宿 うみあかり。JR氷見駅から無料送迎あり（要連絡・2名以上）。",
     "hubCity": "氷見",
     "stayPriority": "high",
     "representativeStation": "氷見駅",
@@ -20309,7 +20306,7 @@
       "高松"
     ],
     "weight": 1,
-    "description": "愛媛県内子は、四国に残る歴史的な町並みで知られる街だ。車は不要。内子駅から徒歩圏内に見どころが集まり、2泊してじっくり歩きたい。白壁と焦げ茶の木造民家が続く八日市護国町並みは石畳の足音が耳に残る道だ。木蝋で財を成した商家を公開する木蝋資料館は入館料500円。松山からJRで内子駅まで乗り換えなしでアクセスできる。花道に立つと、板の厚みが歴史を伝える。",
+    "description": "愛媛県内子町は、四国に残る歴史的な町並みで知られる街だ。\n車は不要で、最寄りは内子駅。\n松山からJRで内子駅まで乗り換えなしでアクセスできる。\n木蝋で財を成した商家を公開する木蝋資料館は入館料500円。",
     "tags": [
       "街歩き",
       "歴史"
@@ -20329,7 +20326,7 @@
       {
         "name": "八日市護国町並み",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Yokaichi_Gokoku_ac_%281%29.jpg/500px-Yokaichi_Gokoku_ac_%281%29.jpg",
-        "description": "白壁と焦げ茶の木造民家が軒を連ねる町並み。石畳を歩けば足音が耳に残り、時間が停止したような空気に浸れる。",
+        "description": "白壁と焦げ茶の木造民家が軒を連ねる町並み。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -20430,7 +20427,7 @@
       "couple",
       "friends"
     ],
-    "catch": "蝋燭の香りに誘われて、知らない時代へ迷い込む午後。",
+    "catch": "四国に残る歴史的な町並み",
     "primary": [
       "街歩き",
       "歴史"
@@ -20440,7 +20437,6 @@
     "hasDirectFlight": false,
     "mapPoint": "内子座",
     "subType": "urban",
-    "stayDescription": "内子座を歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
     "hubCity": "内子",
     "stayPriority": "medium",
     "representativeStation": "内子駅",
@@ -22556,7 +22552,7 @@
       "和歌山"
     ],
     "weight": 1.11,
-    "description": "羽柴秀吉が初めて城持ちになった長浜城と、黒漆喰の蔵が連なる黒壁スクエアがある滋賀県の長浜。今の天守は1983年の再建で、中は歴史博物館になっている。黒壁スクエアは黒漆喰の蔵が連なる一角で、ガラス工房と店が入る。観光地然としすぎていない通りだ。慶雲館は1887年、明治天皇の行幸に合わせて建てられた迎賓館で、長浜駅のすぐそばにある。庭も見られる。駅周辺の飲食店は14時以降に閉まる店が多いので、昼食は早めに。米原から在来線で約10分。拠点は長浜駅。",
+    "description": "滋賀県長浜市は、羽柴秀吉が初めて城持ちになった長浜城と、黒漆喰の蔵が連なる黒壁スクエアがある街だ。\n今の天守は1983年の再建で、中は歴史博物館になっている。\n慶雲館は1887年、明治天皇の行幸に合わせて建てられた迎賓館で、長浜駅のすぐそばにある。\n米原から在来線で約10分が目安で、拠点は長浜駅。",
     "tags": [
       "歴史",
       "自然",
@@ -22567,7 +22563,7 @@
       {
         "name": "黒壁スクエア",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/211021_Kurokabe_Square_Nagahama_Shiga_prefecture_Japan01s3.jpg/500px-211021_Kurokabe_Square_Nagahama_Shiga_prefecture_Japan01s3.jpg",
-        "description": "黒漆喰の蔵が連なる一角。観光地然としすぎない落ち着いた通りを、想像を裏切られながらゆっくり歩ける。",
+        "description": "黒漆喰の蔵が連なる一角。ガラス工房と店が入る。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -22589,7 +22585,7 @@
       {
         "name": "慶雲館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Keiunkan02s3872.jpg/500px-Keiunkan02s3872.jpg",
-        "description": "1887年、明治天皇の行幸に合わせて建てられた迎賓館。長浜駅のすぐそばにあり、庭とともに明治の格式を味わえる。",
+        "description": "1887年、明治天皇の行幸に合わせて建てられた迎賓館。長浜駅のすぐそばにあり、庭も見られる。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -22680,7 +22676,7 @@
       "couple",
       "friends"
     ],
-    "catch": "湖風に混じる、遠い夏の記憶。",
+    "catch": "黒漆喰の蔵が連なる黒壁スクエアと長浜城のある街",
     "primary": [
       "歴史",
       "自然",
@@ -22693,7 +22689,6 @@
     "hasDirectFlight": false,
     "mapPoint": "黒壁スクエア",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "長浜",
     "stayPriority": "medium",
     "representativeStation": "長浜駅",
@@ -23527,7 +23522,7 @@
       "八戸"
     ],
     "weight": 1.65,
-    "description": "宮城県北西部、陸羽東線の鳴子温泉駅を起点にした温泉地だ。泉質は9種類あり、宿によって湯の色が異なる。見どころの筆頭は鳴子峡で、遊歩道を5分ほど歩くと深さ100mの渓谷が一気に眼下に開ける。東北こけし館はこけしが壁一面に並ぶ展示館で、雨の日でも時間が過ごせる。早稲田桟敷湯は打ちっぱなしのコンクリートと木を組み合わせたモダンな建物で、温泉街の中で異彩を放つ。ゆさや旅館は伊達家の湯守を務めた「うなぎ湯」の宿で、鳴子温泉駅から徒歩約4分。創業は寛永9年、約390年の歴史を持つ。夜の静けさと湯。",
+    "description": "宮城県北西部、陸羽東線の鳴子温泉駅を起点にした温泉地だ。\n泉質は9種類あり、宿によって湯の色が異なる。\nゆさや旅館は伊達家の湯守を務めた「うなぎ湯」の宿で、鳴子温泉駅から徒歩約4分が目安。\n創業は寛永9年、約390年の歴史を持つ。",
     "tags": [
       "温泉",
       "山",
@@ -23537,7 +23532,7 @@
       {
         "name": "鳴子峡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/%E9%B3%B4%E5%AD%90%E5%B3%A1_-_panoramio_%281%29.jpg/1280px-%E9%B3%B4%E5%AD%90%E5%B3%A1_-_panoramio_%281%29.jpg",
-        "description": "駐車場から遊歩道を5分歩くと突然視界が開け、深さ100mの渓谷が眼下に広がる。声を失うほどの絶景を望める。",
+        "description": "駐車場から遊歩道を歩いて約5分が目安の、深さ100mの渓谷。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY 3.0",
@@ -23548,7 +23543,7 @@
       {
         "name": "東北こけし館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Syoji.jpg",
-        "description": "東北各地のこけしをずらりと展示する館で、雨の日でも東北のこけし文化に触れることができる。",
+        "description": "",
         "imageCredit": {
           "author": "Mhashi",
           "license": "CC0",
@@ -23558,7 +23553,7 @@
       },
       {
         "name": "早稲田桟敷湯",
-        "description": "打ちっぱなしのコンクリートと木を組み合わせたモダンな建物の湯。温泉町で異彩を放つ空間で鳴子の湯を楽しめる。"
+        "description": ""
       }
     ],
     "shinkansenAccess": false,
@@ -23642,7 +23637,7 @@
       "couple",
       "friends"
     ],
-    "catch": "木の温もりと湯の白さ。東北の奥で、ようやく息ができる。",
+    "catch": "宮城県北西部の温泉地",
     "primary": [
       "温泉",
       "山"
@@ -23654,7 +23649,6 @@
     "hasDirectFlight": false,
     "mapPoint": "鳴子峡",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
     "hubCity": "鳴子温泉",
     "stayPriority": "high",
     "representativeStation": "鳴子温泉駅",
@@ -27251,7 +27245,7 @@
       "北見"
     ],
     "weight": 0.78,
-    "description": "積丹半島は北海道西部に突き出た、岬と海の景勝地だ。小樽駅を起点に車を走らせ、札幌からは約2時間10分で積丹バスターミナル周辺に着く。神威岬では駐車場から片道約770mの遊歩道「チャレンカの小道」を歩いた先に、深く透き通った積丹ブルーの海が開ける。風が強い。積丹岬は訪れる人が少なく、悲しい伝説が残る女郎子岩をじっくり眺められる。島武意海岸はトンネルを抜けた先の入り江で、碧の水面と岩場に打ち寄せる波が目の前に迫る。岬ごとに表情が異なるため、複数まとめて回るなら時間に余裕を持ちたい。岬の先端、風の中に立つ。",
+    "description": "北海道積丹町にある、神威岬・積丹岬・島武意海岸などの旅先。\n小樽駅を起点に車で移動し、札幌からは約2時間10分が目安で積丹バスターミナル周辺に着く。\n神威岬の遊歩道は、駐車場から片道約770m。",
     "tags": [
       "海",
       "街歩き"
@@ -27260,7 +27254,7 @@
       {
         "name": "神威岬",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/130823_Cape_Kamui_Shakotan_Hokkaido_Japan06s3.jpg/1280px-130823_Cape_Kamui_Shakotan_Hokkaido_Japan06s3.jpg",
-        "description": "駐車場から片道約770mの遊歩道「チャレンカの小道」を歩き、岬の先端で深く透き通った青の海と風を全身に浴びられる。",
+        "description": "駐車場から片道約770mの遊歩道を歩いて、岬の先端へ向かう。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -27271,7 +27265,7 @@
       {
         "name": "積丹岬",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/130823_Cape_Shakotan_Shakotan_Hokkaido_Japan02s3.jpg/1280px-130823_Cape_Shakotan_Shakotan_Hokkaido_Japan02s3.jpg",
-        "description": "神威岬より人が少ない静かな岬。悲しい伝説の残る「女郎子岩」を眺めながら、落ち着いて景色を味わえる。",
+        "description": "女郎子岩のある岬。小樽から車で約1時間15分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -27282,7 +27276,7 @@
       {
         "name": "島武意海岸",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shimamui_kaigan_20190830.jpg/1280px-Shimamui_kaigan_20190830.jpg",
-        "description": "トンネルを抜けると、積丹ブルーと呼ばれる透き通った碧の海と岩場に響く波音が待つ入り江に出る。",
+        "description": "駐車場は無料で80台分。遊歩道とトンネルは通年歩行できる。",
         "imageCredit": {
           "author": "Misei sen",
           "license": "CC BY-SA 4.0",
@@ -27394,7 +27388,7 @@
       "couple",
       "friends"
     ],
-    "catch": "世界にこんな青があったのか、と息を飲む岬の果て。",
+    "catch": "神威岬・積丹岬・島武意海岸のある北海道積丹町",
     "primary": [
       "海",
       "街歩き"
@@ -27406,7 +27400,6 @@
     "hasDirectFlight": false,
     "mapPoint": "神威岬",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
     "hubCity": "小樽",
     "stayPriority": "medium",
     "representativeStation": "積丹バスターミナル",
@@ -31713,7 +31706,7 @@
       "北見"
     ],
     "weight": 1.36,
-    "description": "利尻島は島全体がひとつの山で成り立っている北海道の離島で、その山は標高1721メートルの利尻山だ。海上に円錐形の利尻山が見え、近づくほど島影が大きくなる。標高1721メートルのこの山は、北麓野営場を起点に往復10〜12時間を要する本格登山コースで、島全体がひとつの山で成り立っている。鴛泊港から徒歩約20分の姫沼、バスで約30分の南側オタトマリ沼と、散策スポットが点在する。港から徒歩15分ほどの利尻富士温泉は入浴料500円。島内移動は車が必要で、台数の少ないレンタカーは早めに押さえたい。札幌からは約6時間40分。円錐の頂、ただ一点。",
+    "description": "利尻島は島全体がひとつの山で成り立っている北海道の離島で、その山は標高1721メートルの利尻山だ。\n鴛泊港から徒歩約20分が目安の姫沼と、バスで約30分が目安の南側のオタトマリ沼がある。\n港から徒歩約15分が目安の利尻富士温泉は入浴料500円。\n札幌からは約6時間40分が目安。",
     "tags": [
       "温泉",
       "離島",
@@ -31726,7 +31719,7 @@
       {
         "name": "利尻山",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Mount_Rishiri_%2852357474234%29.jpg/1280px-Mount_Rishiri_%2852357474234%29.jpg",
-        "description": "標高1721メートル、北麓野営場から往復10〜12時間の本格登山。夜明け前に発ち、島の頂を目指す一日に挑める。",
+        "description": "標高1721メートル、北麓野営場から往復約10〜12時間が目安。",
         "imageCredit": {
           "author": "Raita Futo from Tokyo, Japan",
           "license": "CC BY 2.0",
@@ -31737,7 +31730,7 @@
       {
         "name": "オタトマリ沼",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Japan%2C_Hokkaido%2C_Rishiri_island_-_Mikazuki_Otatomari_ponds_2.jpg/1280px-Japan%2C_Hokkaido%2C_Rishiri_island_-_Mikazuki_Otatomari_ponds_2.jpg",
-        "description": "島の南側、鴛泊港からバスで約30分の沼。バスは1日数本なので時刻表の確認を。静かな水辺の散策が楽しめる。",
+        "description": "島の南側、鴛泊港からバスで約30分が目安の沼。",
         "imageCredit": {
           "author": "ContributorQ",
           "license": "CC BY 4.0",
@@ -31748,7 +31741,7 @@
       {
         "name": "姫沼",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E5%A7%AB%E6%B2%BC%E3%81%8B%E3%82%89%E3%81%AE%E5%88%A9%E5%B0%BB%E5%B1%B1.jpg/1280px-%E5%A7%AB%E6%B2%BC%E3%81%8B%E3%82%89%E3%81%AE%E5%88%A9%E5%B0%BB%E5%B1%B1.jpg",
-        "description": "鴛泊港から徒歩約20分の場所にある沼で、早朝に訪れると人が少なく、落ち着いた時間を過ごせる。",
+        "description": "鴛泊港から徒歩約20分が目安の場所にある沼。",
         "imageCredit": {
           "author": "Koda6029",
           "license": "CC BY-SA 4.0",
@@ -31759,7 +31752,7 @@
       {
         "name": "利尻富士温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rishirifuhi_spa_2011.JPG/500px-Rishirifuhi_spa_2011.JPG",
-        "description": "鴛泊港から徒歩15分ほど、住宅街の先にあるこじんまりした温泉。",
+        "description": "鴛泊港から徒歩約15分が目安の温泉。入浴料は500円。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -31770,7 +31763,7 @@
       {
         "name": "利尻ふれあい温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rishiri_Fureai_spa_roten.JPG/500px-Rishiri_Fureai_spa_roten.JPG",
-        "description": "建物は大きくないが、窓の外に広がる景色がすべてをひっくり返してくれる。",
+        "description": "",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -31888,7 +31881,7 @@
       "couple",
       "friends"
     ],
-    "catch": "島そのものが、山だった。",
+    "catch": "標高1721mの利尻山を中心にした北海道の離島",
     "primary": [
       "離島",
       "海",
@@ -31902,7 +31895,6 @@
     "hasDirectFlight": false,
     "mapPoint": "利尻山",
     "subType": "sea",
-    "stayDescription": "昼間の海と夕暮れ、夜の島の静けさを1泊で全部味わう。",
     "hubCity": "利尻島",
     "localHub": "稚内",
     "stayPriority": "low",
@@ -33417,7 +33409,7 @@
       "八戸"
     ],
     "weight": 1.26,
-    "description": "羽黒山・月山・湯殿山の三山からなる山形県の霊場群で、修験道の拠点として長い歴史を持つ。JR鶴岡駅からバスで約50分。三山は互いに離れているため、車があると動きやすい。随神門をくぐると樹齢400年を超える杉並木の参道が続き、その奥に羽黒山五重塔が立つ。月山は7月でも山頂付近に雪渓が残り、8合目からの登山道ではフリースが手放せないほど気温が下がる。湯殿山神社は撮影禁止で、境内の様子を語ることも慣例として禁じられた聖地だ。自ら足を運ぶほかない場所である。羽黒山中には元禄期に再建された参籠所・斎館があり、鶴岡駅からバスで向かえます。石畳の先、五重塔との静かな対峙。",
+    "description": "羽黒山・月山・湯殿山の三山からなる山形県の霊場群で、修験道の拠点とされる。\n鶴岡駅から羽黒山五重塔へはバスで約50分が目安。\n羽黒山中には元禄期に再建された参籠所・斎館がある。",
     "tags": [
       "寺社",
       "自然",
@@ -33430,7 +33422,7 @@
       {
         "name": "羽黒山五重塔",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Five_tier_pagoda_at_Mt._Haguro_2006-10-29.jpg/500px-Five_tier_pagoda_at_Mt._Haguro_2006-10-29.jpg",
-        "description": "随神門をくぐると真夏でもひんやり。樹齢400年を超える杉並木の参道の先に、五重塔が静かに立っている。",
+        "description": "樹齢400年を超える杉並木の参道の先に立つ五重塔。",
         "imageCredit": {
           "author": "unknown",
           "license": "CC BY-SA 2.5",
@@ -33441,7 +33433,7 @@
       {
         "name": "月山神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gassan_jinja.JPG/500px-Gassan_jinja.JPG",
-        "description": "7月でも山頂付近に雪渓が残る月山。8合目から歩く道は夏でもフリース必携で、修験の山の厳しさに触れられる。",
+        "description": "7月でも山頂付近に雪渓が残る月山。8合目から山頂まで片道約2時間30分〜3時間が目安。",
         "imageCredit": {
           "author": "ChiefHira",
           "license": "CC BY-SA 3.0",
@@ -33452,7 +33444,7 @@
       {
         "name": "湯殿山神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Yudonosan_Torii_gate_2006-A.jpg/500px-Yudonosan_Torii_gate_2006-A.jpg",
-        "description": "撮影は禁止、内容を語ることも慣例として禁じられた聖地。何があるかは、自分の足で参拝して確かめるしかない。",
+        "description": "本宮内は撮影・録音禁止で、境内の様子を語ることも慣例として禁じられている。",
         "imageCredit": {
           "author": "Crown of Lenten rose",
           "license": "CC BY 3.0",
@@ -33538,7 +33530,7 @@
       "couple",
       "friends"
     ],
-    "catch": "霧の中、石畳を踏むたびに、自分が少し軽くなっていく感覚。",
+    "catch": "羽黒山・月山・湯殿山の三山からなる山形県の霊場群",
     "primary": [
       "寺社",
       "自然",
@@ -33553,7 +33545,6 @@
     "hasDirectFlight": true,
     "mapPoint": "羽黒山五重塔",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "鶴岡",
     "stayPriority": "medium",
     "representativeStation": "鶴岡駅",
@@ -35508,7 +35499,7 @@
       "甲府"
     ],
     "weight": 1.32,
-    "description": "山梨県北杜市、標高1,400mの清里高原。JR清里駅が玄関口で、東京からは約3時間30分。周遊には車が必要だ。清泉寮は八ヶ岳を正面に望む宿で、宿泊者向けに清里駅から無料送迎バスを運行している。まきば公園の入場料は無料で、牧草地と牛だけが視界を占める開放感が待つ。人が少なく静かな天女山は、駐車場から未舗装の山道を徒歩約20分で頂上に立てる。夏がとくに訪れやすい季節。八ヶ岳を正面に、大きく息を吸う朝。",
+    "description": "山梨県北杜市、標高1,400mの清里高原。\nJR清里駅が玄関口で、東京からは約3時間30分が目安。\n周遊には車が必要だ。",
     "tags": [
       "山",
       "自然"
@@ -35517,7 +35508,7 @@
       {
         "name": "清泉寮",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/150719_Seisenryo_Hokuto_Yamanashi_pref_Japan01s3.jpg/500px-150719_Seisenryo_Hokuto_Yamanashi_pref_Japan01s3.jpg",
-        "description": "芝生の向こうに八ヶ岳、その手前に牛。朝早く訪れれば人も少なく、キリスト教系施設らしい穏やかな時間が流れる。",
+        "description": "八ヶ岳を正面に望む宿。宿泊者向けにJR清里駅から無料送迎バスがある。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -35528,7 +35519,7 @@
       {
         "name": "まきば公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Makibakoen_mtfuji.jpg/1280px-Makibakoen_mtfuji.jpg",
-        "description": "門をくぐれば一面の牧草地が広がり、値段への疑いが一瞬で消える開放感を味わえる。",
+        "description": "",
         "imageCredit": {
           "author": "リニモ１号",
           "license": "CC BY-SA 4.0",
@@ -35539,7 +35530,7 @@
       {
         "name": "天女山",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Yamanashi-r620.JPG/500px-Yamanashi-r620.JPG",
-        "description": "知名度が低いぶん人が少ない静かな山。駐車場から舗装されていない山道を徒歩約20分歩けば、頂上に立てる。",
+        "description": "駐車場から舗装されていない山道を徒歩約20分が目安で頂上に着く。",
         "imageCredit": {
           "author": "Nyao148",
           "license": "CC BY 3.0",
@@ -35636,7 +35627,7 @@
       "couple",
       "friends"
     ],
-    "catch": "雲より近い場所で、忘れていた静けさに出会う。",
+    "catch": "標高1,400mの清里高原",
     "primary": [
       "山",
       "自然"
@@ -35648,7 +35639,6 @@
     "hasDirectFlight": false,
     "mapPoint": "清泉寮",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "小淵沢",
     "stayPriority": "medium",
     "representativeStation": "清里駅",
@@ -42491,7 +42481,7 @@
     ],
     "departures": [],
     "weight": 1.56,
-    "description": "長崎県に属する玄界灘の離島で、郷ノ浦港が島の玄関口となる。博多港からフェリーで約2時間、壱岐空港への空路も選べる。島内の移動には車が必要だ。勝本港から船で約10分の辰ノ島は、浅瀬のエメラルドから沖にかけて3層に分かれる海色が見事な無人島。直径30メートルを超える円形の陥没穴「鬼の足跡」では、玄界灘の荒波が岩盤を削る轟音が足元に伝わる。麦焼酎発祥の地とも言われる壱岐では、玄海酒造の蔵見学で400年以上の醸造の歴史に触れることができます。宿泊には湯ノ本温泉の古湯を引く平山旅館も選択肢のひとつ。海と歴史、両方が詰まった島。",
+    "description": "長崎県に属する玄界灘の離島で、郷ノ浦港が島の玄関口となる。\n博多港からフェリーで約2時間が目安で、壱岐空港への空路も選べる。\n島内の移動には車が必要だ。\n勝本港から船で約10分が目安の辰ノ島、直径30メートルを超える円形の陥没穴「鬼の足跡」、玄海酒造の蔵見学がある。",
     "tags": [
       "離島",
       "海",
@@ -42501,7 +42491,7 @@
       {
         "name": "辰ノ島",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Wakamiyajima_Iki.png",
-        "description": "勝本港から船で約10分。白い砂浜近くの浅瀬のエメラルドから沖へ、3層に分かれる海の色に思わず声を失う島。",
+        "description": "勝本港から船で約10分が目安。",
         "imageCredit": {
           "author": "Ackeyyama",
           "license": "CC BY-SA 3.0",
@@ -42512,7 +42502,7 @@
       {
         "name": "鬼の足跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Oniashiato_%281%29.jpg/1280px-Oniashiato_%281%29.jpg",
-        "description": "直径30メートルを超える円形の陥没穴。縁に立てば、荒波が岩盤を削る轟音が足の裏まで響く玄界灘の裂け目。",
+        "description": "直径30メートルを超える円形の陥没穴。",
         "imageCredit": {
           "author": "VinayaMoto",
           "license": "CC BY-SA 4.0",
@@ -42643,7 +42633,7 @@
       "couple",
       "friends"
     ],
-    "catch": "この青は、知らなかった自分に出会う色。",
+    "catch": "長崎県の玄界灘の離島",
     "primary": [
       "離島",
       "海",
@@ -42654,7 +42644,6 @@
     "hasDirectFlight": true,
     "mapPoint": "辰ノ島",
     "subType": "sea",
-    "stayDescription": "昼間の海と夕暮れ、夜の島の静けさを1泊で全部味わう。",
     "hubCity": "壱岐",
     "localHub": "博多",
     "stayPriority": "low",
@@ -43232,7 +43221,7 @@
       "宮古"
     ],
     "weight": 1.36,
-    "description": "石垣島からフェリーで約15分、沖縄県八重山の離島が竹富島だ。電線も信号もない集落に赤瓦の家が連なり、石畳の道を水牛車がゆっくりと進む。御者が弾く三線の音が旅のペースを決める。星砂の浜では、ひとつかみの砂から星形の砂粒を探す時間が楽しい。コンドイ浜は波が穏やかで遠浅の白砂ビーチで、子どもでも安心して入れる。島内の移動には車が必要。石垣港からフェリーで竹富港へ。日差しが強い夏は帽子と水が必携だ。夕暮れ後、島に灯りが少なくなる時間。",
+    "description": "石垣島からフェリーで約15分が目安の、沖縄県八重山の離島が竹富島だ。\n石垣港からフェリーで竹富港へ向かう。\n島内には星砂の浜（カイジ浜）、コンドイ浜、水牛車観光がある。",
     "tags": [
       "離島",
       "海"
@@ -43241,7 +43230,7 @@
       {
         "name": "星砂の浜",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Baculogypsina_sphaerulata.jpg/500px-Baculogypsina_sphaerulata.jpg",
-        "description": "ひとつかみの砂を手に取った瞬間、疑っていた心がほどける浜。星のかたちの砂を自分の手で探す時間が楽しい。",
+        "description": "砂の持ち出しが禁止されている浜（カイジ浜）。",
         "imageCredit": {
           "author": "ja:User:NEON / commons:User:NEON_ja",
           "license": "CC BY-SA 2.5",
@@ -43252,7 +43241,7 @@
       {
         "name": "コンドイ浜",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kondoi_Beach_01.jpg/1280px-Kondoi_Beach_01.jpg",
-        "description": "竹富島で遊泳できる浜として知られる。波が穏やかで遠浅、子どもでも安心して海に入れる白砂のビーチだ。",
+        "description": "竹富島で遊泳できる浜として知られる。",
         "imageCredit": {
           "author": "ajari from Japan",
           "license": "CC BY 2.0",
@@ -43263,7 +43252,7 @@
       {
         "name": "水牛車観光",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/2016-02-27_Water_buffalo_in_Taketomijima%2CNitta-kanko_%E6%96%B0%E7%94%B0%E8%A6%B3%E5%85%89%E6%B0%B4%E7%89%9B%E8%BB%8A_DSCF2803%E2%98%86%E5%BD%A1.jpg/1280px-2016-02-27_Water_buffalo_in_Taketomijima%2CNitta-kanko_%E6%96%B0%E7%94%B0%E8%A6%B3%E5%85%89%E6%B0%B4%E7%89%9B%E8%BB%8A_DSCF2803%E2%98%86%E5%BD%A1.jpg",
-        "description": "石畳を水牛がゆったりと蹄を鳴らして進み、御者の三線が空気に溶ける。赤瓦と白壁が流れる、島時間そのものの体験。",
+        "description": "所要時間は約30分が目安。",
         "imageCredit": {
           "author": "松岡明芳",
           "license": "CC BY-SA 4.0",
@@ -43386,7 +43375,7 @@
       "couple",
       "friends"
     ],
-    "catch": "水牛の歩幅で、時間を取り戻す島。",
+    "catch": "沖縄県八重山の離島、竹富島",
     "primary": [
       "離島",
       "海"
@@ -43396,7 +43385,6 @@
     "hasDirectFlight": true,
     "mapPoint": "星砂の浜",
     "subType": "sea",
-    "stayDescription": "昼間の海と夕暮れ、夜の島の静けさを1泊で全部味わう。",
     "hubCity": "竹富島",
     "localHub": "石垣",
     "stayPriority": "medium",
@@ -48079,7 +48067,7 @@
       "八戸"
     ],
     "weight": 1.65,
-    "description": "秋田県にある田沢湖は、水深423mを誇る日本一深い湖だ。真冬でも全面結氷せず、コバルトブルーの湖面が冷えた空気の中で静かに光る。東京からは新幹線で約2時間55分、田沢湖駅が玄関口となる。車があれば湖岸の各スポットへ動きやすい。冬の湖畔は観光客が少なく、湖と静かに向き合える時間が持てる。湖岸に立つたつこ像は薄く雪をまとった黄金の姿で、鉛色の湖面に映える。田沢湖駅からバスで約40分の乳頭温泉郷には7つの宿が点在し、山深い湯に浸かれる秘境だ。冬季は路面凍結があるため、バスの時刻と道路状況を事前に確認しておきたい。深さの果てが見えない、青い湖。",
+    "description": "秋田県にある田沢湖は日本一深い湖だ。\n東京からは新幹線で約2時間55分が目安で、田沢湖駅が玄関口となる。\n乳頭温泉郷（鶴の湯温泉）へは田沢湖駅からバスで向かい、7つの宿が点在する。",
     "tags": [
       "温泉",
       "自然",
@@ -48091,7 +48079,7 @@
       {
         "name": "田沢湖",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg/500px-Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg",
-        "description": "冬の湖岸は静かすぎるくらい静かで、観光客もほとんどいない。日本一深い湖と正面から向き合える季節だ。",
+        "description": "日本一深い湖。",
         "imageCredit": {
           "author": "(Tea-making tea) 掬茶",
           "license": "CC BY-SA 4.0",
@@ -48102,7 +48090,7 @@
       {
         "name": "乳頭温泉郷",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/%E4%B9%B3%E9%A0%AD%E6%B8%A9%E6%B3%89%E9%83%B7-%E9%B6%B4%E3%81%AE%E6%B9%AF_-_panoramio.jpg/1280px-%E4%B9%B3%E9%A0%AD%E6%B8%A9%E6%B3%89%E9%83%B7-%E9%B6%B4%E3%81%AE%E6%B9%AF_-_panoramio.jpg",
-        "description": "田沢湖からバスで約40分、山道を登った先に7つの宿が点在する秘境の温泉郷。名湯・鶴の湯にも浸かれる。",
+        "description": "7つの宿が点在する温泉郷で、鶴の湯温泉がある。",
         "imageCredit": {
           "author": "SpringField1967",
           "license": "CC BY-SA 3.0",
@@ -48113,7 +48101,7 @@
       {
         "name": "たつこ像",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg/500px-Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg",
-        "description": "湖畔に膝立ちで佇む黄金の像。冬は薄く雪をまとい、鉛色の湖面に映えて伝説の娘の孤独を静かに湛える。",
+        "description": "田沢湖畔にある像。JR田沢湖駅からバスで約15分が目安。",
         "imageCredit": {
           "author": "(Tea-making tea) 掬茶",
           "license": "CC BY-SA 4.0",
@@ -48200,7 +48188,7 @@
       "couple",
       "friends"
     ],
-    "catch": "深すぎる青と、忘れられない湯の温もり。",
+    "catch": "日本一深い湖と、乳頭温泉郷",
     "primary": [
       "温泉",
       "自然",
@@ -48214,7 +48202,6 @@
     "hasDirectFlight": true,
     "mapPoint": "田沢湖",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
     "hubCity": "田沢湖",
     "stayPriority": "high",
     "representativeStation": "田沢湖駅",
@@ -48989,7 +48976,7 @@
       "高崎"
     ],
     "weight": 1.14,
-    "description": "神奈川県藤沢市沖に浮かぶ小島で、弁天橋で本土とつながる。片瀬江ノ島駅から徒歩圏内、東京から約1時間20分で着く。島の縦軸をなす江島神社の参道は石段を上るごとに相模湾の眺めが開き、奥に進むと島の先端に岩屋洞窟がある。往復30分以上かかるが、島の端まで歩き切りたい。高台には展望灯台「シーキャンドル」が立ち、晴れた日には富士のシルエットを遠望できる。宿の岩本楼本館は登録有形文化財のローマ風呂で知られる老舗旅館で、片瀬江ノ島駅から徒歩約15分。夏の週末は弁天橋が混雑するため、9時台か16時以降の入島が賢い。石段を上り切った先の、青い海。",
+    "description": "神奈川県藤沢市沖に浮かぶ小島で、弁天橋で本土とつながる。最寄りは片瀬江ノ島駅で、東京から約1時間20分が目安だ。島内に江島神社、岩屋洞窟、江の島展望灯台がある。",
     "tags": [
       "離島",
       "海",
@@ -49001,7 +48988,7 @@
       {
         "name": "江島神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Enoshima_Shrine_-_Enoshima%2C_Japan_-_DSC07646.jpg/1280px-Enoshima_Shrine_-_Enoshima%2C_Japan_-_DSC07646.jpg",
-        "description": "弁天橋の潮風、商店街の磯の香り。石段を一段上るごとに相模湾の青が開ける、島の縦軸となる参道だ。",
+        "description": "江の島にある神社。片瀬江ノ島駅から徒歩約20分が目安。",
         "imageCredit": {
           "author": "Daderot",
           "license": "CC0",
@@ -49011,12 +48998,12 @@
       },
       {
         "name": "岩屋洞窟",
-        "description": "奥津宮を過ぎ、階段を下りた島の先端にある洞窟。往復30分以上歩いてでも訪れる価値のある空間だ。"
+        "description": "奥津宮を過ぎ、階段を下りた島の先端にある洞窟。"
       },
       {
         "name": "江の島展望灯台",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ocean_view_from_the_Enoshima_Sea_Candle_%28Feb_2022%29.jpg/1280px-Ocean_view_from_the_Enoshima_Sea_Candle_%28Feb_2022%29.jpg",
-        "description": "夕暮れに灯が入る「シーキャンドル」。展望フロアに海風が吹き上がり、遠く富士のシルエットと夜景を望める。",
+        "description": "愛称シーキャンドルの展望灯台。江島神社中津宮のそばにある。",
         "imageCredit": {
           "author": "SuFlyer",
           "license": "CC0",
@@ -49107,7 +49094,7 @@
       "couple",
       "friends"
     ],
-    "catch": "橋の向こうは、もう別の時間が流れている。",
+    "catch": "藤沢市沖の小島、江島神社と岩屋洞窟",
     "primary": [
       "海",
       "寺社",
@@ -49120,7 +49107,7 @@
     "hasDirectFlight": false,
     "mapPoint": "江島神社",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
+    "stayDescription": "宿は岩本楼本館。",
     "hubCity": "藤沢",
     "stayPriority": "medium",
     "representativeStation": "片瀬江ノ島駅",
@@ -49465,7 +49452,7 @@
       "高崎"
     ],
     "weight": 1.26,
-    "description": "茨城県の太平洋岸に広がる大洗は、港と海岸を軸にした日帰り向けの町。東京から約1時間35分で大洗駅に着き、主なスポットへ徒歩や近距離の移動で回れる。岩礁の上に二の鳥居が立つ大洗磯前神社は、海越しに鳥居を望む景観が圧倒的で、早朝の参拝がとりわけ清々しい。アクアワールド大洗は日本最大級のサメ飼育数を誇る水族館で、大水槽のトンネルをくぐると生き物の規模感がそのまま伝わってくる。夏には大洗サンビーチへ太平洋の波が打ち寄せ、遮るもののない浜が続く。日没後は港町の食堂へ。岩礁の鳥居と、その先の水平線。",
+    "description": "茨城県の太平洋岸にある、東茨城郡大洗町の港町。最寄りは大洗駅で、東京から約1時間35分が目安だ。主なスポットは大洗磯前神社、アクアワールド大洗、大洗サンビーチ。",
     "tags": [
       "海",
       "寺社",
@@ -49476,7 +49463,7 @@
       {
         "name": "大洗磯前神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/ja/thumb/4/49/%E5%A4%A7%E6%B4%97%E7%A3%AF%E5%89%8D%E7%A5%9E%E7%A4%BE_%E5%A2%83%E5%86%85.JPG/500px-%E5%A4%A7%E6%B4%97%E7%A3%AF%E5%89%8D%E7%A5%9E%E7%A4%BE_%E5%A2%83%E5%86%85.JPG",
-        "description": "岩礁の上に二の鳥居が立つ、海に面した神社。早朝は参拝客が少なく、波の音を聞きながら静かに参拝できる。",
+        "description": "岩礁の上に二の鳥居が立つ、海に面した神社。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "パブリック・ドメイン",
@@ -49487,7 +49474,7 @@
       {
         "name": "アクアワールド大洗",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mola_alexandrini_specimen.jpg/1280px-Mola_alexandrini_specimen.jpg",
-        "description": "日本最大級のサメ飼育数を誇る水族館。大水槽のトンネルをくぐれば、想像を超える規模感を体感できる。",
+        "description": "日本最大級のサメ飼育数を誇る水族館。",
         "imageCredit": {
           "author": "Totti",
           "license": "CC BY-SA 4.0",
@@ -49497,7 +49484,7 @@
       },
       {
         "name": "大洗サンビーチ",
-        "description": "遮るものがない浜に白波が打ち寄せ、潮の香りとともに太平洋の広さをそのまま受け取れる夏の海だ。",
+        "description": "大洗町にある海水浴場。海水浴期間は7月上旬〜8月下旬。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Oarai_Coast_01.jpg/1280px-Oarai_Coast_01.jpg",
         "imageCredit": {
           "author": "Σ64",
@@ -49588,7 +49575,7 @@
       "couple",
       "friends"
     ],
-    "catch": "神様が見つめる海で、深呼吸をしたくなる町。",
+    "catch": "岩礁の上に二の鳥居が立つ港町",
     "primary": [
       "海",
       "寺社",
@@ -49602,7 +49589,7 @@
     "hasDirectFlight": false,
     "mapPoint": "大洗磯前神社",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
+    "stayDescription": "宿は里海邸 -金波楼本邸-。",
     "hubCity": "水戸",
     "stayPriority": "medium",
     "representativeStation": "水戸駅",
@@ -49700,7 +49687,7 @@
       "高崎"
     ],
     "weight": 1.11,
-    "description": "栃木県佐野には、佐野厄除大師と唐沢山城跡、約200店舗が並ぶ佐野プレミアムアウトレットがある。澄んだ醤油の香りが路地に漂い、一口すすれば体の芯まで温まる。厄を落とし、城跡で風に吹かれ、アウトレットで散財する——そんな欲張りな一日が普通に成立するのは佐野ならではだ。早朝の境内に線香の煙が立ちのぼる佐野厄除大師、約200店舗が並ぶ佐野プレミアムアウトレット、石段に時代の重さを感じる唐沢山城跡。唐沢山は歩きやすい靴が必須だ。拠点は佐野駅。",
+    "description": "栃木県佐野市にある旅先。佐野厄除大師と唐沢山城跡、約200店舗が並ぶ佐野プレミアムアウトレットがある。拠点は佐野駅で、東京から約1時間20分が目安だ。",
     "tags": [
       "グルメ",
       "歴史",
@@ -49710,7 +49697,7 @@
       {
         "name": "佐野厄除大師",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Soshu-ji_Temple.JPG/500px-Soshu-ji_Temple.JPG",
-        "description": "線香の煙がまっすぐ空へ伸びる境内で厄除け祈願を。人の少ない早朝は静かに参拝でき、駐車場の混雑も避けられる。",
+        "description": "栃木県佐野市金井上町にある寺。佐野市駅から徒歩約15分が目安。",
         "imageCredit": {
           "author": "Abasaa",
           "license": "Public domain",
@@ -49721,7 +49708,7 @@
       {
         "name": "佐野プレミアムアウトレット",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Sano_Premium_Outlets.JPG/500px-Sano_Premium_Outlets.JPG",
-        "description": "アメリカン・ヴィレッジを模した街並みに約200店舗が並ぶ。歩くだけで半日が消える、買い物好きの楽園だ。",
+        "description": "アメリカン・ヴィレッジを模した街並みに約200店舗が並ぶ。",
         "imageCredit": {
           "author": "Abasaa",
           "license": "Public domain",
@@ -49732,7 +49719,7 @@
       {
         "name": "唐沢山城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karasawayama_Shrine.JPG/500px-Karasawayama_Shrine.JPG",
-        "description": "山頂まで車で上がれるが、そこからさらに大きな石の道を歩く山城跡。歩きやすい靴で風に吹かれながら散策したい。",
+        "description": "山頂まで車で上がれる山城跡。",
         "imageCredit": {
           "author": "Officeshema",
           "license": "CC BY-SA 4.0",
@@ -49822,7 +49809,7 @@
       "couple",
       "friends"
     ],
-    "catch": "懐かしいのに、初めて来た気がする街。",
+    "catch": "佐野厄除大師・唐沢山城跡・約200店舗のアウトレット",
     "primary": [
       "グルメ",
       "歴史",
@@ -49833,7 +49820,6 @@
     "hasDirectFlight": false,
     "mapPoint": "佐野厄除大師",
     "subType": "urban",
-    "stayDescription": "佐野厄除大師を歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
     "hubCity": "佐野",
     "stayPriority": "medium",
     "representativeStation": "佐野駅",
@@ -51480,7 +51466,7 @@
     ],
     "departures": [],
     "weight": 1.65,
-    "description": "新潟県南部の高原に広がる温泉地で、妙高山を正面に仰ぐ一帯に山・滝・温泉が集まる。えちごトキめき鉄道の妙高高原駅が起点となり、東京からは約2時間25分で到着できる。現地の移動は車が頼りになる。苗名滝へは駐車場から徒歩約15分。吊り橋を渡るにつれ水音がざわざわからごうごうへ変わり、轟音の滝と正面から向き合う。燕温泉はバス道路の終点に旅館が数軒並び、無料の野天風呂が約2か所。名物「黄金の湯」を山の中で楽しめます。妙高山は燕温泉からの赤倉登山道を使う本格的な登山ルートで、天気が変わりやすいため早出・早着が鉄則だ。冬季は路面の凍結に備えたい。轟音の先で静まり返る山の夜。",
+    "description": "新潟県妙高市の高原にある温泉地で、山・滝・温泉が集まる。えちごトキめき鉄道の妙高高原駅が起点で、東京から約2時間25分が目安だ。現地の移動は車が必要で、妙高高原駅からレンタカーを使う。",
     "tags": [
       "温泉",
       "山",
@@ -51492,7 +51478,7 @@
       {
         "name": "妙高山",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Mt_Myoko_from_Northeast.JPG/500px-Mt_Myoko_from_Northeast.JPG",
-        "description": "燕温泉からの赤倉登山道で登る名峰。天気が変わりやすいため早出・早着が鉄則の、本格的な登山を楽しめる。",
+        "description": "燕温泉からの赤倉登山道で登る山。難易度は中〜上級者向け。",
         "imageCredit": {
           "author": "西城越",
           "license": "Public domain",
@@ -51503,7 +51489,7 @@
       {
         "name": "苗名滝",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Naena_Falls_2.jpg/500px-Naena_Falls_2.jpg",
-        "description": "駐車場から徒歩約15分。近づくにつれ水音がざわざわからごうごうへ変わり、吊り橋を渡った先で轟音の滝と対面できる。",
+        "description": "駐車場から徒歩約15分が目安の滝。",
         "imageCredit": {
           "author": "photo: Qurren (talk) Taken with Canon IXY 10S (Digital IXUS 210)",
           "license": "CC BY-SA 3.0",
@@ -51514,7 +51500,7 @@
       {
         "name": "燕温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TsubameOnsen_kawaranoyu1.jpg/1280px-TsubameOnsen_kawaranoyu1.jpg",
-        "description": "名物「黄金の湯」で、山の湯を心ゆくまで味わえる。",
+        "description": "バス道路の終点にある温泉地。無料の野天風呂が約2か所ある。",
         "imageCredit": {
           "author": "Siriusplot",
           "license": "CC BY-SA 3.0",
@@ -51599,7 +51585,7 @@
       "couple",
       "friends"
     ],
-    "catch": "火山が温めた雪国の奥地で、自分をいちど溶かしてみる。",
+    "catch": "妙高山・苗名滝・燕温泉が集まる高原",
     "primary": [
       "温泉",
       "山",
@@ -51614,7 +51600,7 @@
     "hasDirectFlight": false,
     "mapPoint": "妙高山",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "宿は赤倉観光ホテル。妙高高原駅から予約制の無料送迎シャトルがある。",
     "hubCity": "妙高高原",
     "stayPriority": "high",
     "representativeStation": "妙高高原駅",
@@ -51713,7 +51699,7 @@
       "新潟"
     ],
     "weight": 1.11,
-    "description": "新潟県中越地方の城下町。長岡駅には上越新幹線が停まり、東京から約1時間50分でアクセスできる。最大の見どころは長岡花火で、毎年8月2日・3日の2日間、信濃川河川敷に大輪が打ち上がり、町全体が1年をかけてこの夜を迎える。山本五十六記念館は入館料500円のこぢんまりとした館で、司令官の複雑な人生をたどる展示が並ぶ。総面積約400haの越後丘陵公園は国営公園で、季節ごとの風景の中をゆっくり歩いて過ごせる。地面を揺らす花火の低音が足裏を伝う夜。",
+    "description": "新潟県中越地方の城下町。長岡駅には上越新幹線が停まり、東京から約1時間50分が目安だ。毎年8月2日・3日に、信濃川河川敷で長岡花火が開かれる。",
     "tags": [
       "自然",
       "歴史",
@@ -51723,7 +51709,7 @@
       {
         "name": "長岡花火",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Find47_Niigata-The_Nagaoka_Fireworks_Festival-m2.jpg/500px-Find47_Niigata-The_Nagaoka_Fireworks_Festival-m2.jpg",
-        "description": "8月2日・3日の2日間だけ、信濃川河川敷で打ち上がる大花火。町が1年をかけて迎える特別な夜を体感したい。",
+        "description": "8月2日・3日の2日間だけ、信濃川河川敷で打ち上がる大花火。",
         "imageCredit": {
           "author": "Koichi_Hayakawa",
           "license": "CC BY 4.0",
@@ -51734,7 +51720,7 @@
       {
         "name": "山本五十六記念館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Yamamoto_Isoroku_Memorial_Museum.jpg/1280px-Yamamoto_Isoroku_Memorial_Museum.jpg",
-        "description": "教科書のイメージを超えた、司令官の複雑な人生に静かに触れられる。",
+        "description": "新潟県長岡市坂之上町にある記念館。JR長岡駅からバスで約10分が目安。",
         "imageCredit": {
           "author": "Tomo",
           "license": "CC BY 2.0",
@@ -51745,7 +51731,7 @@
       {
         "name": "越後丘陵公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Echigo_Hillside_Park_09.jpg/1280px-Echigo_Hillside_Park_09.jpg",
-        "description": "総面積約400haの国営公園。想像の3倍のスケールで、季節ごとの風景の中をゆっくり歩いて過ごせる。",
+        "description": "総面積約400haの国営公園。",
         "imageCredit": {
           "author": "uka0310",
           "license": "CC BY 2.0",
@@ -51824,7 +51810,7 @@
       "couple",
       "friends"
     ],
-    "catch": "音が、光が、胸を貫く夏の夜。",
+    "catch": "毎年8月2日・3日に長岡花火が開かれる城下町",
     "primary": [
       "自然",
       "歴史",
@@ -51837,7 +51823,6 @@
     "hasDirectFlight": false,
     "mapPoint": "長岡花火",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "長岡",
     "stayPriority": "medium",
     "representativeStation": "長岡駅",
@@ -51924,7 +51909,7 @@
       "和歌山"
     ],
     "weight": 1,
-    "description": "兵庫県丹波篠山市にある城下町で、篠山口駅を起点に街歩きが楽しめる。大阪から約1時間15分。篠山口駅から城下町へはバスで約20分で、車がなくても回れる。見どころの中心は篠山城跡で、大書院の入館料は大人500円。石垣は江戸時代のものがそのまま残り、大書院は2000年に復元された。河原町妻入商家群は国の重要伝統的建造物群保存地区に指定され、江戸時代の商家が連なる通りを歩いて巡れる。日本六古窯のひとつ、800年以上の歴史を持つ丹波焼の窯元が集まる丹波立杭陶の里は城跡から車で約15分。城下町の骨格が今も息づく街だ。",
+    "description": "兵庫県丹波篠山市にある城下町。\n篠山口駅から城下町へはバスで約20分が目安で、車がなくても回れる。\n大阪から約1時間15分が目安。\n見どころは篠山城跡、河原町妻入商家群、丹波立杭陶の里。",
     "tags": [
       "歴史",
       "グルメ",
@@ -51946,7 +51931,7 @@
       {
         "name": "河原町妻入商家群",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sasayama_Kawara-machi18n4592.jpg/500px-Sasayama_Kawara-machi18n4592.jpg",
-        "description": "国の重要伝統的建造物群保存地区。江戸時代の商店街がそのまま残る通りを、ゆっくり歩いて味わいたい。",
+        "description": "国の重要伝統的建造物群保存地区。江戸時代の商家が連なる通りを歩いて巡れる。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -51957,7 +51942,7 @@
       {
         "name": "丹波立杭陶の里",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/140510_Tamba_Traditional_Art_Craft_Park_Sue_no_Sato_Sasayama_Hyogo_pref_Japan02s3.jpg/500px-140510_Tamba_Traditional_Art_Craft_Park_Sue_no_Sato_Sasayama_Hyogo_pref_Japan02s3.jpg",
-        "description": "篠山城から車で約15分。日本六古窯のひとつ、800年以上の歴史を持つ丹波焼の窯元をめぐれる里だ。",
+        "description": "篠山城跡から車で約15分が目安。日本六古窯のひとつ、800年以上の歴史を持つ丹波焼の窯元が集まる。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -52043,7 +52028,7 @@
       "couple",
       "friends"
     ],
-    "catch": "霧の朝、城下町にだけ残る、静かな日本の匂い。",
+    "catch": "篠山城跡と丹波焼の城下町",
     "primary": [
       "歴史",
       "グルメ",
@@ -52057,7 +52042,7 @@
     "hasDirectFlight": false,
     "mapPoint": "篠山城跡",
     "subType": "urban",
-    "stayDescription": "篠山城跡を歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
+    "stayDescription": "篠山城下町ホテルNIPPONIAは、JR篠山口駅から送迎がある（前日までに要連絡・1日2便）。",
     "hubCity": "丹波篠山",
     "stayPriority": "medium",
     "representativeStation": "篠山口駅",
@@ -55409,7 +55394,7 @@
     ],
     "departures": [],
     "weight": 1.73,
-    "description": "温泉・山・神社が重なる鹿児島県の高原エリア。JR霧島神宮駅が鉄道の玄関口で、鹿児島空港からも車で直接向かえる。各スポット間の移動は車が頼りだ。霧島神宮では樹齢数百年の杉並木が参道に続き、鳥居をくぐった先に張り詰めた空気が漂う。霧島温泉郷は丸尾・硫黄谷・関平など複数のエリアに分かれ、泉質がそれぞれ異なる。約1泊してはしご湯を楽しむのが定番で、硫黄谷温泉に湧く霧島ホテルの庭園大浴場はスケールの大きな湯処だ。標高1,574mの高千穂峰は霧島東神社の登山口から歩き始め、冬は軽アイゼンを携えたい。杉並木の奥、冬の山。",
+    "description": "温泉・山・神社がある鹿児島県の高原エリア。\nJR霧島神宮駅が鉄道の玄関口で、鹿児島空港からも車で直接向かえる。\n各スポット間の移動は車が頼りだ。\n霧島温泉郷は丸尾・硫黄谷・関平など複数のエリアに分かれ、泉質がそれぞれ異なる。\n高千穂峰は標高1,574mで、登山口は霧島東神社。",
     "tags": [
       "温泉",
       "山",
@@ -55421,7 +55406,7 @@
       {
         "name": "霧島神宮",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Kirishima-Jingu_Front.jpg/500px-Kirishima-Jingu_Front.jpg",
-        "description": "鳥居をくぐると空気が静まる。樹齢数百年の杉並木の参道を歩き、神話の地の張り詰めた空気を味わえる。",
+        "description": "鹿児島県霧島市霧島田口にある神宮。JR霧島神宮駅からバスで約10分が目安。",
         "imageCredit": {
           "author": "MaedaAkihiko",
           "license": "CC BY-SA 4.0",
@@ -55432,7 +55417,7 @@
       {
         "name": "霧島温泉郷",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Kirishima_Onsen01n4592.jpg/1280px-Kirishima_Onsen01n4592.jpg",
-        "description": "丸尾、硫黄谷、関平など複数のエリアが点在し、それぞれ泉質が違う。泊まりではしご湯を楽しみたい。",
+        "description": "丸尾、硫黄谷、関平など複数のエリアが点在し、それぞれ泉質が違う。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -55443,7 +55428,7 @@
       {
         "name": "高千穂峰",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kirishima_Takachihonomine_2.jpg/500px-Kirishima_Takachihonomine_2.jpg",
-        "description": "標高1,574m。霧島東神社の登山口から歩き始める登山で、冬は軽アイゼンがあると安心して挑める。",
+        "description": "標高1,574m。登山口は霧島東神社。",
         "imageCredit": {
           "author": "Ray_go",
           "license": "CC BY-SA 3.0",
@@ -55540,7 +55525,7 @@
       "couple",
       "friends"
     ],
-    "catch": "神さまが降りた山で、湯に沈む冬の夕暮れ。",
+    "catch": "神宮・温泉郷・高千穂峰のある鹿児島の高原エリア",
     "primary": [
       "温泉",
       "山",
@@ -55554,7 +55539,7 @@
     "hasDirectFlight": true,
     "mapPoint": "霧島神宮",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "宿泊先の例は霧島ホテル。1泊か2泊で泊まれる旅先。",
     "hubCity": "霧島",
     "stayPriority": "high",
     "representativeStation": "鹿児島空港",
@@ -58950,7 +58935,7 @@
       "前橋",
       "高崎"
     ],
-    "description": "標高1,400mの湿原に木道が延びる尾瀬は群馬県にあり、尾瀬ヶ原と尾瀬沼、燧ヶ岳がある。尾瀬ヶ原へは鳩待峠から歩いて約1時間。水芭蕉が咲くのは5月下旬から6月にかけてだ。尾瀬沼へは大清水から片道約2時間半、沼山峠を越えると急に視界が開ける。燧ヶ岳は標高2,356mで、東北では最高峰にあたる。鳩待峠へのバスは季節運行で、冬は道路が閉ざされる。歩けるのは5月下旬から10月まで。拠点は沼田駅。山小屋は夏のあいだだけ開く。木道は濡れると滑るので、靴底の硬い靴で歩きたい。",
+    "description": "標高1,400mの湿原に木道が延びる尾瀬は群馬県にあり、尾瀬ヶ原と尾瀬沼、燧ヶ岳がある。\n尾瀬ヶ原へは鳩待峠から徒歩約1時間が目安。\n尾瀬沼へは大清水から片道約2時間半が目安。\n燧ヶ岳は標高2,356mで、東北では最高峰にあたる。\n鳩待峠へのバスは季節運行で、冬は道路が閉ざされる。\n拠点は沼田駅。",
     "tags": [
       "自然",
       "湿原",
@@ -58962,7 +58947,7 @@
       {
         "name": "尾瀬ヶ原",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ozegahara_100.jpg/1280px-Ozegahara_100.jpg",
-        "description": "鳩待峠から歩いて約1時間。夏は水芭蕉が咲き乱れる湿原が、冬は360度の白一色に変わる別天地。",
+        "description": "鳩待峠から徒歩約1時間が目安の湿原。水芭蕉は5月下旬から6月に咲く。",
         "imageCredit": {
           "author": "Σ64",
           "license": "CC BY 4.0",
@@ -58973,7 +58958,7 @@
       {
         "name": "尾瀬沼",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Oze-Numa_Swamp_Aerial_Photograph.jpg/500px-Oze-Numa_Swamp_Aerial_Photograph.jpg",
-        "description": "大清水から片道約2時間半、沼山峠を越えた先に尾瀬沼がある。冬は人影のない沼を静かに眺められる。",
+        "description": "大清水から片道約2時間半が目安。沼山峠を越えた先にある。",
         "imageCredit": {
           "author": "国土交通省",
           "license": "Attribution",
@@ -58984,7 +58969,7 @@
       {
         "name": "燧ヶ岳",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Mt.Hiuchi_and_Miharashi.JPG/500px-Mt.Hiuchi_and_Miharashi.JPG",
-        "description": "標高2356メートル、東北最高峰。御池ルートから登るほどに、その肩書きの意味を体で理解できる山。",
+        "description": "標高2,356m、東北最高峰。登山口は御池駐車場。",
         "imageCredit": {
           "author": "Bergmann",
           "license": "CC BY-SA 3.0",
@@ -59078,7 +59063,7 @@
       "couple",
       "friends"
     ],
-    "catch": "東京の喧騒が、木道の一歩目で遠い昔になる。",
+    "catch": "尾瀬ヶ原・尾瀬沼・燧ヶ岳がある群馬県の湿原",
     "primary": [
       "自然",
       "湿原",
@@ -59092,7 +59077,7 @@
     "hasDirectFlight": false,
     "mapPoint": "尾瀬ヶ原",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "宿泊先の例は長蔵小屋。1泊か2泊で泊まれる旅先。",
     "hubCity": "沼田",
     "stayPriority": "medium",
     "representativeStation": "沼田駅",
@@ -62484,7 +62469,7 @@
       "名古屋",
       "和歌山"
     ],
-    "description": "滋賀県甲賀市の山あいに広がる信楽は、千年以上の歴史を持つ陶器の産地で、窯元や工房が連なる。滋賀県甲賀市の山あいに広がり、信楽駅を起点に窯元や工房が連なる路地を徒歩で回れる。大阪からは約1時間20分、名古屋からは約1時間15分で着く。路地を歩けば煙突群が空へ伸び、土と炎の世界が今も現役で動く。狸の置物が多い。丘の上の陶芸の森には、世界各地の陶芸作品が木々の合間に点在し、屋外を歩きながら鑑賞できる。MIHO MUSEUMはトンネルを抜けた先に現れる美術館で、甲賀の深山に立つ。軒先に並ぶ信楽焼の狸が、この町の日常を静かに語る。",
+    "description": "滋賀県甲賀市にある陶器の産地で、信楽駅を起点に窯元や工房が連なる路地を徒歩で回れる。\n大阪からは約1時間20分、名古屋からは約1時間15分が目安。\n狸の置物が多い。\n見どころは信楽焼窯元、陶芸の森、MIHO MUSEUM。",
     "tags": [
       "陶芸",
       "文化",
@@ -62494,7 +62479,7 @@
       {
         "name": "信楽焼窯元",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Jar%2C_Anonymous_LACMA_63.16.1.jpg/500px-Jar%2C_Anonymous_LACMA_63.16.1.jpg",
-        "description": "路地を歩けば土と炎の香りが鼻をかすめ、空に伸びる煙突群が千年続く窯の息吹を伝える。生きた陶の聖地。",
+        "description": "滋賀県甲賀市信楽町長野の明山窯など、窯元や工房が連なる。信楽駅から徒歩約10分が目安。",
         "imageCredit": {
           "author": "unknown",
           "license": "Public domain",
@@ -62505,7 +62490,7 @@
       {
         "name": "陶芸の森",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Shigaraki_Ceramic_Cultural_Park03s3872.jpg/1280px-Shigaraki_Ceramic_Cultural_Park03s3872.jpg",
-        "description": "丘の上に広がる園内には、世界各地の陶芸作品が木々の合間に点在する。土と自然が一体となった芸術の森。",
+        "description": "滋賀県甲賀市信楽町勅旨にある。信楽駅からタクシーで約5分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -62516,7 +62501,7 @@
       {
         "name": "MIHO MUSEUM",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Miho_museum02n3872.jpg/500px-Miho_museum02n3872.jpg",
-        "description": "山道のトンネルを抜けると、甲賀の深山に美術館が姿を現す。自然に囲まれた立地に建つ建物が、訪れる者を非日常の空間へと引き込む。",
+        "description": "滋賀県甲賀市信楽町田代桃谷にある美術館。信楽駅からタクシーで約15分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -62593,7 +62578,7 @@
       "couple",
       "friends"
     ],
-    "catch": "窯の煙が消えていく空の下、自分の手で何かを残したくなる町。",
+    "catch": "窯元と陶芸の森、MIHO MUSEUMのある陶器の産地",
     "primary": [
       "陶芸",
       "文化",
@@ -62604,7 +62589,7 @@
     "hasDirectFlight": false,
     "mapPoint": "信楽焼窯元",
     "subType": "urban",
-    "stayDescription": "信楽の空気を吸いながら、ゆっくり歩いて食べて泊まる旅。",
+    "stayDescription": "日帰りか1泊で訪れられる旅先。",
     "hubCity": "信楽",
     "stayPriority": "medium",
     "representativeStation": "信楽駅",
@@ -68427,7 +68412,7 @@
       "八戸"
     ],
     "weight": 1.11,
-    "description": "福島県南部に位置する歴史都市。駅から徒歩5分足らずで小峰城の石垣が現れ、三重の隅櫓をじっくり眺められる。火曜は休城のため曜日の確認を忘れずに。1801年に松平定信が市民に開いた南湖公園は日本の公園の原点とされ、松の緑と湖面の景色が楽しめる。市街地から山道を20分進んだ先には白河関跡があり、杉木立の奥に古代の関所跡が残る。白河関跡へはバスがなく、駅前のレンタカーが実用的だ。城と公園と関跡、三つの歴史が地続きに刻まれた町。",
+    "description": "福島県南部に位置する歴史都市。\n小峰城はJR白河駅から徒歩約5分が目安で、休城日は毎週火曜日と年末年始。\n南湖公園は松平定信が1801年に市民に開いた公園。\n白河関跡へはバスがなく、JR白河駅から車で約20分が目安。駅前にレンタカーがある。",
     "tags": [
       "歴史",
       "自然"
@@ -68435,7 +68420,7 @@
     "spots": [
       {
         "name": "小峰城",
-        "description": "白河駅から歩いて5分足らずで石垣が現れる。三重の隅櫓と存在感のある石の一つ一つをじっくり眺められる。",
+        "description": "JR白河駅から徒歩約5分が目安。休城日は毎週火曜日と年末年始。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Shirakawa_Komine_Castle_20100625-01.jpg/1280px-Shirakawa_Komine_Castle_20100625-01.jpg",
         "imageCredit": {
           "author": "baku13",
@@ -68447,7 +68432,7 @@
       {
         "name": "南湖公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Shirakawa_nanko.jpg/500px-Shirakawa_nanko.jpg",
-        "description": "1801年、松平定信が市民に開いた日本公園の原点。松の緑と、四季に表情を変える湖面を散策できる。",
+        "description": "松平定信が1801年に市民に開いた公園。JR白河駅からバスで約10分が目安。",
         "imageCredit": {
           "author": "羽吹舞",
           "license": "CC BY-SA 3.0",
@@ -68458,7 +68443,7 @@
       {
         "name": "白河関跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sugi%2C_Shirakawa_no_Seki.jpg/1280px-Sugi%2C_Shirakawa_no_Seki.jpg",
-        "description": "市街地から山道を20分、杉木立の奥に古代の関所跡が残る。松尾芭蕉も訪れた森を歩くことができる。",
+        "description": "国指定史跡。JR白河駅から車で約20分が目安。",
         "imageCredit": {
           "author": "dogpochi",
           "license": "CC BY 2.5",
@@ -68536,7 +68521,7 @@
       "couple",
       "friends"
     ],
-    "catch": "白河の空は、どこか懐かしい匂いがした。",
+    "catch": "小峰城・南湖公園・白河関跡のある福島県南部の歴史都市",
     "primary": [
       "歴史",
       "自然"
@@ -68546,7 +68531,7 @@
     "hasDirectFlight": false,
     "mapPoint": "小峰城",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "日帰りか1泊で訪れられる旅先。",
     "hubCity": "仙台",
     "stayPriority": "medium",
     "representativeStation": "白河駅",
@@ -69258,7 +69243,7 @@
       "八戸"
     ],
     "weight": 1.11,
-    "description": "岩手県南部の街・一関には、磐井川の厳美渓と、石灰岩の断崖が続く猊鼻渓がある。2つの渓谷を持つ岩手県南部の街・一関は、東北新幹線の一ノ関駅を起点に回れる。厳美渓へは駅からバスに乗り約20分。対岸の茶店へ木箱が滑空して団子が届く名物の仕掛けは、渓谷美と合わせて見ておきたい。猊鼻渓では船頭の竿さばきで舟が石灰岩の断崖を縫い進み、高さ50メートルの赤褐色の岸壁を水上から見上げる。船頭が唄う「げいび追分」の声が岩壁に反響する。秋には紅葉が両渓谷を彩り、山の宿の温泉で一泊すると旅の密度が上がる。白く砕ける渓流の水音。",
+    "description": "岩手県南部の街。磐井川の厳美渓と、石灰岩の断崖が続く猊鼻渓がある。\n東北新幹線の一ノ関駅を起点に回れ、厳美渓へは駅からバスで約20分が目安。",
     "tags": [
       "歴史",
       "温泉"
@@ -69267,7 +69252,7 @@
       {
         "name": "厳美渓",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/230727_Genbikei_Ichinoseki_Iwate_pref_Japan03s3.jpg/500px-230727_Genbikei_Ichinoseki_Iwate_pref_Japan03s3.jpg",
-        "description": "磐井川が削り出した荒々しい岩の造形が続く渓谷。一ノ関駅からバス約20分で、渓流美と名物の空飛ぶ団子を楽しめる。",
+        "description": "磐井川沿いの渓谷。一ノ関駅からバスで約20分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -69278,7 +69263,7 @@
       {
         "name": "げいび渓",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/230729_Geibikei_Ichinoseki_Iwate_pref_Japan04s3.jpg/1280px-230729_Geibikei_Ichinoseki_Iwate_pref_Japan04s3.jpg",
-        "description": "北上川が刻んだV字谷で、高さ50メートルの赤褐色の岸壁を舟から見上げる渓谷。水音と岩肌の迫力が間近に迫る。",
+        "description": "高さ約50メートルの岸壁がある渓谷。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -69289,7 +69274,7 @@
       {
         "name": "猊鼻渓",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/230729_Geibikei_Ichinoseki_Iwate_pref_Japan04s3.jpg/1280px-230729_Geibikei_Ichinoseki_Iwate_pref_Japan04s3.jpg",
-        "description": "石灰岩の断崖を船頭の竿がすり抜ける舟下りが名物。渓谷に響く「げいび追分」の歌声が耳に残って離れない。",
+        "description": "石灰岩の断崖が続く渓谷。JR猊鼻渓駅から徒歩5分が目安。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -69367,7 +69352,7 @@
       "couple",
       "friends"
     ],
-    "catch": "厳美渓の渓流を眺めながら、空飛ぶだんごを待った。",
+    "catch": "厳美渓と猊鼻渓がある岩手県南部の街",
     "primary": [
       "歴史",
       "温泉"
@@ -69377,7 +69362,6 @@
     "hasDirectFlight": false,
     "mapPoint": "厳美渓",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
     "hubCity": "盛岡",
     "stayPriority": "medium",
     "representativeStation": "一ノ関駅",
@@ -69466,7 +69450,7 @@
       "八戸"
     ],
     "weight": 1.65,
-    "description": "秋田県男鹿半島の西側、日本海に面した小さな温泉郷だ。男鹿温泉郷は海まで50メートルを切る距離に宿が立ち、波音を聞きながら湯に浸かれる。標高355メートルの寒風山はなだらかな草原が山頂まで続き、日本海を広く見渡せる独特の地形をもつ。半島最北端の入道崎では、白黒の灯台を目印に崖の手前まで歩ける。宿「元湯 雄山閣」はなまはげの口から源泉が噴き出す大浴場で知られる湯元宿。冬の男鹿半島。",
+    "description": "秋田県男鹿半島の西側、日本海に面した小さな温泉郷。\n主なスポットは男鹿温泉郷、標高355メートルの寒風山、男鹿半島最北端の入道崎。",
     "tags": [
       "温泉",
       "海",
@@ -69476,7 +69460,7 @@
       {
         "name": "男鹿温泉郷",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Oga_Onsenn-kyo.jpg/500px-Oga_Onsenn-kyo.jpg",
-        "description": "日本海に面した小さな温泉郷。宿の窓を開ければ海まで50メートルもなく、波音を聞きながら湯に浸かれる。",
+        "description": "日本海に面した小さな温泉郷。海まで50メートルに満たない距離に宿が立つ。",
         "imageCredit": {
           "author": "Totti",
           "license": "CC BY-SA 4.0",
@@ -69486,7 +69470,7 @@
       },
       {
         "name": "寒風山",
-        "description": "標高355メートル、なだらかな草原が山頂まで続く独特の山。男鹿半島のほぼ中央から日本海を見渡せる。",
+        "description": "標高355メートルの山。JR男鹿駅から車で約15分が目安。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kanp%C3%BBzan.jpg/1280px-Kanp%C3%BBzan.jpg",
         "imageCredit": {
           "author": "らんで",
@@ -69498,7 +69482,7 @@
       {
         "name": "入道崎",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Lawn_field_in_Nyudozaki_headland_20231007.jpg/1280px-Lawn_field_in_Nyudozaki_headland_20231007.jpg",
-        "description": "男鹿半島最北端の岬。白黒の灯台を目印に崖の手前まで歩けば、波の音が次第に大きく迫ってくる。",
+        "description": "男鹿半島最北端の岬。JR男鹿駅から車で約30分が目安。",
         "imageCredit": {
           "author": "掬茶",
           "license": "CC BY-SA 4.0",
@@ -69577,7 +69561,7 @@
       "couple",
       "friends"
     ],
-    "catch": "ナマハゲ文化と日本海の夕日が圧倒的な男鹿半島",
+    "catch": "日本海に面した男鹿半島の温泉郷",
     "primary": [
       "温泉",
       "海"
@@ -69589,7 +69573,7 @@
     "hasDirectFlight": false,
     "mapPoint": "男鹿温泉郷",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
+    "stayDescription": "元湯 雄山閣は男鹿駅から無料送迎バスがある（1日各1便・要予約）。",
     "hubCity": "秋田",
     "stayPriority": "high",
     "representativeStation": "男鹿駅",
@@ -72117,7 +72101,7 @@
       "岐阜"
     ],
     "weight": 0.86,
-    "description": "岐阜県南東部に位置する焼き物の街で、美濃焼とタイル文化が根づく。名古屋から約40分、多治見駅が起点だ。見どころは3つある。本町オリベストリートは大正期の洋館と美濃焼のタイルが混在する通りで、路地ごとに時代の層が変わる。多治見市モザイクタイルミュージアムは藤森照信の設計で、タイルの破片がびっしり貼られた外観が目を引く建築だ。ミュージアムへのバスは本数が少ないため、事前に時刻を確認しておきたい。虎渓山永保寺は池の前に出ると気持ちが切り替わる禅寺で、水面に映る橋の景色が訪れた人を引き止める。日帰りでも3か所を巡れる密度がある。池に映る橋と、静まった午後。",
+    "description": "岐阜県南東部に位置する焼き物の街で、美濃焼とタイル文化が根づく。\n名古屋から約40分が目安で、多治見駅が起点。\n見どころは本町オリベストリート、多治見市モザイクタイルミュージアム、虎渓山永保寺の3つ。",
     "tags": [
       "歴史",
       "グルメ"
@@ -72125,12 +72109,12 @@
     "spots": [
       {
         "name": "本町オリベストリート",
-        "description": "大正期の洋館と美濃焼のタイルが混在する通り。路地の奥からときおり土と釉薬の焦げた香りが漂う。"
+        "description": "大正期の洋館と美濃焼のタイルが混在する通り。"
       },
       {
         "name": "多治見市モザイクタイルミュージアム",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Mosaic_Tile_Museum_Tajimi_exterior_ac.jpg/500px-Mosaic_Tile_Museum_Tajimi_exterior_ac.jpg",
-        "description": "藤森照信設計。タイルの破片がびっしり貼られた土の塊のような外観に、まず声が出てしまう建築だ。",
+        "description": "藤森照信設計の建築。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -72141,7 +72125,7 @@
       {
         "name": "虎渓山永保寺",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Eiho-ji_Temple_Garden_%282%29%2C_Kokeizan-cho_Tajimi_2020.jpg/500px-Eiho-ji_Temple_Garden_%282%29%2C_Kokeizan-cho_Tajimi_2020.jpg",
-        "description": "山門をくぐり池の前に出た瞬間、気持ちが変わる禅寺。水面に映る橋の景色が静かに心を掴んで離さない。",
+        "description": "多治見市虎渓山町にある寺。JR多治見駅から徒歩約30分が目安。",
         "imageCredit": {
           "author": "Tomio344456",
           "license": "CC BY-SA 4.0",
@@ -72219,7 +72203,7 @@
       "couple",
       "friends"
     ],
-    "catch": "美濃焼の器を手にすると、日本の食卓がここから来ていた。",
+    "catch": "美濃焼とタイル文化が根づく岐阜県南東部の焼き物の街",
     "primary": [
       "歴史",
       "グルメ"
@@ -72229,7 +72213,6 @@
     "hasDirectFlight": false,
     "mapPoint": "本町オリベストリート",
     "subType": "urban",
-    "stayDescription": "本町オリベストリートを歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
     "hubCity": "岐阜",
     "stayPriority": "medium",
     "representativeStation": "多治見駅",
@@ -75033,7 +75016,7 @@
       "北見"
     ],
     "weight": 0.97,
-    "description": "苫小牧は北海道南西部の港湾都市で、フェリーの発着地としての顔とは別に、野鳥観察やグルメといった旅の楽しみが揃う。苫小牧駅を起点に、札幌から列車で約1時間。主な見どころへは車なしで回れる。ウトナイ湖野生鳥獣保護センターは渡り鳥の飛来地として名高く、春と秋に多くの野鳥が湖畔に集まる。双眼鏡を持参すれば観察の精度が増す。郊外のノーザンホースパークは苫小牧から車で約10分、広大な緑の丘でサラブレッドが暮らす施設で、乗馬体験は公式サイトからの事前予約が安心だ。グルメなら苫小牧名物のホッキ貝を。鮮度が命の食材で、市場へは午前中に足を運びたい。湖面を渡る渡り鳥の群れ。",
+    "description": "北海道の苫小牧市にある旅先。\n苫小牧駅が起点で、札幌から列車で約1時間が目安。",
     "tags": [
       "自然",
       "グルメ",
@@ -75043,7 +75026,7 @@
       {
         "name": "ウトナイ湖野生鳥獣保護センター",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Utonai_Lake_Hokkaido_Japan.jpg/500px-Utonai_Lake_Hokkaido_Japan.jpg",
-        "description": "ウトナイ湖畔で渡り鳥の羽音と水音に耳を澄ませる。人の声が消えると、湖がようやく顔を見せてくれる。",
+        "description": "苫小牧市植苗にある施設。苫小牧駅から車で約20分が目安。",
         "imageCredit": {
           "author": "No machine-readable author provided. ほくなん assumed (based on copyright claims).",
           "license": "Public domain",
@@ -75053,12 +75036,12 @@
       },
       {
         "name": "北海道博物館（近郊）",
-        "description": "アイヌ文化から開拓の記憶まで、北海道150年分の歴史が層をなす博物館。エゾマツ林の奥に立つ。"
+        "description": "札幌市厚別区にある博物館。新さっぽろ駅からバスで約15分が目安。"
       },
       {
         "name": "苫小牧ホッキ貝",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Tomakomai_Montage.jpg/500px-Tomakomai_Montage.jpg",
-        "description": "苫小牧名物のホッキ貝。獲りたてを港で味わう歯応えは格別で、塩辛い香りごと楽しみたい一品だ。",
+        "description": "苫小牧名物のホッキ貝。苫小牧漁業協同組合直売所でも購入できる。",
         "imageCredit": {
           "author": "水だらけのプール",
           "license": "CC BY-SA 4.0",
@@ -75068,7 +75051,7 @@
       },
       {
         "name": "ノーザンホースパーク",
-        "description": "苫小牧から車で10分、広大な緑の丘にサラブレッドが暮らす。乗馬体験は公式サイトの事前予約が安心。",
+        "description": "",
         "imageUrl": "/images/spots/tomakomai/3.jpg",
         "imageCredit": {
           "author": "掬茶",
@@ -75079,11 +75062,11 @@
       },
       {
         "name": "二風谷ファミリーランド",
-        "description": "沙流川のほとりにアイヌの文化と自然が息づく。時間がゆっくり流れる、平取町の静かな場所だ。"
+        "description": ""
       },
       {
         "name": "日高山岳ビラパーク",
-        "description": "日高山脈の麓に位置し、観光地化されていない自然が残る公園。山と草の香りを感じながら過ごせる場所だ。"
+        "description": ""
       }
     ],
     "shinkansenAccess": false,
@@ -75159,7 +75142,7 @@
       "couple",
       "friends"
     ],
-    "catch": "ウトナイ湖に渡り鳥が集まる朝、北海道の静けさがあった。",
+    "catch": "ウトナイ湖野生鳥獣保護センターとホッキ貝がある北海道の街",
     "primary": [
       "自然",
       "グルメ"
@@ -75169,7 +75152,6 @@
     "hasDirectFlight": false,
     "mapPoint": "ウトナイ湖野生鳥獣保護センター",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "札幌",
     "stayPriority": "medium",
     "representativeStation": "苫小牧駅",
@@ -77778,7 +77760,7 @@
       "福井"
     ],
     "weight": 0.97,
-    "description": "能登半島の付け根に位置する七尾市は、温泉と新鮮な海の幸で知られる港町だ。七尾駅を起点に、主な見どころへは車なしで回れる。中心となるのが和倉温泉で、海のすぐそばに湯が湧き、無料の足湯「湯っ足りパーク」も整備されている。七尾駅から徒歩15分ほどの能登食祭市場では、能登産の鮮魚や加工品が並び、買い食いしながら市場を歩ける。山上に残る七尾城跡は、駐車場から石段の道が続く歴史散策のスポット。金沢から列車でつながり、1泊して海と湯を堪能する旅に向いた町だ。海を前にした湯船の静けさ。",
+    "description": "石川県七尾市にある旅先。\n七尾駅が起点で、主な見どころへは車なしで回れる。\n中心は海のそばに湯が湧く和倉温泉で、ほかに七尾駅から徒歩約15分が目安の能登食祭市場と、山上に残る七尾城跡がある。",
     "tags": [
       "温泉",
       "海"
@@ -77787,7 +77769,7 @@
       {
         "name": "和倉温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Wakura_Onsen_200906-2.jpg/1280px-Wakura_Onsen_200906-2.jpg",
-        "description": "海のそばに湧く温泉地で、無料の足湯「湯っ足りパーク」も設けられており、潮の匂いを感じながら湯に浸かれる。",
+        "description": "海のそばに湧く温泉地。無料の足湯「湯っ足りパーク」がある。",
         "imageCredit": {
           "author": "Totti",
           "license": "CC BY-SA 4.0",
@@ -77798,7 +77780,7 @@
       {
         "name": "能登食祭市場",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Dock_-_Noto_Shokusai_Ichiba_-_Nanao%2C_Ishikawa%2C_Japan_-_DSC00713.jpg/1280px-Dock_-_Noto_Shokusai_Ichiba_-_Nanao%2C_Ishikawa%2C_Japan_-_DSC00713.jpg",
-        "description": "七尾駅から徒歩15分ほどの海沿いにある市場。場内は魚の匂いに満ち、能登の鮮魚を買って味わえる。",
+        "description": "七尾駅から徒歩約15分が目安の、海沿いにある市場。",
         "imageCredit": {
           "author": "Daderot",
           "license": "CC0",
@@ -77809,7 +77791,7 @@
       {
         "name": "七尾城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nanaojo-tyoudomaru.JPG",
-        "description": "山上に残る城跡へは駐車場から石段の道が続く。汗をかく登り応えで、歴史散策と山歩きを兼ねられる。",
+        "description": "山上に残る城跡へは駐車場から石段の道が続く。",
         "imageCredit": {
           "author": "tom-spring",
           "license": "Public domain",
@@ -77887,7 +77869,7 @@
       "couple",
       "friends"
     ],
-    "catch": "能登の湾を眺める宿で、海の幸の贅沢があった。",
+    "catch": "和倉温泉・能登食祭市場・七尾城跡がある石川県七尾市",
     "primary": [
       "温泉",
       "海"
@@ -77899,7 +77881,6 @@
     "hasDirectFlight": false,
     "mapPoint": "和倉温泉",
     "subType": "sea",
-    "stayDescription": "海を眺めながら温泉に浸かって、新鮮な魚料理で夜を締める。",
     "hubCity": "金沢",
     "stayPriority": "medium",
     "representativeStation": "七尾駅",
@@ -78770,7 +78751,7 @@
       "岡山"
     ],
     "weight": 1.52,
-    "description": "岡山県北部、那岐山のふもとに広がる奈義町。津山駅を起点に、レンタカーで各スポットを結ぶ。大阪から約3時間20分で着く。主な見どころ、奈義町現代美術館は、田園の丘に巨大な幾何学体が据わる施設だ。「太陽」展示室は晴れた午前に光の質が際立ち、静かな空間に時間の変化が刻まれる。天気の崩れにくい午前を選ぶと行程が安定する。山裾の菩提寺は杉木立に囲まれた境内を持ち、苔を踏みながらゆっくりと歩ける。田園に静止する、幾何学の塊。",
+    "description": "岡山県北部、那岐山のふもとにある奈義町。津山駅を起点に、レンタカーで各スポットを結ぶ。大阪から約3時間20分が目安。主な見どころは奈義町現代美術館・那岐山・菩提寺だ。",
     "tags": [
       "自然",
       "歴史"
@@ -78779,7 +78760,7 @@
       {
         "name": "奈義町現代美術館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Nagi_MOCA.jpg/500px-Nagi_MOCA.jpg",
-        "description": "土と光を閉じ込めたような巨大な幾何学体が丘に据わる美術館。晴れた午前は「太陽」展示室の光が美しい。",
+        "description": "岡山県勝田郡奈義町にある美術館。",
         "imageCredit": {
           "author": "Phronimoi",
           "license": "CC BY-SA 3.0",
@@ -78800,7 +78781,7 @@
       },
       {
         "name": "菩提寺",
-        "description": "山裾の杉木立に囲まれた寺で、梢を抜ける風の音と苔の香りの中、緩やかな時間を過ごせる。",
+        "description": "那岐山麓エリアにある寺。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Stone_monument_of_Bodaiji_no_Icho_B.jpg/1280px-Stone_monument_of_Bodaiji_no_Icho_B.jpg",
         "imageCredit": {
           "author": "さかおり",
@@ -78882,7 +78863,7 @@
       "couple",
       "friends"
     ],
-    "catch": "奈義美術館の光の中で、田舎と現代が同じ空間にあった。",
+    "catch": "岡山県北部、那岐山のふもとの町",
     "primary": [
       "自然",
       "歴史"
@@ -78892,7 +78873,6 @@
     "hasDirectFlight": false,
     "mapPoint": "奈義町現代美術館",
     "subType": "remote",
-    "stayDescription": "スマホを鞄に入れたまま、山の時間に身を委ねる旅。",
     "hubCity": "岡山",
     "stayPriority": "low",
     "representativeStation": "津山駅",
@@ -83423,7 +83403,7 @@
       "北見"
     ],
     "weight": 1.45,
-    "description": "北海道の港町・函館には、函館山や函館朝市、1909年築の金森赤レンガ倉庫、元町の異人館がある。どこを切り取っても絵になるのに、気取った空気がまるでない。海峡の街を一望する函館山の夜景は、扉が開いた瞬間に声を失う、ここだけの絶景だ。朝は函館朝市で海鮮丼をかき込み、1909年築の金森赤レンガ倉庫と元町の異人館を巡る。市電の1日乗車券800円で主要エリアをほぼカバーできるのも心強い。玄関口は新幹線の停まる新函館北斗駅で、市内の拠点は函館駅。車がなくても存分に歩ける街だ。",
+    "description": "北海道の港町・函館には、函館山や函館朝市、1909年築の金森赤レンガ倉庫、元町の異人館がある。玄関口は新幹線の停まる新函館北斗駅で、市内の拠点は函館駅。車は必要としない。",
     "tags": [
       "街",
       "グルメ"
@@ -83432,7 +83412,7 @@
       {
         "name": "函館山夜景",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mount-Hakodate_Night-view.jpg/1280px-Mount-Hakodate_Night-view.jpg",
-        "description": "海峡に挟まれたくびれた街の光が一望できる夜景スポット。",
+        "description": "函館山の展望台にある夜景スポット。",
         "imageCredit": {
           "author": "MaedaAkihiko",
           "license": "CC BY-SA 4.0",
@@ -83443,7 +83423,7 @@
       {
         "name": "函館朝市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan05bs5.jpg",
-        "description": "函館駅から徒歩5分、朝6時には動き出す市場。",
+        "description": "",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -83454,7 +83434,7 @@
       {
         "name": "金森赤レンガ倉庫",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Hakodate_Kanemori_Red_Brick_Warehouse_20231223b.jpg/1280px-Hakodate_Kanemori_Red_Brick_Warehouse_20231223b.jpg",
-        "description": "1909年築、100年以上の歴史を持つ倉庫群。曇り空の港に映えるレンガの赤を眺めながら巡り歩ける。",
+        "description": "1909年築の倉庫群。",
         "imageCredit": {
           "author": "掬茶",
           "license": "CC BY-SA 4.0",
@@ -83464,7 +83444,7 @@
       },
       {
         "name": "元町異人館",
-        "description": "石畳の坂の上に洋館が並ぶ、19世紀の外国人居留地。ロシア領事館など異国の面影をたどって歩ける。"
+        "description": "石畳の坂の上に洋館が並ぶ、19世紀の外国人居留地。"
       }
     ],
     "shinkansenAccess": true,
@@ -83555,7 +83535,7 @@
       "couple",
       "friends"
     ],
-    "catch": "夜景のために来たのに、朝市の海丼でそれを超えてしまった。",
+    "catch": "函館山と函館朝市のある港町",
     "primary": [
       "街",
       "グルメ"
@@ -83565,7 +83545,6 @@
     "hasDirectFlight": false,
     "mapPoint": "函館山夜景",
     "subType": "urban",
-    "stayDescription": "食べることが旅の目的になる場所。昼も夜も食べ続けたい。",
     "hubCity": "札幌",
     "stayPriority": "medium",
     "representativeStation": "函館駅",
@@ -84124,7 +84103,7 @@
       "北見"
     ],
     "weight": 0.97,
-    "description": "北海道・積丹半島の付け根に位置する小さな港町。余市駅を起点に、ウイスキー・海の幸・漁業の歴史が徒歩圏にまとまる。札幌から列車で約1時間5分。見どころの中心はニッカウヰスキー余市蒸溜所で、入場無料。赤い屋根の石造りの建物が雪原に並ぶ光景は圧倒的だ。向かいに立つ余市水産博物館は入館料300円で、余市の漁業の歴史を丁寧な展示でたどれる。柿崎商店は1階が鮮魚売り場、2階が食堂になっており、地元の人も通う鮮魚店として知られる。冬に訪れるなら列車の帰り時刻を事前に確認したい。雪の白と赤い屋根の対比。",
+    "description": "北海道・積丹半島の付け根に位置する小さな港町。余市駅を起点に、ウイスキー・海の幸・漁業の歴史が徒歩圏にまとまる。札幌から列車で約1時間5分が目安。ニッカウヰスキー余市蒸溜所は",
     "tags": [
       "グルメ",
       "自然",
@@ -84134,7 +84113,7 @@
       {
         "name": "ニッカウヰスキー余市蒸溜所",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Asahi_Breweries_Headquarters_%28derivative_image%29.jpg/500px-Asahi_Breweries_Headquarters_%28derivative_image%29.jpg",
-        "description": "赤い屋根の石造りの建物が雪の中に並ぶ蒸溜所。",
+        "description": "JR余市駅から徒歩約3分が目安の蒸溜所。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -84156,7 +84135,7 @@
       {
         "name": "柿崎商店",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Niigata_r198_Takada_Honcho_Street_3-chome_August2020.jpg/500px-Niigata_r198_Takada_Honcho_Street_3-chome_August2020.jpg",
-        "description": "地元の人も観光客も知る鮮魚店。1階の鮮魚売り場で海の幸を眺め、2階の食堂で食事を楽しめる。",
+        "description": "1階が鮮魚売り場、2階が食堂の鮮魚店。",
         "imageCredit": {
           "author": "Drph17",
           "license": "CC BY 4.0",
@@ -84238,7 +84217,7 @@
       "couple",
       "friends"
     ],
-    "catch": "ウイスキー蒸溜所の麦の香りが、リンゴ畑の間に漂っていた。",
+    "catch": "ウイスキー蒸溜所と海の幸の港町",
     "primary": [
       "グルメ",
       "自然"
@@ -84250,7 +84229,6 @@
     "hasDirectFlight": false,
     "mapPoint": "ニッカウヰスキー余市蒸溜所",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "札幌",
     "stayPriority": "medium",
     "representativeStation": "余市駅",
@@ -84778,7 +84756,7 @@
       "北見"
     ],
     "weight": 0.85,
-    "description": "オホーツクとっかりセンターと紋別流氷公園は北海道の紋別にある施設で、冬は砕氷船ガリンコ号が流氷の海を進む。マイナス15度の空気が肌を刺すが、その刺激こそここに来た証だ。砕氷船ガリンコ号で流氷の海を進む体験は、紋別でしか叶わない。乗船は大人5,000円で予約必須、冬のシーズンはすぐ埋まる。港のそばのオホーツクとっかりセンターでは大人400円でアザラシに和み、紋別流氷公園では地平まで続く流氷の白に息をのむ。空の玄関口は紋別空港。拠点は紋別市街で、移動には車が必要だ。",
+    "description": "オホーツクとっかりセンターと紋別流氷公園は北海道の紋別にある施設で、冬は砕氷船ガリンコ号が流氷の海を進む。空の玄関口は紋別空港。拠点は紋別市街で、移動には車が必要だ。",
     "tags": [
       "自然",
       "観光"
@@ -84786,7 +84764,7 @@
     "spots": [
       {
         "name": "ガリンコ号",
-        "description": "船首で氷を砕きながら流氷の海を進む砕氷船。冬はすぐ埋まる人気ぶりだ。",
+        "description": "船首で氷を砕きながら流氷の海を進む砕氷船。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/%E3%82%AC%E3%83%AA%E3%83%B3%E3%82%B3%E5%8F%B7III_IMERU_%E4%BF%AE%E7%90%86%E4%B8%AD.jpg/1280px-%E3%82%AC%E3%83%AA%E3%83%B3%E3%82%B3%E5%8F%B7III_IMERU_%E4%BF%AE%E7%90%86%E4%B8%AD.jpg",
         "imageCredit": {
           "author": "Ryo FUKAsawa",
@@ -84809,7 +84787,7 @@
       {
         "name": "紋別流氷公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Monbetsu_Garinko-1.jpg/1280px-Monbetsu_Garinko-1.jpg",
-        "description": "紋別港に隣接し、ガリンコ号が接岸する公園。冬は流氷の氷塊が軋む低音が風に乗り、地平まで白一面の流氷を望める。",
+        "description": "紋別港に隣接し、ガリンコ号が接岸する公園。",
         "imageCredit": {
           "author": "MaedaAkihiko",
           "license": "CC0",
@@ -84892,7 +84870,7 @@
       "couple",
       "friends"
     ],
-    "catch": "流氷砕氷船「ガリンコ号」で有名な冬の聖地",
+    "catch": "流氷砕氷船「ガリンコ号」のある町",
     "primary": [
       "自然"
     ],
@@ -84901,7 +84879,6 @@
     "hasDirectFlight": true,
     "mapPoint": "ガリンコ号",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "札幌",
     "stayPriority": "medium",
     "representativeStation": "紋別駅",
@@ -85394,7 +85371,7 @@
       "高崎"
     ],
     "weight": 1.11,
-    "description": "茨城県の県庁所在地・水戸は、徳川家ゆかりの城下町として歴史が残る都市だ。水戸駅を起点に、東京から約1時間15分でアクセスできる。最大の見どころは約3,000本の梅が植わる偕楽園で、入園は320円。見頃の2月下旬から3月上旬には多くの訪問者が集まる。1841年創立の藩校・弘道館は偕楽園から徒歩25分に立ち、武士が学んだ建物の内部を見学できます。水戸城跡は天守こそ現存しないが、跡地に立つと城下町の規模が実感できる。日帰りで主要スポットを巡れるコンパクトさも特徴だ。梅が一斉に開く、水戸の短い春。",
+    "description": "茨城県の県庁所在地・水戸は、徳川家ゆかりの城下町として歴史が残る都市だ。水戸駅を起点に、東京から約1時間15分が目安。偕楽園は見頃の2月下旬から3月上旬に多くの訪問者が集まる。弘道館は1841年創立の藩校で、偕楽園から徒歩25分が目安。",
     "tags": [
       "歴史",
       "自然"
@@ -85403,7 +85380,7 @@
       {
         "name": "偕楽園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Kairaku-en%2C_Ibaraki_24.jpg/500px-Kairaku-en%2C_Ibaraki_24.jpg",
-        "description": "見頃の2月下旬から3月上旬には、梅の香りの中を歩ける。",
+        "description": "梅の見頃は2月下旬から3月上旬。",
         "imageCredit": {
           "author": "Σ64",
           "license": "CC BY 4.0",
@@ -85414,7 +85391,7 @@
       {
         "name": "弘道館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kodokan%2C_Mito%2C_2020.jpg/500px-Kodokan%2C_Mito%2C_2020.jpg",
-        "description": "偕楽園から徒歩25分、水戸城の敷地に隣接する1841年創立の藩校。武士の子が学んだ空気に触れられる。",
+        "description": "偕楽園から徒歩25分が目安、水戸城の敷地に隣接する1841年創立の藩校。",
         "imageCredit": {
           "author": "Miyuki Meinaka",
           "license": "CC BY-SA 4.0",
@@ -85425,7 +85402,7 @@
       {
         "name": "水戸城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Yakui_Gate_of_Mito_Castle_in_Mito_1st_High_School.jpg/500px-Yakui_Gate_of_Mito_Castle_in_Mito_1st_High_School.jpg",
-        "description": "天守や石垣の大部分は空襲と廃城で失われた城跡。学校が建つ跡地を歩き、城下町の歴史に思いを馳せられる。",
+        "description": "天守や石垣の大部分は空襲と廃城で失われた城跡。",
         "imageCredit": {
           "author": "Miyuki Meinaka",
           "license": "CC BY-SA 4.0",
@@ -85506,7 +85483,7 @@
       "couple",
       "friends"
     ],
-    "catch": "偕楽園の梅が一斉に咲いて、水戸の春が来たと思った。",
+    "catch": "偕楽園の梅と徳川家ゆかりの城下町",
     "primary": [
       "歴史",
       "自然"
@@ -85518,7 +85495,6 @@
     "hasDirectFlight": false,
     "mapPoint": "偕楽園",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "水戸",
     "stayPriority": "medium",
     "representativeStation": "水戸駅",
@@ -85614,7 +85590,7 @@
       "高崎"
     ],
     "weight": 0.86,
-    "description": "栃木県の中核市で、東北新幹線が停まる宇都宮駅を起点に市内を回れる。大谷資料館は大谷石の採掘場跡を公開した地下施設で、階段を降りると気温が一気に下がり、青白い照明に照らされた巨大な石壁が圧巻だ。二荒山神社は市街地の中心部に位置し、石段を上ると杉木立の中に静かな社が立つ。宇都宮は餃子でも知られ、鉄板でこんがりと焼き上げた皮の食感と肉汁を、宇都宮餃子通りの専門店で食べ比べできる。日帰りでも主要スポットを一通り巡れる。地下に刻まれた、石の記憶。",
+    "description": "栃木県の中核市で、東北新幹線が停まる宇都宮駅を起点に市内を回れる。大谷資料館は大谷石の石切り場跡で、二荒山神社と宇都宮餃子通りもある。日帰りでも主要スポットを一通り巡れる。",
     "tags": [
       "グルメ",
       "歴史"
@@ -85623,7 +85599,7 @@
       {
         "name": "大谷資料館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Oya-saikutsujo-ato-2.jpg/500px-Oya-saikutsujo-ato-2.jpg",
-        "description": "大谷石の石切り場跡。地下へ続く階段を降りた瞬間に空気が変わり、青白く照らされた巨大空間に圧倒される。",
+        "description": "大谷石の石切り場跡。栃木県宇都宮市大谷町909にある。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -85633,7 +85609,7 @@
       },
       {
         "name": "二荒山神社",
-        "description": "中心街に不意に現れる石段の先の社。杉木立の木漏れ日を踏んで上れば、市街の喧騒が嘘のように遠のく。",
+        "description": "栃木県宇都宮市馬場通り1-1-1にある神社。",
         "imageUrl": "/images/spots/utsunomiya/1.jpg",
         "imageCredit": {
           "author": "bryan...",
@@ -85645,7 +85621,7 @@
       {
         "name": "宇都宮餃子通り",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Gyoza_Street%2C_Utsunomiya%2C_April_2020.jpg/1280px-Gyoza_Street%2C_Utsunomiya%2C_April_2020.jpg",
-        "description": "胡麻油の香りが漂う餃子の街の中心。鉄板で皮の焦げる音と肉汁を、湯気ごと堪能できる。",
+        "description": "来らっせ（宇都宮餃子館 本店）が馬場通り2-3-12にある。",
         "imageCredit": {
           "author": "Miyuki Meinaka",
           "license": "CC BY-SA 4.0",
@@ -85728,7 +85704,7 @@
       "couple",
       "friends"
     ],
-    "catch": "餃子の聖地として全国に名をはせる北関東の中心都市",
+    "catch": "大谷資料館・二荒山神社・宇都宮餃子通りがある栃木県の中核市",
     "primary": [
       "グルメ",
       "歴史"
@@ -85738,7 +85714,7 @@
     "hasDirectFlight": false,
     "mapPoint": "大谷資料館",
     "subType": "urban",
-    "stayDescription": "大谷資料館を歩いて、夜は古い街の宿にこもる。歴史が体に入ってくる旅。",
+    "stayDescription": "日帰りと1泊のどちらでも訪れられる。",
     "hubCity": "宇都宮",
     "stayPriority": "medium",
     "representativeStation": "宇都宮駅",
@@ -86890,7 +86866,7 @@
       "甲府"
     ],
     "weight": 1.1,
-    "description": "北アルプスを背景に広がる長野県の高原エリアだ。玄関口は穂高駅。東京から約2時間15分でアクセスできる。大王わさび農場は黒い寒冷紗の畑の向こうに白い山並みを望むわさび田で、朝の時間帯に歩くと景色をゆっくり楽しめる。穂高神社は北アルプスを御神体と仰ぐ古社で、苔むした石灯籠と古木が境内に立ち並ぶ。碌山美術館では明治の彫刻家・荻原守衛の作品と向き合える。黒い畑と白い山並みの対比。",
+    "description": "長野県安曇野市にある旅先。玄関口は穂高駅で、東京から約2時間15分が目安。大王わさび農場、穂高神社、碌山美術館がある。",
     "tags": [
       "自然",
       "街歩き"
@@ -86899,7 +86875,7 @@
       {
         "name": "大王わさび農場",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Daio_wasabi_farm10bs1980.jpg/500px-Daio_wasabi_farm10bs1980.jpg",
-        "description": "黒い寒冷紗の畑の向こうに白い山並みを望むわさび田。朝の静かな時間なら、この景色をゆっくり歩いて味わえる。",
+        "description": "長野県安曇野市穂高3640にあるわさび農場。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -86910,7 +86886,7 @@
       {
         "name": "穂高神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%E7%A9%82%E9%AB%98%E7%A5%9E%E7%A4%BE_-_panoramio_%285%29.jpg/1280px-%E7%A9%82%E9%AB%98%E7%A5%9E%E7%A4%BE_-_panoramio_%285%29.jpg",
-        "description": "北アルプスを御神体と仰ぐ神社。苔むした石灯籠と古木の間に満ちる、山岳信仰の静けさに浸れる。",
+        "description": "北アルプスを御神体と仰ぐ神社。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY 3.0",
@@ -86921,7 +86897,7 @@
       {
         "name": "碌山美術館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/150921_Rokuzan_Art_Museum_Azumino_Nagano_pref_Japan01s3.jpg/1280px-150921_Rokuzan_Art_Museum_Azumino_Nagano_pref_Japan01s3.jpg",
-        "description": "明治の彫刻家・荻原守衛、通称「碌山」の作品と向き合える美術館。小さな館ながら、予想を裏切る濃さがある。",
+        "description": "明治の彫刻家・荻原守衛、通称「碌山」の作品と向き合える美術館。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -87000,7 +86976,7 @@
       "couple",
       "friends"
     ],
-    "catch": "わさび田の清流を見ていたら、北アルプスが映っていた。",
+    "catch": "大王わさび農場・穂高神社・碌山美術館がある安曇野",
     "primary": [
       "自然"
     ],
@@ -87009,7 +86985,7 @@
     "hasDirectFlight": false,
     "mapPoint": "大王わさび農場",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "1泊で訪れられる旅先。",
     "hubCity": "松本",
     "stayPriority": "medium",
     "representativeStation": "穂高駅",
@@ -87514,7 +87490,7 @@
       "浜松"
     ],
     "weight": 1.1,
-    "description": "静岡県西部に広がる汽水湖で、湖と海が交わる独特の環境が浜名湖の個性だ。弁天島の朱塗りの鳥居は水辺に立ち、潮風を受けてよく映える。約60ヘクタールの浜名湖ガーデンパークは入園無料。地図を片手に広大な園内を歩き回れる。養鰻発祥の地として知られるうなぎは浜名湖グルメの代名詞で、昼前に売り切れる店が多いため11時には動きたい。車がなくてもJRと路線バスで主要スポットを回れる点も利便性が高い。水辺に連なる朱の鳥居。",
+    "description": "静岡県浜松市の浜名湖にある旅先。弁天島に鳥居があり、約60ヘクタールの浜名湖ガーデンパークは入園無料。養鰻発祥の地の名物として浜名湖うなぎがある。",
     "tags": [
       "自然",
       "グルメ"
@@ -87523,7 +87499,7 @@
       {
         "name": "浜名湖ガーデンパーク",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/230126_Hamanako_Garden_Park_Hamamatsu_Japan02s3.jpg/500px-230126_Hamanako_Garden_Park_Hamamatsu_Japan02s3.jpg",
-        "description": "歩いても歩いても続く園内を、地図を片手に散策できる。",
+        "description": "浜松市西区村櫛町5475-1にある、入園無料の公園。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY-SA 4.0",
@@ -87534,7 +87510,7 @@
       {
         "name": "弁天島",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Benten_Island_Fukuyama01s2048.jpg/500px-Benten_Island_Fukuyama01s2048.jpg",
-        "description": "湖と海が交わる汽水の島。朱塗りの鳥居が潮風に揺れる光を受けて映える風景を、間近に眺められる。",
+        "description": "湖と海が交わる汽水の島。鳥居は弁天島海浜公園内にある。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -87545,7 +87521,7 @@
       {
         "name": "浜名湖うなぎ",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lake_Hamana_Aerial_photograph.2006.jpg/500px-Lake_Hamana_Aerial_photograph.2006.jpg",
-        "description": "養鰻発祥の地の名物。炭火で脂の弾ける音と甘い煙の香りとともに、肉厚でふっくらした鰻を味わえる。",
+        "description": "養鰻発祥の地の名物。",
         "imageCredit": {
           "author": "国土地理院",
           "license": "Attribution",
@@ -87624,7 +87600,7 @@
       "couple",
       "friends"
     ],
-    "catch": "汽水湖の夕暮れに舟が揺れ、浜松の自然がそこにあった。",
+    "catch": "弁天島・浜名湖ガーデンパーク・浜名湖うなぎがある浜松市の浜名湖",
     "primary": [
       "自然",
       "グルメ"
@@ -87634,7 +87610,7 @@
     "hasDirectFlight": false,
     "mapPoint": "浜名湖ガーデンパーク",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "日帰りと1泊のどちらでも訪れられ、宿泊先の一つに山水館欣龍がある。",
     "hubCity": "静岡",
     "stayPriority": "medium",
     "representativeStation": "弁天島駅",
@@ -90013,7 +89989,7 @@
       "下関"
     ],
     "weight": 1.26,
-    "description": "山口県の長門には、123基の赤い鳥居が岬の端まで続く元乃隅稲荷神社と、山口県最古と言われる長門湯本温泉がある。それでも足が止まらないのは、123基の赤い鳥居が岬の端まで続く元乃隅稲荷神社の光景があるからだ。息を飲む瞬間が何度も待っているのは長門ならでは。千畳敷では日本海が削り出した平らな岩盤の台地に立ち、潮風に耳を打たれる。夜は600年以上の歴史を持つ山口県最古と言われる長門湯本温泉へ。川沿いの木のデッキが心地よい。拠点は長門市駅で広島方面からが基本だが、スポット巡りには車が必要だ。鳥居は朝7〜8時台なら人が少なく光も美しい。",
+    "description": "山口県の長門には、123基の赤い鳥居が岬の端まで続く元乃隅稲荷神社と、山口県最古と言われる長門湯本温泉がある。日本海が何万年もかけて削り出した平らな岩盤の台地、千畳敷もある。拠点は長門市駅で、スポット巡りには車が必要だ。",
     "tags": [
       "自然",
       "歴史"
@@ -90022,7 +89998,7 @@
       {
         "name": "元乃隅稲荷神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%E5%85%83%E4%B9%83%E9%9A%85%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_%2833131861841%29.jpg/1280px-%E5%85%83%E4%B9%83%E9%9A%85%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_%2833131861841%29.jpg",
-        "description": "123基の赤い鳥居が岬の端まで続く神社。人ひとりが通れるほどの幅の鳥居のトンネルをくぐって歩ける。",
+        "description": "123基の赤い鳥居が岬の端まで続く神社。",
         "imageCredit": {
           "author": "yuki5287",
           "license": "CC BY 2.0",
@@ -90032,7 +90008,7 @@
       },
       {
         "name": "千畳敷",
-        "description": "日本海が何万年もかけて削り出した平らな岩盤の台地。波しぶきと潮風の中、地平線と岩と空だけの景色に立てる。",
+        "description": "日本海が何万年もかけて削り出した平らな岩盤の台地。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Senjojiki_Coast_20190908a.jpg/1280px-Senjojiki_Coast_20190908a.jpg",
         "imageCredit": {
           "author": "掬茶",
@@ -90044,7 +90020,7 @@
       {
         "name": "長門湯本温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Otani_Sanso_ryokan.jpg/1280px-Otani_Sanso_ryokan.jpg",
-        "description": "600年以上の歴史を持つ山口県最古と言われる温泉。川沿いに木のデッキが整い、湯上がりの散策も心地よい。",
+        "description": "600年以上の歴史を持つ山口県最古と言われる温泉。",
         "imageCredit": {
           "author": "Raita Futo",
           "license": "CC BY 2.0",
@@ -90123,7 +90099,7 @@
       "couple",
       "friends"
     ],
-    "catch": "元乃隅稲荷神社の123基の鳥居と千畳敷が圧倒的",
+    "catch": "元乃隅稲荷神社の123基の鳥居・千畳敷・長門湯本温泉",
     "primary": [
       "自然",
       "歴史"
@@ -90133,7 +90109,7 @@
     "hasDirectFlight": false,
     "mapPoint": "元乃隅稲荷神社",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "宿泊先の一つに大谷山荘があり、JR長門湯本駅から無料送迎がある（要事前連絡）。",
     "hubCity": "広島",
     "stayPriority": "medium",
     "representativeStation": "長門市駅",
@@ -91472,7 +91448,7 @@
       "鹿児島"
     ],
     "weight": 1.1,
-    "description": "鹿児島県北西部に位置する出水は、毎年10月以降にシベリアから大量のツルが飛来する、日本最大の鶴の渡来地だ。九州新幹線の出水駅が玄関口で、福岡から約1時間35分でアクセスできる。ツル観察センターでは、霧の田んぼを埋め尽くす白い群れを間近に眺められ、1万羽を超える年もある。双眼鏡を持参すると観察の精度が上がる。駅から歩ける出水麓は、石垣と土塀が続く武家屋敷群で、薩摩藩時代の町割りを今に伝えている。冬の早朝は3℃以下まで冷え込む日もあり、防寒の備えは欠かせない。白い翼が田に降り積もる朝。",
+    "description": "鹿児島県北西部に位置する出水は、毎年10月以降にシベリアから大量のツルが飛来する、日本最大の鶴の渡来地だ。九州新幹線の出水駅が玄関口で、福岡から約1時間35分が目安。ツル観察センターと、石垣と生垣が続く出水麓の武家屋敷群がある。",
     "tags": [
       "自然",
       "街歩き"
@@ -91481,7 +91457,7 @@
       {
         "name": "ツル観察センター",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%E5%87%BA%E6%B0%B4%E3%83%84%E3%83%AB%E8%A6%B3%E5%AF%9F%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC_-_panoramio.jpg/1280px-%E5%87%BA%E6%B0%B4%E3%83%84%E3%83%AB%E8%A6%B3%E5%AF%9F%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC_-_panoramio.jpg",
-        "description": "早朝、霧の田んぼの向こうに数えきれないほどのツルが集まる。日本最大の渡来地の圧倒的な群れを観察できる。",
+        "description": "鹿児島県出水市荘2877にある、ツルの観察施設。",
         "imageCredit": {
           "author": "Yobito KAYANUMA",
           "license": "CC BY-SA 3.0",
@@ -91492,7 +91468,7 @@
       {
         "name": "出水武家屋敷群",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Izumi-Fumoto_Tatebaba_ac_%281%29.jpg/1280px-Izumi-Fumoto_Tatebaba_ac_%281%29.jpg",
-        "description": "土塀沿いの路地が続く武家屋敷群で、苔むした石段と竹に囲まれた江戸時代の町並みを歩ける。",
+        "description": "鹿児島県出水市麓町16-6（竹添邸）の武家屋敷群。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -91503,7 +91479,7 @@
       {
         "name": "出水麓",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Izumi-Fumoto_Tatebaba_ac_%281%29.jpg/500px-Izumi-Fumoto_Tatebaba_ac_%281%29.jpg",
-        "description": "石畳の路地に石垣と生垣が続く武家屋敷群。冬枯れの生垣越しに漏れる光の中、薩摩の威厳ある町並みを巡れる。",
+        "description": "石畳の路地に石垣と生垣が続く武家屋敷群。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -91590,7 +91566,7 @@
     "hasDirectFlight": false,
     "mapPoint": "ツル観察センター",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
+    "stayDescription": "日帰りと1泊のどちらでも訪れられ、宿泊先の一つにRITA 出水麓がある。",
     "hubCity": "鹿児島",
     "stayPriority": "medium",
     "representativeStation": "出水駅",
@@ -92724,7 +92700,7 @@
       "高知"
     ],
     "weight": 1.1,
-    "description": "高知県の港町・久礼。久礼大正市場が見どころの中心で、土佐久礼駅から徒歩圏内にある。大阪から約3時間40分でアクセスできる。市場では軒を連ねる鮮魚店が切りたての一本釣りカツオを氷の上に並べ、漁師から直接競り買いも可能だ。市場から歩いて5分足らず、70段以上の石段を上ると久礼八幡宮に着く。海の者たちが長く無事を祈ってきた社で、石段の途中から港の景色が開ける。宿「鰹乃國の湯宿 黒潮本陣」は久礼の高台に立ち、藁焼きタタキと汐湯を売りにする料理宿だ。漁師町の夜は静けさの中に満ちている。",
+    "description": "高知県の港町・久礼。\n久礼大正市場が見どころの中心で、土佐久礼駅から徒歩圏内にある。\n大阪から約3時間40分が目安でアクセスできる。\n市場では鮮魚店が一本釣りのカツオを氷の上に並べ、漁師から直接競り買いも可能だ。\n市場から徒歩5分足らずが目安で、70段以上の石段を上ると久礼八幡宮に着く。\n宿「鰹乃國の湯宿 黒潮本陣」は久礼の高台にある。",
     "tags": [
       "グルメ",
       "海"
@@ -92733,7 +92709,7 @@
       {
         "name": "久礼大正市場",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Taishomachi_Marcket_ac_%286%29.jpg/500px-Taishomachi_Marcket_ac_%286%29.jpg",
-        "description": "軒を連ねる鮮魚店に切りたての一本釣りカツオが氷の上に並ぶ市場。カツオを直接競り買いできる漁師の聖地だ。",
+        "description": "鮮魚店が軒を連ね、一本釣りのカツオを氷の上に並べる市場。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -92744,7 +92720,7 @@
       {
         "name": "久礼八幡宮",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kure-hachimangu%2C_torii.jpg/500px-Kure-hachimangu%2C_torii.jpg",
-        "description": "市場から歩いて5分足らず、70段以上の石段を上った先にある社。海の者たちが無事を祈ってきた場所だ。",
+        "description": "市場から徒歩5分足らずが目安、70段以上の石段を上った先にある社。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -92754,7 +92730,7 @@
       },
       {
         "name": "仁淀川（近隣）",
-        "description": "中土佐から車で約40分、仁淀ブルーと呼ばれる透明な流れに出会える。青から緑へ揺れる水の色が目に焼きつく。"
+        "description": "中土佐町久礼から車で約40分が目安の川。名越屋沈下橋がある。"
       }
     ],
     "shinkansenAccess": false,
@@ -92826,7 +92802,7 @@
       "couple",
       "friends"
     ],
-    "catch": "久礼大正市場でカツオを直接競り買いできる漁師の聖地",
+    "catch": "久礼大正市場でカツオを直接競り買いできる港町",
     "primary": [
       "グルメ",
       "海"
@@ -92836,7 +92812,6 @@
     "hasDirectFlight": false,
     "mapPoint": "久礼大正市場",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
     "hubCity": "高知",
     "stayPriority": "medium",
     "representativeStation": "土佐久礼駅",
@@ -94163,7 +94138,7 @@
       "鳥取"
     ],
     "weight": 1.11,
-    "description": "鳥取県西部に位置する山陰の要衝都市で、玄関口はJR米子駅と米子鬼太郎空港。大阪からは約3時間10分でアクセスできる。皆生温泉は日本海に面した温泉街で、砂浜まで歩いて2分足らずという立地が特徴だ。浴衣のまま海辺へ出られる。米子城跡は天守こそ明治の廃城令で失われたが、石垣と麓の湊山公園を一望する眺望が残る。宿の東光園は菊竹清訓設計のメタボリズム建築で、国登録有形文化財に指定された皆生温泉の名物宿。冬の日本海を正面に、石垣の上に立つ。",
+    "description": "鳥取県西部に位置する都市で、玄関口はJR米子駅と米子鬼太郎空港。\n大阪からは約3時間10分が目安でアクセスできる。\n皆生温泉は日本海に面した温泉街で、砂浜まで徒歩2分足らずが目安という立地が特徴だ。\n米子城跡は天守が明治の廃城令で失われ、石垣と眺望が残る。",
     "tags": [
       "自然",
       "歴史",
@@ -94173,7 +94148,7 @@
       {
         "name": "皆生温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Kaike-kaigan-august_%281%29.jpg/1280px-Kaike-kaigan-august_%281%29.jpg",
-        "description": "日本海に面した温泉街で、砂浜まで歩いて2分足らず。浴衣のまま海辺を歩き、湯と潮風を交互に味わえる。",
+        "description": "日本海に面した温泉街で、砂浜まで徒歩2分足らずが目安。",
         "imageCredit": {
           "author": "Zai零細系統保護協会",
           "license": "Public domain",
@@ -94184,7 +94159,7 @@
       {
         "name": "米子城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Yonago_Castle%2C_honmaru-1.jpg/1280px-Yonago_Castle%2C_honmaru-1.jpg",
-        "description": "天守は明治の廃城令で失われたが、石垣と眺望が残る。登れば麓の湊山公園や城下の景色を見渡せる。",
+        "description": "天守は明治の廃城令で失われたが、石垣と眺望が残る。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -94195,7 +94170,7 @@
       {
         "name": "水木しげるロード（境港隣接）",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/%E5%A2%83%E6%B8%AF%E6%9C%AC%E7%94%BA%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E5%95%86%E5%BA%97%E8%A1%972.JPG/500px-%E5%A2%83%E6%B8%AF%E6%9C%AC%E7%94%BA%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E5%95%86%E5%BA%97%E8%A1%972.JPG",
-        "description": "目玉おやじら妖怪ブロンズ像が石畳に並ぶ通り。像に手を触れながら歩けば、雪の日は不思議な静けさも漂う。",
+        "description": "目玉おやじら妖怪ブロンズ像が石畳に並ぶ通り。",
         "imageCredit": {
           "author": "No machine-readable author provided. おぉたむすねィく探検隊 assumed (based on copyright claims).",
           "license": "CC BY-SA 3.0",
@@ -94282,7 +94257,7 @@
       "couple",
       "friends"
     ],
-    "catch": "大山の麓と中海に挟まれた山陰の交通の要衝",
+    "catch": "大山の麓と中海に挟まれた鳥取県西部の都市",
     "primary": [
       "自然",
       "歴史"
@@ -94294,7 +94269,6 @@
     "hasDirectFlight": true,
     "mapPoint": "皆生温泉",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "鳥取",
     "stayPriority": "medium",
     "representativeStation": "米子駅",
@@ -95438,7 +95412,7 @@
       "八戸"
     ],
     "weight": 1.65,
-    "description": "秋田県・八幡平の山中に立つ一軒宿の温泉地で、開湯三百余年の歴史を持つ。宿の裏手10メートルほどの場所に泥火山があり、大地がぼこぼこと泥を膨らませる様子を間近に見られる。近隣の玉川温泉は車で約20分、pH1.2と国内で最も酸性が強いとされる湯だ。雪解け期には八幡平の鏡沼にドラゴンアイが現れ、青い瞳のような氷の紋様が晴れた朝だけ姿を見せる。最寄りは鹿角花輪駅。現地へは車が必要で、冬季はアスピーテラインの通行状況を事前に確認したい。泥が息をする、静動の大地。",
+    "description": "秋田県・八幡平の山中に立つ一軒宿の温泉地で、開湯三百余年の歴史を持つ。\n宿の裏手10メートルほどの場所に泥火山がある。\n近隣の玉川温泉は車で約20分が目安で、pH1.2と国内で最も酸性が強いとされる。\n八幡平の鏡沼にドラゴンアイがあり、見頃は例年5月中旬〜下旬。\n最寄りは鹿角花輪駅で、現地へは車が必要だ。",
     "tags": [
       "温泉",
       "自然",
@@ -95448,7 +95422,7 @@
       {
         "name": "後生掛温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Gosyogake_Onsen_Genkan.jpg/500px-Gosyogake_Onsen_Genkan.jpg",
-        "description": "宿の裏手10メートルほどの場所に泥火山があり、ぼこぼこと泥が膨らむ様子を間近に観察できる。",
+        "description": "宿の裏手10メートルほどの場所に泥火山がある。",
         "imageCredit": {
           "author": "らんで",
           "license": "CC BY-SA 4.0",
@@ -95459,7 +95433,7 @@
       {
         "name": "八幡平ドラゴンアイ",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Akita-Hachimantai_Dragon_Eye_-xl.jpg/1280px-Akita-Hachimantai_Dragon_Eye_-xl.jpg",
-        "description": "雪解け期だけ鏡沼に現れる、青い瞳のような氷の紋様。晴れた朝にしか姿を見せない儚い絶景だ。",
+        "description": "八幡平山頂付近の鏡沼に現れる。見頃は例年5月中旬〜下旬。",
         "imageCredit": {
           "author": "SQUAREZERO",
           "license": "CC BY 4.0",
@@ -95469,7 +95443,7 @@
       },
       {
         "name": "玉川温泉（近隣）",
-        "description": "後生掛から車で約20分。pH1.2、国内で最も酸性が強いとされる温泉で、強烈な湯を体感できる。"
+        "description": "後生掛から車で約20分が目安。pH1.2、国内で最も酸性が強いとされる温泉。"
       }
     ],
     "shinkansenAccess": false,
@@ -95542,7 +95516,7 @@
       "couple",
       "friends"
     ],
-    "catch": "湯煙に包まれた秘湯で、蒸しから始まる湯治を体験した。",
+    "catch": "八幡平の山中に立つ一軒宿の温泉",
     "primary": [
       "温泉",
       "自然"
@@ -95554,7 +95528,6 @@
     "hasDirectFlight": false,
     "mapPoint": "後生掛温泉",
     "subType": "mountain",
-    "stayDescription": "山の宿で温泉に2回入って、部屋から星を見ながら眠る。",
     "hubCity": "秋田",
     "stayPriority": "high",
     "representativeStation": "鹿角花輪駅",
@@ -96509,7 +96482,7 @@
       "八戸"
     ],
     "weight": 1.1,
-    "description": "青森県南部に位置する平川は、津軽地方の山ろくに広がる町で、碇ヶ関駅が玄関口となる。東京から約3時間40分、青森からは約40分で到着できる。気取らない湯が旅の疲れをほぐしてくれる。りんご農園は青森県内でもトップクラスの産地で、ふじの収穫期にあたる10月が見学の本番だ。訪問前に電話予約が必要なため、計画的に動きたい。各スポットを結ぶには車が欠かせない。稔りの季節、りんご畑の赤。",
+    "description": "青森県南部に位置する平川は、津軽地方の山ろくに広がる町で、碇ヶ関駅が玄関口となる。\n東京から約3時間40分、青森からは約40分が目安で到着できる。\nりんご農園の見学・収穫体験は要事前予約で、ふじの収穫期は10月〜11月。\n各スポットを結ぶには車が必要だ。",
     "tags": [
       "自然",
       "グルメ"
@@ -96518,7 +96491,7 @@
       {
         "name": "碇ヶ関温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/140914_Ikarigaseki_Onsen_Hirakawa_Aomori_pref_Japan01o.JPG/1280px-140914_Ikarigaseki_Onsen_Hirakawa_Aomori_pref_Japan01o.JPG",
-        "description": "気取らない津軽の湯で、旅の疲れをゆっくりほどける。",
+        "description": "御関所の湯がある温泉。駐車場あり。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -96528,7 +96501,7 @@
       },
       {
         "name": "りんご農園見学",
-        "description": "青森県内トップクラスの産地で、ふじの収穫期・10月が見学の本番。訪問前の電話予約を忘れずに。"
+        "description": "見学・収穫体験は要事前予約。ふじの収穫期は10月〜11月。"
       }
     ],
     "shinkansenAccess": false,
@@ -96602,7 +96575,7 @@
       "couple",
       "friends"
     ],
-    "catch": "岩木山を背に広がるリンゴ畑が、津軽の秋だった。",
+    "catch": "津軽地方の山ろくに広がる青森県南部の町",
     "primary": [
       "自然",
       "グルメ"
@@ -96612,7 +96585,6 @@
     "hasDirectFlight": false,
     "mapPoint": "碇ヶ関温泉",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "青森",
     "stayPriority": "medium",
     "representativeStation": "碇ヶ関駅",
@@ -98780,7 +98752,7 @@
       "八戸"
     ],
     "weight": 1.1,
-    "description": "青森県西部、日本海に面した漁師町が深浦だ。最寄りは深浦駅で、青森からは約1時間30分。不老不死温泉の海辺の露天風呂は、屋根も仕切りもない岩の上の湯船に浸かると目の前が日本海という立地で、干潮のタイミングを狙いたい。同じ源泉を引く宿・黄金崎不老ふ死温泉はウェスパ椿山駅からの送迎バスを運行しており（普通列車は要予約）、夕陽が水平線へ沈む景色を湯の中から眺められる。白神山地は深浦から車で30〜40分、1993年登録の世界自然遺産のブナ林へ入れる。港町の食堂では地元の魚が食卓に並ぶ。波際に湧く、黄金色の湯。",
+    "description": "青森県西部、日本海に面した漁師町が深浦だ。\n最寄りは深浦駅で、青森からは約1時間30分が目安。\n不老不死温泉の海辺の露天風呂は、屋根も仕切りもない岩の上の湯船で、目の前が日本海にある。\n宿の黄金崎不老ふ死温泉は同じ源泉を引き、ウェスパ椿山駅からの送迎バスを運行している（普通列車は要予約）。\n白神山地は深浦から車で30〜40分が目安で、1993年登録の世界自然遺産のブナ林へ入れる。",
     "tags": [
       "自然",
       "海"
@@ -98789,7 +98761,7 @@
       {
         "name": "不老不死温泉（海辺の露天風呂）",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Furofushi-spa.jpg/500px-Furofushi-spa.jpg",
-        "description": "屋根も仕切りもない岩の上の湯船で、目の前は日本海。干潮のタイミングを狙って浸かりたい。",
+        "description": "屋根も仕切りもない岩の上の湯船で、目の前は日本海。",
         "imageCredit": {
           "author": "Hitachi-Train (talk)",
           "license": "CC BY-SA 3.0",
@@ -98800,7 +98772,7 @@
       {
         "name": "黄金崎不老不死温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Tukiya_gyok%C3%B4_k%C8%97satu1.jpg/1280px-Tukiya_gyok%C3%B4_k%C8%97satu1.jpg",
-        "description": "海辺の露天風呂と同じ源泉を持つ宿。夕暮れ、日本海に日が沈む景色を湯の中から眺められる。",
+        "description": "海辺の露天風呂と同じ源泉を持つ宿。",
         "imageCredit": {
           "author": "らんで",
           "license": "CC BY 4.0",
@@ -98811,7 +98783,7 @@
       {
         "name": "白神山地（近隣）",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sirakami_dake.JPG/500px-Sirakami_dake.JPG",
-        "description": "深浦から車で30〜40分、入口の暗門の滝エリアへ。1993年登録の世界自然遺産のブナ林を歩ける。",
+        "description": "深浦から車で30〜40分が目安、入口の暗門の滝エリア。1993年登録の世界自然遺産のブナ林がある。",
         "imageCredit": {
           "author": "らんで",
           "license": "CC BY-SA 3.0",
@@ -98891,7 +98863,7 @@
       "couple",
       "friends"
     ],
-    "catch": "白神山地の麓と日本海に挟まれた絶景の小集落",
+    "catch": "白神山地の麓と日本海に挟まれた漁師町",
     "primary": [
       "自然",
       "海"
@@ -98901,7 +98873,6 @@
     "hasDirectFlight": false,
     "mapPoint": "不老不死温泉（海辺の露天風呂）",
     "subType": "sea",
-    "stayDescription": "昼間は海岸を歩いて、夜は港町の食堂で地元の魚を食べる。",
     "hubCity": "青森",
     "stayPriority": "medium",
     "representativeStation": "深浦駅",
@@ -99408,7 +99379,7 @@
       "富山"
     ],
     "weight": 1.45,
-    "description": "富山県の立山黒部アルペンルートは、標高2,450メートルの室堂を中心に広がる山岳観光地だ。起点となる立山駅は富山地方鉄道の終点で、電車とケーブルカーを乗り継いで山上まで約2時間。室堂に出ると白一色の世界が広がり、4〜5月には高さ20メートルの雪の大谷が名物となる。左右に切り立つ雪の壁を歩く体験は、写真では伝わらない迫力を持つ。雷鳥沢へは室堂から歩いて30〜40分。テントが点在し、雪山の静けさを間近にできるエリアだ。天気が変わりやすくホワイトアウトが起きることもあるため、ゴーグルとチェーンスパイクは必携。名古屋からは約2時間40分で富山に出られる。見上げると、青空だけ。",
+    "description": "富山県の立山黒部アルペンルートは、標高2,450メートルの室堂を中心とする山岳観光地だ。起点の立山駅は富山地方鉄道の終点で、電車とケーブルカーを乗り継いで山上まで約2時間が目安。雷鳥沢へは室堂から徒歩約30〜40分が目安。名古屋から富山までは約2時間40分が目安。",
     "tags": [
       "自然",
       "冬"
@@ -99417,7 +99388,7 @@
       {
         "name": "立山駅",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tateyama_Station_%28Toyama%29%2C_ekisha.jpg/500px-Tateyama_Station_%28Toyama%29%2C_ekisha.jpg",
-        "description": "富山地方鉄道の終点に位置し、アルペンルートへの旅が始まる起点となる駅で、山の冷涼な空気が漂う。",
+        "description": "富山地方鉄道の終点で、アルペンルートの起点となる駅。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -99428,7 +99399,7 @@
       {
         "name": "雷鳥沢",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Raichozawa_Hutte_and_Lodge_Tateyamarenpo.jpg/1280px-Raichozawa_Hutte_and_Lodge_Tateyamarenpo.jpg",
-        "description": "室堂から歩いて30〜40分のエリア。キャンプ場にテントが点在し、雪山の静けさを間近にできる。",
+        "description": "室堂から徒歩約30〜40分が目安のエリア。",
         "imageCredit": {
           "author": "Alpsdake",
           "license": "CC BY-SA 4.0",
@@ -99439,7 +99410,7 @@
       {
         "name": "立山黒部アルペンルート",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/%E5%AE%A4%E5%A0%82%E9%9B%AA%E3%81%AE%E5%A4%A7%E8%B0%B702.jpg/1280px-%E5%AE%A4%E5%A0%82%E9%9B%AA%E3%81%AE%E5%A4%A7%E8%B0%B702.jpg",
-        "description": "室堂は見渡す限りの白と刺すような青空の世界。4〜5月には名物の雪の大谷も待っている。",
+        "description": "標高2,450mの室堂を中心とする山岳観光地。4〜5月には雪の大谷がある。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY-SA 4.0",
@@ -99518,7 +99489,7 @@
       "couple",
       "friends"
     ],
-    "catch": "雪の大谷の壁の前に立つと、立山の冬の深さがわかった。",
+    "catch": "標高2,450mの室堂を中心とする山岳観光地",
     "primary": [
       "自然"
     ],
@@ -99529,7 +99500,6 @@
     "hasDirectFlight": false,
     "mapPoint": "雷鳥沢",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "富山",
     "stayPriority": "low",
     "representativeStation": "立山駅",
@@ -101666,7 +101636,7 @@
       "富山"
     ],
     "weight": 1.1,
-    "description": "富山県・黒部に広がる峡谷と温泉の地。黒部駅が起点で、東京から約2時間55分。黒部峡谷トロッコ列車は宇奈月駅から欅平駅まで片道約80分・20.1kmを走り、エメラルドグリーンの黒部川を車窓に映しながら深い峡谷を抜けていく。終点では断崖の岩肌が迫る。宇奈月温泉は峡谷の入口に立つ小さな温泉街で、延楽は峡谷美を望む数寄屋造りの老舗旅館。漁師町・生地では路地の湧水が今も日常の水として汲まれ、魚醤をはじめとする海産の食文化が根づく。秋がベストシーズン。紅葉に染まる峡谷を列車が走る。",
+    "description": "富山県黒部市にある、峡谷と温泉の地。黒部駅が起点で、東京から約2時間55分が目安。黒部峡谷トロッコ列車は宇奈月駅から欅平駅まで片道約80分が目安・20.1kmを走る。漁師町・生地の路地には湧水が点在する。",
     "tags": [
       "自然",
       "グルメ"
@@ -101675,7 +101645,7 @@
       {
         "name": "宇奈月温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Unaduki_Onsens.jpg/500px-Unaduki_Onsens.jpg",
-        "description": "黒部峡谷の入口に位置する小さな温泉街。観光地然としないひなびた風情の中で、静かな湯の時間を過ごせる。",
+        "description": "黒部峡谷の入口に位置する小さな温泉街。",
         "imageCredit": {
           "author": "Fuseoyama",
           "license": "CC BY-SA 3.0",
@@ -101685,11 +101655,11 @@
       },
       {
         "name": "黒部峡谷トロッコ列車",
-        "description": "宇奈月駅から欅平駅まで片道約80分・20.1km。車窓に黒部川の峡谷が続き、見飽きない絶景の旅ができる。"
+        "description": "宇奈月駅から欅平駅まで片道約80分が目安・20.1km。"
       },
       {
         "name": "生地の清水（湧水）",
-        "description": "漁師町・生地の路地に点在する湧水群。冷たく澄んだ清水が今も暮らしの水として汲まれる光景に出会える。",
+        "description": "漁師町・生地の路地に点在する湧水群。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kinu-no-shouzu_%28silk_spring%29.jpg/1280px-Kinu-no-shouzu_%28silk_spring%29.jpg",
         "imageCredit": {
           "author": "K.F.",
@@ -101768,7 +101738,7 @@
       "couple",
       "friends"
     ],
-    "catch": "宇奈月から峡谷に入ると、黒部川の深さが音で伝わった。",
+    "catch": "黒部峡谷と宇奈月温泉の地",
     "primary": [
       "自然",
       "グルメ"
@@ -101778,7 +101748,6 @@
     "hasDirectFlight": false,
     "mapPoint": "宇奈月温泉",
     "subType": "mountain",
-    "stayDescription": "朝靄の中を歩いて、昼に絶景を踏んで、夜は宿でぐっすり眠る。",
     "hubCity": "富山",
     "stayPriority": "medium",
     "representativeStation": "黒部駅",
@@ -102061,7 +102030,7 @@
       "宮古"
     ],
     "weight": 1.36,
-    "description": "沖縄本島の北端に位置する離島で、沖縄最北の有人島にあたる。那覇から約2時間、運天港からフェリーで伊平屋島港に入る。便数が少なく欠航もあるため、日程には余裕を持ちたい。県道沿いに立つ念頭平松は樹齢数百年。天を這うように伸びた枝が路面に複雑な影の紋様を描き、長い年月の重みをそのまま体に刻む。田名ビーチは透明度が高く、真夏でも人影がまばらな静かな砂浜だ。クマヤ洞窟は神武天皇誕生の伝承が残る場所で、巨大な岩が積み重なる光景を間近で見られる。信号のほとんどない島。",
+    "description": "沖縄本島の北端に位置する離島で、沖縄最北の有人島にあたる。那覇から約2時間が目安で、運天港からフェリーで伊平屋島港に入る。県道沿いに立つ念頭平松は樹齢数百年。クマヤ洞窟は神武天皇誕生の伝承が残る場所。",
     "tags": [
       "離島",
       "海",
@@ -102070,7 +102039,7 @@
     "spots": [
       {
         "name": "念頭平松（樹齢数百年の松）",
-        "description": "県道沿いに立つ樹齢数百年の松。天を這うように広がる枝と、路面に描かれる複雑な影の紋様を間近に眺められる。",
+        "description": "県道沿いに立つ樹齢数百年の松。",
         "imageUrl": "/images/spots/tomari-okinawa/0.jpg",
         "imageCredit": {
           "author": "fotometin",
@@ -102081,12 +102050,12 @@
       },
       {
         "name": "田名ビーチ",
-        "description": "真夏でも人影がまばらな透明度の高いビーチ。静かな砂浜で、沖縄最北の島の海をゆったりと味わえる。"
+        "description": "伊平屋村田名にあるビーチ。"
       },
       {
         "name": "クマヤ洞窟",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Cliff_face_of_Kumaya_Cave_202603_01.jpg/1280px-Cliff_face_of_Kumaya_Cave_202603_01.jpg",
-        "description": "神武天皇が生まれた場所とも伝わる洞窟。巨大な岩が積み重なる、息をのむ光景を間近に体感できる。",
+        "description": "神武天皇が生まれた場所とも伝わる洞窟。",
         "imageCredit": {
           "author": "Kugel~commonswiki",
           "license": "CC BY-SA 4.0",
@@ -102162,7 +102131,7 @@
       "couple",
       "friends"
     ],
-    "catch": "沖縄最北の有人島で「沖縄のルーツ」とも呼ばれる秘境離島",
+    "catch": "沖縄最北の有人島",
     "primary": [
       "海",
       "自然"
@@ -102172,7 +102141,6 @@
     "hasDirectFlight": false,
     "mapPoint": "念頭平松（樹齢数百年の松）",
     "subType": "sea",
-    "stayDescription": "昼間の海と夕暮れ、夜の島の静けさを1泊で全部味わう。",
     "hubCity": "那覇",
     "localHub": "今帰仁",
     "stayPriority": "low",
@@ -104923,7 +104891,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -104977,7 +104944,7 @@
       {
         "name": "洞爺湖温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/130921_Toyako_Onsen_Toyako_Hokkaido_Japan00s.jpg/1280px-130921_Toyako_Onsen_Toyako_Hokkaido_Japan00s.jpg",
-        "description": "火山活動が作った湖の畔に広がる温泉街。硫黄泉の湯気と湖風が混じる香りの中、露天風呂から火山を眺められる。",
+        "description": "火山活動が作った湖の畔に広がる温泉街。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -104987,7 +104954,7 @@
       },
       {
         "name": "洞爺湖サイロ展望台",
-        "description": "湖畔の高台に立つ円筒形の展望施設。大窓から洞爺湖と対岸の山々を一望でき、晴天時は羊蹄山も見える。",
+        "description": "湖畔の高台に立つ円筒形の展望施設。",
         "googleMapsQuery": "洞爺湖サイロ展望台 北海道",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/20181106_Toyako_5246_%2848429791186%29.jpg/1280px-20181106_Toyako_5246_%2848429791186%29.jpg",
         "imageCredit": {
@@ -104999,7 +104966,7 @@
       },
       {
         "name": "火山科学館",
-        "description": "昭和新山の噴火や火山活動を学べる施設。実際の岩石標本や地熱を感じながら、火山の仕組みを体験できる。",
+        "description": "昭和新山の噴火や火山活動を学べる施設。",
         "googleMapsQuery": "火山科学館 洞爺湖 北海道",
         "imageUrl": "/images/spots/gen_北海_洞爺湖温泉/2.jpg",
         "imageCredit": {
@@ -105011,7 +104978,7 @@
       },
       {
         "name": "洞爺湖ぐるっと彫刻公園",
-        "description": "湖畔を巡る約2kmの散策路に現代美術作品が点在。湖面に映る彫刻など、自然と芸術の融合を歩いて楽しめる。",
+        "description": "湖畔を巡る約2kmの散策路に現代美術作品が点在。",
         "googleMapsQuery": "洞爺湖ぐるっと彫刻公園",
         "imageUrl": "/images/spots/gen_北海_洞爺湖温泉/3.jpg",
         "imageCredit": {
@@ -105022,8 +104989,8 @@
         }
       }
     ],
-    "description": "火山活動が生んだ洞爺湖の湖畔に広がる温泉街。湖を挟んで羊蹄山を望む雄大な景観が特徴で、露天風呂から直接その山容を眺められる。札幌駅から送迎バスが出ている。3日前までのネット予約が条件だ。湖畔沿いの彫刻公園は散策路が約2kmに及び、現代美術作品が点在する。サイロ展望台の大窓からは洞爺湖と対岸の山々を一望でき、晴れた日には羊蹄山もその姿をはっきりとらえられる。火山科学館では岩石標本を手がかりに火山の構造を学べる。冬がベストシーズンで、雪景色と湖と温泉の組み合わせが揃う。湖面に映る山の白さ。",
-    "catch": "洞爺湖温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "火山活動が生んだ洞爺湖の湖畔に広がる温泉街。宿「ザ レイクビュー TOYA 乃の風リゾート」の送迎バスが札幌駅北口・新千歳空港から出ており、3日前までの予約が必要。湖畔の彫刻公園には約2kmの散策路があり、現代美術作品が点在する。火山科学館では岩石標本を手がかりに火山の構造を学べる。",
+    "catch": "火山活動が生んだ洞爺湖の湖畔の温泉街",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -107071,7 +107038,6 @@
     "isStayable": false,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "離島",
       "観光",
@@ -107122,7 +107088,7 @@
       {
         "name": "奥尻島",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%E9%8D%8B%E9%87%A3%E5%B2%A9_-_panoramio.jpg/1280px-%E9%8D%8B%E9%87%A3%E5%B2%A9_-_panoramio.jpg",
-        "description": "日本海の荒波が岩肌に打ち寄せる離島。断崖の上から広大な蒼い海を一望でき、隔絶の地ならではの自然の力強さを体感できる。",
+        "description": "北海道の日本海に浮かぶ離島。",
         "imageCredit": {
           "author": "tuyainu",
           "license": "CC BY 3.0",
@@ -107132,22 +107098,22 @@
       },
       {
         "name": "青苑の館",
-        "description": "1993年の地震の記憶を伝える施設。津波被害の映像や町民の復興の軌跡の展示から、災害と向き合う島民の強さを学べる。",
+        "description": "1993年の北海道南西沖地震からの復興を伝える施設。津波被害の記録と島民の歩みを展示する。",
         "googleMapsQuery": "青苑の館 奥尻島"
       },
       {
         "name": "稲穂埼灯台",
-        "description": "島の南西端、断崖絶壁の上に佇む白い灯台。日本海の荒波を見下ろす迫力の景観と、夕暮れに点灯する光景が格別。",
+        "description": "",
         "googleMapsQuery": "稲穂埼灯台 奥尻島"
       },
       {
         "name": "奥尻島郷土資料館",
-        "description": "アイヌの狩猟道具や江戸期の交易品、漁業の変遷を物語る資料が並ぶ。島の歴史と生活文化にじっくり触れられる。",
+        "description": "アイヌの狩猟道具や江戸期の交易品などの資料が並ぶ。",
         "googleMapsQuery": "奥尻島郷土資料館"
       }
     ],
-    "description": "北海道の日本海に浮かぶ離島。1993年の北海道南西沖地震からの復興を伝える青苑の館では、津波被害の記録と島民の歩みを展示。島の南西端に立つ稲穂埼灯台は断崖の縁に建ち、日本海を見下ろす景観が力強い。奥尻島郷土資料館にはアイヌの狩猟道具や江戸期の交易品が並び、島の歴史を一通り追える。見どころが点在するため1泊が基本で、秋がベストシーズンとされる。断崖の白い灯台と、その先に続く蒼い海。",
-    "catch": "奥尻島で見どころが多く、1泊してゆっくり巡る",
+    "description": "北海道の日本海に浮かぶ離島。函館駅からバスで江差港へ行き、江差港から奥尻港までハートランドフェリーに乗る。青苑の館では、1993年の北海道南西沖地震からの復興を伝える津波被害の記録と島民の歩みを展示している。奥尻島郷土資料館には、アイヌの狩猟道具や江戸期の交易品などの資料が並ぶ。",
+    "catch": "北海道の日本海に浮かぶ離島",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -107761,7 +107727,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -107811,7 +107776,7 @@
       {
         "name": "襟裳岬",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Erimo_misaki_01.JPG/500px-Erimo_misaki_01.JPG",
-        "description": "駐車場から先端まで徒歩約10分。断崖の上から360度の水平線を望み、絶えず吹き付ける風の迫力を全身で体感できる。",
+        "description": "駐車場から先端まで徒歩約10分が目安。日高山脈が海へ突き出した最南端の岬。",
         "imageCredit": {
           "author": "Captain76",
           "license": "Public domain",
@@ -107821,7 +107786,7 @@
       },
       {
         "name": "襟裳岬風の館",
-        "description": "強風の名所を体験できる施設。風を実際に浴びる体験コーナーで自然の力を肌で感じ、海岸線の壮大な眺望も楽しめる。",
+        "description": "",
         "googleMapsQuery": "襟裳岬風の館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kazenoyakata_entrance.jpg/1280px-Kazenoyakata_entrance.jpg",
         "imageCredit": {
@@ -107833,12 +107798,12 @@
       },
       {
         "name": "アザラシ保護観察所",
-        "description": "野生アザラシの生態調査拠点。双眼鏡で沖合の岩礁に集まるアザラシを観察でき、野生動物との邂逅を味わえる。",
+        "description": "野生アザラシの生態調査拠点。",
         "googleMapsQuery": "アザラシ保護観察所 襟裳岬"
       }
     ],
-    "description": "北海道の太平洋側、日高山脈が海へ突き出した最南端に位置する岬だ。駐車場から先端まで徒歩約10分。断崖の上に立つと360度の水平線が広がり、太平洋からの風が絶えず吹き付ける。風の強さは格別で、襟裳岬風の館では実際に強風を浴びる体験コーナーが設けられており、沿岸の壮大な眺望も合わせて楽しめる。アザラシ保護観察所では双眼鏡で沖合の岩礁に集まる野生アザラシを観察でき、岩場に上がる姿が見えることもある。札幌から現地へはバスを中心に移動する。1泊してゆっくり巡りたい。風と断崖と、果てへ向かう一本道。",
-    "catch": "襟裳岬で見どころが多く、1泊してゆっくり巡る",
+    "description": "北海道の太平洋側、日高山脈が海へ突き出した最南端に位置する岬だ。駐車場から先端まで徒歩約10分が目安。アザラシ保護観察所では双眼鏡で沖合の岩礁に集まる野生アザラシを観察できる。札幌から現地へはバスを中心に移動する。",
+    "catch": "日高山脈が海へ突き出した最南端の岬",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -107964,7 +107929,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -108014,7 +107978,7 @@
       {
         "name": "小樽運河",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Otaru_Hokkaido_Japan.jpg/500px-Otaru_Hokkaido_Japan.jpg",
-        "description": "石造りの倉庫群が水面に映る全長約1.3kmの散策路。ガス灯の夕景や人の少ない早朝など、時間ごとに違う表情を楽しめる。",
+        "description": "全長約1.3kmの運河沿いの散策路。",
         "imageCredit": {
           "author": "Flickr user: Chi ing https://www.flickr.com/people/davelau/",
           "license": "CC BY 2.0",
@@ -108024,7 +107988,7 @@
       },
       {
         "name": "旧日本銀行小樽支店",
-        "description": "大正期の建築様式を伝える金融建造物。ドーム型天井と石造りの壁の下、金融資料の展示から商都の繁栄を辿れる。",
+        "description": "大正期の建築様式を伝える金融建造物。",
         "googleMapsQuery": "旧日本銀行小樽支店",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/130823_Bank_of_Japan_Otaru_Museum02s4.jpg/1280px-130823_Bank_of_Japan_Otaru_Museum02s4.jpg",
         "imageCredit": {
@@ -108036,7 +108000,7 @@
       },
       {
         "name": "小樽芸術村",
-        "description": "複数の美術館で構成される文化施設。板硝子美術館では光の透過を感じながら作品鑑賞ができ、歴史的建造物も見どころ。",
+        "description": "複数の美術館で構成される文化施設。",
         "googleMapsQuery": "小樽芸術村",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Nitori_Otaru_Art_Base_02.jpg/1280px-Nitori_Otaru_Art_Base_02.jpg",
         "imageCredit": {
@@ -108047,8 +108011,8 @@
         }
       }
     ],
-    "description": "北海道小樽市にある全長約1.3kmの運河沿い散策路で、明治から大正にかけて栄えた港町の面影を伝える観光地だ。札幌を拠点に、現地の移動はバスが中心となる。運河沿いには石造りの倉庫群が立ち並び、ガス灯が灯る夜と人の少ない早朝では同じ場所とは思えない表情を見せる。旧日本銀行小樽支店は大正期の建築様式を伝える金融建造物で、ドーム型天井と石造りの壁の下に金融資料の展示が並ぶ。小樽芸術村は複数の美術館で構成される文化施設です。夏でも夜は10度を下回ることがあり、防寒を忘れずに。ガス灯に照らされた水面。",
-    "catch": "小樽運河で見どころが多く、1泊してゆっくり巡る",
+    "description": "北海道小樽市にある全長約1.3kmの運河沿いの散策路。札幌を拠点に、現地の移動はバスが中心となる。旧日本銀行小樽支店は大正期の建築様式を伝える金融建造物。小樽芸術村は複数の美術館で構成される文化施設だ。",
+    "catch": "小樽市の運河沿い散策路",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -108381,7 +108345,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -108431,7 +108394,7 @@
       {
         "name": "知床国立公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/140829_Track_Near_Furepe_Falls_Shiretoko_Hokkaido_Japan04s3.jpg/1280px-140829_Track_Near_Furepe_Falls_Shiretoko_Hokkaido_Japan04s3.jpg",
-        "description": "断崖絶壁と原生林が織りなす世界自然遺産。船から垂直の岩壁を仰ぎ、秋鮭が遡上する川で自然の営みを間近に見られる。",
+        "description": "断崖絶壁と原生林が半島を覆う世界自然遺産。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -108441,12 +108404,12 @@
       },
       {
         "name": "五湖めぐりコース",
-        "description": "知床半島の5つの湖沼を巡るハイキングコース。水面に映る原始林や火山の斜面を眺め、野生動物との遭遇も期待できる。",
+        "description": "知床半島の5つの湖沼を巡るハイキングコース。",
         "googleMapsQuery": "知床五湖 北海道斜里町"
       },
       {
         "name": "オシンコシンの滝",
-        "description": "海岸に直接落ちる落差30m・幅20mの二段の滝。豪快な水音と飛沫、崖からの潮風が交わる海と山の融合を体感できる。",
+        "description": "海岸に直接落ちる落差30m・幅20mの二段の滝。",
         "googleMapsQuery": "オシンコシンの滝 知床",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D_20120906_-_panoramio.jpg/1280px-%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D_20120906_-_panoramio.jpg",
         "imageCredit": {
@@ -108457,8 +108420,8 @@
         }
       }
     ],
-    "description": "北海道東端に位置するユネスコ世界自然遺産。断崖絶壁と原生林が半島を覆い、ヒグマやシマフクロウが生息する国立公園だ。札幌駅を起点にバスで現地へ向かうのが基本で、東京からは約11時間31分。知床五湖めぐりコースは5つの湖沼を結ぶハイキングコースで、水面に映る原始林や火山の斜面を歩きながら野生動物に出会える。オシンコシンの滝は落差30m・幅20mの二段の滝で、海岸のすぐそばに轟く。船に乗れば垂直の岩壁を仰ぎ、秋は川を遡上する鮭の群れも間近で見られる。見どころが広域に点在する。1泊してじっくり巡りたい。手つかずの自然が今も動いている。",
-    "catch": "知床国立公園で見どころが多く、1泊してゆっくり巡る",
+    "description": "北海道東端に位置するユネスコ世界自然遺産。断崖絶壁と原生林が半島を覆い、ヒグマやシマフクロウが生息する国立公園だ。札幌駅を起点にバスで現地へ向かうのが基本で、東京からは約11時間31分が目安。オシンコシンの滝は落差30m・幅20mの二段の滝。",
+    "catch": "北海道東端に位置するユネスコ世界自然遺産",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -113504,7 +113467,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -113558,7 +113520,7 @@
       {
         "name": "天塩川温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Teshiogawa_spa_roten.JPG/500px-Teshiogawa_spa_roten.JPG",
-        "description": "川の瀬音が窓越しに届く湯宿で、北海道北部の柔らかな泉質の湯に浸かる時間を楽しめる。",
+        "description": "北海道中川郡中川町字開新にある温泉。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -113568,7 +113530,7 @@
       },
       {
         "name": "天塩川歴史資料館",
-        "description": "天塩川流域の漁業や炭鉱産業の歩みを伝える資料館。アイヌ文化の考古資料や往時の生活道具から地域史を体感できる。",
+        "description": "天塩川流域の漁業や炭鉱産業の歩みを伝える資料館。",
         "googleMapsQuery": "天塩川歴史資料館 天塩川温泉",
         "imageUrl": "/images/spots/gen_北海_天塩川温泉/1.jpg",
         "imageCredit": {
@@ -113580,12 +113542,12 @@
       },
       {
         "name": "天塩川源流部の渓谷歩道",
-        "description": "カラマツ林と清流が彩る上流への散策路。秋の色彩や白銀の冬景色の中、野生動物の足跡を観察しながら歩ける。",
+        "description": "カラマツ林と清流が続く、上流への散策路。",
         "googleMapsQuery": "天塩川温泉 渓谷 散策路"
       }
     ],
-    "description": "北海道北部を流れる天塩川の河畔に立つ温泉地で、1泊してゆっくり湯に向き合う滞在が基本スタイルだ。札幌駅からバスに乗り、天塩川沿いの湯宿へ向かう。天塩川温泉は柔らかな泉質が特徴で、川の瀬音が窓越しに届く環境の中、1日2回の入浴でじっくり体をほぐせる。天塩川歴史資料館では、流域の漁業や炭鉱産業の歩みをたどりながら、アイヌ文化の考古資料や往時の生活道具を見学できます。天塩川源流部の渓谷歩道はカラマツ林と清流が続く散策路で、冬は白銀の景色の中、野生動物の足跡を追いながら歩けます。車がなくても各スポットをまとめて回れる立地だ。雪原に滲む湯宿の灯り。",
-    "catch": "天塩川温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "北海道中川郡中川町字開新にある温泉。札幌駅からバスに乗り、天塩川沿いの湯宿へ向かう。天塩川歴史資料館は、天塩川流域の漁業や炭鉱産業の歩みを伝える資料館だ。",
+    "catch": "北海道北部、天塩川河畔の温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -114142,7 +114104,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -114196,7 +114157,7 @@
       {
         "name": "びふか温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bifuka_spa_2011.JPG/500px-Bifuka_spa_2011.JPG",
-        "description": "氷点下の露天風呂が名物。眉が凍るほどの冷気の中、熱い湯に浸かって雪景色を眺める極上の対比を味わえる。",
+        "description": "びふかアイランド内にある温泉。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -114206,12 +114167,12 @@
       },
       {
         "name": "美深町農業遺産体験施設",
-        "description": "開拓期から続く農業の営みを伝える体験施設。農機具や農村生活の展示から、泥炭地農業という特殊な産業を学べる。",
+        "description": "開拓期から続く農業の営みを伝える体験施設。",
         "googleMapsQuery": "美深町農業遺産 びふか温泉"
       },
       {
         "name": "音威子府村の黒い潮吹き井戸",
-        "description": "メタンガスを含む地下水が吹き出す鉱泉で、硫黄臭と黒ずんだ岩肌が大地のエネルギーを伝える。",
+        "description": "",
         "googleMapsQuery": "音威子府村 潮吹き井戸 黒い泉",
         "imageUrl": "/images/spots/gen_北海_びふか温泉/2.jpg",
         "imageCredit": {
@@ -114223,7 +114184,7 @@
       },
       {
         "name": "びふか町の針葉樹林帯散策路",
-        "description": "トドマツ・カラマツ林を巡るスノーシューコースで、粉雪をまとった樹氷林の中を歩くことができる。",
+        "description": "トドマツ・カラマツの樹氷林があるコース。",
         "googleMapsQuery": "びふか温泉 針葉樹林 散策路",
         "imageUrl": "/images/spots/gen_北海_びふか温泉/3.jpg",
         "imageCredit": {
@@ -114234,8 +114195,8 @@
         }
       }
     ],
-    "description": "北海道北部の美深町にある温泉地・びふか温泉の周辺には、トドマツやカラマツの樹氷林がある。氷点下の外気の中、熱い湯に浸かりながら雪景色を眺めるという対比が鮮烈で、眉が凍るほどの冷気にさらされながらも体の芯から温まる。周辺では、トドマツやカラマツの樹氷林を歩くスノーシューコースも整備されており、冬の北海道の自然を体で知ることができます。美深町農業遺産体験施設では泥炭地農業という特殊な産業の歴史を展示から学べます。拠点は札幌駅で、東京から約11時間6分。1泊して温泉に2回入り、部屋でゆっくり過ごす滞在がよく合う。冬の防寒は本気で。氷点下の露天で凍てつく眉。",
-    "catch": "びふか温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "北海道北部の美深町にある温泉地・びふか温泉の周辺には、トドマツやカラマツの樹氷林がある。拠点は札幌駅で、東京から約11時間6分が目安。",
+    "catch": "北海道北部、美深町の温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -114993,7 +114954,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -115047,7 +115007,7 @@
       {
         "name": "雷電温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Raiden_Onsen_1.jpg/1280px-Raiden_Onsen_1.jpg",
-        "description": "日本海の波が岩に砕ける断崖の温泉地。数軒の宿が並ぶ静かな環境で、海と雪景色を前にした湯浴みを楽しめる。",
+        "description": "日本海の断崖にある温泉地。",
         "imageCredit": {
           "author": "Totti",
           "license": "CC BY-SA 4.0",
@@ -115057,17 +115017,17 @@
       },
       {
         "name": "雷電火山群",
-        "description": "硫黄ガスが立ち昇り、黒い火山岩が連なる活火山帯で、地表の火山活動を間近に観察できる。",
+        "description": "雷電温泉の近くにある、硫黄ガスが噴き出す火山地帯。",
         "googleMapsQuery": "昭和新山 室蘭"
       },
       {
         "name": "地獄谷展望台",
-        "description": "火山性ガスが噴き出す峡谷に設けられた展望台で、硫黄の香りと白い湯気が立ちのぼる。冬は氷柱と湯気が交錯する光景を見ることができる。",
+        "description": "",
         "googleMapsQuery": "地獄谷 室蘭 展望台"
       }
     ],
-    "description": "日本海の断崖に数軒の宿が並ぶ北海道の雷電温泉は、近くに硫黄ガスが噴き出す火山地帯がある小さな温泉地だ。札幌駅を起点に、バスまたはレンタカーで向かうことができる。冬はスタッドレスタイヤが必須で、宿は早めに予約を押さえておきたい。東京からは約9時間4分の道のりだ。岩に砕ける波と雪に覆われた崖を正面に見ながら湯に浸かる体験が、この地ならではの魅力。近くには硫黄ガスが噴き出す火山地帯があり、黒い岩盤が剥き出しになった地表を間近で観察できる。冬季は湯気と氷柱が交錯する地獄谷展望台も迫力がある。おすすめは1泊して朝晩2回の湯浴みを楽しむ過ごし方だ。波音だけが響く、断崖の夜。",
-    "catch": "雷電温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "日本海の断崖に数軒の宿が並ぶ北海道の雷電温泉は、近くに硫黄ガスが噴き出す火山地帯がある温泉地だ。\n札幌駅を起点に、バスまたはレンタカーで向かうことができる。\n東京からは約9時間4分が目安だ。",
+    "catch": "日本海の断崖に宿が並ぶ温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -118325,7 +118285,7 @@
     "spots": [
       {
         "name": "支笏湖",
-        "description": "日本有数の透明度を誇る湖。冬は凍った湖面に穴釣りの風景が広がり、夜は星空との共演で深藍色に輝く姿を望める。",
+        "description": "北海道千歳市にある湖。",
         "googleMapsQuery": "支笏湖 千歳市",
         "imageUrl": "/images/spots/gen_北海_支笏湖いとう温泉/1.jpg",
         "imageCredit": {
@@ -118337,7 +118297,7 @@
       },
       {
         "name": "モラップキャンプ場展望台",
-        "description": "湖全体を眼下に望む展望台。樹齢300年超のトドマツ林に囲まれ、冬の朝靄に浮かぶ湖面のコントラストが幻想的。",
+        "description": "湖全体を望む展望台。",
         "googleMapsQuery": "モラップキャンプ場展望台 千歳市",
         "imageUrl": "/images/spots/gen_北海_支笏湖いとう温泉/2.jpg",
         "imageCredit": {
@@ -118349,12 +118309,12 @@
       },
       {
         "name": "恵庭岳",
-        "description": "支笏湖の南にそびえる標高1319メートルの活火山。整備された登山道を登れば、頂上から支笏湖と樽前山を望める。",
+        "description": "支笏湖の南にある標高1319メートルの活火山。",
         "googleMapsQuery": "恵庭岳登山道 千歳市"
       }
     ],
-    "description": "支笏湖温泉は、北海道千歳市にある湖畔の温泉地だ。日本有数の透明度を誇る支笏湖のほとりに立ち、冬がベストシーズン。支笏湖いとう温泉について、宿の営業状況は公式で確認できません。冬には湖上に穴釣りの風景が現れ、モラップキャンプ場展望台では樹齢300年超のトドマツ林に囲まれた湖全体を眼下に収められる。南にそびえる恵庭岳は標高1319メートルの活火山で、整備された登山道から支笏湖と樽前山を見渡せる。青と白だけが残る冬の湖岸。",
-    "catch": "冬の支笏湖の岸には、青と白だけが残っていた。",
+    "description": "支笏湖温泉は、北海道千歳市にある湖畔の温泉地だ。\n南にある恵庭岳は標高1319メートルの活火山で、登山道がある。",
+    "catch": "北海道千歳市の湖畔の温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -118684,7 +118644,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -118738,7 +118697,7 @@
       {
         "name": "伊達温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Date_spa_2011.JPG/500px-Date_spa_2011.JPG",
-        "description": "内浦湾を望む湯処。昆布出汁のような磯の香りが漂う湯に浸かり、伊達の穏やかな光の中でゆったり過ごせる。",
+        "description": "内浦湾を望む湯処。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -118748,7 +118707,7 @@
       },
       {
         "name": "伊達市のふるさと美術館",
-        "description": "明治の開拓民の生活用具や古文書、民具を展示。交易地として栄えた伊達の歴史を体感でき、館窓から温泉郷を見下ろせる。",
+        "description": "明治の開拓民の生活用具や古文書、民具を展示。",
         "googleMapsQuery": "伊達市のふるさと美術館 北海道伊達市",
         "imageUrl": "/images/spots/gen_北海_伊達温泉/1.jpg",
         "imageCredit": {
@@ -118760,7 +118719,7 @@
       },
       {
         "name": "噴火湾パノラマパーク",
-        "description": "展望台から噴火湾を一望し、晴天時は駒ヶ岳も。季節の野草や冬の雪景色も味わえる。",
+        "description": "噴火湾を望む展望台のある公園。",
         "googleMapsQuery": "噴火湾パノラマパーク 伊達市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hunkawan_Panorama_Park_Panorama-kan_2014.JPG/1280px-Hunkawan_Panorama_Park_Panorama-kan_2014.JPG",
         "imageCredit": {
@@ -118771,8 +118730,8 @@
         }
       }
     ],
-    "description": "北海道伊達市にある温泉地。内浦湾に面した穏やかな気候で知られ、冬でも雪が少ないことから「北海道の湘南」と呼ばれる。札幌駅を起点にバスでアクセスできる。伊達温泉は内浦湾を望む湯処で、海を眺めながらゆったり浸かれる。噴火湾パノラマパークは標高150mの丘に広がる公園で、展望台から噴火湾と晴れた日の駒ヶ岳を一望できる。伊達市のふるさと美術館では、明治の開拓民が使った生活用具や民具を展示しており、交易地として栄えた伊達の歴史に触れられます。1泊して温泉に2回入り、部屋でゆっくり過ごすのが定番の滞在スタイルだ。冬の静かな湾岸に、湯と景色だけが残る。",
-    "catch": "伊達温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "北海道伊達市にある温泉地。\n札幌駅を起点にバスでアクセスできる。\n伊達温泉は内浦湾を望む湯処だ。\n伊達市のふるさと美術館では、明治の開拓民の生活用具や古文書、民具を展示している。",
+    "catch": "内浦湾を望む伊達市の湯処",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -120149,7 +120108,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -120199,7 +120157,7 @@
       {
         "name": "西山荘",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Seizanso%2C_Ibaraki_05.jpg/500px-Seizanso%2C_Ibaraki_05.jpg",
-        "description": "徳川光圀が晩年を過ごした茅葺き屋根の隠居所で、門をくぐると水戸黄門ゆかりの空間を歩くことができる。",
+        "description": "徳川光圀が晩年を過ごした茅葺き屋根の隠居所。",
         "imageCredit": {
           "author": "Σ64",
           "license": "CC BY 4.0",
@@ -120209,12 +120167,12 @@
       },
       {
         "name": "大子町歴史民俗資料館",
-        "description": "江戸時代の生活道具や農具を展示。時間の積もった木造建屋の中で、地域の昔の暮らしぶりに思いを馳せられる。",
+        "description": "江戸時代の生活道具や農具を展示。",
         "googleMapsQuery": "大子町歴史民俗資料館"
       }
     ],
-    "description": "茨城県常陸太田市にある西山荘は、水戸藩主・徳川光圀が晩年を過ごした茅葺き屋根の隠居所。木立に囲まれた敷地に一歩入れば、光圀ゆかりの空間をそのまま歩ける。水戸駅を起点にバスで向かうのが基本で、東京からは約2時間10分でアクセスできる。年中無休。訪問前に確認しておきたい。大子町歴史民俗資料館では江戸時代の農具や生活道具を展示し、地域の暮らしぶりを伝えている。見どころが分散しているので、1泊してゆっくり巡るのに向いた場所だ。茅葺きの屋根の下、静かな時間。",
-    "catch": "西山荘で見どころが多く、1泊してゆっくり巡る",
+    "description": "茨城県常陸太田市にある西山荘は、水戸藩主・徳川光圀が晩年を過ごした茅葺き屋根の隠居所だ。\n水戸駅を起点にバスで向かい、東京からは約2時間10分が目安だ。\n大子町歴史民俗資料館では、江戸時代の農具や生活道具を展示している。",
+    "catch": "徳川光圀が晩年を過ごした茅葺き屋根の隠居所",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -120956,7 +120914,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -121006,7 +120963,7 @@
       {
         "name": "笠間稲荷神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Haiden_of_Kasama_Inari_Shrine01.jpg/500px-Haiden_of_Kasama_Inari_Shrine01.jpg",
-        "description": "石畳の両脇に樹齢400年以上の杉の巨木が並ぶ日本三大稲荷のひとつ。深い静けさの中で参拝の時間を過ごせる。",
+        "description": "石畳の両脇に樹齢400年以上の杉の巨木が並ぶ日本三大稲荷のひとつ。",
         "imageCredit": {
           "author": "On-chan",
           "license": "CC BY-SA 3.0",
@@ -121016,17 +120973,17 @@
       },
       {
         "name": "笠間陶芸の里",
-        "description": "採掘地の赤土を使った笠間焼の工房群で、ろくろが回る音を聞きながら素地の質感を間近で観察できる。",
+        "description": "赤土を使った笠間焼の工房が集まる。",
         "googleMapsQuery": "笠間陶芸の里 茨城"
       },
       {
         "name": "笠間城跡",
-        "description": "神社から徒歩圏内の城址。石垣が残る天守台から笠間の町並みと筑波山を望み、二の丸跡では季節の野草も楽しめる。",
+        "description": "神社から徒歩圏内の城跡。石垣が残る。",
         "googleMapsQuery": "笠間城跡 茨城県笠間市"
       }
     ],
-    "description": "茨城県笠間市に鎮座する笠間稲荷神社は、日本三大稲荷のひとつに数えられる古社だ。石畳の参道両脇には樹齢400年以上の杉の巨木が並び、参拝の場として長く人を集めてきた。東京から約1時間54分。笠間駅からは徒歩約23分、タクシーなら5分ほどで着く。神社の周辺には見どころが続き、笠間陶芸の里では赤土を使った笠間焼の工房が集まり、制作の様子を間近で見学できます。神社から徒歩圏の笠間城跡には石垣が残り、天守台からは筑波山と町並みを見渡せます。土日は混むため、午前中の早い時間に動くと快適だ。頭上へ伸びる杉の梢と、石畳の参道。",
-    "catch": "笠間稲荷神社で見どころが多く、1泊してゆっくり巡る",
+    "description": "茨城県笠間市に鎮座する笠間稲荷神社は、日本三大稲荷のひとつに数えられる古社だ。\n石畳の参道両脇に樹齢400年以上の杉の巨木が並ぶ。\n笠間駅からは徒歩約23分が目安、タクシーなら約5分が目安。東京からは約1時間54分が目安だ。\n笠間陶芸の里には、赤土を使った笠間焼の工房が集まる。\n神社から徒歩圏の笠間城跡には石垣が残る。",
+    "catch": "茨城県笠間市の日本三大稲荷のひとつ",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -121154,7 +121111,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -121204,7 +121160,7 @@
       {
         "name": "鹿島神宮",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Kashima-jingu_haiden-1.JPG/500px-Kashima-jingu_haiden-1.JPG",
-        "description": "樹齢数百年の杉並木が続く常陸国一宮。湿った木の香り漂う薄明かりの参道を、奥宮までたどる参拝が味わい深い。",
+        "description": "樹齢数百年の杉並木が続く常陸国一宮。",
         "imageCredit": {
           "author": "Saigen Jiro",
           "license": "CC0",
@@ -121214,17 +121170,17 @@
       },
       {
         "name": "鹿島神宮の参道商店街",
-        "description": "江戸期から続く参詣文化を伝える参道に、老舗が軒を連ねる。暖簾や焼き菓子の香りとともに、歴史ある通りを歩くことができる。",
+        "description": "江戸期から続く参詣文化を伝える参道に、老舗が軒を連ねる。",
         "googleMapsQuery": "鹿島神宮参道商店街 茨城"
       },
       {
         "name": "北浦遊歩道",
-        "description": "北浦沿いの散策路。夕刻の湖面の輝きや羽を休める季節の野鳥を眺め、清々しい湖風に吹かれて歩ける。",
+        "description": "北浦沿いの散策路。",
         "googleMapsQuery": "北浦遊歩道 茨城県鹿嶋市"
       }
     ],
-    "description": "茨城県に鎮座する常陸国一宮。東京から特急で約1時間50分、水戸駅からバスで現地へ向かえる。境内の中心が鹿島神宮で、樹齢数百年の杉並木が参道から奥宮まで続く。石畳を踏みながら木立の中を進む参拝路は奥宮まで往復1時間以上かかるため、時間に余裕を持って訪れたい。参道商店街には老舗が軒を連ね、江戸期から続く参詣文化の風情を歩いて体感できる。北浦遊歩道は湖沿いの散策路で、季節の野鳥を間近に観察できる。見どころが多く、1泊推奨。杉木立の先、奥宮への長い道。",
-    "catch": "鹿島神宮で見どころが多く、1泊してゆっくり巡る",
+    "description": "茨城県に鎮座する常陸国一宮。\n東京からの所要は約1時間50分が目安。\n樹齢数百年の杉並木が参道から奥宮まで続く。",
+    "catch": "常陸国一宮・鹿島神宮",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -122879,7 +122835,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -122933,7 +122888,7 @@
       {
         "name": "那須温泉郷",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Deer%27s_Spa%2C_Nasu-Yumoto.jpg/1280px-Deer%27s_Spa%2C_Nasu-Yumoto.jpg",
-        "description": "標高1000〜1600mに点在する十数の温泉街。硫黄の香りの中、露天風呂から那須連峰を眺めて湯浴みできる。",
+        "description": "標高1000〜1600mに点在する十数の温泉街。",
         "imageCredit": {
           "author": "Miyuki Meinaka",
           "license": "CC BY-SA 4.0",
@@ -122943,7 +122898,7 @@
       },
       {
         "name": "那須ロープウェイ",
-        "description": "茶臼岳山麓から山頂付近まで約6分の空中散歩。眼下の町並みや平野を見渡し、晴天時は太平洋まで視界に入る。",
+        "description": "",
         "googleMapsQuery": "那須ロープウェイ",
         "imageUrl": "/images/spots/gen_栃木_那須温泉郷/1.jpg",
         "imageCredit": {
@@ -122955,17 +122910,17 @@
       },
       {
         "name": "那須湖",
-        "description": "噴火口跡に生まれた小さな湖で、遊歩道から季節や天候によって濃淡を変える水面を眺めることができる。",
+        "description": "",
         "googleMapsQuery": "那須湖"
       },
       {
         "name": "那須動物王国",
-        "description": "広大な敷地に動物の生態を再現した施設。鳴き声や動き、生息環境ごとの香りの違いを五感で体験できる。",
+        "description": "",
         "googleMapsQuery": "那須動物王国"
       }
     ],
-    "description": "栃木県北部に位置する那須温泉郷は、標高1,000〜1,600mの高原に十数の温泉街が点在する湯の地だ。那須塩原駅から送迎バスを利用すると便利で、東京からは約2時間37分でアクセスできる。見どころの筆頭は那須ロープウェイで、山麓から山頂付近まで約6分で上がり、晴天時には太平洋まで視界に収まる。那須連峰を望む露天風呂での湯浴みは冬が特に良く、雪景色の中で湯に浸かる時間は格別だ。宿「那須温泉 山楽」は大正12年創業。昭和天皇が訪れた御用邸と同じ湯を引く名宿で、那須塩原駅西口から送迎が出ている（完全予約制）。冷気の中、湯けむりがゆれる夜。",
-    "catch": "那須温泉郷で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "栃木県北部に位置し、標高1,000〜1,600mの高原に十数の温泉街が点在する。\n東京からは約2時間37分が目安。\n宿の那須温泉 山楽は大正12年創業で、那須塩原駅西口から送迎バスがある（完全予約制）。",
+    "catch": "栃木県北部の高原に点在する温泉街",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -124180,7 +124135,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "見どころが多く、1泊してゆっくり巡る",
     "tags": [
       "観光",
       "自然"
@@ -124230,7 +124184,7 @@
       {
         "name": "日光杉並木",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8%E8%A1%97%E9%81%93_20130522_-_panoramio.jpg/500px-%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8%E8%A1%97%E9%81%93_20130522_-_panoramio.jpg",
-        "description": "日光・例幣使・会津西の三街道に続く並木。観光客の少ない例幣使街道なら、早朝の静けさの中を歩ける。",
+        "description": "日光・例幣使・会津西の三街道に続く並木。",
         "imageCredit": {
           "author": "690 Noda",
           "license": "CC BY 3.0",
@@ -124240,7 +124194,7 @@
       },
       {
         "name": "いろは坂",
-        "description": "奥日光へ向かう48カーブの山道。紅葉期は杉林と相まって鮮やかなオレンジと赤に染まり、迫力ある景観が続く。",
+        "description": "奥日光へ向かう48カーブの山道。",
         "googleMapsQuery": "いろは坂 栃木県日光市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Irohazaka_%2852506196693%29.jpg/1280px-Irohazaka_%2852506196693%29.jpg",
         "imageCredit": {
@@ -124252,7 +124206,7 @@
       },
       {
         "name": "日光東照宮",
-        "description": "徳川家康を祀る社殿。杉の巨木に囲まれた参道の奥に漆黒と金箔の建築が現れ、国宝・重文の建造物群を巡れる。",
+        "description": "徳川家康を祀る社殿。",
         "googleMapsQuery": "日光東照宮 栃木県日光市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Kamijinko%2C_T%C5%8Dsh%C5%8D-g%C5%AB%2C_Nikko%2C_South_view_20190423_1.jpg/1280px-Kamijinko%2C_T%C5%8Dsh%C5%8D-g%C5%AB%2C_Nikko%2C_South_view_20190423_1.jpg",
         "imageCredit": {
@@ -124264,7 +124218,7 @@
       },
       {
         "name": "二荒山神社",
-        "description": "男体山の山頂祭祀所。苔むした石段と樹齢600年超の杉が並ぶ表参道を、湿度を帯びた空気の中で歩ける。",
+        "description": "男体山の山頂祭祀所。",
         "googleMapsQuery": "二荒山神社 日光市",
         "imageUrl": "/images/spots/gen_栃木_日光杉並木/3.jpg",
         "imageCredit": {
@@ -124275,8 +124229,8 @@
         }
       }
     ],
-    "description": "栃木県日光市に立つ、樹齢400年超の杉が約37kmにわたり連なる並木道。国の特別天然記念物だ。日光・例幣使・会津西の三街道にまたがり、宇都宮駅からバスで各エリアへ移動できる。東京からは約2時間10分。日光東照宮は杉の巨木に囲まれた参道の奥に漆黒と金箔の社殿群が現れ、国宝・重要文化財の建造物を一度に巡れる。二荒山神社の表参道には樹齢600年超の杉が並び、苔むした石段が続く。秋のいろは坂は48カーブの山道がオレンジと赤に染まり、杉林との対比が際立つ。観光客の少ない例幣使街道は早朝の散策に向いている。古木の列が空を覆う道。",
-    "catch": "日光杉並木で見どころが多く、1泊してゆっくり巡る",
+    "description": "栃木県日光市に立つ、樹齢400年超の杉が約37kmにわたり連なる並木道。\n国の特別天然記念物。\n日光・例幣使・会津西の三街道にまたがる。\n東京からは約2時間10分が目安。",
+    "catch": "樹齢400年超の杉が連なる並木道",
     "requiresCar": false,
     "type": "destination",
     "subType": "sight",
@@ -127779,7 +127733,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -127833,7 +127786,7 @@
       {
         "name": "法師温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hoshi_Onsen.jpg/1280px-Hoshi_Onsen.jpg",
-        "description": "山峡に湧く古湯で、木造浴舎から湯煙が立ち上り、湯音だけが響く湯治場の面影を残す。",
+        "description": "",
         "imageCredit": {
           "author": "photo: Qurren (talk) Taken with Canon IXY 430F (Digital IXUS 245 HS)",
           "license": "CC BY-SA 3.0",
@@ -127843,7 +127796,7 @@
       },
       {
         "name": "法師温泉 長寿館",
-        "description": "明治期の木造建築を今に残す宿。硫黄と鉄分を含む源泉の岩風呂に浸かり、独特の温もりと香りを堪能できる。",
+        "description": "明治期の木造建築を今に残す宿。",
         "googleMapsQuery": "法師温泉長寿館 長野原町",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/%E6%B3%95%E5%B8%AB%E6%B8%A9%E6%B3%89%E9%95%B7%E5%AF%BF%E9%A4%A8%E7%8E%84%E9%96%A2%EF%BC%92Img923.jpg/1280px-%E6%B3%95%E5%B8%AB%E6%B8%A9%E6%B3%89%E9%95%B7%E5%AF%BF%E9%A4%A8%E7%8E%84%E9%96%A2%EF%BC%92Img923.jpg",
         "imageCredit": {
@@ -127855,7 +127808,7 @@
       },
       {
         "name": "鬼岩公園",
-        "description": "利根川沿いに奇岩が連なる公園。川風が削った造形美を眺め、崖上の展望台から川谷の深さを体感できる。",
+        "description": "利根川沿いに奇岩が連なる公園。",
         "googleMapsQuery": "鬼岩公園 長野原町",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/%E9%AC%BC%E5%B2%A9%E5%85%AC%E5%9C%92_-_panoramio.jpg/1280px-%E9%AC%BC%E5%B2%A9%E5%85%AC%E5%9C%92_-_panoramio.jpg",
         "imageCredit": {
@@ -127867,7 +127820,7 @@
       },
       {
         "name": "スメ樹園",
-        "description": "樹齢100年超の栗の古木が並ぶ里山。秋は実りの香り、冬は枝の透け感を楽しみ、地元産の栗菓子も買える。",
+        "description": "樹齢100年超の栗の古木が並ぶ里山。",
         "googleMapsQuery": "スメ樹園 長野原町",
         "imageUrl": "/images/spots/gen_群馬_法師温泉/3.jpg",
         "imageCredit": {
@@ -127878,8 +127831,8 @@
         }
       }
     ],
-    "description": "群馬県北部、三国街道沿いに湧く山峡の古湯だ。一軒宿・法師温泉 長寿館は創業150年を数え、国登録有形文化財の木造浴舎が今も現役で使われている。看板浴場「法師乃湯」は玉砂利の底から源泉が自然に湧き出す足元湧出の構造で、単純硫黄泉がゆるやかに満ちる。明治期の木造天井を仰ぎながら湯に浸かる時間は、山峡の宿ならではの落ち着きがある。東京からは約2時間27分。上毛高原駅からバスに乗り、猿ヶ京で乗り換えて法師温泉バス停で下車する。冬、雪をいただいた木々が窓の外に並ぶ。古い板張りの廊下を歩く夜。",
-    "catch": "法師温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "群馬県北部、三国街道沿いに湧く山峡の古湯。\n一軒宿の法師温泉 長寿館は創業150年で、国登録有形文化財の木造浴舎が今も使われている。\n東京からは約2時間27分が目安。\n上毛高原駅からバスに乗り、猿ヶ京で乗り換えて法師温泉バス停で下車する。",
+    "catch": "群馬県北部・三国街道沿いの一軒宿の古湯",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -128627,7 +128580,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -128681,7 +128633,7 @@
       {
         "name": "奥美利河温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Oku-Pirika_spa_gaikan.jpg",
-        "description": "無色透明の湯の底で砂が指先に触れる、素朴な露天風呂。川の冷気と森の中で、湯浴みをゆっくり楽しめる。",
+        "description": "",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -128691,12 +128643,12 @@
       },
       {
         "name": "奥美利河温泉駅",
-        "description": "無人の小さな駅舎が残る秘湯の駅で、冬には粉雪が吹き溜まる鉄路の終端に位置し、昭和の面影をとどめる。",
+        "description": "",
         "googleMapsQuery": "奥美利河温泉駅 北海道"
       },
       {
         "name": "美利河ダム",
-        "description": "温泉上流のダム施設。冬は湖面全体が氷結し、白い平面と雪山が一体となる絶景や氷上の野鳥の足跡を観察できる。",
+        "description": "温泉上流のダム施設。",
         "googleMapsQuery": "美利河ダム 北海道留萌市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pirica_Dam.JPG/1280px-Pirica_Dam.JPG",
         "imageCredit": {
@@ -128707,8 +128659,8 @@
         }
       }
     ],
-    "description": "北海道後志地方にある奥美利河温泉は、深い森と川に抱かれた一軒宿の秘湯で、無色透明の湯が湧く。札幌駅を起点にバスまたはレンタカーで向かう。東京からは約8時間38分。無色透明の湯が湧き、浴槽の底では砂が指先にふれる素朴な浴感が特徴で、川の冷気が漂う浴場に森の音だけが満ちる。上流の美利河ダムは冬に湖面全体が氷結し、白い平面と雪山が渾然と重なる。無人化された奥美利河温泉駅の駅舎にも粉雪が吹き溜まり、昭和の面影を残す。湯に浸かり、部屋で休む。雪に埋もれた1泊に向いた場所だ。砂底の湯と、白く静まる冬の森。",
-    "catch": "奥美利河温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "北海道瀬棚郡今金町美利河にある温泉。\n札幌駅を起点にバスまたはレンタカーで向かう。\n東京からは約8時間38分が目安。",
+    "catch": "北海道今金町美利河にある温泉",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -128833,7 +128785,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -128887,7 +128838,7 @@
       {
         "name": "オホーツクオムイ温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hotel_Hinode_gaikan.JPG/500px-Hotel_Hinode_gaikan.JPG",
-        "description": "オホーツク海を望む丘の上の湯。鉄分を帯びた褐色の源泉が肌に染み込み、窓の外の流氷期の空を眺めて浸かれる。",
+        "description": "オホーツク海を望む丘の上の温泉。褐色の源泉が湧く。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -128897,7 +128848,7 @@
       },
       {
         "name": "大見有機農場",
-        "description": "有機野菜の農園兼農家レストラン。採れたての野菜をそのまま調理した料理で、北海道の大地の恵みを味わえる。",
+        "description": "有機野菜の農園兼農家レストラン。",
         "googleMapsQuery": "大見有機農場 北海道紋別郡大見",
         "imageUrl": "/images/spots/gen_北海_オホーツクオムイ温泉/1.jpg",
         "imageCredit": {
@@ -128909,7 +128860,7 @@
       },
       {
         "name": "海浜公園キャンプ場",
-        "description": "オホーツク海に面した広大な公園。冬は流氷観察の拠点となり、白一色に統一された海景の壮大さを体感できる。",
+        "description": "オホーツク海に面した公園。",
         "googleMapsQuery": "海浜公園キャンプ場 北海道紋別郡",
         "imageUrl": "/images/spots/gen_北海_オホーツクオムイ温泉/2.jpg",
         "imageCredit": {
@@ -128920,8 +128871,8 @@
         }
       }
     ],
-    "description": "オホーツク海を望む丘の上の温泉地。褐色の源泉が湧く。鉄分を帯びたその湯は窓越しに流氷期の空と海を正面に見ながら浸かれる独特の環境で、大きなホテルも派手な施設もなく、温泉を2回入ってゆっくり過ごす1泊が旅の基本形だ。近くには有機野菜の農場が営むレストランがあり、採れたての野菜をそのまま調理した料理を出している。海浜公園は冬の流氷観察の拠点となり、白一色の海景を正面に収める。アクセスは札幌駅を起点にバスを利用。東京からの移動は約11時間13分。褐色の湯と流氷の空、静かな丘の一夜。",
-    "catch": "オホーツクオムイ温泉で温泉に2回入って、部屋でゆっくりして…",
+    "description": "オホーツク海を望む丘の上の温泉地で、褐色の源泉が湧く。アクセスは札幌駅を起点にバスを利用し、東京からの所要は約11時間13分が目安。近くに有機野菜の農園兼農家レストランの大見有機農場がある。",
+    "catch": "オホーツク海を望む丘の上の温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -129246,7 +129197,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -129300,7 +129250,7 @@
       {
         "name": "塩別温泉",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Shiobetsu-turuturu-Onsen_2009.jpg/500px-Shiobetsu-turuturu-Onsen_2009.jpg",
-        "description": "林道の先に湧く北海道の秘湯。鉱物臭が森に満ちる湯に浸かれば、夜は星が手の届く距離に見え、湯が肌をやさしく包む。",
+        "description": "林道の先に湧く北海道の温泉。",
         "imageCredit": {
           "author": "Soica2001 (talk)",
           "license": "Public domain",
@@ -129310,7 +129260,7 @@
       },
       {
         "name": "塩別川",
-        "description": "温泉街を流れる清流。夏は川沿いの遊歩道でトドマツやダケカンバの林と冷涼な水音を楽しめ、秋は紅葉が鮮烈だ。",
+        "description": "温泉街を流れる川。川沿いに遊歩道が整備され、夏はトドマツやダケカンバの林を歩ける。",
         "googleMapsQuery": "塩別川 北海道"
       },
       {
@@ -129325,8 +129275,8 @@
         }
       }
     ],
-    "description": "北海道・北見市の山あいに湧く温泉地だ。林道を抜けた先に湯が湧く。札幌駅を起点に、東京からは約10時間29分。塩別温泉は鉱物臭が漂う野趣豊かな湯で、冬は雪に囲まれながら夜空を仰げる。温泉街を流れる塩別川の沿いには遊歩道が整備され、夏はトドマツやダケカンバの林を歩ける。留辺蘂町の山中に立つ北の大地の水族館は、1978年開設の淡水魚専門施設で、2012年に建て替えられた。1泊して湯に2度浸かり、あとは部屋で過ごす——そんな使い方が合う宿だ。雪原の奥、白く立ちのぼる湯。",
-    "catch": "塩別温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "北海道・北見市の山あいに湧く温泉地で、林道を抜けた先に湯が湧く。札幌駅を起点に、東京からの所要は約10時間29分が目安。塩別川沿いには遊歩道が整備され、夏はトドマツやダケカンバの林を歩ける。留辺蘂町には1978年開設の淡水魚専門施設、北の大地の水族館がある。",
+    "catch": "北見市の山あいに湧く温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -131092,7 +131042,6 @@
     "isStayable": true,
     "_generated": true,
     "_source": "wikipedia",
-    "stayDescription": "温泉に2回入って、部屋でゆっくりして寝る",
     "tags": [
       "温泉",
       "自然",
@@ -131172,7 +131121,7 @@
       },
       {
         "name": "猿賀神社",
-        "description": "平川市の旧尾上町に鎮座する神社で、本殿は青森県の重宝に指定されており、地域を代表する歴史的な社殿を有する。",
+        "description": "平川市の旧尾上町に鎮座する神社で、本殿は青森県の重宝に指定されている。",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kagamigaike_and_Munakata_Shrine.jpg/500px-Kagamigaike_and_Munakata_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "imageCredit": {
           "author": "掬茶",
@@ -131182,8 +131131,8 @@
         }
       }
     ],
-    "description": "青森県平川市に位置する小さな温泉地。新青森駅からバスでアクセスでき、東京からは約6時間20分ほどで着く。古い木張りの床が印象的だ。同じ旧碇ヶ関村には、弘前藩の関所を再現した碇ヶ関御関所があり、街道の要衝として栄えた土地の歴史を伝えている。冬に訪れると、雪に覆われた集落の静けさの中で朝湯をゆっくり楽しめる。おすすめの滞在は1泊で、温泉に2回入り部屋でくつろぐのがよい過ごし方。雪の朝、湯上がりに外へ出る清々しさ。",
-    "catch": "相乗温泉で温泉に2回入って、部屋でゆっくりして寝る",
+    "description": "青森県にある小さな温泉地。新青森駅からバスでアクセスでき、東京からの所要は約6時間20分が目安。旧碇ヶ関村には、弘前藩の関所を再現した碇ヶ関御関所がある。",
+    "catch": "青森県の小さな温泉地",
     "requiresCar": false,
     "type": "destination",
     "subType": "onsen",
@@ -138524,7 +138473,7 @@
       "和歌山"
     ],
     "weight": 1.45,
-    "description": "大山祇神社は全国の山祇神社の総本社で、境内に樹齢2600年と伝わる大楠が立つ。しまなみ海道のちょうど真ん中にある島だ。多々羅しまなみ公園は全長1,480mの多々羅大橋の袂にあり、橋を下から見上げられる。今治市大三島美術館は瀬戸内海を正面に望む立地にある。斜面はみかん畑だ。直売所で買うと安い。WAKKAは海辺に立つツーリズムの拠点で、しまなみ海道を走る人がよく使う。拠点は今治駅、島へは大三島BSまでバス。",
+    "description": "しまなみ海道の真ん中にある島で、大山祇神社の境内には樹齢2600年と伝わる大楠が立つ。多々羅しまなみ公園は全長1,480mの多々羅大橋の袂にあり、今治市大三島美術館は瀬戸内海を正面に望む立地にある。斜面はみかん畑で、直売所で買うと安い。拠点は今治駅で、島へは大三島BSまでバス。",
     "tags": [
       "離島",
       "寺社",
@@ -138535,7 +138484,7 @@
       {
         "name": "大山祇神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ohyamazumi_Shrine_Haiden.JPG/500px-Ohyamazumi_Shrine_Haiden.JPG",
-        "description": "境内に樹齢2600年と伝わる大楠がそびえる古社で、鳥居をくぐると厳かな時間が流れる。",
+        "description": "境内に樹齢2600年と伝わる大楠がある神社。",
         "imageCredit": {
           "author": "Mika-wa-Taro",
           "license": "CC BY-SA 3.0",
@@ -138546,7 +138495,7 @@
       {
         "name": "今治市大三島美術館",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/View_of_Imabari_City_Omishima_Art_Museum.jpg/500px-View_of_Imabari_City_Omishima_Art_Museum.jpg",
-        "description": "瀬戸内海を正面に望む立地の美術館。窓の外に海がそのまま広がり、作品と絶景を一度に楽しめる。",
+        "description": "瀬戸内海を正面に望む立地の美術館。",
         "imageCredit": {
           "author": "そらみみ",
           "license": "CC BY-SA 4.0",
@@ -138557,7 +138506,7 @@
       {
         "name": "多々羅しまなみ公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tatara_Bridge_from_Roadside_Station_%22Imabari_City_Tatara_Shimanami_Park%22_2.jpg/1280px-Tatara_Bridge_from_Roadside_Station_%22Imabari_City_Tatara_Shimanami_Park%22_2.jpg",
-        "description": "全長1480mの多々羅大橋の袂にある公園。間近で見上げる橋のスケールは圧巻で、自転車での立ち寄りに最適。",
+        "description": "全長1480mの多々羅大橋の袂にある公園。",
         "imageCredit": {
           "author": "そらみみ",
           "license": "CC BY-SA 4.0",
@@ -138653,7 +138602,7 @@
       "couple",
       "friends"
     ],
-    "catch": "しまなみ海道の中心、大山祇神社と穏やかな海。",
+    "catch": "しまなみ海道の真ん中にある島、大山祇神社",
     "primary": [
       "寺社",
       "離島"
@@ -138666,7 +138615,7 @@
     "hasDirectFlight": false,
     "mapPoint": "大山祇神社",
     "subType": "island",
-    "stayDescription": "神社を参拝し、夕暮れの多々羅大橋を自転車で渡る。翌朝は港の朝市へ。",
+    "stayDescription": "WAKKAは海辺に立つツーリズムの拠点。",
     "hubCity": "今治",
     "stayPriority": "medium",
     "representativeStation": "今治駅",
@@ -139230,7 +139179,7 @@
       "八戸"
     ],
     "weight": 1.5,
-    "description": "駅舎が茅葺きなのは日本でここだけだ。改札の先には囲炉裏があり、本物の火が燃えている。駅前には足湯もあり、列車を待つあいだに浸かれる。塔のへつりは駅から徒歩20分。「へつり」は南会津の方言で断崖のことで、大川の侵食が作った奇景が続く。大内宿は茅葺きの家が並ぶ江戸時代の宿場町で、通りに電線も看板も自販機もない。藤龍館は全12室、大川渓谷沿いに立ち、駅から徒歩約7分。新白河駅から無料の送迎バスが出る（前日までに要予約）。",
+    "description": "駅舎が茅葺きなのは日本でここだけで、改札の先には囲炉裏がある。駅前には足湯がある。塔のへつりは駅から徒歩約20分が目安で、「へつり」は南会津の方言で断崖のこと。大内宿は茅葺きの家が並ぶ江戸時代の宿場町で、通りに電線も看板も自販機もない。藤龍館は全12室、大川渓谷沿いに立ち、駅から徒歩約7分が目安。新白河駅から無料の送迎バスが出る（前日までに要予約）。",
     "tags": [
       "温泉",
       "秘境",
@@ -139242,7 +139191,7 @@
       {
         "name": "湯野上温泉駅（茅葺き屋根）",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Yunokamionsen_Station.png/500px-Yunokamionsen_Station.png",
-        "description": "日本唯一の茅葺き屋根の駅舎。改札を抜けると囲炉裏に本物の火が燃えていて、旅情が一気に高まる。",
+        "description": "日本唯一の茅葺き屋根の駅舎。改札の先に囲炉裏がある。",
         "imageCredit": {
           "author": "Ff2249",
           "license": "CC0",
@@ -139253,7 +139202,7 @@
       {
         "name": "塔のへつり",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%E5%A1%94%E3%81%AE%E3%81%B8%E3%81%A4%E3%82%8A.JPG/500px-%E5%A1%94%E3%81%AE%E3%81%B8%E3%81%A4%E3%82%8A.JPG",
-        "description": "駅から徒歩20分ほど。「へつり」は南会津の方言で断崖のこと。大川の侵食が生んだ奇景を間近に望める。",
+        "description": "駅から徒歩約20分が目安。「へつり」は南会津の方言で断崖のこと。",
         "imageCredit": {
           "author": "Qwert1234",
           "license": "CC BY-SA 4.0",
@@ -139264,7 +139213,7 @@
       {
         "name": "大内宿",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/%E5%A4%A7%E5%86%85%E5%AE%BF_-_panoramio_%286%29.jpg/1280px-%E5%A4%A7%E5%86%85%E5%AE%BF_-_panoramio_%286%29.jpg",
-        "description": "茅葺き屋根の家々が連なる江戸時代の宿場町。電線も看板も自販機もない通りで、時代を遡る感覚を味わえる。",
+        "description": "茅葺き屋根の家々が連なる江戸時代の宿場町。通りに電線も看板も自販機もない。",
         "imageCredit": {
           "author": "くろふね",
           "license": "CC BY 3.0",
@@ -139360,7 +139309,7 @@
       "couple",
       "friends"
     ],
-    "catch": "茅葺き屋根の駅を降りると、温泉が待っていた。",
+    "catch": "日本唯一の茅葺き屋根の駅舎がある温泉地",
     "primary": [
       "温泉",
       "秘境"
@@ -139374,7 +139323,7 @@
     "hasDirectFlight": false,
     "mapPoint": "塔のへつり",
     "subType": "onsen",
-    "stayDescription": "駅の足湯で旅の疲れを癒し、宿で奥会津の山の幸を食べる。翌日は塔のへつりへ。",
+    "stayDescription": "藤龍館は全12室、大川渓谷沿いに立つ。新白河駅から無料の送迎バスが出る（前日までに要予約）。",
     "hubCity": "湯野上温泉",
     "stayPriority": "high",
     "representativeStation": "会津若松駅",
@@ -139473,7 +139422,7 @@
       "別府"
     ],
     "weight": 1.4,
-    "description": "佐伯は大分県でいちばん面積の広い市で、江戸初期に毛利高政が築いた山城の跡・佐伯城跡がある。石段を登ると番匠川と城下町が見渡せる。やよいの里には弥生時代の竪穴住居が復元されていて、実際に立つと想像より大きい。豊後二見ヶ浦は海上の大岩ふたつをしめ縄で結んだ夫婦岩。魚は「佐伯のあじ」が全国ブランドで、関アジや関サバを出す店もある。佐伯は大分県でいちばん面積の広い市でもある。拠点は佐伯駅。周辺を回るなら、駅前でレンタカーを借りるのが早い。",
+    "description": "大分県の佐伯市にある旅先で、県内でいちばん面積の広い市。\n江戸初期に毛利高政が築いた山城の跡・佐伯城跡、弥生時代の竪穴住居が復元されたやよいの里、海上の大岩二つをしめ縄で結んだ夫婦岩の豊後二見ヶ浦がある。\n拠点は佐伯駅。",
     "tags": [
       "海",
       "魚",
@@ -139483,12 +139432,12 @@
     "spots": [
       {
         "name": "やよいの里",
-        "description": "復元された竪穴住居が並ぶ弥生時代の遺跡。実際に立つと想像以上の迫力で、古代の暮らしを体感できる。"
+        "description": "復元された竪穴住居が並ぶ弥生時代の遺跡。"
       },
       {
         "name": "佐伯城跡",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/%E4%BD%90%E4%BC%AF%E5%9F%8E%E6%AB%93%E9%96%80_%EF%BC%8F_%E4%BD%90%E4%BC%AF%E5%9F%8E%E8%B7%A1_-_panoramio.jpg",
-        "description": "江戸初期に毛利高政が築いた山城の跡で、石段を登りきると番匠川と城下町を一望できる。",
+        "description": "江戸初期に毛利高政が築いた山城の跡。",
         "imageCredit": {
           "author": "shikabane taro",
           "license": "CC BY 3.0",
@@ -139499,7 +139448,7 @@
       {
         "name": "豊後二見ヶ浦",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Bungo_Futamigaura.jpg/500px-Bungo_Futamigaura.jpg",
-        "description": "海上の大岩二つがしめ縄で結ばれた夫婦岩。三重の二見浦に劣らない迫力の景観を静かに眺められる。",
+        "description": "海上の大岩二つがしめ縄で結ばれた夫婦岩。",
         "imageCredit": {
           "author": "STA3816",
           "license": "CC BY-SA 3.0",
@@ -139585,7 +139534,7 @@
       "couple",
       "friends"
     ],
-    "catch": "リアス式海岸の奥、魚が旨すぎる港町。",
+    "catch": "大分県の港町",
     "primary": [
       "海",
       "魚"
@@ -139599,7 +139548,6 @@
     "hasDirectFlight": false,
     "mapPoint": "豊後二見ヶ浦",
     "subType": "urban",
-    "stayDescription": "地元の居酒屋で佐伯のあじと焼酎。翌朝は市場で朝ごはんを食べる漁師町の朝。",
     "hubCity": "佐伯",
     "stayPriority": "medium",
     "representativeStation": "佐伯駅",
@@ -142293,7 +142241,7 @@
       "和歌山",
       "鳥取"
     ],
-    "description": "鳥取県北東部の日本海沿いに連なる景勝地で、岩美駅が起点となる。大阪から約3時間10分。現地を広く回るには車が欠かせない。浦富海岸島めぐり遊覧船は乗船約40分・大人1,800円で、出港直後から船底越しに海底が透けて見えるほどの透明度に圧倒される。岩肌と光と水が混ざり合う色彩が眼前に迫り、山陰の海のイメージを大きく塗り替える。城原海岸は人声の届かない入り江で、白い玉砂利が透き通った水越しにはっきりと見える。網代港は観光地図に載らない漁師の暮らしが続く港だ。海岸沿いの民宿では、港で揚がった魚が夕食に並ぶ。岩と光が溶け合う、山陰の青。",
+    "description": "鳥取県北東部の日本海沿いに連なる海岸で、岩美駅が起点となる。\n大阪から約3時間10分が目安。\n現地を広く回るには車が必要。",
     "tags": [
       "海",
       "絶景",
@@ -142302,15 +142250,15 @@
     "spots": [
       {
         "name": "浦富海岸島めぐり遊覧船",
-        "description": "出港してすぐ、船底から海底が見えるほどの透明度に驚かされる。"
+        "description": "岩美町浦富にある島めぐりの遊覧船。"
       },
       {
         "name": "城原海岸",
-        "description": "人声の届かない静かな入り江。透き通った水越しに白い玉砂利が見え、波音だけを聞いて過ごせる。"
+        "description": "岩美町城原にある海岸。"
       },
       {
         "name": "網代港",
-        "description": "浦富海岸の奥に佇む漁港。朝の競りの余韻が漂う桟橋で、観光地図に載らない生活の海に触れられる。"
+        "description": "岩美町網代にある漁港。"
       }
     ],
     "shinkansenAccess": false,
@@ -142381,7 +142329,7 @@
       "couple",
       "friends"
     ],
-    "catch": "岩と松と青い海が織りなす山陰海岸の絶景を歩いて楽しむ。",
+    "catch": "鳥取県岩美町の日本海沿いの浦富海岸",
     "primary": [
       "海",
       "絶景",
@@ -142392,7 +142340,6 @@
     "hasDirectFlight": false,
     "mapPoint": "浦富海岸",
     "subType": "sea",
-    "stayDescription": "海岸沿いの民宿で、港で揚がった魚を夕食にゆっくり味わう。",
     "hubCity": "岩美",
     "stayPriority": "medium",
     "representativeStation": "岩美駅",
@@ -147926,7 +147873,7 @@
       "新潟"
     ],
     "weight": 1,
-    "description": "新潟県の柏崎では、閻魔堂の縁日を起源とする「えんま市」が毎年6月15日前後の3日間開かれる。日本海に浮かぶ岩礁の静けさ、稜線がくっきり見える米山の朝。この町にはその全部がある。1300年以上前に開かれたとも言われる閻魔堂の縁日を起源とする「えんま市」は、毎年6月15日前後の3日間だけの祭りだ。えんま市の時期は駐車場が激混みなので、信越本線・柏崎駅まで電車で来るのがラク。郊外を巡るならレンタカーが便利だ。",
+    "description": "新潟県柏崎市の日本海に面した港町。\n閻魔堂の縁日を起源とする「えんま市」が毎年6月15日前後の3日間開かれる。\n米山と鯛の浦がある。",
     "tags": [
       "海",
       "祭",
@@ -147936,7 +147883,7 @@
       {
         "name": "柏崎えんま市",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Kashiwazaki_Enma-dori_Shopping_Street_May2021.jpg/1280px-Kashiwazaki_Enma-dori_Shopping_Street_May2021.jpg",
-        "description": "毎年6月15日前後の3日間だけ開かれる縁日。開設1300年以上前ともいわれ、立ち並ぶ露店のにぎわいを歩ける。",
+        "description": "毎年6月15日前後の3日間だけ開かれる縁日。開設は1300年以上前ともいわれる。",
         "imageCredit": {
           "author": "Drph17",
           "license": "CC BY 4.0",
@@ -147947,7 +147894,7 @@
       {
         "name": "鯛の浦",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Tainoura.jpg/1280px-Tainoura.jpg",
-        "description": "市街から車で約20分の乗り場から、約30分の遊覧船へ。",
+        "description": "柏崎市街から車で約20分が目安の乗り場から、約30分が目安の遊覧船が出る。",
         "imageCredit": {
           "author": "Suikotei",
           "license": "CC BY-SA 4.0",
@@ -147958,7 +147905,7 @@
       {
         "name": "米山",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Yoneyama_001.jpg/500px-Yoneyama_001.jpg",
-        "description": "麓から望む姿から「新潟の富士山」と呼ばれる山。水野林道コースから入山し、本格的な登山を楽しめる。",
+        "description": "麓から望む姿から「新潟の富士山」と呼ばれる山で、標高は993m。",
         "imageCredit": {
           "author": "shin115",
           "license": "CC BY-SA 3.0",
@@ -148061,7 +148008,6 @@
     "hasDirectFlight": false,
     "mapPoint": "柏崎えんま市",
     "subType": null,
-    "stayDescription": "港町の夕暮れと花火を楽しむ夏旅。海沿いの宿で日本海の幸を味わう。",
     "hubCity": "新潟",
     "stayPriority": "medium",
     "representativeStation": "柏崎駅",
@@ -148814,7 +148760,7 @@
       "高崎"
     ],
     "weight": 1,
-    "description": "神奈川県南西部に位置する温泉地で、JR湯河原駅からバスで温泉街へアクセスできる。東京から約1時間30分。川沿いに旅館が連なる湯河原温泉街は派手さがなく、足湯に浸かりながら落ち着いた湯治気分を味わえる。藤木川沿いに広がる万葉公園では、緑の中を川音とともに散策できる。湯河原駅から徒歩約10分の城願寺は観光客が少なく、境内のビャクシンの大木が存在感を放つ。宿の湯河原温泉源泉上野屋は創業三百余年、国登録有形文化財の木造建築に自家源泉「傷の湯」を引く。橋の上から見上げる、川沿いの旅館に立ちのぼる湯気。",
+    "description": "神奈川県南西部に位置する温泉地。\nJR湯河原駅からバスで温泉街へ行ける。\n東京から約1時間30分が目安。",
     "tags": [
       "温泉",
       "自然",
@@ -148824,7 +148770,7 @@
       {
         "name": "湯河原温泉街",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/TsukimiBashi2004-12.jpg/500px-TsukimiBashi2004-12.jpg",
-        "description": "川沿いに旅館が並び、橋の上から湯気が見える通り。派手さのない温泉情緒を、足湯に浸かりながら味わえる。",
+        "description": "JR湯河原駅から徒歩15分またはバス5分が目安の温泉街。",
         "imageCredit": {
           "author": "unknown",
           "license": "Public domain",
@@ -148834,11 +148780,11 @@
       },
       {
         "name": "万葉公園",
-        "description": "藤木川沿いに位置する万葉集にちなんだ公園で、川音を聞きながら緑の園内を散策できる。"
+        "description": "湯河原町宮上にある公園。"
       },
       {
         "name": "城願寺",
-        "description": "湯河原駅から歩いて10分ほど、観光客の少ない静かな寺。境内に入るとビャクシンの大木が目に飛び込んでくる。",
+        "description": "湯河原駅から徒歩約10分が目安の寺。",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Juniperus_chinensis_at_Joganji_temple._around_the_root.jpg/1280px-Juniperus_chinensis_at_Joganji_temple._around_the_root.jpg",
         "imageCredit": {
           "author": "さかおり",
@@ -148928,7 +148874,7 @@
       "couple",
       "friends"
     ],
-    "catch": "万葉集にも詠まれた歴史ある温泉地",
+    "catch": "神奈川県南西部の温泉地",
     "primary": [
       "温泉",
       "自然",
@@ -148939,7 +148885,7 @@
     "hasDirectFlight": false,
     "mapPoint": "湯河原温泉街",
     "subType": null,
-    "stayDescription": "万葉の湯と文豪の宿に身を沈める1泊。落ち着いた温泉郷の旅。",
+    "stayDescription": "湯河原温泉 源泉 上野屋は創業三百余年で、国登録有形文化財の木造建築に自家源泉「傷の湯」を引く。",
     "hubCity": "東京",
     "stayPriority": "medium",
     "representativeStation": "湯河原駅",
@@ -150375,7 +150321,7 @@
       "姫路"
     ],
     "weight": 1,
-    "description": "兵庫県たつの市に位置する龍野は、薄口醤油発祥の地として知られる醸造の町だ。白壁の蔵が連なる街並みを歩くと、ヒガシマル醤油の工場が今も現役で稼働している。最寄りは本竜野駅で、大阪から約1時間30分。入場料は無料の龍野城は天守閣の高さが約12メートルと小ぶりながら、石垣を背にした城下の景観が落ち着いている。童謡「赤とんぼ」を作詞した三木露風の生家が残る童謡の里も見逃せない。半日でも蔵の街並み・龍野城・童謡の里の3か所を無理なく巡れる。白壁と蔵の連なり。",
+    "description": "兵庫県たつの市に位置する龍野は、薄口醤油発祥の地として知られる醸造の町だ。\n最寄りは本竜野駅で、大阪から約1時間30分が目安。",
     "tags": [
       "歴史",
       "街歩き",
@@ -150385,7 +150331,7 @@
       {
         "name": "醤油蔵の街並み",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Kadocho_Yuasa_2025-10_ac_%281%29.jpg/500px-Kadocho_Yuasa_2025-10_ac_%281%29.jpg",
-        "description": "着いてまず感じるのは、甘くて深くて少し懐かしい醤油の香り。ヒガシマル醤油の工場が残る蔵の町を歩ける。",
+        "description": "ヒガシマル醤油の工場が残る蔵の町。",
         "imageCredit": {
           "author": "Asturio Cantabrio",
           "license": "CC BY-SA 4.0",
@@ -150396,7 +150342,7 @@
       {
         "name": "龍野城",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Tatsuno_castle01s2040.jpg/500px-Tatsuno_castle01s2040.jpg",
-        "description": "石垣を背にした城下の風情も楽しめる。",
+        "description": "兵庫県たつの市龍野町上霞城にある城。",
         "imageCredit": {
           "author": "663highland",
           "license": "CC BY 2.5",
@@ -150407,7 +150353,7 @@
       {
         "name": "童謡の里",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Douyou_no_Sato_Tatsuno_Oct_2025.jpg/1280px-Douyou_no_Sato_Tatsuno_Oct_2025.jpg",
-        "description": "童謡「赤とんぼ」を作詞した三木露風の故郷。生家が残るエリアを歩き、歌の生まれた風土に触れられる。",
+        "description": "童謡「赤とんぼ」を作詞した三木露風の故郷。",
         "imageCredit": {
           "author": "Chacmool",
           "license": "CC BY-SA 4.0",
@@ -150507,7 +150453,7 @@
     "hasDirectFlight": false,
     "mapPoint": "醤油蔵の街並み",
     "subType": null,
-    "stayDescription": "醤油蔵と童謡の里を巡る、半日でも満喫できる日帰り旅。",
+    "stayDescription": "日帰りの旅先。",
     "hubCity": "神戸",
     "stayPriority": "medium",
     "representativeStation": "本竜野駅",
@@ -154958,7 +154904,7 @@
       "北見"
     ],
     "weight": 1.3,
-    "description": "北海道・弟子屈町にある摩周湖は、外輪山に囲まれた透明度の高いカルデラ湖だ。霧に覆われやすい湖として知られ、晴れた日に現れる深い青は見る者を引きつける。摩周駅からバスで第一展望台へアクセスできる。第一展望台は駐車場から歩いて2〜3分で湖面と対面できるポイントで、湖を見下ろす視界が広い。第三展望台は第一展望台から車で10分、駐車無料で訪れやすく、霧の晴れた朝に深い藍色の水面を望める。摩周湖の伏流水が湧き出ているとされる神の子池も、合わせて立ち寄る旅程が組みやすい。ベストシーズンは秋。東京からは釧路空港経由で約2時間55分。晴れた朝の湖面。",
+    "description": "北海道・弟子屈町にある摩周湖は、外輪山に囲まれたカルデラ湖だ。\n摩周駅からバスで第一展望台へアクセスできる。\n東京からは釧路空港経由で約2時間55分が目安。\n第一展望台、第三展望台、神の子池がある。",
     "tags": [
       "絶景",
       "自然",
@@ -154968,7 +154914,7 @@
       {
         "name": "第一展望台",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Hokkaido%2C_Japan%2C_Lake_Mash%C5%AB%2C_2008.jpg/500px-Hokkaido%2C_Japan%2C_Lake_Mash%C5%AB%2C_2008.jpg",
-        "description": "駐車場から歩いて2〜3分で湖面と対面できる展望台。思わず声が出るほどの青い湖を見下ろせる。",
+        "description": "駐車場から徒歩約2〜3分が目安の展望台。",
         "imageCredit": {
           "author": "Miya.m",
           "license": "CC BY-SA 3.0",
@@ -154979,7 +154925,7 @@
       {
         "name": "第三展望台",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Mashuko_lake_%E6%91%A9%E5%91%A8%E6%B9%96_%283535208677%29.jpg",
-        "description": "霧の晴れた朝には深い藍色の水面を望める。",
+        "description": "第一展望台から車で約10分が目安の展望台。",
         "imageCredit": {
           "author": "Yamaguchi Yoshiaki from Japan",
           "license": "CC BY-SA 2.0",
@@ -154990,7 +154936,7 @@
       {
         "name": "神の子池",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Kaminoko_ike.JPG/1280px-Kaminoko_ike.JPG",
-        "description": "摩周湖の伏流水が湧き出ているとされる池。「カムイトー(神の湖)」に由来する名の神秘的な水辺を訪ねられる。",
+        "description": "摩周湖の伏流水が湧き出ているとされる池。",
         "imageCredit": {
           "author": "100yen",
           "license": "CC BY-SA 3.0",
@@ -155104,7 +155050,7 @@
       "couple",
       "friends"
     ],
-    "catch": "霧が晴れた瞬間に、信じられないほど青い湖が現れた。",
+    "catch": "弟子屈町のカルデラ湖",
     "primary": [
       "絶景",
       "自然"
@@ -155116,7 +155062,6 @@
     "hasDirectFlight": true,
     "mapPoint": "第一展望台",
     "subType": null,
-    "stayDescription": "霧の摩周湖と神の子池を訪ね、川湯温泉の湯治旅に泊まる。",
     "hubCity": "弟子屈",
     "stayPriority": "high",
     "representativeStation": "摩周駅",
@@ -157968,7 +157913,7 @@
       "和歌山"
     ],
     "weight": 1.4,
-    "description": "自転車を漕ぐたび海が近づく。橋の上に立てば瀬戸内海の島々が眼下に広がり、顔に当たる風と潮の匂いに旅の実感が湧く。移動そのものが目的になる、しまなみ海道ならではの体験だ。多々羅大橋の自転車レーンでは主塔から吊られたケーブルが空へ弧を描き、亀老山展望公園や大山祇神社にも立ち寄れる。レンタサイクルは一般車3,000円/日、eバイク8,000円/日。坂が多いのでeバイクが心強く、島ごとのサイクリングポートで休憩もしやすい。尾道駅で自転車を借り、対岸の今治で返せる。",
+    "description": "しまなみ海道は、広島県と愛媛県にまたがる。\n多々羅大橋、亀老山展望公園、大山祇神社に立ち寄れる。\nレンタサイクルは一般車3,000円/日、eバイク8,000円/日。\n尾道駅で自転車を借り、対岸の今治で返せる。",
     "tags": [
       "絶景",
       "海",
@@ -157979,7 +157924,7 @@
       {
         "name": "多々羅大橋",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/%E5%A4%9A%E3%80%85%E7%BE%85%E5%A4%A7%E6%A9%8B.jpg/1280px-%E5%A4%9A%E3%80%85%E7%BE%85%E5%A4%A7%E6%A9%8B.jpg",
-        "description": "しまなみ海道を代表する斜張橋。自転車レーンから、空へ弧を描くケーブルと広島・愛媛の県境を渡れる。",
+        "description": "愛媛県今治市と広島県尾道市にまたがり、自転車専用レーンがある橋。",
         "imageCredit": {
           "author": "00340",
           "license": "CC BY-SA 3.0",
@@ -157990,7 +157935,7 @@
       {
         "name": "亀老山展望公園",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Hakata-Oshima_Bridge_-_Iyooosima01.jpg/500px-Hakata-Oshima_Bridge_-_Iyooosima01.jpg",
-        "description": "標高307mの大島の山頂展望台。上りはきついが、瀬戸内海の多島美を一望できる絶景スポット。",
+        "description": "標高307mの大島の山頂展望台。",
         "imageCredit": {
           "author": "Dokudami",
           "license": "CC BY-SA 4.0",
@@ -158001,7 +157946,7 @@
       {
         "name": "大山祇神社",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ohyamazumi_Shrine_Haiden.JPG/500px-Ohyamazumi_Shrine_Haiden.JPG",
-        "description": "大三島に鎮座する全国の三嶋神社の総本社で、樹々に覆われた荘厳な境内をゆっくり参拝できる。",
+        "description": "愛媛県今治市大三島町にある神社。",
         "imageCredit": {
           "author": "Mika-wa-Taro",
           "license": "CC BY-SA 3.0",
@@ -158104,7 +158049,7 @@
       "couple",
       "friends"
     ],
-    "catch": "橋を渡るたびに、瀬戸内海の島が一つずつ増えていく。",
+    "catch": "広島県と愛媛県のサイクリングルート",
     "primary": [
       "絶景",
       "海",
@@ -158117,7 +158062,7 @@
     "hasDirectFlight": true,
     "mapPoint": "亀老山展望公園",
     "subType": null,
-    "stayDescription": "瀬戸内の島々を橋でつなぎながら自転車で旅し、しまなみの宿で海の幸を堪能する。",
+    "stayDescription": "2泊の旅程が組める。\n宿の例はHOTEL CYCLE（ONOMICHI U2）。",
     "hubCity": "尾道",
     "stayPriority": "high",
     "representativeStation": "尾道駅",
@@ -163233,8 +163178,8 @@
       "秘境"
     ],
     "weight": 1.5,
-    "description": "熊野灘に高さ約80mの岩壁が立つ三重県の楯ヶ崎は、六角形の柱状節理が積み重なった断崖だ。六角形の柱状節理が積み重なった断崖で、周囲は約550mある。海からのほうがよく見えるので、遊覧船で近づくのが一般的だ。陸から行く場合は海食崖の上の遊歩道をたどることになるが、木の根と岩が交互に現れる道で足元は滑りやすい。岬の先端には立石崎灯台が立つ。麓の遊木漁港には土産屋も食堂もなく、漁師が網を手入れしている。古くは熊野の神域の端として畏れられた場所だ。歩きやすい靴で向かいたい。拠点は尾鷲駅。",
-    "catch": "柱のような岩が海に立ち並ぶ光景に言葉を失った。",
+    "description": "熊野灘に岩壁が立つ三重県の楯ヶ崎は、六角形の柱状節理が積み重なった断崖だ。\n周囲は約550mある。\n海からのほうがよく見えるので、遊覧船で近づくのが一般的だ。\n陸から行く場合は海食崖の上の遊歩道をたどる。\n岬の先端には立石崎灯台が立つ。\n拠点は尾鷲駅。",
+    "catch": "熊野灘の柱状節理の断崖",
     "requiresCar": false,
     "hotelLinks": {
       "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5113ee4b.8662cfc5.5113ee4c.119de89a/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Fmie%2F",
@@ -163262,16 +163207,16 @@
     "spots": [
       {
         "name": "立石崎灯台",
-        "description": "岬の先端にぽつんと立つ白い小さな灯台。楯ヶ崎へ向かう道の分岐から立ち寄れ、観光地離れした静かな海の景色を独り占めできる。"
+        "description": "岬の先端に立つ灯台。"
       },
       {
         "name": "海岸遊歩道",
-        "description": "海食崖の上をたどる遊歩道で、足下に白い飛沫が上がり、荒々しい岩肌と太平洋の絶壁を間近に見渡せる。"
+        "description": "海食崖の上をたどる遊歩道。"
       },
       {
         "name": "漁港",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Fishing_port_%28psarolimano%29.JPG/500px-Fishing_port_%28psarolimano%29.JPG",
-        "description": "土産屋も食堂もない静かな遊木漁港。地元の漁師が網を手入れし、猫がくつろぐ。熊野灘の漁の暮らしがそのまま残る立ち寄り先。",
+        "description": "土産屋も食堂もない遊木漁港。漁師が網を手入れしている。",
         "imageCredit": {
           "author": "Valantis Antoniades",
           "license": "CC BY-SA 3.0",
@@ -163282,7 +163227,7 @@
     ],
     "destType": "sight",
     "mapPoint": "楯ヶ崎",
-    "stayDescription": "日帰り向き。遊覧船でのアクセスが一般的。",
+    "stayDescription": "遊覧船でのアクセスが一般的。",
     "tier": "spot",
     "icCard": null,
     "tier2": "spot",
