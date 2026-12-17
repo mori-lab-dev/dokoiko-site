@@ -1,0 +1,28 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "hakuba",
+   "place": "tips／dest.description",
+   "sentence": "白馬駅が玄関口で、山麓の移動には車が必要だ。",
+   "type": "食い違い",
+   "reason": "structured の requiresCar=true と description に合うが、材料の tips には「レンタカーなしでも3エリアを回れる」があり食い違う。断定してよいか要確認。"
+  },
+  {
+   "id": "biei",
+   "place": "tips／dest.description",
+   "sentence": "車が必要で、美瑛駅からレンタカーで移動する。",
+   "type": "食い違い",
+   "reason": "structured の access（美瑛駅からレンタカー）に沿うが、材料の tips・description は「旭川空港か旭川駅／旭川で借りる」としていて借りる場所が食い違う。「美瑛駅から」と断定してよいか要確認。"
+  },
+  {
+   "id": "kaga-onsen",
+   "place": "spot:山中温泉／山中温泉の節",
+   "sentence": "鶴仙渓の遊歩道は、こおろぎ橋〜黒谷橋の範囲。",
+   "type": "食い違い",
+   "reason": "info は「こおろぎ橋〜黒谷橋」だが、材料の description・spot は「こおろぎ橋から芭蕉堂まで」で終点が違う。案は info を出どころとしているが、食い違う地名を使ってよいか要確認。"
+  }
+ ],
+ "ok_count": 408,
+ "total_sentences": 411
+}

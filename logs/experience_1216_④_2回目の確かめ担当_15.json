@@ -1,0 +1,92 @@
+{
+ "ng": [
+  {
+   "id": "shinjou",
+   "place": "dest.description",
+   "sentence": "山形県新庄市の城下町で、最寄りは新庄駅。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "材料は「拠点は新庄駅」・structured.accessStation（起点・拠点）。「最寄り」の記載は材料に無い"
+  },
+  {
+   "id": "takasaki",
+   "place": "dest.description",
+   "sentence": "群馬県高崎市にある旅先で、最寄りは高崎駅。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "材料は「高崎駅を起点」・accessStation。info に「最寄り」は無い"
+  },
+  {
+   "id": "nokogiriyama",
+   "place": "節1 鋸山ロープウェー",
+   "sentence": "最寄りはJR内房線の浜金谷駅で、徒歩約5分が目安だ。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "info は「JR内房線「浜金谷駅」から徒歩約5分」、description は「拠点は浜金谷駅」。「最寄り」の語は材料に無い"
+  },
+  {
+   "id": "toyota-city",
+   "place": "dest.description",
+   "sentence": "最寄りは豊田市駅で、日帰りで動ける。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "材料は「豊田市駅を起点」・accessStation。「最寄り」の記載は無い"
+  },
+  {
+   "id": "kusatsu-shiga",
+   "place": "dest.description",
+   "sentence": "最寄りは草津駅。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "材料は「草津駅を降りると」・accessStation。「最寄り」の記載は無い"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "hokkaido-asahikawa",
+   "place": "節1 旭山動物園 / dest.description",
+   "sentence": "旭山動物園は行動展示で知られる動物園で、旭川の主なスポット。／主なスポットは旭山動物園、旭川ラーメン村、上野ファーム。",
+   "type": "評価（要確認）",
+   "reason": "「主な」の出どころは mainSpot=旭山動物園のみ。3か所を並べて「主な」とするのは材料に無い序列づけの可能性"
+  },
+  {
+   "id": "hokkaido-asahikawa",
+   "place": "tips",
+   "sentence": "バスは本数が少なく、冬は遅延する。",
+   "type": "評価（要確認）",
+   "reason": "tips 由来だが「少ない」「冬は遅延する」は評価・一般化の可能性（本数の数値ではない）"
+  },
+  {
+   "id": "shinjou",
+   "place": "tips",
+   "sentence": "新庄駅周辺は食事処が少なく、昼のみ営業の店も多い。",
+   "type": "評価（要確認）",
+   "reason": "tips 由来。「少ない」「多い」は評価語の可能性。助言部分（12時前に動く）は落としてある"
+  },
+  {
+   "id": "nakatsugawa",
+   "place": "tips",
+   "sentence": "馬籠のバスは本数が少ない。",
+   "type": "評価（要確認）",
+   "reason": "tips 由来。「本数が少ない」は数値でなく評価の可能性"
+  },
+  {
+   "id": "owase",
+   "place": "tips / dest.description",
+   "sentence": "JR紀勢本線は本数が少ない。",
+   "type": "評価（要確認）",
+   "reason": "tips・description に同文あるが、数値でなく評価の可能性"
+  },
+  {
+   "id": "toyota-city",
+   "place": "tips",
+   "sentence": "11月の香嵐渓は渋滞が激しい。",
+   "type": "評価（要確認）",
+   "reason": "tips・description に同趣旨。「激しい」は評価語の可能性"
+  },
+  {
+   "id": "omagari",
+   "place": "節3 角館 見出し／spot名",
+   "sentence": "角館（大仙市隣接）／秋田県仙北市の武家屋敷。",
+   "type": "食い違い（要確認）",
+   "reason": "spot名は「大仙市角館（近隣）」、info の住所は仙北市角館町。見出しの「大仙市隣接」は元の見出し由来だが、材料の地名が食い違う"
+  }
+ ],
+ "ok_count": 440,
+ "total_sentences": 452
+}

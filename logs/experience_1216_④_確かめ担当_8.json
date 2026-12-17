@@ -1,0 +1,176 @@
+{
+ "ng": [
+  {
+   "id": "rausu",
+   "place": "羅臼岳 見出し",
+   "sentence": "標高1661m・往復約10時間の登山",
+   "type": "目安なし",
+   "reason": "往復約10時間は所要時間で、見出しに「目安」が付いていない（本文には付いている）"
+  },
+  {
+   "id": "esashi-hokkaido",
+   "place": "いにしえ街道 見出し",
+   "sentence": "約750mの石畳・江差バスターミナルから徒歩約5分",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "esashi-hokkaido",
+   "place": "旧中村家住宅 本文",
+   "sentence": "入館料は300円だ。",
+   "type": "出どころの無い数字",
+   "reason": "300円は dest.description の1文（「往時の空間を歩ける」を含む混ざった文）にしか無く、info・structured・事実だけの文に無い。3か所一致も満たさない"
+  },
+  {
+   "id": "yamadera",
+   "place": "立石寺 見出し",
+   "sentence": "JR山寺駅から徒歩5分、石段は1015段",
+   "type": "目安なし",
+   "reason": "徒歩5分に「目安」が無い"
+  },
+  {
+   "id": "yamadera",
+   "place": "五大堂展望台 見出し",
+   "sentence": "石段登山口から徒歩約30〜40分",
+   "type": "目安なし",
+   "reason": "徒歩約30〜40分に「目安」が無い"
+  },
+  {
+   "id": "ikaho",
+   "place": "dest.description",
+   "sentence": "石段街下から徒歩約10分の渓流に、赤い河鹿橋がかかる。",
+   "type": "目安なし",
+   "reason": "徒歩約10分に「目安」が無い"
+  },
+  {
+   "id": "gujo-hachiman",
+   "place": "吉田川 見出し",
+   "sentence": "宮ケ瀬橋周辺・郡上八幡駅から徒歩約20分",
+   "type": "目安なし",
+   "reason": "徒歩約20分に「目安」が無い"
+  },
+  {
+   "id": "murakami",
+   "place": "dest.description",
+   "sentence": "村上城跡は登り口から山頂まで約15〜20分の山歩きで、未舗装区間がある。",
+   "type": "目安なし",
+   "reason": "約15〜20分に「目安」が無い"
+  },
+  {
+   "id": "murakami",
+   "place": "spot:村上城跡",
+   "sentence": "登り口から山頂まで約15〜20分。未舗装の箇所がある。",
+   "type": "目安なし",
+   "reason": "約15〜20分に「目安」が無い"
+  },
+  {
+   "id": "ogaki",
+   "place": "dest.description",
+   "sentence": "大垣城は駅から徒歩10分足らず。",
+   "type": "目安なし",
+   "reason": "徒歩10分足らずに「目安」が無い"
+  },
+  {
+   "id": "ogaki",
+   "place": "dest.description",
+   "sentence": "車は不要で、1日あれば主要スポットをひとめぐりできる。",
+   "type": "目安なし",
+   "reason": "「1日あればひとめぐり」は所要時間の記述で「目安」が無い（出どころは description の1文のみ）"
+  },
+  {
+   "id": "ogaki",
+   "place": "spot:大垣城",
+   "sentence": "JR大垣駅から徒歩10分足らずの城。",
+   "type": "目安なし",
+   "reason": "徒歩10分足らずに「目安」が無い"
+  },
+  {
+   "id": "fushimi",
+   "place": "伏見稲荷大社 見出し",
+   "sentence": "京阪伏見稲荷駅から徒歩約5分",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "fushimi",
+   "place": "月桂冠大倉記念館 見出し",
+   "sentence": "京阪中書島駅から徒歩約5分",
+   "type": "目安なし",
+   "reason": "徒歩約5分に「目安」が無い"
+  },
+  {
+   "id": "fushimi",
+   "place": "寺田屋 見出し",
+   "sentence": "京阪中書島駅から徒歩約7分",
+   "type": "目安なし",
+   "reason": "徒歩約7分に「目安」が無い"
+  },
+  {
+   "id": "sakaiminato",
+   "place": "dest.description",
+   "sentence": "拠点は境港駅で、米子駅から「鬼太郎列車」に乗ると約45分・乗り換えなしで着く。",
+   "type": "目安なし",
+   "reason": "約45分に「目安」が無い（tips の案には付いている）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "obihiro",
+   "place": "spot:サンタプレゼントパーク",
+   "sentence": "サンタのモニュメントとツリーがあるスキー場。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは「サンタのモニュメントとツリーが彩るスキー場」（彩る＝比喩を含む）の1文のみ"
+  },
+  {
+   "id": "rausu",
+   "place": "羅臼岳 本文",
+   "sentence": "標高1661mで、コースタイムは往復約10時間が目安の本格登山。",
+   "type": "評価",
+   "reason": "「本格登山」が評価語にあたるか（description・spot の原文にある語）"
+  },
+  {
+   "id": "rausu",
+   "place": "羅臼岳 本文",
+   "sentence": "熊スプレー・ガイド同行を強く推奨している。",
+   "type": "助言",
+   "reason": "info の「※熊スプレー・ガイド同行を強く推奨」をそのまま使用。助言の扱いか要確認"
+  },
+  {
+   "id": "chichibu",
+   "place": "dest.description / dest.stayDescription",
+   "sentence": "秩父鉄道・和銅黒谷駅から無料送迎がある湯宿「和どう」は、秩父七湯最古の和銅鉱泉を引く。",
+   "type": "出どころの無い数字",
+   "reason": "「無料」「和銅黒谷駅」「秩父七湯最古」は description の1文にしか無い。structured は送迎ありのみ（stayDescription の案も同じ送迎の記述）"
+  },
+  {
+   "id": "chichibu",
+   "place": "dest.stayDescription",
+   "sentence": "湯宿「和どう」は、秩父鉄道・和銅黒谷駅から無料送迎がある。",
+   "type": "材料にできない文を材料にした",
+   "reason": "同上。送迎の駅名・無料は description の1文のみ"
+  },
+  {
+   "id": "murakami",
+   "place": "村上城跡 本文",
+   "sentence": "登山口は村上市教育情報センター付近が目安で、往復の所要時間は40〜50分程度。",
+   "type": "目安なし",
+   "reason": "info は「往復40〜50分程度」。「程度」で「目安」の語が無い"
+  },
+  {
+   "id": "tomonoura",
+   "place": "鞆の浦港 本文",
+   "sentence": "福山駅からトモテツバスで約40分が目安で、「鞆の浦」下車すぐ。",
+   "type": "食い違い",
+   "reason": "info は約40分だが、description は「福山駅からバス約30分」で食い違う"
+  },
+  {
+   "id": "tomonoura",
+   "place": "dest.description",
+   "sentence": "玄関口は福山駅で、福山駅からトモテツバスで約40分が目安。",
+   "type": "食い違い",
+   "reason": "同上（description の原文は約30分）"
+  }
+ ],
+ "ok_count": 393,
+ "total_sentences": 417
+}

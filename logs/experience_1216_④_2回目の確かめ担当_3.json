@@ -1,0 +1,57 @@
+{
+ "ng": [
+  {
+   "id": "iya",
+   "place": "落合集落 本文",
+   "sentence": "見学は自由で、住民の生活エリアにつき配慮が必要。",
+   "type": "助言",
+   "reason": "info の「配慮を」という依頼・助言を「配慮が必要」と言い換えて残している。事実だけの行ではない"
+  },
+  {
+   "id": "iya",
+   "place": "dest.description",
+   "sentence": "最寄りの駅は阿波池田駅で、現地の移動には車が必要だ。",
+   "type": "足した事実",
+   "reason": "材料に「最寄り」の記載は無く、阿波池田駅は起点・拠点（structured の gateways/access の乗り換え駅）。「最寄り」への言い換え。材料の description は「阿波池田駅からバスで向かい」でレンタカーの structured と食い違うため、その点でも断定できない"
+  },
+  {
+   "id": "oku-izumo",
+   "place": "tips",
+   "sentence": "最寄りの駅は木次駅。",
+   "type": "足した事実",
+   "reason": "材料では木次駅は「拠点」（description）・accessStation で、「最寄り」とは書かれていない。しかも tips は「松江駅か備後落合駅が起点」と述べており、材料同士が食い違う（起点の駅が違う）のに断定している"
+  },
+  {
+   "id": "tsumago",
+   "place": "妻籠宿本陣 本文",
+   "sentence": "最寄りは南木曽駅で、バスで向かう。",
+   "type": "足した事実",
+   "reason": "妻籠の材料には「最寄り」の記載が無く、南木曽駅は起点（accessStation・「南木曽駅からバスに乗り」）。「最寄り」への言い換え（木曽の description にある「最寄り」は木曽エリアについての記述）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "hikone",
+   "place": "dest.stayDescription",
+   "sentence": "宿は彦根キャッスル リゾート＆スパ。送迎はない。",
+   "type": "足した事実",
+   "reason": "structured の featured_stay_shuttle=false を「送迎はない」と断定している。false が「無い」確認済みなのか「未記載」なのか材料から言い切れない（他ページは false でも送迎に触れていない）"
+  },
+  {
+   "id": "koyasan",
+   "place": "dest.description",
+   "sentence": "山内の移動にはバスを使う。",
+   "type": "足した事実",
+   "reason": "材料は「山内の移動にはバスが便利だ」（評価）。「使う」と事実として言い換えると意味が変わる（徒歩等の可能性）。access の steps にバスは高野山駅→高野山の区間として出る"
+  },
+  {
+   "id": "mashiko",
+   "place": "濱田庄司記念益子参考館 本文",
+   "sentence": "濱田庄司の活動拠点だ。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは spot「濱田庄司記念館」と description の文で、「参考館」と「記念館」が同一施設かは材料に明示が無い（名前の食い違い）"
+  }
+ ],
+ "ok_count": 509,
+ "total_sentences": 516
+}

@@ -1,0 +1,49 @@
+{
+ "ng": [],
+ "confirm": [
+  {
+   "id": "inujima",
+   "place": "dest.description",
+   "sentence": "宝伝港から小型フェリーで約10分が目安で、車が必要なエリアだ。",
+   "type": "食い違い",
+   "reason": "元の説明文は「港への移動には車が必要」で、「車が必要なエリア」に言い換えると意味が広がる。犬島港の info と access.steps には岡山駅・西大寺駅からバスで宝伝港へ行く経路があり、車必須と食い違う。structured の requiresCar は true。"
+  },
+  {
+   "id": "yusuhara",
+   "place": "まちの駅ゆすはら 本文2文目",
+   "sentence": "建物には雲の上のホテルが入っている。",
+   "type": "材料にできない文を材料にした",
+   "reason": "出どころは info の見出し「まちの駅ゆすはら（雲の上のホテル）」の括弧書きだけ。「建物に入っている」という関係は元の体験談本文にしか無く、別の欄に事実だけの文が見当たらない。structured の宿名は「雲の上のホテル別館 マルシェ・ユスハラ」で別の名前。"
+  },
+  {
+   "id": "shikoku-karst",
+   "place": "spot:五段高原",
+   "sentence": "三地点の中で最も草原の奥行きが深く、訪れる人も少ない場所。",
+   "type": "出どころの無い数字",
+   "reason": "「最も草原の奥行きが深い」は主観の比較で、事実だけの文の出どころが弱い。dest.description は「三つのうちで最も人が少なく、草原の奥行きも深い」で、奥行きの最上級は言っていない。"
+  },
+  {
+   "id": "ojika-island",
+   "place": "spot:笛吹浜",
+   "sentence": "小値賀港から自転車で約15分が目安の浜。",
+   "type": "食い違い",
+   "reason": "info は「小値賀港から自転車で約15分」。元の spot は「宿から自転車で15分」。起点が材料同士で食い違う（宿と港）。案は info 側で断定している。"
+  },
+  {
+   "id": "ojika-island",
+   "place": "tips",
+   "sentence": "島内の移動は自転車が基本。レンタサイクルは港近くで借りられ、1,500円／日。",
+   "type": "食い違い",
+   "reason": "tips と dest.description の記述は一致するが、structured の requiresCar は true。島内の移動手段が材料同士で食い違う可能性。"
+  },
+  {
+   "id": "aguni-island",
+   "place": "dest.description",
+   "sentence": "島内の移動には車が必要。",
+   "type": "食い違い",
+   "reason": "dest.description は車が必要と書くが、東海岸ビーチの info は「徒歩またはレンタサイクル推奨」で、南集落・東海岸ビーチは集落から徒歩。材料同士が食い違う可能性（structured の requiresCar は true）。"
+  }
+ ],
+ "ok_count": 402,
+ "total_sentences": 408
+}

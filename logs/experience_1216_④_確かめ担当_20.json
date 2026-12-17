@@ -1,0 +1,113 @@
+{
+ "ng": [
+  {
+   "id": "gen_北海_十勝ヒルズ",
+   "place": "dest.stayDescription",
+   "sentence": "2泊の滞在が想定されている。",
+   "type": "食い違い",
+   "reason": "元・description は「1泊してゆっくり巡る」。structured は stayAllowed=2night（許可される泊数）で、「想定」と断定すると材料同士の食い違いを断定した形になり、元の意味（1泊）も変わる。"
+  },
+  {
+   "id": "gen_北海_かみゆうべつ温泉",
+   "place": "dest.description",
+   "sentence": "札幌を拠点に、東京からは約11時間、名古屋からは約12時間32分の移動となる。",
+   "type": "目安なし",
+   "reason": "所要時間（structured travelTime_minutes_by_departure: 東京660分・名古屋752分由来で数字は一致）だが「目安」が付いていない。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "gen_北海_滝の湯温泉",
+   "place": "dest.description",
+   "sentence": "近くに朱鞠内湖と雨竜川清流公園がある。",
+   "type": "足した事実",
+   "reason": "「近くに」は description で朱鞠内湖にしか使われていない。雨竜川清流公園が近いとは材料に無い（spots にあるだけ）。"
+  },
+  {
+   "id": "gen_北海_滝の湯温泉",
+   "place": "dest.stayDescription",
+   "sentence": "2泊の滞在が可能。",
+   "type": "食い違い",
+   "reason": "structured は stayAllowed=2night だが、description は「1泊して湯に2度浸かり」。泊数の食い違いを断定している可能性。"
+  },
+  {
+   "id": "gen_北海_浜頓別温泉",
+   "place": "dest.stayDescription",
+   "sentence": "2泊の滞在が想定されている。",
+   "type": "食い違い",
+   "reason": "structured の stayAllowed=2night のみが出どころ。「想定されている」は許可の意味と違う言い方で、材料に泊数の記述も他に無い。"
+  },
+  {
+   "id": "gen_北海_十勝川温泉",
+   "place": "tips",
+   "sentence": "帯広空港からのアクセスが起点になる。",
+   "type": "食い違い",
+   "reason": "structured は accessStation=札幌駅。tips の「帯広空港が起点」と食い違う。出どころは tips のみで他の欄と一致しない。"
+  },
+  {
+   "id": "gen_北海_十勝川温泉",
+   "place": "dest.description",
+   "sentence": "太古の植物が溶け込んだ黒い湯は珍しい泉質。",
+   "type": "評価",
+   "reason": "「珍しい」は評価語の疑い（元の description・spot にあるが材料の事実とは言いにくい）。"
+  },
+  {
+   "id": "gen_北海_十勝ヒルズ",
+   "place": "夕暮れの丘 本文",
+   "sentence": "7月は19時ごろ日没のため、閉園後は鑑賞不可。",
+   "type": "時刻",
+   "reason": "info の行そのままだが、日没時刻は営業時間・運行時刻ではない。時刻を入れない決めとの関係を確認。"
+  },
+  {
+   "id": "gen_北海_六花の森",
+   "place": "六花の森 本文・heading",
+   "sentence": "北海道中札内村常盤西3線249-6にある庭園美術館だ。",
+   "type": "食い違い",
+   "reason": "中札内美術村の材料では六花の森の住所が常盤西3線249-2。同じ施設で番地が249-6と249-2に割れている。"
+  },
+  {
+   "id": "gen_北海_中札内美術村",
+   "place": "六花の森 本文",
+   "sentence": "六花の森は北海道河西郡中札内村常盤西3線249-2にある。",
+   "type": "食い違い",
+   "reason": "六花の森の材料では249-6。同じ施設の番地が別のページと食い違う。"
+  },
+  {
+   "id": "gen_北海_上の湯温泉",
+   "place": "spot:上の湯渓谷",
+   "sentence": "温泉背後の渓谷。",
+   "type": "言い換えで意味が変わった",
+   "reason": "元は「温泉街背後の深い渓谷」。「温泉街」を「温泉」に変えており、位置の指す先が変わる。"
+  },
+  {
+   "id": "gen_北海_かみゆうべつ温泉",
+   "place": "spot:湧別町立湖畔公園",
+   "sentence": "サロマ湖畔にある公園。",
+   "type": "足した事実",
+   "reason": "材料は「湖を囲む自然豊かな公園」で、どの湖かは書かれていない（町名と温泉の説明からの推測の疑い）。"
+  },
+  {
+   "id": "gen_北海_神居岩温泉",
+   "place": "sections・description・catch",
+   "sentence": "神居岩温泉は北海道留萌市宮園町の神居岩山麓にある。（dest.description・catch の「留萌市」も同じ）",
+   "type": "食い違い",
+   "reason": "info の住所は留萌市宮園町だが、元の description は「沼田町の奥」。地名が食い違う材料で、案は留萌市と断定している。"
+  },
+  {
+   "id": "gen_北海_上の湯温泉",
+   "place": "八雲町街歩き 本文",
+   "sentence": "道の駅 YOU・遊・もりは北海道二海郡八雲町末広町242-1にあり、…",
+   "type": "食い違い",
+   "reason": "見市温泉の材料では同じ道の駅が末広町168-1・電話0137-62-4352。同じ施設の住所が2つのページで食い違う。"
+  },
+  {
+   "id": "gen_北海_見市温泉",
+   "place": "八雲町市街 本文",
+   "sentence": "道の駅 YOU・遊・もりは北海道二海郡八雲町末広町168-1にある。電話番号は0137-62-4352。",
+   "type": "食い違い",
+   "reason": "上の湯温泉の材料では同じ道の駅が末広町242-1。同上。"
+  }
+ ],
+ "ok_count": 405,
+ "total_sentences": 420
+}

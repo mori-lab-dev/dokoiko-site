@@ -1,0 +1,57 @@
+{
+ "ng": [
+  {
+   "id": "kussharo-ko",
+   "place": "砂湯 本文（案）",
+   "sentence": "摩周駅から砂湯へはバスで向かう。",
+   "type": "足した事実/意味変化",
+   "reason": "材料は dest.description の「摩周駅から湖まではバスか車で約20分」だけ。バスか車の二択を「バス」に絞り、行き先も「湖」から「砂湯」に変えている。砂湯の info にアクセスの行は無い。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "kamogawa",
+   "place": "dest.description（案）",
+   "sentence": "最寄り駅は安房鴨川駅で、東京から特急「わかしお」で約2時間10分が目安。",
+   "type": "足した事実（最寄りの言い換え）",
+   "reason": "元は「安房鴨川駅が玄関口」。structured は accessStation で、材料に「最寄り」の語が無い。玄関口を最寄りに言い換えた疑い。"
+  },
+  {
+   "id": "fuchu-hiroshima",
+   "place": "dest.description（案）ほか",
+   "sentence": "広島県東部、備後地域に位置する府中市は、福山から約30分が目安で府中駅に着く。",
+   "type": "食い違い",
+   "reason": "description・structured は「府中駅」、info（3か所）と同じ案の他の文は「備後府中駅」。同じページで駅名が揺れており、材料同士が食い違う可能性。"
+  },
+  {
+   "id": "misaki-kochi",
+   "place": "竜串海岸 本文（案）",
+   "sentence": "土佐清水駅からはレンタカーで移動し、グラスボートに乗れる。",
+   "type": "足した事実/意味変化",
+   "reason": "材料は「レンタカー必須」「スポット間の公共交通はほぼ無い」で、「土佐清水駅から」レンタカーで行くとは書いていない。起点（accessStation）と組み合わせた推測の疑い。"
+  },
+  {
+   "id": "misaki-kochi",
+   "place": "tips（案）",
+   "sentence": "土佐清水駅から各スポットへはレンタカーで移動する。",
+   "type": "足した事実/意味変化",
+   "reason": "元は「公共交通機関では各スポット間の移動がほぼ無理」で、駅から各スポットへの行き方は述べていない。意味が変わっている疑い。"
+  },
+  {
+   "id": "kamui-misaki",
+   "place": "tips（案）",
+   "sentence": "遊歩道は強風・積雪時に閉鎖されることがある。",
+   "type": "食い違い",
+   "reason": "info は「強風・積雪時に閉鎖」、元の tips は「強風時・雨天時に閉鎖」で、積雪と雨天が食い違う。info を採ったが、材料同士が食い違うのに断定している可能性。"
+  },
+  {
+   "id": "tsumagoi",
+   "place": "dest.stayDescription（案）",
+   "sentence": "1泊向き。",
+   "type": "助言",
+   "reason": "stayAllowed は 1night だが、「向き」は適性を示す言い方で助言・評価に近い。「1泊の旅先」などにとどめるのが安全か。"
+  }
+ ],
+ "ok_count": 475,
+ "total_sentences": 482
+}

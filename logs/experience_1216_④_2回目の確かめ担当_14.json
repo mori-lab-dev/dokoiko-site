@@ -1,0 +1,92 @@
+{
+ "ng": [
+  {
+   "id": "koka",
+   "place": "dest.description",
+   "sentence": "玄関口はJR草津線の甲賀駅。大阪・名古屋から約1時間20分が目安で、車なしで動ける。",
+   "type": "食い違い",
+   "reason": "「車なしで動ける」は description の文だが、tips は「甲賀の移動は車が基本。公共交通だけでは全スポットを回るのは難しい」と食い違う。材料同士が食い違うのに断定している"
+  },
+  {
+   "id": "kishiwada",
+   "place": "岸和田城（節）",
+   "sentence": "岸和田駅が最寄りで、旧紀州街道、だんじり会館とともに城下町にある。",
+   "type": "足した事実",
+   "reason": "材料は「拠点は岸和田駅」（description）・accessStation であり、「最寄り」は言い換え（起点・拠点の言い換えは不可）"
+  },
+  {
+   "id": "kishiwada",
+   "place": "bestSeason",
+   "sentence": "岸和田だんじり祭は9月の第3週末が本番。",
+   "type": "出どころの無い数字",
+   "reason": "「第3週末」は bestSeason の助言まじりの1文にしか無い（3か所一致せず）。「本番」も体験的な言い方"
+  },
+  {
+   "id": "nanto",
+   "place": "dest.description",
+   "sentence": "最寄りは新高岡駅で、現地の移動には車が必要だ。",
+   "type": "足した事実",
+   "reason": "材料は「新高岡駅を起点に」（description）・accessStation。「最寄り」への言い換えは不可"
+  },
+  {
+   "id": "hakusan",
+   "place": "dest.description",
+   "sentence": "車が必要で、最寄りの駅は金沢駅だ。",
+   "type": "足した事実",
+   "reason": "材料は「金沢駅を起点に」（description）・accessStation。「最寄り」への言い換えは不可"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "tondabayashi",
+   "place": "bestSeason",
+   "sentence": "夏（8月1日にPL花火芸術が開催される）。",
+   "type": "要確認",
+   "reason": "bestSeason の「夏」を最適季節として断定。元は「夏一択」の助言まじりの文で、秋の記述とも並ぶ。出どころは info の開催日のみ"
+  },
+  {
+   "id": "higashihiroshima",
+   "place": "賀茂鶴酒造（節）",
+   "sentence": "広島県東広島市西条本町4-31にある、西条を代表する蔵のひとつだ。",
+   "type": "要確認",
+   "reason": "「代表する」が評価語に当たらないか（spot の事実文にある表現）"
+  },
+  {
+   "id": "sukumo",
+   "place": "ビオスの里（節）/spot",
+   "sentence": "宿毛港からフェリーで約70分が目安だ。",
+   "type": "要確認",
+   "reason": "info は約70分、description は「片道1時間ほど」で数字が食い違う（案は70分のみ使用。大人1,350円は description のみ）"
+  },
+  {
+   "id": "minamikyushu",
+   "place": "釜蓋神社（節）",
+   "sentence": "正式名称は射楯兵主神社。",
+   "type": "要確認",
+   "reason": "info は「釜蓋神社（射楯兵主神社）」とだけ書く。「正式名称」は足した断定の可能性"
+  },
+  {
+   "id": "chatan",
+   "place": "アメリカンビレッジ（節）/spot",
+   "sentence": "北谷町の中心スポットだ。",
+   "type": "要確認",
+   "reason": "「中心スポット」は description の混ざった文にしか無い。structured の mainSpot はあるが「中心」は評価・足した事実の可能性"
+  },
+  {
+   "id": "uruma",
+   "place": "勝連城跡（節）",
+   "sentence": "うるま市の主な見どころで、市内は車で移動する。",
+   "type": "要確認",
+   "reason": "「主な見どころ」は mainSpot からの言い換え。評価・足した事実の可能性"
+  },
+  {
+   "id": "joetsu",
+   "place": "高田城址公園（節）",
+   "sentence": "桜の見頃は例年4月上旬ごろだ。",
+   "type": "要確認",
+   "reason": "材料は「桜の時期（4月上旬）」（tips）・bestSeason。「見頃」「例年」は言い換え・足し"
+  }
+ ],
+ "ok_count": 437,
+ "total_sentences": 449
+}

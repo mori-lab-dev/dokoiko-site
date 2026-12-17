@@ -1,0 +1,134 @@
+{
+ "ng": [
+  {
+   "id": "nemuro",
+   "place": "北方領土資料館 spot",
+   "sentence": "根室駅から徒歩約5分の入館無料の資料館。",
+   "type": "目安なし",
+   "reason": "徒歩の所要時間に「目安」が付いていない"
+  },
+  {
+   "id": "nemuro",
+   "place": "dest.description",
+   "sentence": "根室駅から徒歩5分の北方領土資料館は入館無料。",
+   "type": "目安なし",
+   "reason": "徒歩5分に「目安」が付いていない"
+  },
+  {
+   "id": "kashima",
+   "place": "spot:鹿島神宮",
+   "sentence": "JR鹿島神宮駅から徒歩約10分にある神社。",
+   "type": "目安なし",
+   "reason": "徒歩約10分に「目安」が付いていない"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "節見出し 猊鼻渓舟下り",
+   "sentence": "猊鼻渓舟下り｜往復約90分",
+   "type": "目安なし",
+   "reason": "舟に乗る所要時間（往復約90分）に「目安」が付いていない"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "dest.description",
+   "sentence": "見どころは猊鼻渓舟下りで、往復約90分、料金は大人2,000円だ。",
+   "type": "目安なし",
+   "reason": "往復約90分に「目安」が付いていない"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "dest.description",
+   "sentence": "一関から電車で10分足らずの平泉には、世界遺産の中尊寺がある。",
+   "type": "目安なし",
+   "reason": "電車で10分足らずに「目安」が付いていない"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "spot:猊鼻渓舟下り",
+   "sentence": "往復約90分の舟下りで、猊鼻渓駅から徒歩約5分が目安。",
+   "type": "目安なし",
+   "reason": "「往復約90分」の側に目安が付いていない（徒歩約5分にだけ付いている）"
+  },
+  {
+   "id": "ichinoseki-geibikei",
+   "place": "節見出し 厳美渓",
+   "sentence": "厳美渓｜一ノ関駅からバスで約25分",
+   "type": "目安なし",
+   "reason": "バスの所要時間に「目安」が付いていない（本文側は付いている）"
+  },
+  {
+   "id": "akita-semboku",
+   "place": "spot:乳頭温泉郷",
+   "sentence": "田沢湖駅からバスで約50分。7つの温泉宿が山中に点在する。",
+   "type": "目安なし",
+   "reason": "バス約50分に「目安」が付いていない"
+  },
+  {
+   "id": "fukuchiyama",
+   "place": "節本文 大本本部（綾部）",
+   "sentence": "JR山陰本線綾部駅から徒歩約20分、またはタクシーで行ける。",
+   "type": "目安なし",
+   "reason": "徒歩約20分に「目安」が付いていない（見出し側は付いている）"
+  },
+  {
+   "id": "fukuchiyama",
+   "place": "dest.description",
+   "sentence": "福知山城は明智光秀が城主として整備した城で、車で約30分の綾部には大本の本部がある。",
+   "type": "目安なし",
+   "reason": "車で約30分に「目安」が付いていない"
+  },
+  {
+   "id": "tondabayashi",
+   "place": "節見出し 富田林寺内町",
+   "sentence": "富田林寺内町｜近鉄富田林駅から徒歩約10分の寺内町",
+   "type": "目安なし",
+   "reason": "見出しの徒歩約10分に「目安」が付いていない（本文側は付いている）"
+  },
+  {
+   "id": "higashihiroshima",
+   "place": "節見出し 西条酒蔵通り",
+   "sentence": "西条酒蔵通り｜西条駅から徒歩約5分",
+   "type": "目安なし",
+   "reason": "見出しの徒歩約5分に「目安」が付いていない（本文側は付いている）"
+  },
+  {
+   "id": "higashihiroshima",
+   "place": "節見出し 白市の酒蔵",
+   "sentence": "白市の酒蔵｜白市駅から徒歩約5〜10分",
+   "type": "目安なし",
+   "reason": "見出しの徒歩約5〜10分に「目安」が付いていない（本文側は付いている）"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "nemuro",
+   "place": "節見出し 野付半島",
+   "sentence": "野付半島｜北海道標津郡別海町の半島",
+   "type": "足した事実（要確認）",
+   "reason": "材料にある別海町の住所は「野付半島ネイチャーセンター」のもの。半島そのものの所在を別海町と言い切れるかは、材料からは確認できない"
+  },
+  {
+   "id": "nemuro",
+   "place": "spot:野付半島",
+   "sentence": "北海道標津郡別海町にある半島。",
+   "type": "足した事実（要確認）",
+   "reason": "同上。元の材料（spot）に所在地は無く、ネイチャーセンターの住所からの推定"
+  },
+  {
+   "id": "shiraoishi",
+   "place": "dest.description",
+   "sentence": "東北新幹線の白石蔵王駅を起点に主要スポットを徒歩で回れる。",
+   "type": "食い違い（要確認）",
+   "reason": "各スポットの info は「JR白石駅から徒歩○分」。白石蔵王駅から徒歩で回れるとは材料から言えない（駅名の食い違い）。元の description の文のままだが、断定は避けたい"
+  },
+  {
+   "id": "fukuchiyama",
+   "place": "節見出し・本文・spot 福知山城",
+   "sentence": "明智光秀が城主として整備した城",
+   "type": "食い違い（要確認）",
+   "reason": "出どころは dest.catch。description・spot は「築いた」「切り拓いた」で表現が違う。整備か築城かは材料間で揃っていない"
+  }
+ ],
+ "ok_count": 369,
+ "total_sentences": 387
+}

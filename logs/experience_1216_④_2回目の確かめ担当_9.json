@@ -1,0 +1,43 @@
+{
+ "ng": [
+  {
+   "id": "kumano-hongu",
+   "place": "セクション熊野本宮大社の本文",
+   "sentence": "最寄りは本宮大社前バス停だ。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は structured.accessStation「本宮大社前バス停」（起点・拠点）と access.steps の到着先のみ。「最寄り」と書いた材料は無く、起点を最寄りに言い換えている。"
+  },
+  {
+   "id": "marugame",
+   "place": "dest.description",
+   "sentence": "最寄り駅は丸亀駅。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は accessStation/gateways.rail の「丸亀駅」（拠点）で、「最寄り」と書いた文は無い。"
+  },
+  {
+   "id": "hyuga",
+   "place": "tips",
+   "sentence": "移動には車が必要で、鉄道の最寄りは日向市駅だ。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は gateways.rail「日向市駅」と「日向市駅からレンタカーかタクシー」で、「最寄り」と書いた文は無い。"
+  },
+  {
+   "id": "tomamu",
+   "place": "dest.description",
+   "sentence": "最寄りはトマム駅で、送迎バスがある。",
+   "type": "足した事実（「最寄り」の言い換え）",
+   "reason": "材料は accessStation「トマム駅」・「拠点はトマム駅」で、「最寄り」は材料に無い。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "marugame",
+   "place": "セクション丸亀城の本文",
+   "sentence": "休城日はなく、荒天時を除いて開いている。",
+   "type": "足した事実（言い換え）",
+   "reason": "info は「休城日：なし（荒天時を除く）」のみ。「開いている」は休城日が無いことの言い換えだが、開城時間などは材料に無く、意味が広がっていないか要確認。"
+  }
+ ],
+ "ok_count": 446,
+ "total_sentences": 451
+}

@@ -1,0 +1,197 @@
+{
+ "ng": [
+  {
+   "id": "koshikijima",
+   "place": "案の見出し（なかまで）",
+   "sentence": "なかまで｜里港から徒歩5分、現金のみ",
+   "type": "目安なし",
+   "reason": "見出しの「徒歩5分」に「目安」が付いていない（本文・spot は「が目安」）。"
+  },
+  {
+   "id": "onna",
+   "place": "dest.description",
+   "sentence": "琉球石灰岩の断崖・万座毛やブセナテラス、残波岬は、沖縄県の恩納村にある。",
+   "type": "食い違い",
+   "reason": "info では ブセナテラス＝沖縄県名護市喜瀬1808、残波岬＝沖縄県中頭郡読谷村宇座。恩納村にあるとは言えない。万座毛の恩納村を3か所に広げている。"
+  },
+  {
+   "id": "niseko",
+   "place": "案の見出し（グラン・ヒラフ）",
+   "sentence": "グラン・ヒラフ｜JR倶知安駅からバス約15分のスキー場",
+   "type": "目安なし",
+   "reason": "所要時間（バス約15分）に「目安」が無い。"
+  },
+  {
+   "id": "niseko",
+   "place": "案の見出し（ニセコアンヌプリ）",
+   "sentence": "ニセコアンヌプリ｜JRニセコ駅からタクシー約10分",
+   "type": "目安なし",
+   "reason": "所要時間（タクシー約10分）に「目安」が無い。"
+  },
+  {
+   "id": "niseko",
+   "place": "案の見出し（昆布温泉）",
+   "sentence": "昆布温泉｜JRニセコ駅からタクシー約15分",
+   "type": "目安なし",
+   "reason": "所要時間（タクシー約15分）に「目安」が無い。"
+  },
+  {
+   "id": "niseko",
+   "place": "dest.description",
+   "sentence": "札幌からは約2時間10分が目安で、宿「坐忘林」はJR倶知安駅から車で約15分、無料送迎もある。",
+   "type": "目安なし",
+   "reason": "前半の「約2時間10分」には目安があるが、後半の「車で約15分」に「目安」が無い。"
+  },
+  {
+   "id": "daisetsuzan",
+   "place": "dest.description",
+   "sentence": "層雲峡からはロープウェイとリフトを乗り継ぎ、約30分で黒岳7合目に着く。",
+   "type": "目安なし",
+   "reason": "乗り物の所要「約30分」に「目安」が無い（本文の同じ数字の別の文は「が目安」付き）。"
+  },
+  {
+   "id": "daisetsuzan",
+   "place": "spot:黒岳",
+   "sentence": "層雲峡からロープウェイとリフトを乗り継ぎ約30分で7合目へ。",
+   "type": "目安なし",
+   "reason": "乗り物の所要「約30分」に「目安」が無い。"
+  },
+  {
+   "id": "towada",
+   "place": "案の見出し（十和田湖）",
+   "sentence": "十和田湖｜八戸駅からバスで約2時間30分",
+   "type": "目安なし",
+   "reason": "所要時間（バス約2時間30分）に「目安」が無い。"
+  },
+  {
+   "id": "towada",
+   "place": "案の見出し（乙女の像）",
+   "sentence": "乙女の像｜休屋バス停から徒歩約15分",
+   "type": "目安なし",
+   "reason": "所要時間（徒歩約15分）に「目安」が無い。"
+  },
+  {
+   "id": "towada",
+   "place": "spot:乙女の像",
+   "sentence": "湖畔の遊歩道を15分ほど歩いた先に立つ像。",
+   "type": "目安なし",
+   "reason": "歩く時間「15分ほど」に「目安」が無い。"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "misaki-sadamisaki",
+   "place": "本文（三崎港）",
+   "sentence": "時刻表は公式サイトで確認が必要とされている。",
+   "type": "助言",
+   "reason": "info の「公式サイトで時刻表要確認」の言い換え。info 由来だが助言（確認を促す）にあたらないか。"
+  },
+  {
+   "id": "misaki-sadamisaki",
+   "place": "案の見出し（伊方原子力発電所展示館）",
+   "sentence": "伊方原子力発電所展示館｜入館無料",
+   "type": "出どころが混ざった文のみ",
+   "reason": "「入館無料」は dest_description の「入館無料で、立ち寄って学べる」（混ざった文）にしか無い。info・本文以外の事実だけの文・structured に無い。"
+  },
+  {
+   "id": "misaki-sadamisaki",
+   "place": "本文（伊方原子力発電所展示館）",
+   "sentence": "入館は無料だ。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "同上。出どころは混ざった文の1か所のみ。"
+  },
+  {
+   "id": "misaki-sadamisaki",
+   "place": "dest.description",
+   "sentence": "伊方原子力発電所展示館は入館無料。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "同上。"
+  },
+  {
+   "id": "misaki-sadamisaki",
+   "place": "spot:伊方原子力発電所展示館",
+   "sentence": "伊方原子力発電所の展示館。入館無料。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "同上。元の spot 文には「入館無料」は無く、dest_description の混ざった文からの持ち込み。"
+  },
+  {
+   "id": "misaki-sadamisaki",
+   "place": "spot:佐田岬灯台",
+   "sentence": "四国最西端の灯台。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "「四国最西端」は半島については description にあるが、灯台が最西端とするのは spot の混ざった文（四国最西端に白く立つ灯台）のみ。半島と灯台の取り違えの疑い。"
+  },
+  {
+   "id": "yanagawa",
+   "place": "本文（御花）",
+   "sentence": "庭園「松濤園」は国指定名勝で、入場は1,200円。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "「国指定名勝」「入場1,200円」は dest_description の混ざった文（眺められる）にしか無い。「名勝」は評価語にも見える。"
+  },
+  {
+   "id": "yanagawa",
+   "place": "本文（御花）",
+   "sentence": "旅館と資料館として公開されている。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "本文（材料でない）と dest_description の混ざった文のみ。事実だけの文・info に無い。"
+  },
+  {
+   "id": "yanagawa",
+   "place": "dest.description",
+   "sentence": "総延長約930kmの掘割があり、西鉄柳川駅を起点に主な見どころへ徒歩でまわれる。",
+   "type": "出どころの無い数字",
+   "reason": "「約930km」は dest_description の1か所のみ（「張り巡らされ」を落とした文）。3か所一致していない。"
+  },
+  {
+   "id": "koshikijima",
+   "place": "spot:長目の浜",
+   "sentence": "全長約4kmの砂州が、外海と貝池・なまこ池など3つの湖を隔てる地形。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "「貝池・なまこ池」は本文と spot の混ざった文のみ（info・事実だけの文に無い）。4km・3つの湖は本文・description・見出し等で一致。"
+  },
+  {
+   "id": "nago",
+   "place": "本文（オリオンハッピーパーク）",
+   "sentence": "予約は公式サイトからの事前予約が推奨されている。",
+   "type": "助言",
+   "reason": "info の「事前予約推奨」の言い換え。info 由来だが助言にあたらないか。"
+  },
+  {
+   "id": "daisetsuzan",
+   "place": "dest.description",
+   "sentence": "北海道東川町にある大雪山。",
+   "type": "食い違い",
+   "reason": "structured の city は東川町だが、案の同じ節で黒岳は上川町（info）。大雪山全体を東川町とは言えない疑い。"
+  },
+  {
+   "id": "osorezan",
+   "place": "本文（宇曽利湖）",
+   "sentence": "湖水には触れないよう注意が必要。",
+   "type": "助言",
+   "reason": "info の「※湖水には触れないよう注意」由来。「注意」は助言語。"
+  },
+  {
+   "id": "osorezan",
+   "place": "dest.description",
+   "sentence": "入山料は大人900円。",
+   "type": "食い違い",
+   "reason": "info・本文は「参拝料900円」。「入山料」「大人」は dest_description のみ。名称が食い違う。"
+  },
+  {
+   "id": "urabandai",
+   "place": "spot:磐梯山",
+   "sentence": "山頂から猪苗代湖と裏磐梯の湖沼群を見渡せる。",
+   "type": "出どころが混ざった文のみ",
+   "reason": "dest_description と spot の混ざった文のみ。info に無く、本文は山頂から五色沼・桧原湖と書く（猪苗代湖は出ない）。"
+  },
+  {
+   "id": "yomitanson",
+   "place": "案の見出し以外（残波岬 住所）",
+   "sentence": "沖縄県中頭郡読谷村宇座1861にある岬だ。",
+   "type": "食い違い",
+   "reason": "恩納村のページの残波岬は宇座1933。同じ残波岬で住所が違う（各 info 由来。ページ間の食い違い）。"
+  }
+ ],
+ "ok_count": 438,
+ "total_sentences": 465
+}
